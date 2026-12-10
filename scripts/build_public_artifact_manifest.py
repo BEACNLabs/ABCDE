@@ -11,6 +11,9 @@ FINDINGS_INDEX=ROOT/'findings/findings.json'
 INCLUDE_DIRS=[
     ROOT/'claims',
     ROOT/'data/small',
+    ROOT/'data/hosk-transcripts',
+    ROOT/'data/hosk-x-audio',
+    ROOT/'data/hosk-x-posts',
     ROOT/'docs',
     ROOT/'findings',
     ROOT/'profiles',
@@ -63,7 +66,7 @@ def main():
     for d in INCLUDE_DIRS:
         if not d.exists(): continue
         for p in sorted(d.rglob('*')):
-            if p.is_file():
+            if p.is_file() and '__pycache__' not in p.parts:
                 # findings.json is generated from this manifest. Hashing it here
                 # creates an impossible circular dependency after every finding
                 # update, so fingerprint its source Markdown instead.
@@ -79,6 +82,17 @@ def main():
                       or p.name.startswith('F22_')):
                     item['source']={'manifest':'data/manifests/founding-evidence-manifest.json',
                                     'note':'Consult per-table receipts; chain, disclosure and historical-selection boundaries differ.'}
+                elif item['path'].startswith('data/hosk-'):
+                    item['source']={'receipt': '/'.join(p.relative_to(ROOT).parts[:2])+'/README.md',
+                                    'note':'Media and post source dates are documented in the archive index.'}
+                elif item['path'].startswith('reports/hosk-crossref/2026-12-10/') or p.name in {
+                    'F23_hoskinson_engineering_receipts.md', 'hosk_mainnet_spending.sql', 'hosk_mainnet_spending.tsv',
+                }:
+                    item['source']={'receipt':'reports/hosk-crossref/2026-12-10/coverage.md',
+                                    'note':'See per-source cutoffs for the December 2026 mainnet review.'}
+                elif item['path'].startswith('reports/hosk-crossref/'):
+                    item['source']={'receipt':'reports/hosk-crossref/full_report.md',
+                                    'note':'Initial YouTube and historical payment comparison.'}
                 elif source:
                     item['source']=source
                 files.append(item)

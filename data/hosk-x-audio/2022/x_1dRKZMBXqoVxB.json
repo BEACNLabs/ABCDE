@@ -1,0 +1,2543 @@
+{
+  "video_id": "x_1dRKZMBXqoVxB",
+  "title": "Vasil Hardfork Watch Party with Charles",
+  "date": "2022-09-22",
+  "url": "https://x.com/i/spaces/1dRKZMBXqoVxB",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.06,
+      "text": "you"
+    },
+    {
+      "start": 30.0,
+      "duration": 28.56,
+      "text": "Okay, I hope everybody can hear me. JJ is here with me. He's going to co-host and"
+    },
+    {
+      "start": 58.56,
+      "duration": 16.0,
+      "text": "I think we got like 40 minutes or something like that before the hard fork. So I figured we'd bring everybody together over Twitter. I'm right now in transit, New York. So hopefully the internet holds, but it's in the city. So it should should work for us. And it's just kind of a party."
+    },
+    {
+      "start": 74.56,
+      "duration": 14.0,
+      "text": "Chance for a dialogue, chance for people to talk, answer questions, these types of things. So welcome everyone."
+    },
+    {
+      "start": 88.56,
+      "duration": 11.0,
+      "text": "What's everybody want to talk about? Who's building on Cardano? Who's doing something?"
+    },
+    {
+      "start": 99.56,
+      "duration": 18.0,
+      "text": "I'm waiting for speakers to come up and people to talk. I just want to point out that this hard fork is pretty unique. It's a coordination of over 200 exchanges, hundreds of DAP developers, 3 million people, stake pool operators, or 3000 had to upgrade."
+    },
+    {
+      "start": 117.56,
+      "duration": 17.0,
+      "text": "We got, I think, over 90% within just two weeks time. Ton of testing, ton of dialogue, but 135, 3 survived, test the time and just about a half hour give or take. We're in the valsal era."
+    },
+    {
+      "start": 134.56,
+      "duration": 19.0,
+      "text": "Hoskey. How you been, man? Doing great. Excited. Can't believe this is here. Been here since 2017 and feels monumental. Exciting times for the chain and super happy to be here at this moment. So super excited."
+    },
+    {
+      "start": 153.56,
+      "duration": 10.0,
+      "text": "I had a question for you. How was the interview? I heard you tore it up. I was late to being able to listen, but I just caught a few clips that people posted. How did that go at me?"
+    },
+    {
+      "start": 163.56,
+      "duration": 11.0,
+      "text": "Oh, you're talking about the panel that I did with Ryan Selkis at me. Oh, you know, Ryan and I, we know each other forever and we're always elbowing each other a little bit."
+    },
+    {
+      "start": 174.56,
+      "duration": 12.0,
+      "text": "So he took a devil's advocate style view of Cardano. And so it was a fun panel. It was a little fiery at times, but all things considered, it was in pretty good spirits."
+    },
+    {
+      "start": 186.56,
+      "duration": 7.0,
+      "text": "And it was really nice to talk about the USP. So we started with about half a house and we ended up getting a full house by the, by the end of it."
+    },
+    {
+      "start": 193.56,
+      "duration": 8.0,
+      "text": "We had a few Ethereum maxis kind of storm out of the room angrily when I mentioned that, you know, your steak has become Hotel California and it's locked forever."
+    },
+    {
+      "start": 201.56,
+      "duration": 11.0,
+      "text": "And also 42% of the blocks are made by two addresses. But outside of that, I think most people are pretty happy. Mr. Telecoms was there."
+    },
+    {
+      "start": 212.56,
+      "duration": 5.0,
+      "text": "What up, CH? How are you doing? You absolutely smashed them. As always."
+    },
+    {
+      "start": 217.56,
+      "duration": 10.0,
+      "text": "It was very good. We enjoyed watching it and being participants in it. I'm glad you told me about Ryan. Otherwise you would have had the world mobile crew chasing him down afterwards."
+    },
+    {
+      "start": 227.56,
+      "duration": 12.0,
+      "text": "Well, you know, I wanted to watch your guys's panel, but fortunately I was double booked with the interviews with TechCrunch and Yahoo Finance. But I heard from Tom and Jerry that you guys knocked it out of the park."
+    },
+    {
+      "start": 239.56,
+      "duration": 12.0,
+      "text": "Sure. We enjoyed it very much. And we enjoyed the event very much. Thank you for being there and making it good. I'm looking forward to seeing Vaso come into a new era."
+    },
+    {
+      "start": 252.56,
+      "duration": 7.0,
+      "text": "Get it done. All right. What does anyone else want to talk about? It's the watch party. We got 30 minutes to kill."
+    },
+    {
+      "start": 259.56,
+      "duration": 8.0,
+      "text": "I think it's kind of funny. You know, Ethereum made it this huge deal that, you know, that they were having the merge. Everybody was freaking out."
+    },
+    {
+      "start": 267.56,
+      "duration": 7.0,
+      "text": "And I think I saw it too earlier by somebody that says for us, it's almost like a non event because there's, you know, nothing that's just going to break."
+    },
+    {
+      "start": 275.56,
+      "duration": 10.0,
+      "text": "It just magically happens, which I think is a lot of the chains don't get to enjoy that benefit of the hardcore combinator. It's just magical."
+    },
+    {
+      "start": 285.56,
+      "duration": 9.0,
+      "text": "Well, not everybody can hard fork a combinator, but Cardano is very good at it. Actually, you know, that was the product of Ed Scovin-Rise."
+    },
+    {
+      "start": 294.56,
+      "duration": 9.0,
+      "text": "He thought about this for about a year and a half and he put an enormous amount of insight into how do you create this kind of like telescoping superset effect for ledger rules and for executing the rules."
+    },
+    {
+      "start": 303.56,
+      "duration": 9.0,
+      "text": "And for execution. And how do you guarantee that in all cases, the system will be able to fork and maintain backward compatibility within reason."
+    },
+    {
+      "start": 312.56,
+      "duration": 6.0,
+      "text": "And he just did a phenomenal job thinking about it, pulling it together. And we implemented it. And it took quite a bit of time to get there."
+    },
+    {
+      "start": 318.56,
+      "duration": 8.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 327.56,
+      "duration": 8.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 335.56,
+      "duration": 10.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 345.56,
+      "duration": 8.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 353.56,
+      "duration": 9.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 362.56,
+      "duration": 3.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 365.56,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 370.56,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 377.56,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 383.56,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 389.56,
+      "duration": 3.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 394.56,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 400.56,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 405.56,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 411.56,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 416.56,
+      "duration": 5.0,
+      "text": "And he joined the Cardano ecosystem very early. And he was a great mentor and friends to lots of people."
+    },
+    {
+      "start": 421.56,
+      "duration": 5.0,
+      "text": "And actually on the second anniversary of Cardano, I flew to Plodiv, Bulgaria."
+    },
+    {
+      "start": 426.56,
+      "duration": 6.0,
+      "text": "And he actually planted trees with him at the agricultural university. He planted a bunch of sequoias and ginkgo blobas."
+    },
+    {
+      "start": 432.56,
+      "duration": 5.0,
+      "text": "And, you know, he had this habit of every time he went and talked to him, he'd give you a bunch of philosophy books."
+    },
+    {
+      "start": 437.56,
+      "duration": 5.0,
+      "text": "So which is like a double-edged sword because when you start reading the books, they get really trippy."
+    },
+    {
+      "start": 442.56,
+      "duration": 3.0,
+      "text": "And, you know, you don't have time because they're like a thousand pages long and these things."
+    },
+    {
+      "start": 445.56,
+      "duration": 7.0,
+      "text": "And then he'd ask you, like, what did you think of this book? And he'd be like, well, you didn't really want to say you didn't read it."
+    },
+    {
+      "start": 452.56,
+      "duration": 5.0,
+      "text": "And he said you read it. He'd ask you specific questions that you're like, gosh, shit, he got me."
+    },
+    {
+      "start": 457.56,
+      "duration": 5.0,
+      "text": "So I really enjoyed him as a person. I barely miss him."
+    },
+    {
+      "start": 462.56,
+      "duration": 9.0,
+      "text": "So when he died this year, I thought it would have been a really, really cool thing to name the hard fork after him."
+    },
+    {
+      "start": 471.56,
+      "duration": 3.0,
+      "text": "One, because, you know, he was such a great member of our community."
+    },
+    {
+      "start": 474.56,
+      "duration": 3.0,
+      "text": "And so, his whole thing was about planting trees, planting seeds."
+    },
+    {
+      "start": 477.56,
+      "duration": 10.0,
+      "text": "And what Vossil was enabling with SIP 31, 32, 33, SIP 40 is this idea that our developers, our debt developers are going to go out and plant forests."
+    },
+    {
+      "start": 487.56,
+      "duration": 4.0,
+      "text": "So, you know, think about 10,000 trees. Think about 10,000 dabs."
+    },
+    {
+      "start": 491.56,
+      "duration": 7.0,
+      "text": "Really, Vossil is going to enable that movement and people are going to now go and do that because we finally have enough expressiveness"
+    },
+    {
+      "start": 498.56,
+      "duration": 7.0,
+      "text": "for a pretty rich, deep ecosystem on Cardano and a lot of projects that are incredibly excited about this."
+    },
+    {
+      "start": 505.56,
+      "duration": 12.0,
+      "text": "So I felt that that dual homage of just honoring the people that helped us get here, but also honoring the spirit of them from the perspective of how they lived would be quite appropriate."
+    },
+    {
+      "start": 517.56,
+      "duration": 8.0,
+      "text": "And so I'm glad we were able to make him a small part of Cardano's history."
+    },
+    {
+      "start": 525.56,
+      "duration": 3.0,
+      "text": "Yeah, that's quite an inspiration."
+    },
+    {
+      "start": 528.56,
+      "duration": 17.0,
+      "text": "And I think there's a, I saw a quote, I think it was either today or yesterday that was in regards to Vossil and the approach that Cardano has taken to develop where it talks about a society grows great when old men plant trees who shade they know they shall never sit in,"
+    },
+    {
+      "start": 546.56,
+      "duration": 9.0,
+      "text": "which I think is quite fitting for Vossil's legacy, all the trees that he planted, how many people get to enjoy shade, and he did not."
+    },
+    {
+      "start": 555.56,
+      "duration": 7.0,
+      "text": "I mean, it's wonderful to be able to step outside, go under the shade of a tree. It's different. It's unique. It's refreshing."
+    },
+    {
+      "start": 562.56,
+      "duration": 9.0,
+      "text": "And I think that's one thing to me that stood out about him. And I think that the, it also relates to the methodology for Cardano."
+    },
+    {
+      "start": 572.56,
+      "duration": 7.0,
+      "text": "Yeah, actually the quote was, societies grow great only when old men plant trees who shade they shall never know."
+    },
+    {
+      "start": 579.56,
+      "duration": 9.0,
+      "text": "And he really epitomized that. And unfortunately, Vossil will never know the shade of the trees of Cardano, but he did plant them along with many other people."
+    },
+    {
+      "start": 588.56,
+      "duration": 6.0,
+      "text": "And so it's very appropriate that we honor him. All right, who else is up? We have a lot of great people here."
+    },
+    {
+      "start": 594.56,
+      "duration": 11.0,
+      "text": "We're going to probably end up dropping off in a second. We've just turned up at the Vossil meetup here in Enway."
+    },
+    {
+      "start": 605.56,
+      "duration": 10.0,
+      "text": "So maybe we'll lose reception as we come into the buildings. But I congratulate everybody. Well done. Big moment. We're very cool."
+    },
+    {
+      "start": 624.56,
+      "duration": 7.0,
+      "text": "Good bye guys. It's a party. Start talking. Hi everyone. So I'll start talking. Thank you so much for having the party."
+    },
+    {
+      "start": 631.56,
+      "duration": 4.0,
+      "text": "If I can ask some non-technical questions, if I may. Sure."
+    },
+    {
+      "start": 635.56,
+      "duration": 8.0,
+      "text": "Charles, I really enjoyed your speech in Dubai. You gave it at the Binance event in Dubai recently."
+    },
+    {
+      "start": 643.56,
+      "duration": 10.0,
+      "text": "It was really great. Thank you so much. You talked a lot about the brand of Cardano. So you mentioned, and then quite, I think after your speech, a report came out."
+    },
+    {
+      "start": 653.56,
+      "duration": 9.0,
+      "text": "Cardano is one of the most known cryptocurrencies and one of the most respected brands in the world amongst all the brands."
+    },
+    {
+      "start": 662.56,
+      "duration": 8.0,
+      "text": "And it ranks even above Bitcoin. So what would you attribute that to? I mean, very well known brand, very respected."
+    },
+    {
+      "start": 670.56,
+      "duration": 6.0,
+      "text": "And a lot of people know about it. So what would you attribute it to?"
+    },
+    {
+      "start": 676.56,
+      "duration": 9.0,
+      "text": "Well, I think we got the right approach. So a lot of people, they start with technology and use that technology to try to get mass adoption."
+    },
+    {
+      "start": 685.56,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 690.56,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 694.56,
+      "duration": 9.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 703.56,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 708.56,
+      "duration": 9.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 717.56,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 724.56,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 730.56,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 737.56,
+      "duration": 9.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 746.56,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 753.56,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 757.56,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 764.56,
+      "duration": 8.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 772.56,
+      "duration": 5.0,
+      "text": "not just saying the word, but building protocols that preserve that and become more decentralized over time,"
+    },
+    {
+      "start": 777.56,
+      "duration": 4.0,
+      "text": "and a community that resists any attempt to harm that."
+    },
+    {
+      "start": 781.56,
+      "duration": 5.0,
+      "text": "And then if you have those principles and you have high integrity and ideally automated integrity,"
+    },
+    {
+      "start": 786.56,
+      "duration": 9.0,
+      "text": "meaning the protocol, self and force it, then over time you can adopt great technology and bring it into your ecosystem."
+    },
+    {
+      "start": 795.56,
+      "duration": 4.0,
+      "text": "And then that community can then do more and more things and they get more and more utilities."
+    },
+    {
+      "start": 799.56,
+      "duration": 11.0,
+      "text": "So for example, Mithril is one of my favorite really quick thing where Mithril is just a single paper."
+    },
+    {
+      "start": 810.56,
+      "duration": 6.0,
+      "text": "And basically what Mithril has replaced and eat for two whole cryptocurrencies."
+    },
+    {
+      "start": 816.56,
+      "duration": 7.0,
+      "text": "You've got Mina protocol and you've got cello and their whole shtick is that they have a constant sized blockchain,"
+    },
+    {
+      "start": 823.56,
+      "duration": 5.0,
+      "text": "so you have full-note security on a light client, a cell phone or a browser based client."
+    },
+    {
+      "start": 828.56,
+      "duration": 7.0,
+      "text": "Great. Well here's the problem is that they have to actually spend tens of millions of dollars and figure out all these things."
+    },
+    {
+      "start": 835.56,
+      "duration": 5.0,
+      "text": "So us is just a single paper because we actually had a lot of principles behind how we designed everything."
+    },
+    {
+      "start": 840.56,
+      "duration": 5.0,
+      "text": "So we designed with the foresight of having these types of capabilities inside the system."
+    },
+    {
+      "start": 845.56,
+      "duration": 6.0,
+      "text": "So it was very easy for us to just look at best available technology, in this case threshold signatures and say,"
+    },
+    {
+      "start": 851.56,
+      "duration": 4.0,
+      "text": "oh how do we bring that into Cardano? Oh it's very simple. Here's how you do it."
+    },
+    {
+      "start": 855.56,
+      "duration": 8.0,
+      "text": "And then three people, 24 weeks have now gotten open repo and now we have this beautiful thing that SPOs are starting to test."
+    },
+    {
+      "start": 863.56,
+      "duration": 8.0,
+      "text": "And it'll be in all the Cardano wallets next year as a technology which basically gives us this amazing capability."
+    },
+    {
+      "start": 871.56,
+      "duration": 7.0,
+      "text": "So it always flows from the same source though. So you have to have principles, you have to show a commitment to the integrity of those principles"
+    },
+    {
+      "start": 878.56,
+      "duration": 7.0,
+      "text": "and then the technology comes from that and that enables great utility to pursue many different things."
+    },
+    {
+      "start": 885.56,
+      "duration": 5.0,
+      "text": "You know we see this also with the stake pool operators and the Plutus developers."
+    },
+    {
+      "start": 890.56,
+      "duration": 7.0,
+      "text": "So many of the changes that are in vossel that are coming here in just a little bit, those changes came from the Cardano DeFi Alliance"
+    },
+    {
+      "start": 897.56,
+      "duration": 6.0,
+      "text": "and DC Spark and others requesting them. So great people like J-Pig Store here or Wing Riders here or these others."
+    },
+    {
+      "start": 903.56,
+      "duration": 7.0,
+      "text": "They said yeah we kind of need these things and that's the origin of SIP-31 and SIP-32 and SIP-33 and that dialogue is accelerating."
+    },
+    {
+      "start": 910.56,
+      "duration": 7.0,
+      "text": "They're providing great feedback on a daily basis and this is just the beginning. Plutus version 2 will become Plutus version 3"
+    },
+    {
+      "start": 917.56,
+      "duration": 8.0,
+      "text": "and there'll be dozens of more SIPs and so forth. But you have to inspire people to care and to actually want to improve the system"
+    },
+    {
+      "start": 925.56,
+      "duration": 7.0,
+      "text": "and the only way you do that is if it's worth preserving. And the only systems that are worth preserving are systems with principles."
+    },
+    {
+      "start": 932.56,
+      "duration": 9.0,
+      "text": "No one cares a lot about a system whose only purpose is to enrich the founders or to preserve power of people you've never met and have no relationship with."
+    },
+    {
+      "start": 942.56,
+      "duration": 6.0,
+      "text": "That's the whole thing we're trying to get away from. That's the legacy system right now. That's the banking system right now."
+    },
+    {
+      "start": 948.56,
+      "duration": 8.0,
+      "text": "That's the don't be evil. Oh wait we forgot our mission statement. Google people. Those people were trying to get away from them."
+    },
+    {
+      "start": 956.56,
+      "duration": 3.0,
+      "text": "And we're trying to move to something better and a higher ground."
+    },
+    {
+      "start": 959.56,
+      "duration": 7.0,
+      "text": "And that's why I think we have such strong brand loyalty and why people tattoo the logo on their bodies and name their kids ADA and so forth."
+    },
+    {
+      "start": 966.56,
+      "duration": 6.0,
+      "text": "They've personified and they've protected the system. And by the way that protects it from everyone including me."
+    },
+    {
+      "start": 972.56,
+      "duration": 7.0,
+      "text": "I tweet hey guys you should update to 135.3 and they in stateful operators say oh no he didn't."
+    },
+    {
+      "start": 979.56,
+      "duration": 10.0,
+      "text": "And then we kind of had to go through a whole thing on that. But it just shows you the power of this ecosystem and how no one is capable of influencing Cardano for the wrong."
+    },
+    {
+      "start": 989.56,
+      "duration": 3.0,
+      "text": "Everybody has to follow the right path and principle."
+    },
+    {
+      "start": 992.56,
+      "duration": 10.0,
+      "text": "So how did Ethereum mess it up so badly? I mean they went through what arguably was some decentralization to a fiat system."
+    },
+    {
+      "start": 1002.56,
+      "duration": 7.0,
+      "text": "And it's even worse than fiat system because you cannot even withdraw Ethereum anymore. It's like worse than a Lebanese bank right now."
+    },
+    {
+      "start": 1009.56,
+      "duration": 6.0,
+      "text": "You have to rob a Lebanese bank to get your money back. So Ethereum is now reminding me of that."
+    },
+    {
+      "start": 1016.56,
+      "duration": 8.0,
+      "text": "So how did they start it all case, start it good, a huge community and now they just turn so badly?"
+    },
+    {
+      "start": 1024.56,
+      "duration": 10.0,
+      "text": "Well their first challenge, their first test was the Dow hack. That was where they had to choose either the needs of the technology and the income."
+    },
+    {
+      "start": 1034.56,
+      "duration": 10.0,
+      "text": "And they turned their back on that and created a culture of well whatever we think is best and we can just change things anytime we want."
+    },
+    {
+      "start": 1044.56,
+      "duration": 10.0,
+      "text": "And if we think this will get us more adoption or this is a better approach, who cares if we break backwards compatibility or this user gets fired?"
+    },
+    {
+      "start": 1054.56,
+      "duration": 8.0,
+      "text": "I mean literally they built a system where they fired all their miners. So they spent years curating the second largest proof of work cryptocurrency in the world."
+    },
+    {
+      "start": 1063.56,
+      "duration": 9.0,
+      "text": "And then they just got rid of all of them overnight and they replaced them with a completely different constituency with very little real time testing of the economics of that."
+    },
+    {
+      "start": 1072.56,
+      "duration": 7.0,
+      "text": "You know on Cardano when we went to proof of stake from a BFT protocol we had the incentivized test that."
+    },
+    {
+      "start": 1079.56,
+      "duration": 12.0,
+      "text": "There were six months of history there. We learned a lot in that process and we carefully constructed the stake pool model as an ecosystem with professors from Oxford and other places to create balancing parameters."
+    },
+    {
+      "start": 1091.56,
+      "duration": 6.0,
+      "text": "Now guess what? Those parameters are not perfect. People still have some issues for them. They have to be tuned and refined."
+    },
+    {
+      "start": 1097.56,
+      "duration": 7.0,
+      "text": "And people all the time like SipFisty and others are talking about ways to tune and improve these things."
+    },
+    {
+      "start": 1104.56,
+      "duration": 5.0,
+      "text": "And our scientists are doing the same thing but it shows you how delicate the incentive model can be."
+    },
+    {
+      "start": 1109.56,
+      "duration": 11.0,
+      "text": "But if you already embrace an ecosystem where you can just do what the fuck you want to do and fire people at arbitrarily and just because they think it's better for adoption."
+    },
+    {
+      "start": 1120.56,
+      "duration": 7.0,
+      "text": "Then really you've created a mercenary culture of well I'm with you until you're no longer the big guy."
+    },
+    {
+      "start": 1127.56,
+      "duration": 5.0,
+      "text": "I'm with you until I have something better in which case I'm just going to go do that."
+    },
+    {
+      "start": 1132.56,
+      "duration": 5.0,
+      "text": "Because that thing is going to make me more money and you're just a commodity to me."
+    },
+    {
+      "start": 1137.56,
+      "duration": 5.0,
+      "text": "When you have a principles based ecosystem there's an emotional connection."
+    },
+    {
+      "start": 1142.56,
+      "duration": 6.0,
+      "text": "There's a spiritual connection people have to it where they say I am a citizen here."
+    },
+    {
+      "start": 1148.56,
+      "duration": 5.0,
+      "text": "I want to make sure that this thing is around for 100 years, 200 years."
+    },
+    {
+      "start": 1153.56,
+      "duration": 4.0,
+      "text": "I care about this thing. This is my community. I'm going to go pick up the trash."
+    },
+    {
+      "start": 1157.56,
+      "duration": 4.0,
+      "text": "I'm not going to let people wreck it. I'm not going to let people do things to it."
+    },
+    {
+      "start": 1161.56,
+      "duration": 10.0,
+      "text": "And I have to preserve the integrity of it or else all that investment that I've put in, that time, effort, that money, that moral investment I've put in is wasted."
+    },
+    {
+      "start": 1171.56,
+      "duration": 5.0,
+      "text": "People can't go and change the doctrine of the Catholic Church easily."
+    },
+    {
+      "start": 1176.56,
+      "duration": 4.0,
+      "text": "People can't go and change the notion of what it means to be a Jew easily."
+    },
+    {
+      "start": 1180.56,
+      "duration": 3.0,
+      "text": "These are things that are passed down in generation to generation."
+    },
+    {
+      "start": 1183.56,
+      "duration": 3.0,
+      "text": "They kind of take them pretty seriously in that respect."
+    },
+    {
+      "start": 1186.56,
+      "duration": 14.0,
+      "text": "If you're going to use these to build societies, decide who gets to vote, what rights you have, your economic freedom, your privacy, your lifestyle, the preservation of your lifestyle, your economic agency as a person."
+    },
+    {
+      "start": 1200.56,
+      "duration": 5.0,
+      "text": "You damn well better know that there's principles inside that type of a system."
+    },
+    {
+      "start": 1205.56,
+      "duration": 4.0,
+      "text": "It's not, well, whatever is better, faster, cheaper in the flavor of the week."
+    },
+    {
+      "start": 1209.56,
+      "duration": 5.0,
+      "text": "That's no place for a society to be built. So we're playing different games. They're not a competitor."
+    },
+    {
+      "start": 1214.56,
+      "duration": 5.0,
+      "text": "There are technology like Google. It has a stack of technologies and Microsoft has a stack of technologies."
+    },
+    {
+      "start": 1219.56,
+      "duration": 4.0,
+      "text": "And that's great. And we learn a huge amount from their failures and successes."
+    },
+    {
+      "start": 1223.56,
+      "duration": 4.0,
+      "text": "And, you know, where there's things that we think we can adopt as an ecosystem we take."
+    },
+    {
+      "start": 1227.56,
+      "duration": 8.0,
+      "text": "But they've already had the challenge, the test of principles and very early in Ethereum's history with the Dow hack, they decided to throw it all away."
+    },
+    {
+      "start": 1235.56,
+      "duration": 8.0,
+      "text": "And at that point, there's something different at this point. We wish them well, but they're not a true cryptocurrency from that respect."
+    },
+    {
+      "start": 1243.56,
+      "duration": 3.0,
+      "text": "Thank you very much for that. Great answers."
+    },
+    {
+      "start": 1246.56,
+      "duration": 7.0,
+      "text": "I look forward to seeing you in Dubai again. And I'll stop talking and let other people to ask more questions. Thank you."
+    },
+    {
+      "start": 1254.56,
+      "duration": 7.0,
+      "text": "All right, we got wing riders in here, man. And J-Pig Store. I got to invite you guys up."
+    },
+    {
+      "start": 1261.56,
+      "duration": 6.0,
+      "text": "So these are actually developers building shit on card. I got to ask. This is a question for me to you guys."
+    },
+    {
+      "start": 1267.56,
+      "duration": 5.0,
+      "text": "What are you looking forward to now that Vossil's coming to build on Cardano?"
+    },
+    {
+      "start": 1279.56,
+      "duration": 3.0,
+      "text": "I've sent them invites. Let's see. It's a race condition."
+    },
+    {
+      "start": 1282.56,
+      "duration": 4.0,
+      "text": "Who will accept first?"
+    },
+    {
+      "start": 1288.56,
+      "duration": 4.0,
+      "text": "And while we wait, anybody else have anything?"
+    },
+    {
+      "start": 1304.56,
+      "duration": 2.0,
+      "text": "Come on, don't be shy."
+    },
+    {
+      "start": 1307.56,
+      "duration": 10.0,
+      "text": "And I guess what we wait for people to decide to step on. If you guys are in the space, let's tweet this out and hashtag Cardano, hashtag Vossil."
+    },
+    {
+      "start": 1317.56,
+      "duration": 5.0,
+      "text": "We've got to get this trending, guys. So hit the plus button. Share the space out, please."
+    },
+    {
+      "start": 1326.56,
+      "duration": 3.0,
+      "text": "Okay, J-Pig Store. Hey, Charles."
+    },
+    {
+      "start": 1330.56,
+      "duration": 10.0,
+      "text": "Yeah, so we're pretty excited today for Vossil. We had a few things that were on our roadmap that were hindered prior to."
+    },
+    {
+      "start": 1340.56,
+      "duration": 8.0,
+      "text": "Octions being one of them. So we're pretty excited to see how this ends up going for us."
+    },
+    {
+      "start": 1348.56,
+      "duration": 4.0,
+      "text": "And we can just keep pushing forward and driving the ecosystem."
+    },
+    {
+      "start": 1359.56,
+      "duration": 2.0,
+      "text": "Over in the next few months."
+    },
+    {
+      "start": 1389.56,
+      "duration": 2.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 1419.56,
+      "duration": 2.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 1449.56,
+      "duration": 21.0,
+      "text": "Hey, guys. Can anyone hear me? I'm actually in a tunnel right now. And unfortunately, I think this is killing my connectivity."
+    },
+    {
+      "start": 1480.56,
+      "duration": 15.0,
+      "text": "Okay, well, as long as the connectivity lasts while I'm in this tunnel, let's go to anyone else who wants to talk."
+    },
+    {
+      "start": 1495.56,
+      "duration": 7.0,
+      "text": "And please, let's turn this into a conversation. It doesn't have to just be Charles, especially Charles in the tunnel."
+    },
+    {
+      "start": 1509.56,
+      "duration": 22.0,
+      "text": "Hi, Charles."
+    },
+    {
+      "start": 1532.56,
+      "duration": 8.0,
+      "text": "Hey, Chiki, is there any way that you can keep this going while I'm in the tunnel? I'm going to be in a tunnel for about five, ten minutes. Unfortunately, I'm crossing the river."
+    },
+    {
+      "start": 1540.56,
+      "duration": 4.0,
+      "text": "So I'm going to lose connectivity for the space."
+    },
+    {
+      "start": 1544.56,
+      "duration": 16.0,
+      "text": "I can try my best. So for those of you that don't know, we actually had an interview with Charles maybe less than a week ago, actually, where we talked about various different subjects around Cardano in the risk of the risk of the road."
+    },
+    {
+      "start": 1560.56,
+      "duration": 3.0,
+      "text": "And I think it's really interesting to see that."
+    },
+    {
+      "start": 1563.56,
+      "duration": 11.0,
+      "text": "And I think it's really interesting to see that the other people who are in the tunnel are in the tunnel are in the tunnel."
+    },
+    {
+      "start": 1574.56,
+      "duration": 15.0,
+      "text": "But yeah, really excited about everything that we talked about, excited about the Cornucopia partnership that we announced on the interview as well, where we're going to look to talk about the other people."
+    },
+    {
+      "start": 1589.56,
+      "duration": 11.0,
+      "text": "And I think it's really interesting to have Avatar clothing on the Cardano ecosystem, which is pretty cool."
+    },
+    {
+      "start": 1600.56,
+      "duration": 11.0,
+      "text": "Yeah, just really excited about everything that's happening. Really gutted that I can't come over to Las Vegas for the big event."
+    },
+    {
+      "start": 1611.56,
+      "duration": 5.0,
+      "text": "And hopefully we can catch up in the UK sometime."
+    },
+    {
+      "start": 1616.56,
+      "duration": 10.0,
+      "text": "Okay, who's next?"
+    },
+    {
+      "start": 1626.56,
+      "duration": 13.0,
+      "text": "I just had a question, Charles, just around your thoughts on artificial intelligence and machine learning and its place on the Cardano ecosystem."
+    },
+    {
+      "start": 1639.56,
+      "duration": 6.0,
+      "text": "You know, we have a great project called SingularityNet, and that's kind of Ben Gertzel's domain. He's our big AGI guy."
+    },
+    {
+      "start": 1645.56,
+      "duration": 9.0,
+      "text": "But you know, I can imagine that AI would be extremely useful when we talk about automation of processes that are semi-intelligent."
+    },
+    {
+      "start": 1654.56,
+      "duration": 6.0,
+      "text": "In particular, like for example, balancing of a minimum fee for transaction pricing."
+    },
+    {
+      "start": 1660.56,
+      "duration": 11.0,
+      "text": "If you had reliable oracles, it's probably possible to build an AI-driven model that looks at patterns and basically decides what the minimum fee should be,"
+    },
+    {
+      "start": 1671.56,
+      "duration": 7.0,
+      "text": "or allocation of system parameters, like the K-parameter or these types of things. That would make a lot of sense to me."
+    },
+    {
+      "start": 1678.56,
+      "duration": 7.0,
+      "text": "Where you get into some trouble is when you start trying to throw AI at wet space areas, things that require human brains and judgment,"
+    },
+    {
+      "start": 1685.56,
+      "duration": 11.0,
+      "text": "like this whole DAO thing, the A, the autonomous components, say, oh, well, we'll just use an AI to make judgment about arbitration and human behavior and these types of things."
+    },
+    {
+      "start": 1696.56,
+      "duration": 8.0,
+      "text": "And unfortunately, we don't have any thinking systems that are capable of doing that at the moment, centralized or decentralized."
+    },
+    {
+      "start": 1704.56,
+      "duration": 7.0,
+      "text": "So to me, if you're talking about fee-setting well-understood models and you're just kind of doing equilibrium balancing,"
+    },
+    {
+      "start": 1711.56,
+      "duration": 9.0,
+      "text": "it makes a lot of sense to pursue an AI strategy. But if you're talking about things that go beyond that that require human agency or judgment,"
+    },
+    {
+      "start": 1720.56,
+      "duration": 8.0,
+      "text": "or they make arbitration-style decisions, so dispute resolution, it's a lot harder in principle to do this."
+    },
+    {
+      "start": 1728.56,
+      "duration": 6.0,
+      "text": "Ben Gertzel would probably say, these got some magic technology that's near Horizon that's going to do that."
+    },
+    {
+      "start": 1734.56,
+      "duration": 10.0,
+      "text": "But that's why they build and they do their thing. And I stick to the Layer 1 plumbing and just try to provide interfaces for them to try to innovate."
+    },
+    {
+      "start": 1747.56,
+      "duration": 3.0,
+      "text": "Sounds good. Thank you."
+    },
+    {
+      "start": 1753.56,
+      "duration": 5.0,
+      "text": "And did wingwriters drop off? Are they still here?"
+    },
+    {
+      "start": 1758.56,
+      "duration": 8.0,
+      "text": "All right. Well, any other DAP developers? We'll wait."
+    },
+    {
+      "start": 1788.56,
+      "duration": 10.0,
+      "text": "Well, in the meantime, I guess we can talk about things that are coming into the future of Cardano."
+    },
+    {
+      "start": 1798.56,
+      "duration": 4.0,
+      "text": "So, Mithril supports a big one for me and there's a huge amount of work going into that."
+    },
+    {
+      "start": 1802.56,
+      "duration": 4.0,
+      "text": "There's also a lot of discussions right now about Voltaire and Bosch-O."
+    },
+    {
+      "start": 1806.56,
+      "duration": 11.0,
+      "text": "So Bosch-O is kind of a roll-up of input and door series specification, side chains, Mithril, Hydra, and a lot of pipeline improvements to Cardano."
+    },
+    {
+      "start": 1817.56,
+      "duration": 14.0,
+      "text": "So, some of the Bosch-O stuff is actually coming in vossel and there's a lot of things next year that will kind of finish out that roadmap and put it on good footing so that the community can decide the approach that it wants to take going into the future."
+    },
+    {
+      "start": 1831.56,
+      "duration": 7.0,
+      "text": "In particular, there's also a lot of effort going into creating a decentralization index, which is going to be announced at the University of Edinburgh in November."
+    },
+    {
+      "start": 1838.56,
+      "duration": 2.0,
+      "text": "And there's a lot of fanfare there."
+    },
+    {
+      "start": 1841.56,
+      "duration": 3.0,
+      "text": "Now, side chains are also part of the Bosch-O package."
+    },
+    {
+      "start": 1844.56,
+      "duration": 3.0,
+      "text": "When you look at Voltaire, that's all about self-determination."
+    },
+    {
+      "start": 1847.56,
+      "duration": 22.0,
+      "text": "And so that's a lot about on-chain governance, especially voting scalability, and that's also a lot about creating members-based organizations that will actually enable the ecosystem to decide its roadmap, its direction, its core developers, and endow institutions with democratic legitimacy from the stakeholders, the ADA holders,"
+    },
+    {
+      "start": 1869.56,
+      "duration": 2.0,
+      "text": "and whatever they want to do."
+    },
+    {
+      "start": 1871.56,
+      "duration": 13.0,
+      "text": "So, a humongous amount of time is now being spent at I.O. and the family companies, so all the developers working on Cardano, and basically quantifying that and figuring this out."
+    },
+    {
+      "start": 1884.56,
+      "duration": 3.0,
+      "text": "Other things coming out of the pipe are things like wallet standards."
+    },
+    {
+      "start": 1887.56,
+      "duration": 9.0,
+      "text": "So, we're thinking a heck of a lot about how do you create certified wallets so that everybody can get there in the ecosystem, as well as DAP certification standards,"
+    },
+    {
+      "start": 1896.56,
+      "duration": 6.0,
+      "text": "and things that would dramatically improve the usability of Cardano for end users."
+    },
+    {
+      "start": 1902.56,
+      "duration": 7.0,
+      "text": "So, those are all things to look forward to, and some are coming with Vossil, and a lot of them are coming in 2023."
+    },
+    {
+      "start": 1909.56,
+      "duration": 7.0,
+      "text": "But things are speeding up tremendously, despite the fact that there's a lot of complexity, because things can be done in parallel."
+    },
+    {
+      "start": 1916.56,
+      "duration": 3.0,
+      "text": "And that's just a beautiful thing from ecosystem design."
+    },
+    {
+      "start": 1926.56,
+      "duration": 15.0,
+      "text": "I'm just getting familiar."
+    },
+    {
+      "start": 1941.56,
+      "duration": 8.0,
+      "text": "Hey, Chiki, you've been invited to be a co-host, and as I said, I'm bet heading to this tunnel. Can you accept and moderate?"
+    },
+    {
+      "start": 1949.56,
+      "duration": 3.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 1952.56,
+      "duration": 10.0,
+      "text": "Does anyone want to come up and ask any questions?"
+    },
+    {
+      "start": 1962.56,
+      "duration": 8.0,
+      "text": "Yeah, you should have a queue of speakers, and please do invite and have people start asking, talking."
+    },
+    {
+      "start": 1971.56,
+      "duration": 8.0,
+      "text": "Hi, we're Kai."
+    },
+    {
+      "start": 1979.56,
+      "duration": 18.0,
+      "text": "Hi, I wanted to ask about the LACE wallet, what new technologies regarding FTS would it have?"
+    },
+    {
+      "start": 1997.56,
+      "duration": 9.0,
+      "text": "So, LACE is a platform, and it's going to include enough modularity in its architecture for different NFT marketplaces to plug in."
+    },
+    {
+      "start": 2006.56,
+      "duration": 6.0,
+      "text": "It also supports the native asset standard, so it's able to visualize and store NFTs."
+    },
+    {
+      "start": 2012.56,
+      "duration": 8.0,
+      "text": "So, we'll have a beautiful demo at Rarebloom here in October, and that's when we're launching the early version of LACE,"
+    },
+    {
+      "start": 2020.56,
+      "duration": 7.0,
+      "text": "and that'll be able to store ADA and native assets, and then over time, centers are going to turn on, like NFT centers,"
+    },
+    {
+      "start": 2027.56,
+      "duration": 5.0,
+      "text": "DAP store, these types of things, and then they'll give people the ability to trade NFTs, receive NFTs,"
+    },
+    {
+      "start": 2032.56,
+      "duration": 5.0,
+      "text": "and what's nice is it'll be an open standard, so I think J-PIC Store is probably going to be the first to plug in,"
+    },
+    {
+      "start": 2037.56,
+      "duration": 8.0,
+      "text": "but other people can also plug their centers in, and basically users are going to then be able to do all kinds of cool stuff,"
+    },
+    {
+      "start": 2045.56,
+      "duration": 4.0,
+      "text": "from the visualization, the trading, interaction, and so forth."
+    },
+    {
+      "start": 2049.56,
+      "duration": 6.0,
+      "text": "And it'll be a lot of fun to also work with a lot of emerging metaverses that are in the Cardano ecosystem, like Hornicopius,"
+    },
+    {
+      "start": 2055.56,
+      "duration": 10.0,
+      "text": "and Drunken Dragons, and so forth, and have them build some stuff that can work natively with that and improve the user experience."
+    },
+    {
+      "start": 2065.56,
+      "duration": 7.0,
+      "text": "But we take LACE very seriously, and you know, Mithril integration, partial delegation, multi-sig,"
+    },
+    {
+      "start": 2072.56,
+      "duration": 6.0,
+      "text": "and these are all things that I've really, really wanted for a while, and it was really hard to do that with the way that Daedalus was constructed"
+    },
+    {
+      "start": 2078.56,
+      "duration": 5.0,
+      "text": "and delivering a great usable way, so we kind of did a clean slate approach with LACE,"
+    },
+    {
+      "start": 2083.56,
+      "duration": 6.0,
+      "text": "and it took about a year to build all the infrastructure that we wanted, but now we have something that's great,"
+    },
+    {
+      "start": 2089.56,
+      "duration": 6.0,
+      "text": "and it's going to be really easy to update, you know, it's kind of like a cloud product, so you can push updates often,"
+    },
+    {
+      "start": 2095.56,
+      "duration": 5.0,
+      "text": "and it's going to grab a phenomenal user experience, but maintain that principle of inclusive accountability"
+    },
+    {
+      "start": 2100.56,
+      "duration": 6.0,
+      "text": "that's so important to me, because the end users ultimately are able to verify their stuff."
+    },
+    {
+      "start": 2106.56,
+      "duration": 4.0,
+      "text": "And that sounds very great."
+    },
+    {
+      "start": 2110.56,
+      "duration": 10.0,
+      "text": "Would it also be possible to have like a wallet to wallet messaging option, whether built in 2D wallet or a DAP connecting to it?"
+    },
+    {
+      "start": 2120.56,
+      "duration": 1.0,
+      "text": "Is that something that?"
+    },
+    {
+      "start": 2121.56,
+      "duration": 7.0,
+      "text": "Yeah, we have a standard for that, and actually I believe LACE implements that there's a SIP written for how DAPs communicate with wallets,"
+    },
+    {
+      "start": 2128.56,
+      "duration": 5.0,
+      "text": "and thus other wallets communicate with wallets, and that's only going to improve over time."
+    },
+    {
+      "start": 2133.56,
+      "duration": 4.0,
+      "text": "In particular, I'd really love to actually have a canonical PUP sub protocol in Cardano,"
+    },
+    {
+      "start": 2137.56,
+      "duration": 5.0,
+      "text": "and we'll propose designing and deploying one for the next roadmap for Cardano."
+    },
+    {
+      "start": 2142.56,
+      "duration": 6.0,
+      "text": "It's something that would be ubiquitously useful, because that would create a communication channel for stake pull operators"
+    },
+    {
+      "start": 2148.56,
+      "duration": 6.0,
+      "text": "to their delegate tours, that also provide messaging channel for multi-sig transactions and other things."
+    },
+    {
+      "start": 2154.56,
+      "duration": 5.0,
+      "text": "And actually, this is one of the reasons why we explore Poldercast with the Instead of I's test that."
+    },
+    {
+      "start": 2159.56,
+      "duration": 8.0,
+      "text": "It was a decentralized PUP sub architecture invented by Sputaros back in 2012, and we learned a lot from it,"
+    },
+    {
+      "start": 2167.56,
+      "duration": 5.0,
+      "text": "but it was not capable of meeting the PUP sub needs that we have."
+    },
+    {
+      "start": 2172.56,
+      "duration": 5.0,
+      "text": "But yeah, there is a standard, I forget which SIP it is, and we've certainly implemented that."
+    },
+    {
+      "start": 2177.56,
+      "duration": 4.0,
+      "text": "By the way, I think we're about five minutes out for Vossil."
+    },
+    {
+      "start": 2182.56,
+      "duration": 2.0,
+      "text": "Five minutes away, hooray."
+    },
+    {
+      "start": 2184.56,
+      "duration": 3.0,
+      "text": "One last question if I may."
+    },
+    {
+      "start": 2187.56,
+      "duration": 7.0,
+      "text": "About digital identities, is there any possible integration with lace on that matter?"
+    },
+    {
+      "start": 2194.56,
+      "duration": 5.0,
+      "text": "Yes, there's going to be a very deep integration of a teleprism into lace,"
+    },
+    {
+      "start": 2199.56,
+      "duration": 3.0,
+      "text": "and that means it's going to be an identity first wallet."
+    },
+    {
+      "start": 2202.56,
+      "duration": 7.0,
+      "text": "And long term implications are things like human readable addresses and much easier time going from regulated to unregulated business."
+    },
+    {
+      "start": 2210.56,
+      "duration": 5.0,
+      "text": "So it's going to be very, very big in the roadmap in 2023."
+    },
+    {
+      "start": 2215.56,
+      "duration": 3.0,
+      "text": "So right now we're working on a teleprism version 2.0."
+    },
+    {
+      "start": 2218.56,
+      "duration": 3.0,
+      "text": "Once that's done, we can get that integrated into the lace back end,"
+    },
+    {
+      "start": 2221.56,
+      "duration": 6.0,
+      "text": "and then we can build an identity center into lace, and that's going to really help people with things like enterprise wallets,"
+    },
+    {
+      "start": 2227.56,
+      "duration": 3.0,
+      "text": "managing organizations, estate planning."
+    },
+    {
+      "start": 2230.56,
+      "duration": 7.0,
+      "text": "You can do like a cloud based backup for recovery and recovery scenarios, as well as aliasing."
+    },
+    {
+      "start": 2237.56,
+      "duration": 4.0,
+      "text": "So that means you can assign a wallet to a name instead of an address."
+    },
+    {
+      "start": 2241.56,
+      "duration": 3.0,
+      "text": "So you just send a bob or send Alice or something like that."
+    },
+    {
+      "start": 2244.56,
+      "duration": 4.0,
+      "text": "So that's definitely on the pipe, and frankly it has to be done."
+    },
+    {
+      "start": 2248.56,
+      "duration": 4.0,
+      "text": "If you look at the Verite standards or other things for compliance with the travel rule,"
+    },
+    {
+      "start": 2252.56,
+      "duration": 6.0,
+      "text": "it's becoming increasingly important to exchanges that they understand who's depositing and who's withdrawing"
+    },
+    {
+      "start": 2258.56,
+      "duration": 3.0,
+      "text": "in order to comply with FADF standards."
+    },
+    {
+      "start": 2261.56,
+      "duration": 6.0,
+      "text": "And so we're kind of working on that, and lace is a great platform to roll that out."
+    },
+    {
+      "start": 2267.56,
+      "duration": 4.0,
+      "text": "And it's a great way for mass adoption of prism standards, which are based on DIDS,"
+    },
+    {
+      "start": 2271.56,
+      "duration": 6.0,
+      "text": "but it's also a great platform in and on itself to build a whole bunch of identity products."
+    },
+    {
+      "start": 2277.56,
+      "duration": 7.0,
+      "text": "The other thing is that integration at the back end means that it could also be reused as a framework to integrate into DAPs."
+    },
+    {
+      "start": 2284.56,
+      "duration": 3.0,
+      "text": "So DAP developers could use that for regulated DFI."
+    },
+    {
+      "start": 2288.56,
+      "duration": 6.0,
+      "text": "Sounds fantastic. Thank you very much, Charles. Looking forward to lace."
+    },
+    {
+      "start": 2294.56,
+      "duration": 8.0,
+      "text": "The power of lace is this idea that we have fast iterations."
+    },
+    {
+      "start": 2302.56,
+      "duration": 5.0,
+      "text": "So every six weeks there's something being pushed out, maybe small, maybe big."
+    },
+    {
+      "start": 2307.56,
+      "duration": 5.0,
+      "text": "There's always something going on. There's always something being added, and you get new capabilities."
+    },
+    {
+      "start": 2312.56,
+      "duration": 5.0,
+      "text": "And over a course of a year or two, you end up having a really remarkable set."
+    },
+    {
+      "start": 2317.56,
+      "duration": 6.0,
+      "text": "And I think people are going to be very excited with the vision that we present in October at Rare Bloom."
+    },
+    {
+      "start": 2333.56,
+      "duration": 2.0,
+      "text": "Keep them coming."
+    },
+    {
+      "start": 2336.56,
+      "duration": 5.0,
+      "text": "Oh, I'm all out, but that was it. Thank you."
+    },
+    {
+      "start": 2343.56,
+      "duration": 3.0,
+      "text": "I think we're about a minute to go."
+    },
+    {
+      "start": 2354.56,
+      "duration": 4.0,
+      "text": "Anybody come on up. Don't be shy. Bullish. Go ahead."
+    },
+    {
+      "start": 2359.56,
+      "duration": 6.0,
+      "text": "Dumpling here. Thank you, Charles. Happy Vassal Day, everybody. Thanks, Charles, for hosting the space."
+    },
+    {
+      "start": 2366.56,
+      "duration": 5.0,
+      "text": "I have prepared three questions, two of them from me and one from the audience."
+    },
+    {
+      "start": 2371.56,
+      "duration": 2.0,
+      "text": "They are waiting to be added as a speaker."
+    },
+    {
+      "start": 2374.56,
+      "duration": 7.0,
+      "text": "So first question is, can you speak on what you're doing with your anti-aging clinic or lab?"
+    },
+    {
+      "start": 2381.56,
+      "duration": 2.0,
+      "text": "You shared a while ago."
+    },
+    {
+      "start": 2383.56,
+      "duration": 5.0,
+      "text": "Super curious about what you're doing with that. What can we expect?"
+    },
+    {
+      "start": 2388.56,
+      "duration": 4.0,
+      "text": "And is that something for the ordinary person to use soon?"
+    },
+    {
+      "start": 2393.56,
+      "duration": 3.0,
+      "text": "Second question is about catalyst governance, D-reps."
+    },
+    {
+      "start": 2396.56,
+      "duration": 5.0,
+      "text": "Is D-reps what you imagine the membership governance to be?"
+    },
+    {
+      "start": 2401.56,
+      "duration": 3.0,
+      "text": "I remember vaguely you mentioned something about that."
+    },
+    {
+      "start": 2404.56,
+      "duration": 5.0,
+      "text": "Can you expand a little bit on your view regarding governance and D-reps?"
+    },
+    {
+      "start": 2409.56,
+      "duration": 2.0,
+      "text": "So I'll start with these two."
+    },
+    {
+      "start": 2412.56,
+      "duration": 3.0,
+      "text": "So with respect to the anti-aging, it's a slow burner."
+    },
+    {
+      "start": 2415.56,
+      "duration": 4.0,
+      "text": "Anytime you deal with people's lives, you know, they're human health,"
+    },
+    {
+      "start": 2419.56,
+      "duration": 5.0,
+      "text": "you have a moral bioethical obligation to do that in a very methodical way."
+    },
+    {
+      "start": 2424.56,
+      "duration": 5.0,
+      "text": "So actually, in many ways, the experiences of Cardano are very good preparation"
+    },
+    {
+      "start": 2429.56,
+      "duration": 5.0,
+      "text": "for doing medical research because you have no option other than to do it with principles."
+    },
+    {
+      "start": 2434.56,
+      "duration": 4.0,
+      "text": "Because if you screw up, you kill people. So that's bad."
+    },
+    {
+      "start": 2438.56,
+      "duration": 4.0,
+      "text": "So what we're doing is setting up a clinical center of excellence in Gillette, Wyoming."
+    },
+    {
+      "start": 2442.56,
+      "duration": 3.0,
+      "text": "And there, we're really innovating on the primary care model."
+    },
+    {
+      "start": 2445.56,
+      "duration": 5.0,
+      "text": "So direct primary care, concierge care, and also ability to give free health care to the poor."
+    },
+    {
+      "start": 2450.56,
+      "duration": 5.0,
+      "text": "And we're looking at 360 care. So instead of a physician to patient, you have care team to patient."
+    },
+    {
+      "start": 2455.56,
+      "duration": 4.0,
+      "text": "And then we can innovate by first having great data collections."
+    },
+    {
+      "start": 2459.56,
+      "duration": 4.0,
+      "text": "So full genome sequencing on each patient in the practice."
+    },
+    {
+      "start": 2463.56,
+      "duration": 4.0,
+      "text": "Hang on a second."
+    },
+    {
+      "start": 2467.56,
+      "duration": 10.0,
+      "text": "So full genome sequencing with the full genome sequencing, sorry, there was a thing that happened."
+    },
+    {
+      "start": 2477.56,
+      "duration": 5.0,
+      "text": "Full genome sequencing for each patient, good history collection for each patient."
+    },
+    {
+      "start": 2482.56,
+      "duration": 11.0,
+      "text": "And then also just really good aggressive labs where you're able to get an incredibly precise view of first foundational concerns in the patient's health."
+    },
+    {
+      "start": 2493.56,
+      "duration": 6.0,
+      "text": "So for example, are they getting a proper diet and exercise? Are they getting enough sleep?"
+    },
+    {
+      "start": 2499.56,
+      "duration": 5.0,
+      "text": "These things, which if you don't get right, will kill people. It's just devastating to their health."
+    },
+    {
+      "start": 2504.56,
+      "duration": 9.0,
+      "text": "But then also concerns that are specific to them. Like do they have genetics susceptibility to certain cancers or other things and so forth."
+    },
+    {
+      "start": 2513.56,
+      "duration": 9.0,
+      "text": "So that's step one is creating a great 360 care because nothing in longevity works if you don't have your foundations, right?"
+    },
+    {
+      "start": 2522.56,
+      "duration": 10.0,
+      "text": "Then if you read books like Lifespan from Dave Sinclair or any of the things that are coming out like Diamandis' book and so forth."
+    },
+    {
+      "start": 2532.56,
+      "duration": 14.0,
+      "text": "These are really talking about next generation things like how to prevent information loss in the epigenome or deal with pathways that have been shown to increase or decrease aging."
+    },
+    {
+      "start": 2546.56,
+      "duration": 8.0,
+      "text": "And they've got to a point where they've done some really remarkable research where they've taken like mice, cloned them and then gave one mouse the treatment."
+    },
+    {
+      "start": 2554.56,
+      "duration": 8.0,
+      "text": "The other one is the control. And then when you look at them a few years later, the mouse that has been treated, that mouse is young and spry and healthy."
+    },
+    {
+      "start": 2562.56,
+      "duration": 6.0,
+      "text": "And the other one's old and frail even though they're twins. And so obviously there's something special that's been going on there."
+    },
+    {
+      "start": 2568.56,
+      "duration": 6.0,
+      "text": "So what we're going to do is begin exploring a lot of these treatments. So we're looking to hyperbaric medicine, some things with exosomes,"
+    },
+    {
+      "start": 2574.56,
+      "duration": 10.0,
+      "text": "and then some pharmacology, for example, like Metformin and Revdomius and other things that have shown to be very effective with epigenetic expressions and shrinkage."
+    },
+    {
+      "start": 2584.56,
+      "duration": 10.0,
+      "text": "And we'll do some peer-reviewed clinical trials that are placebo controlled double blind and reasonable populations."
+    },
+    {
+      "start": 2594.56,
+      "duration": 9.0,
+      "text": "Because we've vertically integrated, it's going to be very low cost for us to do these clinical trials and see if we can actually replicate what Harvard is claiming with Sinclair's lab"
+    },
+    {
+      "start": 2603.56,
+      "duration": 14.0,
+      "text": "and what's being claimed by a lot of medical institutions. Now I'm very interested in hyperbaric medicine in particular because it seems to have great epigenetic expressions that promote the release of stem cells, anti-inflammation."
+    },
+    {
+      "start": 2617.56,
+      "duration": 7.0,
+      "text": "And there's been some incredible finding with wound healing and especially treatment of TBIs, traumatic brain injuries."
+    },
+    {
+      "start": 2624.56,
+      "duration": 8.0,
+      "text": "So the clinic is going to do a lot of research along those lines. And so it's really just taking and replicating and then bundling because we'll have a compound pharmacy and other things we can actually"
+    },
+    {
+      "start": 2632.56,
+      "duration": 4.0,
+      "text": "kind of manufacture bespoke things built specifically for those patients."
+    },
+    {
+      "start": 2636.56,
+      "duration": 10.0,
+      "text": "So the first few years, they're about getting those bearings of 360 integrative care that's heavily biased towards lifestyle and wellness combined with state of the art treatment."
+    },
+    {
+      "start": 2646.56,
+      "duration": 4.0,
+      "text": "Then moving beyond that, you start talking about telemedicine and mass market."
+    },
+    {
+      "start": 2650.56,
+      "duration": 3.0,
+      "text": "And how do you make these things more accessible and affordable?"
+    },
+    {
+      "start": 2653.56,
+      "duration": 5.0,
+      "text": "And our long-term goal is to have everybody in the world have access to these things."
+    },
+    {
+      "start": 2658.56,
+      "duration": 7.0,
+      "text": "And just true to form, we believe a lot in open research and we believe a lot in transparency and inclusive accountability."
+    },
+    {
+      "start": 2665.56,
+      "duration": 4.0,
+      "text": "So everything we do will be validated through a rigorous process."
+    },
+    {
+      "start": 2669.56,
+      "duration": 3.0,
+      "text": "And also you start with the practitioner first."
+    },
+    {
+      "start": 2672.56,
+      "duration": 7.0,
+      "text": "The big difference between what we're doing and a lot of these anti-aging companies is they hire a bunch of PhD researchers who are not doctors."
+    },
+    {
+      "start": 2679.56,
+      "duration": 7.0,
+      "text": "We start with doctors and then we work our way to the PhD researchers and replicate the research accordingly."
+    },
+    {
+      "start": 2687.56,
+      "duration": 5.0,
+      "text": "Now, what was the second question, Bullish? I'm sorry, I can't recall."
+    },
+    {
+      "start": 2692.56,
+      "duration": 5.0,
+      "text": "It's downplaying Charles. You're talking about Bullish. Thank you."
+    },
+    {
+      "start": 2697.56,
+      "duration": 5.0,
+      "text": "It's the catalyst governance and D-Rips. What are your views on them? Can you expand a bit?"
+    },
+    {
+      "start": 2702.56,
+      "duration": 6.0,
+      "text": "Yeah, no, I recall. So that's great. And it's important to understand that catalyst is not the Cardano Treasury."
+    },
+    {
+      "start": 2708.56,
+      "duration": 7.0,
+      "text": "It's an institution that receives funding from the Treasury to basically act as the Innovation and Grant Fund of Cardano."
+    },
+    {
+      "start": 2715.56,
+      "duration": 13.0,
+      "text": "So right now there are a ton of conversations which will then turn into SIPs and be pushed through the community about getting better access to the Cardano Treasury as a whole and better on-chain governance for Cardano as a whole."
+    },
+    {
+      "start": 2728.56,
+      "duration": 9.0,
+      "text": "And I'm going to reserve that question to answering that question to the Cardano Summit in November because we in the foundation have been putting a lot of stuff together."
+    },
+    {
+      "start": 2737.56,
+      "duration": 3.0,
+      "text": "I think everybody's going to be exceedingly happy about it."
+    },
+    {
+      "start": 2740.56,
+      "duration": 17.0,
+      "text": "It means the creation of things like the members-based organization and a whole bunch of capabilities which ultimately will make sure we can harvest the creativity and power of the entire Cardano community as opposed to the way things are done right now."
+    },
+    {
+      "start": 2758.56,
+      "duration": 15.0,
+      "text": "Thank you, Charles. One last question from my DMs. Somebody is asking, what's your take on the work done on proof of proof of stake in comparison to miserable any oddities or efficiencies?"
+    },
+    {
+      "start": 2774.56,
+      "duration": 15.0,
+      "text": "You know, Dionysus sent me, because we're Facebook friends, the paper, the proof of proof of stake paper just about a few days ago, and he mentioned that paper while I was in Stanford because he's now actually a postdoc at Stanford at the She Lab."
+    },
+    {
+      "start": 2789.56,
+      "duration": 8.0,
+      "text": "And he said, hey, something's coming down the pipe. I have not had a chance to thoroughly review the paper, but it's a very interesting piece of work."
+    },
+    {
+      "start": 2798.56,
+      "duration": 5.0,
+      "text": "And I'll definitely come back once we've had a chance to do a whole review."
+    },
+    {
+      "start": 2803.56,
+      "duration": 7.0,
+      "text": "I mean, we've created generic framework that's somewhat similar called snacks, but this seems to be a little lighter weight and easier to implement."
+    },
+    {
+      "start": 2810.56,
+      "duration": 11.0,
+      "text": "That said, Mithril seems to be a complementary technology where both of them could coexist on the chain and they provide a different way of achieving the same end, which is inclusive accountability."
+    },
+    {
+      "start": 2822.56,
+      "duration": 6.0,
+      "text": "So your ability to verify the history of a chain prior without having a full copy of the blockchain."
+    },
+    {
+      "start": 2828.56,
+      "duration": 9.0,
+      "text": "And in practice, it may be a more useful artifact for stake pool operators to maintain the state of Cardano without having the full state of Cardano."
+    },
+    {
+      "start": 2837.56,
+      "duration": 13.0,
+      "text": "So kind of like what Dionysus was trying to achieve with log space mining, but after I read the paper, I'll call Dionysus with the team and we'll kind of compare notes and see what design space and security assumptions are on both sides."
+    },
+    {
+      "start": 2851.56,
+      "duration": 15.0,
+      "text": "So, I do believe we are in the eyes of Larry right there and now right."
+    },
+    {
+      "start": 2866.56,
+      "duration": 3.0,
+      "text": "Did the block mint yet?"
+    },
+    {
+      "start": 2870.56,
+      "duration": 18.0,
+      "text": "Isn't that so cool guys that we're talking to like about proof of proof of stake and anti aging and these types of things and I just kind of lost track of time and then we wake up and we're already in the valsa era."
+    },
+    {
+      "start": 2888.56,
+      "duration": 7.0,
+      "text": "See how cool and upgrade on Cardano is at the end of the rainbow. Is that just a testimony to everything?"
+    },
+    {
+      "start": 2896.56,
+      "duration": 15.0,
+      "text": "Yeah, for sure right. So I'm actually cooking a big Tom Hawk steak right now to celebrate. So that's pretty cool."
+    },
+    {
+      "start": 2912.56,
+      "duration": 21.0,
+      "text": "The question I had, I guess, so there's been a lot of influx of other blockchain users over the last week and a lot of them have been sort of interested in like, you know, what the kind of differences between the two are and stuff like that."
+    },
+    {
+      "start": 2933.56,
+      "duration": 23.0,
+      "text": "Well, no, not really, but what the like, I heard a couple of them actually try to compare the merge to this right. And so my question would be like, what would you say is the biggest difference between the two right."
+    },
+    {
+      "start": 2956.56,
+      "duration": 13.0,
+      "text": "I would say that we already had our merge, but yeah, yeah, our merge was going from Byron to Shelley that that was our merge that was brutal. It was super hard."
+    },
+    {
+      "start": 2969.56,
+      "duration": 7.0,
+      "text": "And you know, we endured that painting like most things in the cryptocurrency space cardano is like three years ahead of everybody else."
+    },
+    {
+      "start": 2977.56,
+      "duration": 12.0,
+      "text": "And frankly, comparing the merge to Cardano and Vossel is like saying we have a garage band and we just all came together and we're playing versus the second act of a symphony, you know, that bait open road."
+    },
+    {
+      "start": 2989.56,
+      "duration": 6.0,
+      "text": "I mean, this is incomparable. These are just totally different things. And I'll try not to get terribly offended when people do it."
+    },
+    {
+      "start": 2995.56,
+      "duration": 8.0,
+      "text": "Anyway, Levity's side, you know, the reality is that we play different games. They value things very differently."
+    },
+    {
+      "start": 3003.56,
+      "duration": 7.0,
+      "text": "And they also are in a polyglot ecosystem where they have lots of clients in different languages with competing dev teams."
+    },
+    {
+      "start": 3010.56,
+      "duration": 8.0,
+      "text": "And that's great for resilience, but it's just a living fucking hell for coordination, which is why it took them seven years to do this."
+    },
+    {
+      "start": 3018.56,
+      "duration": 9.0,
+      "text": "And it doesn't take us that long to do things. And yet we still preserve an enormous amount of decentralization, which will frankly be much better than there is over time."
+    },
+    {
+      "start": 3028.56,
+      "duration": 13.0,
+      "text": "Back to already is. So it's an Apple's door just comparison, but you know, people need some basis and they keep trying to kick up this grand metallic versus Charles Cardano versus Ethereum competition."
+    },
+    {
+      "start": 3041.56,
+      "duration": 6.0,
+      "text": "The minute that they did the Dow hack, we're playing different games. You know, I'm playing League of Legends. They're playing Dota."
+    },
+    {
+      "start": 3047.56,
+      "duration": 5.0,
+      "text": "They're kind of similar games, but at the end of the day, they're different games and they're different rules."
+    },
+    {
+      "start": 3052.56,
+      "duration": 6.0,
+      "text": "And our rules are about principles first and the preservation of them through high integrity protocols."
+    },
+    {
+      "start": 3058.56,
+      "duration": 8.0,
+      "text": "And their rules are about first a market, fastest a market and try to just do whatever they think maximizes the value for the week."
+    },
+    {
+      "start": 3066.56,
+      "duration": 5.0,
+      "text": "You know, and these are just different products at the end of the day. They're different communities at the end of the day."
+    },
+    {
+      "start": 3071.56,
+      "duration": 7.0,
+      "text": "We value things differently. So, you know, our biggest conflict at the moment is with Bitcoin, where they actually do have principles there."
+    },
+    {
+      "start": 3079.56,
+      "duration": 8.0,
+      "text": "We just debate on fundamental things like proof of work versus proof of stake and how quickly one should move and should there be on chain governance or off chain."
+    },
+    {
+      "start": 3087.56,
+      "duration": 7.0,
+      "text": "But that's the one I actually tend to compete with more and think about more than Ethereum. I really don't lose any sleep over whatever they do."
+    },
+    {
+      "start": 3094.56,
+      "duration": 8.0,
+      "text": "I mean, the merge was the biggest single gift we could have gotten from the Ethereum ecosystem because it actually is a walking advertisement for Ouroboros."
+    },
+    {
+      "start": 3103.56,
+      "duration": 7.0,
+      "text": "I just, maybe this is just me, but I think, you know, being the hotel California proof of stake is not a good thing."
+    },
+    {
+      "start": 3110.56,
+      "duration": 6.0,
+      "text": "You know, I think you should be able to check out once you check in, but you know, reasonable people can disagree and that's fine."
+    },
+    {
+      "start": 3116.56,
+      "duration": 7.0,
+      "text": "But I think a lot of people will come to Cardano because they're disgusted with what they ended up getting after waiting for seven years."
+    },
+    {
+      "start": 3126.56,
+      "duration": 1.0,
+      "text": "Yes, I fully agree."
+    },
+    {
+      "start": 3128.56,
+      "duration": 10.0,
+      "text": "And then I guess my second question would be, do we have a timeline on like when Jed is going to launch?"
+    },
+    {
+      "start": 3139.56,
+      "duration": 9.0,
+      "text": "My hope would be that Jed launches in November with the Cardano Summit, but you know, that's up the Shahof and Cody and part of the barrier for Jed was vossel."
+    },
+    {
+      "start": 3149.56,
+      "duration": 16.0,
+      "text": "So now that that's here, there's going to be a huge amount of stuff that they do, but there's a few other things they have to do, especially if they can figure out how to handle getting staking rewards while locked in the Jed contract and making that easy efficient process or otherwise the opportunity cost the asset is too high."
+    },
+    {
+      "start": 3165.56,
+      "duration": 8.0,
+      "text": "So there's some future technical things that once they resolve or ubiquitously resolve for everybody in the space, so it's a good thing to resolve them."
+    },
+    {
+      "start": 3174.56,
+      "duration": 7.0,
+      "text": "But it'll come and you know, when people complain about Cardano TVL, that's probably going to be the single biggest driver of TVL."
+    },
+    {
+      "start": 3182.56,
+      "duration": 8.0,
+      "text": "You know, people just lock there because there's no downside risk that gets a staking reward and you know, they create this beautiful stablecoin at the same time and that's a good thing."
+    },
+    {
+      "start": 3191.56,
+      "duration": 11.0,
+      "text": "So, yeah, I think that's going to be this year, not next year, but ultimately that's up to Cody because, you know, we created the reference paper, but the problem with the card is that we created the reference paper."
+    },
+    {
+      "start": 3203.56,
+      "duration": 5.0,
+      "text": "And with that is that we don't actually do the implementation and launch the product."
+    },
+    {
+      "start": 3208.56,
+      "duration": 5.0,
+      "text": "So that operates on an individual commercial time frame, not our time frame at IO."
+    },
+    {
+      "start": 3216.56,
+      "duration": 1.0,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 3217.56,
+      "duration": 15.0,
+      "text": "So the, yeah, the staking of smart contracting or the smart contracts is something that I keep saying is going to change a lot of ways that people do business, right?"
+    },
+    {
+      "start": 3232.56,
+      "duration": 4.0,
+      "text": "But yeah, yeah, thanks. Thanks, man."
+    },
+    {
+      "start": 3240.56,
+      "duration": 2.0,
+      "text": "I think Cody was next."
+    },
+    {
+      "start": 3243.56,
+      "duration": 18.0,
+      "text": "All right. I'm a game developer, so I just want to know is Cardano ever going to release like a, like I'm an epic or Unreal game developer engine release a plug-in to allow people to connect their games evenly toward to that smart contract?"
+    },
+    {
+      "start": 3261.56,
+      "duration": 1.0,
+      "text": "Or to that blockchain?"
+    },
+    {
+      "start": 3262.56,
+      "duration": 3.0,
+      "text": "It's Cardano going to go down that line."
+    },
+    {
+      "start": 3265.56,
+      "duration": 3.0,
+      "text": "Come on. And actually he's, he's now up as a speaker."
+    },
+    {
+      "start": 3268.56,
+      "duration": 2.0,
+      "text": "You want to talk a little bit about games on Cardano?"
+    },
+    {
+      "start": 3273.56,
+      "duration": 1.0,
+      "text": "Yeah, I can do that."
+    },
+    {
+      "start": 3274.56,
+      "duration": 4.0,
+      "text": "I can ask you to go look at my last tweet."
+    },
+    {
+      "start": 3278.56,
+      "duration": 2.0,
+      "text": "You might laugh."
+    },
+    {
+      "start": 3282.56,
+      "duration": 2.0,
+      "text": "Games on the Cardano."
+    },
+    {
+      "start": 3285.56,
+      "duration": 12.0,
+      "text": "So, yeah, that's an interesting question. The data, the data model of games can be, can be hosted as NFT, for example."
+    },
+    {
+      "start": 3297.56,
+      "duration": 16.0,
+      "text": "I think we can leverage NFTs to actually give back the property of gamers to the gamer itself without a centralization of the game assets, for example."
+    },
+    {
+      "start": 3314.56,
+      "duration": 7.0,
+      "text": "That's the first use case we are looking at through crypto version, for example."
+    },
+    {
+      "start": 3321.56,
+      "duration": 7.0,
+      "text": "And you can use Hydra to create game sessions, you know, for multiple games."
+    },
+    {
+      "start": 3328.56,
+      "duration": 14.0,
+      "text": "Like you can imagine poker games or first person shooters or any other kind of, you know, real-time game that can be run in the Hydra head, for example."
+    },
+    {
+      "start": 3343.56,
+      "duration": 4.0,
+      "text": "Smart contracts can be used to transform game assets."
+    },
+    {
+      "start": 3347.56,
+      "duration": 8.0,
+      "text": "You know, you equip your new character with a new sword, for example."
+    },
+    {
+      "start": 3355.56,
+      "duration": 11.0,
+      "text": "And you evolve and you progress. And that progression can be actually made through a smart contract that transforms your NFT, for example."
+    },
+    {
+      "start": 3367.56,
+      "duration": 7.0,
+      "text": "Many use of blockchain to give the gamers their assets back."
+    },
+    {
+      "start": 3374.56,
+      "duration": 17.0,
+      "text": "Yeah, my real question though was, are you going to release some type of plugin that will allow us game developers easier access to the blockchain, to the Cardano blockchain, because Plutus is really hard to program in at the current moment?"
+    },
+    {
+      "start": 3391.56,
+      "duration": 5.0,
+      "text": "Yeah, I think you're talking specifically about the Unreal Engine."
+    },
+    {
+      "start": 3396.56,
+      "duration": 2.0,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3398.56,
+      "duration": 4.0,
+      "text": "Okay, and Ramon, are we building crypto bison with Unreal?"
+    },
+    {
+      "start": 3402.56,
+      "duration": 5.0,
+      "text": "Yes, Unreal Engine 5, yes."
+    },
+    {
+      "start": 3407.56,
+      "duration": 13.0,
+      "text": "But basically what you have to do is looking at what you'll put on chain and provide an API that your game client can query."
+    },
+    {
+      "start": 3420.56,
+      "duration": 6.0,
+      "text": "That's what we do to actually load game assets into the game."
+    },
+    {
+      "start": 3426.56,
+      "duration": 9.0,
+      "text": "After a first smart contract development, it depends on what you want to do with your smart contract."
+    },
+    {
+      "start": 3435.56,
+      "duration": 7.0,
+      "text": "If it's to provide, you know, complex logic on chain, you'll have to write Plutus smart contracts."
+    },
+    {
+      "start": 3443.56,
+      "duration": 8.0,
+      "text": "If you want to evolve an FTE, for example, I think template will be made available in the future."
+    },
+    {
+      "start": 3451.56,
+      "duration": 10.0,
+      "text": "I think there's a catalyst project that was founded for a game toolkit on Cardano, but I will have to verify that."
+    },
+    {
+      "start": 3461.56,
+      "duration": 7.0,
+      "text": "We might release some things in the context of crypto bison as well."
+    },
+    {
+      "start": 3469.56,
+      "duration": 10.0,
+      "text": "We leverage a catalyst project actually in the game Logosphere, which is a project that has been founded by a catalyst."
+    },
+    {
+      "start": 3481.56,
+      "duration": 10.0,
+      "text": "So short answer, yes, I think SDK for game development will be built, are being built as we speak, but not yet available."
+    },
+    {
+      "start": 3495.56,
+      "duration": 1.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 3499.56,
+      "duration": 7.0,
+      "text": "Okay, well, I do have to get going here in just a few minutes, but probably take one or two more questions."
+    },
+    {
+      "start": 3506.56,
+      "duration": 5.0,
+      "text": "Just a reminder now that we're in the Vossil era, Vossil features are turned on."
+    },
+    {
+      "start": 3511.56,
+      "duration": 11.0,
+      "text": "The cost model to enable V2 Plutus will be turned on the following epic on the 27th, but all the other Vossil features are basically there."
+    },
+    {
+      "start": 3523.56,
+      "duration": 9.0,
+      "text": "So congratulations, we are in the Vossil era and over the next five days, all the cost model stuff turns on, and then you can use all your V2 contracts."
+    },
+    {
+      "start": 3532.56,
+      "duration": 5.0,
+      "text": "But I assume that the chain is stable, it remained correct if I'm wrong."
+    },
+    {
+      "start": 3537.56,
+      "duration": 5.0,
+      "text": "I don't have a dashboard in front of me because I'm on a cell phone and a car, but how's the network looking?"
+    },
+    {
+      "start": 3542.56,
+      "duration": 6.0,
+      "text": "Everything is looking good. We are in Babbage, Vassil era."
+    },
+    {
+      "start": 3549.56,
+      "duration": 4.0,
+      "text": "Excellent, you got any stats like chain density or these other things?"
+    },
+    {
+      "start": 3553.56,
+      "duration": 6.0,
+      "text": "Not in front of me, but I left the call with the team to join the Twitter space."
+    },
+    {
+      "start": 3559.56,
+      "duration": 6.0,
+      "text": "Brilliant. Okay, what about SPOs? Any SPOs here who are monitoring things actively?"
+    },
+    {
+      "start": 3565.56,
+      "duration": 6.0,
+      "text": "I'm not monitoring or think actively, but we are an SPO over here and just wanted to say thank you for everything."
+    },
+    {
+      "start": 3572.56,
+      "duration": 12.0,
+      "text": "We have actually been in Cardano since 2017 and from just a community member to now Small State Pull Operator and Project, I just want to say thank you."
+    },
+    {
+      "start": 3585.56,
+      "duration": 5.0,
+      "text": "By the way, in 2023, things are going to get a lot better for you Small State Pull Operators."
+    },
+    {
+      "start": 3590.56,
+      "duration": 6.0,
+      "text": "There's two innovations, partial delegation and conclave, which are high priorities for me."
+    },
+    {
+      "start": 3597.56,
+      "duration": 8.0,
+      "text": "Partial delegation means delegation portfolios, which means people can allocate a distribution of their stake to multiple pools from one wallet."
+    },
+    {
+      "start": 3605.56,
+      "duration": 9.0,
+      "text": "What we're going to try to do in LACE is have recommended options and always include a combination of small operators with charity operators and others."
+    },
+    {
+      "start": 3614.56,
+      "duration": 4.0,
+      "text": "There are interface just to help out small pool operators."
+    },
+    {
+      "start": 3618.56,
+      "duration": 12.0,
+      "text": "The other thing is conclave allows small pool operators to federate and bundle together to create a large pool, but it's controlled jointly by a collection of actors instead of a single actor."
+    },
+    {
+      "start": 3630.56,
+      "duration": 5.0,
+      "text": "So it's a trustless federated large pool made up of small operators."
+    },
+    {
+      "start": 3635.56,
+      "duration": 5.0,
+      "text": "So if the economics work in a way that you just don't have enough pledge for that one pool, you can combine together."
+    },
+    {
+      "start": 3640.56,
+      "duration": 7.0,
+      "text": "So conclave is a published paper. It's been out. Mario Lauren Cherro wrote it in 2021, and it's something you guys can reference to look at."
+    },
+    {
+      "start": 3647.56,
+      "duration": 2.0,
+      "text": "But we care about a lot."
+    },
+    {
+      "start": 3649.56,
+      "duration": 2.0,
+      "text": "I love to see you can contact this stuff like that."
+    },
+    {
+      "start": 3651.56,
+      "duration": 9.0,
+      "text": "So the best person getting contact with stuff like that, I have a probably a good proposal for them to maybe look at that's kind of something smaller."
+    },
+    {
+      "start": 3660.56,
+      "duration": 8.0,
+      "text": "The great part about conclave and partial delegation is none of them require a sip or require changes to the ledger."
+    },
+    {
+      "start": 3668.56,
+      "duration": 3.0,
+      "text": "In both cases, this is just a software implementation."
+    },
+    {
+      "start": 3671.56,
+      "duration": 5.0,
+      "text": "So we're going to build a reference for LACE, and that'll be in the staking center there."
+    },
+    {
+      "start": 3676.56,
+      "duration": 8.0,
+      "text": "And then we're also going to build conclave at some point 2023 as some reference software for SPOs to use."
+    },
+    {
+      "start": 3684.56,
+      "duration": 10.0,
+      "text": "Now, if you want to do protocol level changes to make it easier for SPOs, the entire SIP process is being upgraded and revised, and it's going to be made more accessible."
+    },
+    {
+      "start": 3694.56,
+      "duration": 6.0,
+      "text": "And when a members-based organization comes online for Cardano, there's going to be a dedicated committee specifically for this stuff."
+    },
+    {
+      "start": 3700.56,
+      "duration": 2.0,
+      "text": "So you can join as an SPO."
+    },
+    {
+      "start": 3702.56,
+      "duration": 4.0,
+      "text": "It's anyone who holds ADA is eligible for membership, so that includes you."
+    },
+    {
+      "start": 3706.56,
+      "duration": 2.0,
+      "text": "One ADA is enough."
+    },
+    {
+      "start": 3708.56,
+      "duration": 5.0,
+      "text": "Then, you can have some face-to-face techniques."
+    },
+    {
+      "start": 3713.56,
+      "duration": 4.0,
+      "text": "You can have some face-to-face or things that shouldn't be done."
+    },
+    {
+      "start": 3717.56,
+      "duration": 9.0,
+      "text": "So 2023 is really about giving the ability to look at how big or how big it is."
+    },
+    {
+      "start": 3726.56,
+      "duration": 4.0,
+      "text": "If it's feasible for the ecosystem as a whole, you can't always get what you want."
+    },
+    {
+      "start": 3730.56,
+      "duration": 5.0,
+      "text": "But as the rolling stones say, sometimes you get what you need."
+    },
+    {
+      "start": 3735.56,
+      "duration": 5.0,
+      "text": "Anyway, I'd love to say in chat more, but unfortunately, I'm just about to board a flight."
+    },
+    {
+      "start": 3740.56,
+      "duration": 5.0,
+      "text": "So thank you guys so much for coming and celebrating the launch of Vossil with me."
+    },
+    {
+      "start": 3745.56,
+      "duration": 1.0,
+      "text": "I appreciate it."
+    },
+    {
+      "start": 3746.56,
+      "duration": 3.0,
+      "text": "I think we were almost at 3,000 people for this event."
+    },
+    {
+      "start": 3749.56,
+      "duration": 3.0,
+      "text": "Pretty good for an impromptu event and no invitations."
+    },
+    {
+      "start": 3752.56,
+      "duration": 2.0,
+      "text": "It's just a spontaneous crowd."
+    },
+    {
+      "start": 3754.56,
+      "duration": 3.0,
+      "text": "And Chiki, thank you so much for co-hosting, JJ."
+    },
+    {
+      "start": 3757.56,
+      "duration": 1.0,
+      "text": "Thanks for co-hosting."
+    },
+    {
+      "start": 3758.56,
+      "duration": 2.0,
+      "text": "And Romaine is great to see you."
+    },
+    {
+      "start": 3760.56,
+      "duration": 2.0,
+      "text": "I'll see you later in Colorado."
+    },
+    {
+      "start": 3762.56,
+      "duration": 1.0,
+      "text": "Cheers."
+    },
+    {
+      "start": 3763.56,
+      "duration": 1.0,
+      "text": "Hey, Charles."
+    },
+    {
+      "start": 3764.56,
+      "duration": 1.0,
+      "text": "Hey, Charles."
+    },
+    {
+      "start": 3765.56,
+      "duration": 1.0,
+      "text": "Charles."
+    },
+    {
+      "start": 3766.56,
+      "duration": 1.0,
+      "text": "Charles."
+    },
+    {
+      "start": 3767.56,
+      "duration": 3.0,
+      "text": "Hey, what's up?"
+    },
+    {
+      "start": 3770.56,
+      "duration": 2.0,
+      "text": "Hey, what's up?"
+    },
+    {
+      "start": 3772.56,
+      "duration": 3.0,
+      "text": "Hey, what's going on?"
+    },
+    {
+      "start": 3775.56,
+      "duration": 3.0,
+      "text": "Hey, everybody."
+    },
+    {
+      "start": 3778.56,
+      "duration": 7.0,
+      "text": "It's Mad Bull, broadcasting live."
+    },
+    {
+      "start": 3785.56,
+      "duration": 8.0,
+      "text": "You know the name, Cardinal Mad Bull Cardano."
+    },
+    {
+      "start": 3793.56,
+      "duration": 3.0,
+      "text": "Cardinal Mad Bull, Mad Bull Cardano."
+    },
+    {
+      "start": 3796.56,
+      "duration": 2.0,
+      "text": "Visses, visses, visses, visses."
+    }
+  ]
+}

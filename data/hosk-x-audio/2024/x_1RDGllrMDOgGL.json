@@ -1,0 +1,2938 @@
+{
+  "video_id": "x_1RDGllrMDOgGL",
+  "title": "#BitcoinAlpha: Rally soon? VC insider",
+  "date": "2024-05-23",
+  "url": "https://x.com/i/spaces/1RDGllrMDOgGL",
+  "snippets": [
+    {
+      "start": 90.0,
+      "duration": 20.88,
+      "text": "Hello, hello everyone. We're just trying to add some speakers. There's slight technical"
+    },
+    {
+      "start": 110.88,
+      "duration": 3.12,
+      "text": "issues holding us back, but we should be starting very soon."
+    },
+    {
+      "start": 131.76,
+      "duration": 3.36,
+      "text": "Mike Check, this is Inga Landia from Sovereign. How do I sound?"
+    },
+    {
+      "start": 135.12,
+      "duration": 7.6,
+      "text": "You sound okay although a little bit far away. Thank you for the Mike Check."
+    },
+    {
+      "start": 142.72,
+      "duration": 9.84,
+      "text": "Armando, can we get a Mike Check from you? Can you hear me well? Yes, we can. Thank you."
+    },
+    {
+      "start": 152.56,
+      "duration": 7.44,
+      "text": "Dan, if you can hear me, Dan Held, I'm trying to add you as a speaker unsuccessfully. If you can"
+    },
+    {
+      "start": 160.16,
+      "duration": 4.72,
+      "text": "maybe leave and rejoin, I will try and add you again."
+    },
+    {
+      "start": 178.24,
+      "duration": 6.08,
+      "text": "All right, everyone. While we are waiting, welcome back to Bitcoin Alpha, our weekly show on all"
+    },
+    {
+      "start": 184.32,
+      "duration": 6.0,
+      "text": "things Bitcoin. We've just managed to add Dan Held as one of our additional speakers."
+    },
+    {
+      "start": 190.32,
+      "duration": 6.08,
+      "text": "Several other speakers are on their way. There is just so much going on as usual. I mean,"
+    },
+    {
+      "start": 196.4,
+      "duration": 6.16,
+      "text": "things are really heating up. We've got the ETH ETF and all of the speculation around that."
+    },
+    {
+      "start": 202.56,
+      "duration": 8.64,
+      "text": "We have major legislative going on in the US as part of what maybe a whole new regulatory"
+    },
+    {
+      "start": 211.28,
+      "duration": 7.68,
+      "text": "realignment. Of course, we have Bitcoin, pizza day. We also have some really interesting data."
+    },
+    {
+      "start": 219.52,
+      "duration": 5.44,
+      "text": "Roonments today accounted for over 80% of Bitcoin transactions. For those of you who don't know,"
+    },
+    {
+      "start": 224.96,
+      "duration": 4.4,
+      "text": "Roon's are a new token standard allowing for tokens to be issued in Bitcoin."
+    },
+    {
+      "start": 230.64,
+      "duration": 4.0,
+      "text": "And as expected, that is starting to become a major market."
+    },
+    {
+      "start": 235.28,
+      "duration": 11.12,
+      "text": "So we're seeing a lot of things going on. And we will look to cover all of them."
+    },
+    {
+      "start": 247.04,
+      "duration": 8.4,
+      "text": "But we're going to start with Fit21, which is a new piece of legislation which has passed"
+    },
+    {
+      "start": 255.44,
+      "duration": 7.04,
+      "text": "Congress and now is on its way to set to the Senate. Joining us today, we have Armando,"
+    },
+    {
+      "start": 262.56,
+      "duration": 8.56,
+      "text": "who's a lawyer or ex-law, I should say, who now works in DeFi and has contributed to a number"
+    },
+    {
+      "start": 271.12,
+      "duration": 5.84,
+      "text": "of DeFi projects but comes with a regulatory background. We have sovereign representing"
+    },
+    {
+      "start": 278.56,
+      "duration": 7.52,
+      "text": "the largest Bitcoin DeFi platform. We have Dan Held, an investor and entrepreneur in the space"
+    },
+    {
+      "start": 286.56,
+      "duration": 6.48,
+      "text": "who has worked with some of the largest exchanges, was with Kraken and has been an"
+    },
+    {
+      "start": 293.04,
+      "duration": 7.6,
+      "text": "entrepreneur. And we have Charles Hoskinson who probably needs no introduction but is the founder"
+    },
+    {
+      "start": 300.64,
+      "duration": 8.24,
+      "text": "of Cardano, was CEO of Ethereum and typically a very opinionated guy. So I'm going to start by"
+    },
+    {
+      "start": 308.88,
+      "duration": 6.96,
+      "text": "asking Armando if you can give us an outline, just a high level outline on where things stand"
+    },
+    {
+      "start": 315.84,
+      "duration": 5.36,
+      "text": "with this new piece of legislation that has gone through Congress. And then let's try and"
+    },
+    {
+      "start": 322.4,
+      "duration": 3.84,
+      "text": "understand how the different people on the panel are thinking about it because I've seen a lot"
+    },
+    {
+      "start": 326.24,
+      "duration": 6.72,
+      "text": "of different opinions. Armando, over to you. Thank you, Yago, and thanks for inviting me. So,"
+    },
+    {
+      "start": 333.76,
+      "duration": 6.4,
+      "text": "yeah, 100%, very exciting week. I've been in the space for over 10 years and I don't think"
+    },
+    {
+      "start": 340.8,
+      "duration": 5.92,
+      "text": "there has ever been such a substantial amount of regulatory news in one week,"
+    },
+    {
+      "start": 347.92,
+      "duration": 7.76,
+      "text": "especially news that is so positive. So, you mentioned the movement with regards to the"
+    },
+    {
+      "start": 356.8,
+      "duration": 7.12,
+      "text": "ETH ETF, which is very interesting. A side note is that there is a bull that has been"
+    },
+    {
+      "start": 364.0,
+      "duration": 7.92,
+      "text": "passed in the house that essentially denies the Federal Reserve the ability to issue its own CBDC."
+    },
+    {
+      "start": 372.88,
+      "duration": 7.04,
+      "text": "And of course, we have Fit 21, which passed in the house and is now going to the Senate. So,"
+    },
+    {
+      "start": 379.92,
+      "duration": 6.72,
+      "text": "all of these things are happening in the context of a major shift in American politics and its"
+    },
+    {
+      "start": 386.64,
+      "duration": 6.88,
+      "text": "attitude towards digital assets, which as we all know over the last few years, especially with an"
+    },
+    {
+      "start": 393.52,
+      "duration": 8.48,
+      "text": "SEC under Gensler, has been very harsh, very prohibitive. And not only the SEC, the FATF as well,"
+    },
+    {
+      "start": 402.8,
+      "duration": 5.68,
+      "text": "a number of institutions impacted and influenced by the US that have made it very difficult for"
+    },
+    {
+      "start": 408.48,
+      "duration": 11.12,
+      "text": "digital asset companies and projects to base themselves in the US. So, what is Fit 21? So,"
+    },
+    {
+      "start": 419.6,
+      "duration": 5.44,
+      "text": "it's the financial innovation and technology for a 21st century act. And as you mentioned,"
+    },
+    {
+      "start": 425.04,
+      "duration": 4.56,
+      "text": "past the house is going to the Senate. We've seen nearly every Republican,"
+    },
+    {
+      "start": 430.56,
+      "duration": 8.48,
+      "text": "congressmen vote in favor and a substantial minority, but still a substantial minority of"
+    },
+    {
+      "start": 439.04,
+      "duration": 7.28,
+      "text": "Democrats voting in favor as well, which is an interesting shift. And off the bat, we can say"
+    },
+    {
+      "start": 446.32,
+      "duration": 3.92,
+      "text": "it's positive because this is pissed off by Fred Sherman and Elizabeth Warren,"
+    },
+    {
+      "start": 450.24,
+      "duration": 6.72,
+      "text": "who have been two of the biggest enemies of digital assets over the last few years."
+    },
+    {
+      "start": 457.68,
+      "duration": 10.8,
+      "text": "So, what does this legislation include? It includes, I would say, probably five main issues. One is,"
+    },
+    {
+      "start": 469.12,
+      "duration": 9.76,
+      "text": "it's attempt to delineate the regulatory responsibilities between the CFTC and the SEC."
+    },
+    {
+      "start": 478.88,
+      "duration": 6.64,
+      "text": "So, there's been a lot of uncertainty with regards to who is the regulator that is responsible"
+    },
+    {
+      "start": 485.52,
+      "duration": 5.52,
+      "text": "for regulating these assets. Projects have had a very difficult time understanding who they need"
+    },
+    {
+      "start": 491.04,
+      "duration": 8.32,
+      "text": "to turn to what kind of regulations apply for them. So, there's a number of advancements in"
+    },
+    {
+      "start": 499.36,
+      "duration": 14.08,
+      "text": "delineating that. There are aspects of consumer protections and fraud preventions. There is a"
+    },
+    {
+      "start": 513.44,
+      "duration": 6.96,
+      "text": "lot about the reversal of what's been coined as Operation Showpoint, which is basically being"
+    },
+    {
+      "start": 521.04,
+      "duration": 7.2,
+      "text": "a concerted effort from a number of agencies and private institutions, namely banks, in clamping"
+    },
+    {
+      "start": 528.24,
+      "duration": 9.92,
+      "text": "down on crypto companies, not allowing them banking, not allowing companies to set up bank accounts."
+    },
+    {
+      "start": 540.4,
+      "duration": 5.2,
+      "text": "There is reference to stablecoins, and I think we're going to see a lot of movement with regards to"
+    },
+    {
+      "start": 546.24,
+      "duration": 6.16,
+      "text": "new regulatory frameworks for stablecoins. And I think that can potentially lead the way to"
+    },
+    {
+      "start": 553.6,
+      "duration": 8.0,
+      "text": "more IPOs in the future, maybe a circle, maybe move with Tether, moving back onshore into the US."
+    },
+    {
+      "start": 562.32,
+      "duration": 6.32,
+      "text": "And one of the things that interests me in particular is the bull's reference to decentralized systems."
+    },
+    {
+      "start": 568.64,
+      "duration": 5.84,
+      "text": "So, this is one of the mechanisms in which projects will be able to know how to evaluate"
+    },
+    {
+      "start": 574.48,
+      "duration": 7.36,
+      "text": "themselves and the regulatory bodies will have a better guidance in who's responsible for what."
+    },
+    {
+      "start": 581.84,
+      "duration": 9.36,
+      "text": "So, whether something is deemed security or a commodity. And out of the tests or the prongs that the bull"
+    },
+    {
+      "start": 592.16,
+      "duration": 5.6,
+      "text": "specifies with regards to decentralization, it's actually relatively impressive in my mind"
+    },
+    {
+      "start": 598.64,
+      "duration": 5.52,
+      "text": "the tests that they define there and the detail that they go into. But just to give you some color"
+    },
+    {
+      "start": 604.16,
+      "duration": 5.92,
+      "text": "into what it means, basically they're saying that if you're a digital asset project, you have a"
+    },
+    {
+      "start": 610.08,
+      "duration": 9.28,
+      "text": "digital asset that is related to your project, if the code is code that cannot be changed,"
+    },
+    {
+      "start": 620.0,
+      "duration": 7.68,
+      "text": "if there is no one single entity that owns or can influence over 20% of the voting power of that asset,"
+    },
+    {
+      "start": 628.4,
+      "duration": 9.6,
+      "text": "if there is a way for you to determine that the devs that are behind the project are not able"
+    },
+    {
+      "start": 638.8,
+      "duration": 7.52,
+      "text": "to institute unilateral changes. And if the system is truly open, meaning that it does not censor"
+    },
+    {
+      "start": 647.76,
+      "duration": 6.96,
+      "text": "or the system does not allow you to prevent people from using the system,"
+    },
+    {
+      "start": 655.6,
+      "duration": 6.4,
+      "text": "then you have a much better chance of meeting the tests of the bull and not being deemed"
+    },
+    {
+      "start": 662.0,
+      "duration": 7.2,
+      "text": "the security, in which case that digital asset will be considered a commodity which has a number"
+    },
+    {
+      "start": 670.24,
+      "duration": 5.2,
+      "text": "of far-reaching effects on where it can be traded, how it can be traded, who can invest in it."
+    },
+    {
+      "start": 676.16,
+      "duration": 7.28,
+      "text": "And so definitely very interesting bull and yes, it still has to go to the Senate, but this is a"
+    },
+    {
+      "start": 684.4,
+      "duration": 6.8,
+      "text": "180 degree turn in my mind in the attitude of the US towards digital assets that's going to have"
+    },
+    {
+      "start": 691.2,
+      "duration": 6.72,
+      "text": "profound effects. I think one of the key things about moving this regulatory environment to the CFTC,"
+    },
+    {
+      "start": 699.92,
+      "duration": 5.84,
+      "text": "as I'm sure most people are at this point aware, there's been a huge effort by the SEC to try and"
+    },
+    {
+      "start": 705.76,
+      "duration": 5.04,
+      "text": "dampen activity in the crypto space by claiming that everything is a security. Communities are very"
+    },
+    {
+      "start": 710.8,
+      "duration": 5.68,
+      "text": "different. They're regulated by the CFTC, but actually the CFTC doesn't regulate commodities"
+    },
+    {
+      "start": 716.48,
+      "duration": 5.68,
+      "text": "directly. What it regulates is futures markets and commodities. Commodities themselves are freely"
+    },
+    {
+      "start": 722.16,
+      "duration": 9.6,
+      "text": "tradable and that would be a huge difference. So Charles, I'm going to ask you to step up here and"
+    },
+    {
+      "start": 732.4,
+      "duration": 4.8,
+      "text": "your typically opinionated and I'm really interested in your view on what all of this means if anything."
+    },
+    {
+      "start": 737.76,
+      "duration": 6.24,
+      "text": "Well, you know, it's not a new bill. It's kind of a rehash of things we've seen before."
+    },
+    {
+      "start": 744.88,
+      "duration": 5.6,
+      "text": "Back in December of 2021, we worked pretty closely with Senator Lummus' office when she was drafting"
+    },
+    {
+      "start": 750.48,
+      "duration": 5.52,
+      "text": "with Gillibrand, the Financial Innovation Act. And you read through it, there was kind of this"
+    },
+    {
+      "start": 756.0,
+      "duration": 5.76,
+      "text": "concept of an auxiliary asset or an ancillary asset and this idea that you would have a path"
+    },
+    {
+      "start": 761.84,
+      "duration": 7.92,
+      "text": "where you could go from under SEC regulation to CFTC regulation and the trigger would be some"
+    },
+    {
+      "start": 769.76,
+      "duration": 4.48,
+      "text": "sort of definition of decentralization. And then if you look through section by section,"
+    },
+    {
+      "start": 774.24,
+      "duration": 5.12,
+      "text": "there's five sections inside the bill. It's over 250 pages. So it takes quite a bit of time to get"
+    },
+    {
+      "start": 779.36,
+      "duration": 6.8,
+      "text": "through. But really, it's trying to sort out the relationship between the CFTC and the SEC"
+    },
+    {
+      "start": 786.72,
+      "duration": 6.0,
+      "text": "and create a mechanism by which you can start under SEC jurisdiction. And there's a now,"
+    },
+    {
+      "start": 792.72,
+      "duration": 5.6,
+      "text": "an organ within the SEC that knows how to regulate and discuss that. And then once you've met certain"
+    },
+    {
+      "start": 798.32,
+      "duration": 5.52,
+      "text": "criteria, you can graduate and become a proper commodity. And some additional authorities are"
+    },
+    {
+      "start": 803.84,
+      "duration": 5.12,
+      "text": "given to the CFTC to facilitate that regulatory structure. But for the most part, you're able"
+    },
+    {
+      "start": 808.96,
+      "duration": 5.2,
+      "text": "then to freely trade, just like gold trades or wheat trades or all these things. The FIA had a"
+    },
+    {
+      "start": 814.16,
+      "duration": 4.4,
+      "text": "lot of legs. A lot of people were talking about it. The Stabenow bill was another bill that had a"
+    },
+    {
+      "start": 818.56,
+      "duration": 5.92,
+      "text": "lot of legs. And the working hypothesis we had in 2022 was that both of those bills were going"
+    },
+    {
+      "start": 824.48,
+      "duration": 4.96,
+      "text": "to merge together. And then based upon the performance of the Republicans in the 2022 election,"
+    },
+    {
+      "start": 830.32,
+      "duration": 3.92,
+      "text": "how much got taken from the Biden executive order, which was issued back then,"
+    },
+    {
+      "start": 835.44,
+      "duration": 4.4,
+      "text": "if there was a red wave, a little bit would be taken. If it was a blue wave, then you know,"
+    },
+    {
+      "start": 839.84,
+      "duration": 4.32,
+      "text": "you'd go in a slightly different direction. But then that would be the bipartisan compromise"
+    },
+    {
+      "start": 844.16,
+      "duration": 7.12,
+      "text": "and we'd pass something. The reason why it didn't get passed was that Luna collapsed and FTX collapsed"
+    },
+    {
+      "start": 851.28,
+      "duration": 5.52,
+      "text": "and the markets kind of fell out. And it created a political environment where it just wasn't"
+    },
+    {
+      "start": 856.8,
+      "duration": 6.08,
+      "text": "palatable to be pro-crypto. What's happened though is in the last two years, the political environments"
+    },
+    {
+      "start": 862.88,
+      "duration": 5.36,
+      "text": "have changed considerably in its election year. And the Republicans have become very pro-crypto."
+    },
+    {
+      "start": 868.8,
+      "duration": 5.2,
+      "text": "Trump is taking crypto donations. He's running around saying, I'm the big crypto guy. And he's"
+    },
+    {
+      "start": 874.0,
+      "duration": 3.6,
+      "text": "starting to make it a big political issue. And the Democrats have done a calculation and they've"
+    },
+    {
+      "start": 877.6,
+      "duration": 5.36,
+      "text": "realized that the least 53 million Americans hold crypto and the majority are young and the"
+    },
+    {
+      "start": 882.96,
+      "duration": 5.44,
+      "text": "majority are liberal aligned. And if you're taking money out of their pockets, you only have to move"
+    },
+    {
+      "start": 888.4,
+      "duration": 6.48,
+      "text": "about 3% to 5% of that vote to probably mean that Biden loses the election. So this whole Warren,"
+    },
+    {
+      "start": 894.96,
+      "duration": 6.48,
+      "text": "Brad Sherman, crypto is always evil and bad and Gensler is the hero. That's not really flying"
+    },
+    {
+      "start": 901.44,
+      "duration": 5.12,
+      "text": "very well. And so there's been a kind of a palace coup and FIT-21 rolled up a lot of these"
+    },
+    {
+      "start": 906.56,
+      "duration": 4.88,
+      "text": "concepts from the prior few years. And now 71 Democrats have voted for it. So you have about"
+    },
+    {
+      "start": 911.44,
+      "duration": 6.08,
+      "text": "two-thirds of the Congress supporting FIT-21. It'll go to the Senate. A lot of course trading is"
+    },
+    {
+      "start": 917.52,
+      "duration": 3.92,
+      "text": "going to happen. There's a lot of opening questions, especially on the stable coin side,"
+    },
+    {
+      "start": 921.44,
+      "duration": 4.16,
+      "text": "some custody questions and other such things. But I think there's a pretty good chance that"
+    },
+    {
+      "start": 925.6,
+      "duration": 5.36,
+      "text": "there's enough bipartisan support, especially with the repeal of SAB-121, that we could see"
+    },
+    {
+      "start": 930.96,
+      "duration": 6.96,
+      "text": "probably about 60 votes for something like FIT-21. It's not quite veto proof, but the administration"
+    },
+    {
+      "start": 937.92,
+      "duration": 4.0,
+      "text": "has not taken a hard line position saying they're going to veto it. And I don't think they want to"
+    },
+    {
+      "start": 943.2,
+      "duration": 4.88,
+      "text": "have the political damage from a veto. So the question is, can Chuck Schumer kind of,"
+    },
+    {
+      "start": 948.8,
+      "duration": 5.12,
+      "text": "administrative process slow this down enough so that it doesn't have a chance to pass during"
+    },
+    {
+      "start": 953.92,
+      "duration": 4.96,
+      "text": "this election cycle? So Biden doesn't take the political hit of saying he's obstructing a process,"
+    },
+    {
+      "start": 958.88,
+      "duration": 4.96,
+      "text": "but at the same time doesn't embrace crypto. Now let's be very clear here. There's still a lot of"
+    },
+    {
+      "start": 963.84,
+      "duration": 7.12,
+      "text": "power that the SEC has in a bad faith chairman like Gensler can certainly cause a lot of problems."
+    },
+    {
+      "start": 970.96,
+      "duration": 4.96,
+      "text": "For example, in the bill, there's this concept of a certification of decentralization."
+    },
+    {
+      "start": 976.48,
+      "duration": 6.96,
+      "text": "So what you would do is if you think you shouldn't be regulated by the SEC, you're supposed to"
+    },
+    {
+      "start": 983.44,
+      "duration": 6.48,
+      "text": "submit to the SEC a request for them to say that you're certified decentralized. And they have 60"
+    },
+    {
+      "start": 989.92,
+      "duration": 5.52,
+      "text": "days to review that. They don't say anything and don't reject or stay it, then you automatically"
+    },
+    {
+      "start": 995.44,
+      "duration": 5.76,
+      "text": "become decentralized and under CFTC oversight. But the problem is there's not enough rulemaking"
+    },
+    {
+      "start": 1001.28,
+      "duration": 5.28,
+      "text": "explicitly in the bill. So you're kind of leaving this up to judicial review and administrative review."
+    },
+    {
+      "start": 1006.56,
+      "duration": 6.56,
+      "text": "So if you have bad faith people, Gensler can always just say, well, I just don't feel good about it."
+    },
+    {
+      "start": 1013.12,
+      "duration": 6.56,
+      "text": "So you kind of still do need the SEC to be reasonable in certain respects. And I wish that"
+    },
+    {
+      "start": 1019.68,
+      "duration": 6.24,
+      "text": "there was more language to make that a more deterministic thing so that judges can support it. But the"
+    },
+    {
+      "start": 1025.92,
+      "duration": 4.56,
+      "text": "other side of it is the CFTC and the SEC are supposed to talk to each other about these very"
+    },
+    {
+      "start": 1030.48,
+      "duration": 4.56,
+      "text": "issues and these transitions. And if there was substantial heartburn from the CFTC about the"
+    },
+    {
+      "start": 1035.04,
+      "duration": 5.36,
+      "text": "certification process, the hope would be they could push the SEC to act a little bit more honestly"
+    },
+    {
+      "start": 1040.4,
+      "duration": 5.84,
+      "text": "about it. So it doesn't solve every problem, but it's a humongous step forward in terms of actually"
+    },
+    {
+      "start": 1046.24,
+      "duration": 6.24,
+      "text": "creating a statutory definition in the Securities Exchange Act of 1933 for cryptocurrencies and creating"
+    },
+    {
+      "start": 1052.48,
+      "duration": 5.76,
+      "text": "a framework for how you would move between one regulator to another regulator as the facts and"
+    },
+    {
+      "start": 1058.24,
+      "duration": 3.84,
+      "text": "circumstances of the project evolve. And the Senate's going to have to kind of fill in some of those"
+    },
+    {
+      "start": 1062.08,
+      "duration": 5.2,
+      "text": "details now. Charles, I'm going to ask you what might be a bit of an unfair question. In your view,"
+    },
+    {
+      "start": 1067.28,
+      "duration": 7.68,
+      "text": "what would be bigger news, the approval of Ethereum ETF or the Fit 21 passing the Senate?"
+    },
+    {
+      "start": 1075.84,
+      "duration": 5.84,
+      "text": "Oh, Fit 21 passing and getting signed into law. So it can pass the Senate, but if the president"
+    },
+    {
+      "start": 1081.68,
+      "duration": 5.12,
+      "text": "vetoes it, it's still dead in the water. We don't have a veto proof majority to get through it. But"
+    },
+    {
+      "start": 1086.8,
+      "duration": 5.44,
+      "text": "you got to understand, anytime you create digital clarity, this means that regulated actors in the"
+    },
+    {
+      "start": 1092.24,
+      "duration": 5.52,
+      "text": "United States now know 100% how to interface with and trade and adopt cryptocurrencies. So an"
+    },
+    {
+      "start": 1097.76,
+      "duration": 5.36,
+      "text": "Ether ETF is great for some local liquidity of Ethereum. And as we saw with Bitcoin, it does create"
+    },
+    {
+      "start": 1103.12,
+      "duration": 5.2,
+      "text": "some nice price action. But basically creating regulatory certainty for every regulated financial"
+    },
+    {
+      "start": 1108.32,
+      "duration": 4.08,
+      "text": "actor in the entire United States. And by extension, how that's going to interoperate with Mika,"
+    },
+    {
+      "start": 1113.12,
+      "duration": 6.48,
+      "text": "Middle East and Asia, this effectively ends the war on crypto and at least resets the conversation."
+    },
+    {
+      "start": 1119.6,
+      "duration": 5.68,
+      "text": "So trillions of dollars of real world assets and trillions of dollars of trading activity"
+    },
+    {
+      "start": 1125.28,
+      "duration": 4.8,
+      "text": "will enter the cryptocurrency space if America ends the war on crypto. So that's probably the"
+    },
+    {
+      "start": 1130.08,
+      "duration": 4.8,
+      "text": "single biggest event that could happen for our industry. Bruce, I know you've been a lot more"
+    },
+    {
+      "start": 1134.88,
+      "duration": 6.64,
+      "text": "skeptical about this. I'd be just in your view. Yeah, I mean, I'm always skeptical of anything"
+    },
+    {
+      "start": 1141.52,
+      "duration": 5.76,
+      "text": "with the government involved, you know, adding more bureaucracy, more regulation. You know, I don't"
+    },
+    {
+      "start": 1147.28,
+      "duration": 6.24,
+      "text": "want to have more checks and balances about people going with the hat in hand, you know, pleading with"
+    },
+    {
+      "start": 1153.52,
+      "duration": 5.76,
+      "text": "regulators, you know, oh, can we please be not considered a security or can this be a commodity?"
+    },
+    {
+      "start": 1159.28,
+      "duration": 5.36,
+      "text": "And we're going to submit the permissions. This is all just status nonsense that shouldn't exist."
+    },
+    {
+      "start": 1164.64,
+      "duration": 6.8,
+      "text": "What we should be looking at it is instead of saying, Oh boy, the SEC in its modern form has"
+    },
+    {
+      "start": 1171.44,
+      "duration": 5.52,
+      "text": "become so anti business and so broken that it is driven business out of the country and grind"
+    },
+    {
+      "start": 1176.96,
+      "duration": 5.92,
+      "text": "our industry to a halt. And nobody's able to do anything. Let's make a big bunch of pile of"
+    },
+    {
+      "start": 1182.88,
+      "duration": 3.84,
+      "text": "nonsense to make it so people can go back and forth and figure this whole thing out and put"
+    },
+    {
+      "start": 1186.72,
+      "duration": 4.8,
+      "text": "some under some authority of some other big bunch of bureaucrats. Instead of doing that,"
+    },
+    {
+      "start": 1191.52,
+      "duration": 5.2,
+      "text": "we should say, Hey, wait a minute, these things are too burdensome and ridiculous. Let's get"
+    },
+    {
+      "start": 1196.72,
+      "duration": 3.44,
+      "text": "rid of some of them. So it doesn't matter whether you know, right now there's this whole obsession,"
+    },
+    {
+      "start": 1200.16,
+      "duration": 3.52,
+      "text": "whether you're security or not, it shouldn't even matter. We should make it so let's say,"
+    },
+    {
+      "start": 1203.68,
+      "duration": 4.32,
+      "text": "so people go to the America and say, yeah, no matter whether you're security or not. So what?"
+    },
+    {
+      "start": 1208.0,
+      "duration": 4.48,
+      "text": "So your security big deal. It's a one page form and you and you know, and you do it, you know,"
+    },
+    {
+      "start": 1212.48,
+      "duration": 6.4,
+      "text": "it's it's but it's not that way because we have 90 years of goofy regulations that have piled up"
+    },
+    {
+      "start": 1218.88,
+      "duration": 5.92,
+      "text": "and piled up and piled up on top of each other. We now have this situation in America where it's"
+    },
+    {
+      "start": 1224.8,
+      "duration": 4.16,
+      "text": "very, very, very difficult to do anything if you're a security and that's fundamentally flawed"
+    },
+    {
+      "start": 1229.6,
+      "duration": 6.32,
+      "text": "because securities are the lifeblood of everything and securities are a much, much better form."
+    },
+    {
+      "start": 1235.92,
+      "duration": 4.24,
+      "text": "The whole reason we've gone down this stupid rabbit hole of chasing tokens and trying to tokenize,"
+    },
+    {
+      "start": 1241.76,
+      "duration": 5.68,
+      "text": "you know, make things that have no value into tokens and trade them is because the things that"
+    },
+    {
+      "start": 1247.44,
+      "duration": 5.68,
+      "text": "would have real value like stocks are too difficult. You can't just tokenize a stock and start trading"
+    },
+    {
+      "start": 1253.12,
+      "duration": 5.28,
+      "text": "it because there's a million that that's definitely a security stocks. There's all stocks are securities"
+    },
+    {
+      "start": 1258.48,
+      "duration": 3.52,
+      "text": "and once you do that, you have to be registered and you can't trade it if it's a token. I mean,"
+    },
+    {
+      "start": 1262.0,
+      "duration": 5.44,
+      "text": "it's just basically impossible but fundamentally, if we didn't have any of these stupid regulations,"
+    },
+    {
+      "start": 1267.44,
+      "duration": 4.08,
+      "text": "we didn't have any of these clown bureaucrat tyrants in our face pushing us down with their"
+    },
+    {
+      "start": 1271.52,
+      "duration": 5.2,
+      "text": "thumbs with the money that they stole from us and we had a free world and a free open economy"
+    },
+    {
+      "start": 1276.72,
+      "duration": 4.32,
+      "text": "like every single ancestor of all of us had for thousands and thousands of years relative to what"
+    },
+    {
+      "start": 1281.04,
+      "duration": 5.2,
+      "text": "we have now. People could create an instrument and tokenize it and then they'd be able to trade"
+    },
+    {
+      "start": 1286.32,
+      "duration": 7.92,
+      "text": "it and what the market would naturally gravitate towards is they would say, hey, this guy or woman"
+    },
+    {
+      "start": 1294.24,
+      "duration": 6.56,
+      "text": "is creating this cool project, they're going to share in the revenue of it. But the minute you say"
+    },
+    {
+      "start": 1300.8,
+      "duration": 4.48,
+      "text": "share revenue or the minute you say this is through the efforts of others or the minute you say,"
+    },
+    {
+      "start": 1306.0,
+      "duration": 4.0,
+      "text": "you know, other people in management are going to cause this to go up then it becomes a security"
+    },
+    {
+      "start": 1310.0,
+      "duration": 5.2,
+      "text": "as many of us know or if it's a stock or a bond or an evidence of debt or any number of other things,"
+    },
+    {
+      "start": 1315.76,
+      "duration": 5.36,
+      "text": "it becomes a security and triggers this whole other pile of nonsense. So it would be much better"
+    },
+    {
+      "start": 1321.12,
+      "duration": 4.4,
+      "text": "if we just scrapped all of this stuff and by the way, bigger picture, if you zoom out, that's what"
+    },
+    {
+      "start": 1325.52,
+      "duration": 4.72,
+      "text": "we need to do in these times. We are in crazy times right now, we're in crazy times for the world,"
+    },
+    {
+      "start": 1330.24,
+      "duration": 6.4,
+      "text": "crazy times for crypto, crazy times for our industry, crazy times for fiat, if there's ever a time,"
+    },
+    {
+      "start": 1336.64,
+      "duration": 4.56,
+      "text": "now's the time to just, you know, scrap this stuff, scrap it entirely, it's all bad ideas."
+    },
+    {
+      "start": 1341.2,
+      "duration": 5.52,
+      "text": "You know, the Securities Act of 1933, the guy who was in charge of Congress at the time was born"
+    },
+    {
+      "start": 1346.72,
+      "duration": 9.36,
+      "text": "in 1860, 1860, the guy who pushed this stupid ass thing through was born before Lincoln was present,"
+    },
+    {
+      "start": 1356.56,
+      "duration": 6.48,
+      "text": "before the Civil War. The reality is that regulations never get repealed, they only get added books of"
+    },
+    {
+      "start": 1363.04,
+      "duration": 6.24,
+      "text": "regulations just grow and grow and grow. And now, right, what 2021 is trying to do as, you know,"
+    },
+    {
+      "start": 1369.36,
+      "duration": 7.52,
+      "text": "potentially a step forward is introducing friendlier or sort of more advanced 21st century regulation."
+    },
+    {
+      "start": 1376.88,
+      "duration": 6.4,
+      "text": "Then I want to ask you about this, right? So one of the core things that is happening in this bull"
+    },
+    {
+      "start": 1383.28,
+      "duration": 6.08,
+      "text": "is they're trying to define sufficiently decentralized. And then if you're sufficiently decentralized,"
+    },
+    {
+      "start": 1389.36,
+      "duration": 5.04,
+      "text": "you're not a security. Isn't this decentralization by fiat decentralization by decree?"
+    },
+    {
+      "start": 1395.2,
+      "duration": 3.68,
+      "text": "Yeah, it's silly. It's a silly. It shouldn't matter whether you're a security or not. It"
+    },
+    {
+      "start": 1398.88,
+      "duration": 4.08,
+      "text": "shouldn't matter whether you're decentralized or not. Let people be centralized. Poems are"
+    },
+    {
+      "start": 1402.96,
+      "duration": 4.96,
+      "text": "centralized. If I make a poem, it's centralized. I control it. I write it. I can profit from it."
+    },
+    {
+      "start": 1407.92,
+      "duration": 7.2,
+      "text": "Who cares? It's all just nonsense. We're wading out into the weeds on a flawed premise. The premise"
+    },
+    {
+      "start": 1415.12,
+      "duration": 8.0,
+      "text": "is this entire premise that we should have all of this, you know, mental energy wasted on"
+    },
+    {
+      "start": 1423.12,
+      "duration": 3.68,
+      "text": "figuring out if something's a security or not. That's just fundamentally flawed. We need to just"
+    },
+    {
+      "start": 1426.8,
+      "duration": 4.48,
+      "text": "make it so that the regulations are easier. And you're right, these things will never get"
+    },
+    {
+      "start": 1431.28,
+      "duration": 5.52,
+      "text": "repealed. So this thing's going to be around forever. And it will just like all of the other laws before"
+    },
+    {
+      "start": 1436.8,
+      "duration": 5.76,
+      "text": "it, long after these clowns have died, you know, frankly, not just retired, but died."
+    },
+    {
+      "start": 1444.32,
+      "duration": 4.96,
+      "text": "You know, just like these guys that created this Securities Act of 1933. I mean, imagine that. Imagine"
+    },
+    {
+      "start": 1449.28,
+      "duration": 5.76,
+      "text": "these people who went to school on horseback. I'm kind of after stuff. I want to give just"
+    },
+    {
+      "start": 1455.04,
+      "duration": 4.56,
+      "text": "make sure that we have some opportunity for others. And I completely agree with you. But"
+    },
+    {
+      "start": 1460.24,
+      "duration": 7.44,
+      "text": "okay, so we have this problem, right? Regulation Compu Repeal is absolute nonsense. The US is becoming"
+    },
+    {
+      "start": 1467.68,
+      "duration": 8.0,
+      "text": "an over regulated society. So what do we do about it? Then I want to ask you about this idea of"
+    },
+    {
+      "start": 1475.68,
+      "duration": 6.48,
+      "text": "decentralization by decree versus real decentralization. And also how you're thinking about all of the"
+    },
+    {
+      "start": 1482.16,
+      "duration": 3.04,
+      "text": "changes that have been happening over the last few days as an investor in the space."
+    },
+    {
+      "start": 1487.04,
+      "duration": 5.84,
+      "text": "Yeah, we obviously see the pro, you know, the regulatory environment becoming pro-crypto, a very"
+    },
+    {
+      "start": 1492.88,
+      "duration": 6.32,
+      "text": "big positive for the space, including Bitcoin and everything else. I think it's a headwind we'd"
+    },
+    {
+      "start": 1499.2,
+      "duration": 5.12,
+      "text": "have to fight. So having, you know, having that turn into a positive was, I think, unexpected and"
+    },
+    {
+      "start": 1504.32,
+      "duration": 4.8,
+      "text": "great for the industry. We think that builds really well for just everything as a whole."
+    },
+    {
+      "start": 1510.16,
+      "duration": 4.8,
+      "text": "When it comes to decentralization by decree, yeah, I'm not a fan of that. You know,"
+    },
+    {
+      "start": 1514.96,
+      "duration": 5.04,
+      "text": "per Bruce and his thoughts earlier, like, we don't need a government to tell us if something is"
+    },
+    {
+      "start": 1520.0,
+      "duration": 5.84,
+      "text": "decentralized or not. The free market determines that. So yeah, for us really bullish on these"
+    },
+    {
+      "start": 1525.84,
+      "duration": 5.6,
+      "text": "changes. And yeah, I think that decentralization is a market activity. It's something strong enough"
+    },
+    {
+      "start": 1531.44,
+      "duration": 6.16,
+      "text": "to withstand a storm or a protocol strong enough to withstand changes to become a true, you know,"
+    },
+    {
+      "start": 1537.6,
+      "duration": 5.52,
+      "text": "decentralized currency, you know, then, or currency or crypto asset, then I think the market is what"
+    },
+    {
+      "start": 1543.12,
+      "duration": 6.64,
+      "text": "determines that. Just to point out about decentralization, you know, we spent the last four and a half years"
+    },
+    {
+      "start": 1549.76,
+      "duration": 5.92,
+      "text": "studying what are the indices of decentralization. We've written several papers on it and helped"
+    },
+    {
+      "start": 1555.68,
+      "duration": 4.8,
+      "text": "work with the University of Edinburgh to publish an index called the EDI, the Edinburgh"
+    },
+    {
+      "start": 1560.48,
+      "duration": 4.8,
+      "text": "decentralization index, and took eight different areas and aggregated them together to attempt to"
+    },
+    {
+      "start": 1565.28,
+      "duration": 4.8,
+      "text": "kind of create a numerical way of measuring the level of network decentralization that exists."
+    },
+    {
+      "start": 1570.72,
+      "duration": 6.72,
+      "text": "And I agree that a statutory definition that's arbitrary, like this amount of the token zoned or"
+    },
+    {
+      "start": 1577.44,
+      "duration": 4.24,
+      "text": "what have you, that's problematic because facts and circumstances of the system design could"
+    },
+    {
+      "start": 1581.68,
+      "duration": 5.2,
+      "text": "change. And what does it mean to own 20% of the coin in Bitcoin versus a proof-of-stake system"
+    },
+    {
+      "start": 1586.88,
+      "duration": 6.0,
+      "text": "like Cardano or Ethereum? These are radically different notions. But more broadly, the reason why you"
+    },
+    {
+      "start": 1592.88,
+      "duration": 6.8,
+      "text": "care about the level of decentralization is the 2008 issue of cascading failure. And every regulator"
+    },
+    {
+      "start": 1600.32,
+      "duration": 6.72,
+      "text": "last 15 years plus has been really worried about the macro-predential issues of interconnectivity"
+    },
+    {
+      "start": 1607.04,
+      "duration": 6.16,
+      "text": "that's not transparent. You don't want a situation where the failure of one actor can cascade through"
+    },
+    {
+      "start": 1613.2,
+      "duration": 4.48,
+      "text": "and completely destroy the investment of millions, the tens of millions of people,"
+    },
+    {
+      "start": 1617.68,
+      "duration": 5.84,
+      "text": "because there was a silent centralization pocket, a dark pool behind that actor. For example, the"
+    },
+    {
+      "start": 1623.52,
+      "duration": 5.68,
+      "text": "lurking failure of Luna were these types of things. And so if you measure decentralization in an"
+    },
+    {
+      "start": 1629.2,
+      "duration": 6.32,
+      "text": "appropriate way, then what you would discover is that these centralized systems tend to have"
+    },
+    {
+      "start": 1635.52,
+      "duration": 6.08,
+      "text": "information as symmetries, and they also tend to have potential pockets of cascading failures within"
+    },
+    {
+      "start": 1641.6,
+      "duration": 5.68,
+      "text": "them. And if people behave badly, then their actions aren't just localized to the particular"
+    },
+    {
+      "start": 1647.28,
+      "duration": 4.8,
+      "text": "individuals or the company, but potentially actually impact overall market stability."
+    },
+    {
+      "start": 1652.96,
+      "duration": 4.4,
+      "text": "So typically it's the job of the regulator to look for these types of things. And the purpose"
+    },
+    {
+      "start": 1657.36,
+      "duration": 5.52,
+      "text": "of regulation ought to be, or at least what they assert it to be, is to try to find ways to balance"
+    },
+    {
+      "start": 1662.88,
+      "duration": 6.24,
+      "text": "that out through disclosure regimes and de-consolidation of highly consolidated markets. And by the way,"
+    },
+    {
+      "start": 1669.12,
+      "duration": 5.36,
+      "text": "we see this in commodities in addition to securities. For example, we have OPEC, an oil cartel,"
+    },
+    {
+      "start": 1674.48,
+      "duration": 5.92,
+      "text": "and they try to influence the price and production of oil or diamonds with de-peers. You can also see"
+    },
+    {
+      "start": 1680.4,
+      "duration": 5.44,
+      "text": "it in certain food production or other areas. And it's really bad for society if a small group of"
+    },
+    {
+      "start": 1685.84,
+      "duration": 4.48,
+      "text": "people gain control over the means of production, and they can lord that over for monopolies or"
+    },
+    {
+      "start": 1690.32,
+      "duration": 6.08,
+      "text": "trusts or cartels. So we've learned a lot in the last 200 years of moderate market infrastructure,"
+    },
+    {
+      "start": 1696.8,
+      "duration": 4.64,
+      "text": "and we really try whenever we find a market's over consolidated to break up those monopolies and"
+    },
+    {
+      "start": 1701.44,
+      "duration": 5.6,
+      "text": "trusts. And the point of measuring decentralization and a cryptocurrency ensures that you can at least"
+    },
+    {
+      "start": 1707.04,
+      "duration": 6.08,
+      "text": "expose when certain actors have too much power in that ecosystem. There's something very ironic"
+    },
+    {
+      "start": 1713.12,
+      "duration": 6.08,
+      "text": "about the idea of regulators trying to decide what system is decentralized enough."
+    },
+    {
+      "start": 1719.2,
+      "duration": 4.96,
+      "text": "The whole point of decentralization was to avoid these kinds of centralized decisions."
+    },
+    {
+      "start": 1724.24,
+      "duration": 6.72,
+      "text": "People sometimes describe democracy as two wolves and a sheep deciding what is going to be for dinner."
+    },
+    {
+      "start": 1730.96,
+      "duration": 5.6,
+      "text": "So here we have two congressmen and someone in the crypto space trying to decide what systems"
+    },
+    {
+      "start": 1736.56,
+      "duration": 5.28,
+      "text": "we're going to use. Simon, you feel passionately about this and have spoken about it a lot."
+    },
+    {
+      "start": 1742.64,
+      "duration": 4.24,
+      "text": "What's your take on this? How do we avoid this type of regulatory capture?"
+    },
+    {
+      "start": 1747.52,
+      "duration": 5.2,
+      "text": "Well, the question of avoiding regulatory capture is it's too late. There's no hope."
+    },
+    {
+      "start": 1754.16,
+      "duration": 6.48,
+      "text": "You know, central banks own the world and central banks were designed in order to take us from"
+    },
+    {
+      "start": 1760.64,
+      "duration": 5.84,
+      "text": "capitalist markets to socialist markets to communism through central bank digital currencies on the"
+    },
+    {
+      "start": 1766.48,
+      "duration": 5.12,
+      "text": "blockchain. There's no reversing that trend because every fiat currency is a ponty scheme. So all we"
+    },
+    {
+      "start": 1771.68,
+      "duration": 8.16,
+      "text": "can do is create a movement against it. The problem is, is that you then get the lobbies that"
+    },
+    {
+      "start": 1781.52,
+      "duration": 8.24,
+      "text": "control the members of congress or the various politicians because money is the way to change power."
+    },
+    {
+      "start": 1790.8,
+      "duration": 3.84,
+      "text": "And so all we can do is do what we've done in bitcoin, which is build the best"
+    },
+    {
+      "start": 1795.28,
+      "duration": 5.6,
+      "text": "most decentralizing that allows us to exit the system, own our money through self custody,"
+    },
+    {
+      "start": 1800.88,
+      "duration": 6.08,
+      "text": "spend our own money through peer-to-peer transactions and have something that can combat"
+    },
+    {
+      "start": 1806.96,
+      "duration": 8.24,
+      "text": "the inflationary nature of the Federal Reserve and its Ponzi scheme. So more philosophically,"
+    },
+    {
+      "start": 1816.24,
+      "duration": 5.28,
+      "text": "then you go into a regulatory capture. So people have the ability to print their own tokens and"
+    },
+    {
+      "start": 1821.52,
+      "duration": 7.52,
+      "text": "blockchains. And then if that has sufficient market cap and power, then you have those creators of"
+    },
+    {
+      "start": 1829.12,
+      "duration": 7.2,
+      "text": "those cryptocurrencies that pre-mind their own assets, become the lobbies. And so you have people"
+    },
+    {
+      "start": 1836.32,
+      "duration": 5.76,
+      "text": "like that will go around the different countries and try and co-op the government and work with"
+    },
+    {
+      "start": 1842.08,
+      "duration": 5.12,
+      "text": "the government in order to create a regulatory regime that is supportive to their ecosystem."
+    },
+    {
+      "start": 1848.24,
+      "duration": 5.52,
+      "text": "And that's their end is what makes everything different from bitcoin. Because there is no"
+    },
+    {
+      "start": 1853.76,
+      "duration": 5.04,
+      "text": "individual person, it's just a bunch of people that own bitcoin and their self-interest starts"
+    },
+    {
+      "start": 1858.8,
+      "duration": 6.88,
+      "text": "to become the lobbies. But the lobby is slightly different because the lobby in bitcoin is once"
+    },
+    {
+      "start": 1865.68,
+      "duration": 5.2,
+      "text": "you own bitcoin, because there is no central promoter with a pre-mind that is going around and trying"
+    },
+    {
+      "start": 1870.88,
+      "duration": 6.32,
+      "text": "to bribe people to put the regulatory structure in the favor of their token, or get special"
+    },
+    {
+      "start": 1877.2,
+      "duration": 6.8,
+      "text": "interests and co-op politicians to get there. All you have to do is have people own bitcoin."
+    },
+    {
+      "start": 1884.88,
+      "duration": 4.96,
+      "text": "And so what I think just happened for example is I think a bunch of congress people who couldn't"
+    },
+    {
+      "start": 1889.84,
+      "duration": 6.8,
+      "text": "figure out how to buy bitcoin. And this in Q1 this year figured out that they could put a bitcoin ETF"
+    },
+    {
+      "start": 1896.64,
+      "duration": 7.68,
+      "text": "in their portfolio and do a lancer and Nancy Pelosi effect and start to become more pro crypto,"
+    },
+    {
+      "start": 1904.32,
+      "duration": 6.48,
+      "text": "as it were, or pro bitcoin, and then approve a theory of ETF. Now the challenge that I see in the US"
+    },
+    {
+      "start": 1911.68,
+      "duration": 6.48,
+      "text": "is that the US decided to decouple from the rest of the world because obviously the banking lobby"
+    },
+    {
+      "start": 1918.16,
+      "duration": 9.68,
+      "text": "controls a lot of the US structure. And so how, you know, essentially regulatory capture"
+    },
+    {
+      "start": 1928.72,
+      "duration": 6.96,
+      "text": "and the whole concept of commit the crime pay the fine creates a competitive market by"
+    },
+    {
+      "start": 1935.68,
+      "duration": 5.28,
+      "text": "three and four letter agencies in order to undertake jurisdiction over certain assets."
+    },
+    {
+      "start": 1942.4,
+      "duration": 6.32,
+      "text": "So as those assets grow in value and there's more money in committing the crime and paying the fine,"
+    },
+    {
+      "start": 1950.32,
+      "duration": 5.92,
+      "text": "you have this kind of competing environment, which is what we're seeing right now. So the SEC and the"
+    },
+    {
+      "start": 1956.24,
+      "duration": 8.64,
+      "text": "CFTC have kind of become lobby groups to try and co-op Congress and send it in order to ensure"
+    },
+    {
+      "start": 1964.88,
+      "duration": 7.28,
+      "text": "the Ethereum and bitcoin are under the jurisdiction of the CFTC, whereas the SEC wants to take jurisdiction."
+    },
+    {
+      "start": 1974.0,
+      "duration": 4.96,
+      "text": "And then, you know, maybe as you start to get stable coins being built, that then starts to"
+    },
+    {
+      "start": 1978.96,
+      "duration": 7.2,
+      "text": "affect the OCC and the Federal Reserve and, you know, fundamental stability because stable coins"
+    },
+    {
+      "start": 1986.16,
+      "duration": 5.76,
+      "text": "are a full reserve banking on a blockchain and the biggest threat to fractional reserve banking"
+    },
+    {
+      "start": 1992.0,
+      "duration": 6.48,
+      "text": "is full reserve banking. So you've got this really interesting geopolitical scenario."
+    },
+    {
+      "start": 1998.48,
+      "duration": 5.12,
+      "text": "And it turned out that as soon as everybody in Congress probably started owning bitcoin through"
+    },
+    {
+      "start": 2003.6,
+      "duration": 7.76,
+      "text": "the ETF, the dynamics of the market started to change and America through, I guess, the bitcoin lobby of"
+    },
+    {
+      "start": 2011.36,
+      "duration": 6.4,
+      "text": "owning bitcoin and decided that this is a political issue and it's become a political issue."
+    },
+    {
+      "start": 2018.64,
+      "duration": 1.44,
+      "text": "But what would America mean?"
+    },
+    {
+      "start": 2022.0,
+      "duration": 5.76,
+      "text": "Can I respond for a second here? This is the madness of maximalists, you know."
+    },
+    {
+      "start": 2028.64,
+      "duration": 5.28,
+      "text": "So we have FIT 21 and it tries to create a comprehensive regulatory framework for innovators"
+    },
+    {
+      "start": 2033.92,
+      "duration": 5.52,
+      "text": "who want to use digital currencies to innovate, to do things, to build things. But then you hear"
+    },
+    {
+      "start": 2039.44,
+      "duration": 5.84,
+      "text": "Simon basically say, well, it's us versus them, bitcoin is the only truth and every other person"
+    },
+    {
+      "start": 2045.28,
+      "duration": 5.28,
+      "text": "is a pre-mind shit coin and then they use their earnings from being a pre-mind shit coin"
+    },
+    {
+      "start": 2050.56,
+      "duration": 4.16,
+      "text": "to bribe politicians to try to create some favorable regulations for themselves."
+    },
+    {
+      "start": 2055.68,
+      "duration": 5.6,
+      "text": "I don't see how this helps our industry when we have this mindset and we say these things"
+    },
+    {
+      "start": 2061.28,
+      "duration": 6.96,
+      "text": "perhaps softly, but in many cases explicitly. You know, bitcoin does not have the capabilities"
+    },
+    {
+      "start": 2068.24,
+      "duration": 5.04,
+      "text": "of Ethereum, Cardano, or any of these other things in the third generation. And that's not a dig on"
+    },
+    {
+      "start": 2073.36,
+      "duration": 5.52,
+      "text": "bitcoin and it's not the philosophy of bitcoin to go and be a world computer or go ahead and be a"
+    },
+    {
+      "start": 2078.88,
+      "duration": 5.12,
+      "text": "world smart contract system and be the best place to run a national election on or to create your"
+    },
+    {
+      "start": 2084.0,
+      "duration": 5.76,
+      "text": "Dow or to issue your NFT. It's supposed to be digital gold. It's supposed to be this sound money."
+    },
+    {
+      "start": 2089.76,
+      "duration": 4.88,
+      "text": "That's okay. So then why is it that when people in our industry get together and they say, you know,"
+    },
+    {
+      "start": 2094.64,
+      "duration": 4.8,
+      "text": "we're going to go and complete and build different systems that do different things,"
+    },
+    {
+      "start": 2099.44,
+      "duration": 6.72,
+      "text": "digital oil to the digital gold, we're evil shit coin scammers, central promoters, pre-mind"
+    },
+    {
+      "start": 2106.16,
+      "duration": 7.2,
+      "text": "people, and we can never get out of that. So this regulatory framework basically acknowledges that"
+    },
+    {
+      "start": 2113.36,
+      "duration": 5.44,
+      "text": "you have founders and that founders over time, their role diminishes and eventually you become"
+    },
+    {
+      "start": 2118.8,
+      "duration": 5.36,
+      "text": "fully decentralized. And basically what the bitcoin maxim lets say again and again and they go tell"
+    },
+    {
+      "start": 2124.16,
+      "duration": 5.44,
+      "text": "lawmakers this and I dealt with this when we were talking about the FIA in 2022 when Jimmy"
+    },
+    {
+      "start": 2129.6,
+      "duration": 5.68,
+      "text": "Song and others went to lawmakers. They say, no, I'm so sorry. If there was ever a founder who was"
+    },
+    {
+      "start": 2135.28,
+      "duration": 6.0,
+      "text": "public, then that must always be illegal. It must always be a security and there's no path ever"
+    },
+    {
+      "start": 2141.28,
+      "duration": 5.28,
+      "text": "even if the founder dies and all the tokens get burned for that cryptocurrency to be legitimate."
+    },
+    {
+      "start": 2146.56,
+      "duration": 7.36,
+      "text": "It's a pre-mind shit coin scam. This has to stop guys. It has to stop. You're in bitcoin land. Great"
+    },
+    {
+      "start": 2153.92,
+      "duration": 5.12,
+      "text": "you make money. Great. Why isn't it the case that there's the rest of the industry and the rest"
+    },
+    {
+      "start": 2159.04,
+      "duration": 8.8,
+      "text": "of our industry should be all right? This is a very bitcoin, pro-bick coin space. I think pretty"
+    },
+    {
+      "start": 2167.84,
+      "duration": 7.12,
+      "text": "much everyone here would agree with you that the idea, the sort of toxic maxim of this idea,"
+    },
+    {
+      "start": 2175.52,
+      "duration": 8.64,
+      "text": "that we should try to use regulation to attack other assets goes against the very basics of the"
+    },
+    {
+      "start": 2184.16,
+      "duration": 6.08,
+      "text": "philosophy of bitcoin. You just heard Simon say that regulation is being influenced by central"
+    },
+    {
+      "start": 2190.24,
+      "duration": 6.56,
+      "text": "issuers who are trying to bribe politicians to be pro-altcoin. Sure. I don't think that that's"
+    },
+    {
+      "start": 2196.8,
+      "duration": 5.28,
+      "text": "what Simon meant. But let Simon, Simon, if you want to briefly respond? Yeah, I'll finish it off."
+    },
+    {
+      "start": 2202.48,
+      "duration": 5.52,
+      "text": "It's a symptom of the nature of where America is, which is completely unique,"
+    },
+    {
+      "start": 2208.56,
+      "duration": 6.08,
+      "text": "in having the world's largest capital market where the system's been engineered to support the bank"
+    },
+    {
+      "start": 2214.64,
+      "duration": 8.48,
+      "text": "lobby and the special interest in banking and the Fed. Then you have these different regulators"
+    },
+    {
+      "start": 2223.12,
+      "duration": 6.16,
+      "text": "that are competing for jurisdiction. Therefore, it didn't follow the advice of the financial"
+    },
+    {
+      "start": 2229.76,
+      "duration": 6.0,
+      "text": "task force which told the world and the entire world adjusted to have a virtual asset service"
+    },
+    {
+      "start": 2235.76,
+      "duration": 8.64,
+      "text": "provider regime vast. Then when somebody wants to create something, then they just go and register"
+    },
+    {
+      "start": 2244.4,
+      "duration": 7.92,
+      "text": "with the virtual asset service provider regime. Initially, it's focused on anti-money laundering,"
+    },
+    {
+      "start": 2252.32,
+      "duration": 6.56,
+      "text": "which is code word for tax collection. Then you expand it out like this happened in Europe and"
+    },
+    {
+      "start": 2258.88,
+      "duration": 5.6,
+      "text": "in the Middle East where you then add market manipulation inside the trading disclosure."
+    },
+    {
+      "start": 2265.92,
+      "duration": 6.8,
+      "text": "You have to build from the ground up and recognize it. But the problem and the uniqueness of the"
+    },
+    {
+      "start": 2272.72,
+      "duration": 7.12,
+      "text": "situation in America is you've got Bitcoin, which is classified as a commodity for tax"
+    },
+    {
+      "start": 2279.84,
+      "duration": 9.04,
+      "text": "collection purposes. Now you've got Ethereum that I believe through some kind of political pressure"
+    },
+    {
+      "start": 2288.88,
+      "duration": 8.16,
+      "text": "process is going to be given a commodity type status just because it happened that it got the"
+    },
+    {
+      "start": 2297.04,
+      "duration": 8.0,
+      "text": "futures. I think the interesting question here, which you seem to be implying, is that in your view,"
+    },
+    {
+      "start": 2306.0,
+      "duration": 5.12,
+      "text": "Ethereum ETF would not make sense that Ethereum cannot be viewed as a commodity, whereas Bitcoin"
+    },
+    {
+      "start": 2311.12,
+      "duration": 6.0,
+      "text": "can. Putting aside what should happen or shouldn't happen and what the lobbying does or regulation"
+    },
+    {
+      "start": 2317.12,
+      "duration": 6.48,
+      "text": "does, in your view, why is that? What is the distinction between those two assets that you think we should"
+    },
+    {
+      "start": 2323.6,
+      "duration": 4.72,
+      "text": "make? Between Bitcoin and Ethereum or Bitcoin and Ethereum and everything else?"
+    },
+    {
+      "start": 2329.04,
+      "duration": 5.28,
+      "text": "Well, again, this comes into your conversation of sufficiently decentralized."
+    },
+    {
+      "start": 2336.16,
+      "duration": 8.08,
+      "text": "That's a hangover effect of the broad definition of an investment contract that the SEC used in"
+    },
+    {
+      "start": 2344.24,
+      "duration": 8.32,
+      "text": "order to try and say, we want the broadest definition possible and we want to try and pull things on"
+    },
+    {
+      "start": 2352.64,
+      "duration": 8.48,
+      "text": "in and then use deliberately ambiguous and then use case law in order to figure out what is"
+    },
+    {
+      "start": 2361.12,
+      "duration": 9.12,
+      "text": "jurisdiction and what isn't jurisdiction. That's a very problematic but good for the SEC"
+    },
+    {
+      "start": 2370.8,
+      "duration": 6.48,
+      "text": "or good for lobbies or good for politicians type of thing, which is why I think you need to reboot"
+    },
+    {
+      "start": 2377.92,
+      "duration": 7.2,
+      "text": "and just go back down to virtual asset service provider and do what the rest, this isn't"
+    },
+    {
+      "start": 2385.12,
+      "duration": 4.8,
+      "text": "complicated because of the rest of the world is doing it. The biggest thing I think America is"
+    },
+    {
+      "start": 2389.92,
+      "duration": 6.08,
+      "text": "scared of or the power structure is scared of, whoever that may be, is that they don't want to"
+    },
+    {
+      "start": 2396.0,
+      "duration": 8.72,
+      "text": "disrupt the most liquid capital market in the world because if it turns out that it's better to issue"
+    },
+    {
+      "start": 2404.8,
+      "duration": 8.16,
+      "text": "a token to circumvent certain regulations over being a publicly traded and listed company,"
+    },
+    {
+      "start": 2413.92,
+      "duration": 2.32,
+      "text": "then companies are going to use those."
+    },
+    {
+      "start": 2417.68,
+      "duration": 5.76,
+      "text": "But Simon, this is why you guys keep telling. You keep saying publicly traded companies come"
+    },
+    {
+      "start": 2423.44,
+      "duration": 6.4,
+      "text": "and register, go be a vast. What if the intention is to build a decentralized ecosystem? If you go"
+    },
+    {
+      "start": 2429.92,
+      "duration": 6.56,
+      "text": "become a security, do an IPO, you will always be a publicly traded company. You will always have"
+    },
+    {
+      "start": 2436.48,
+      "duration": 6.88,
+      "text": "a founder and issuer. You will always be a centralized entity. Are you saying with a straight face in"
+    },
+    {
+      "start": 2443.36,
+      "duration": 5.12,
+      "text": "front of this entire audience that the goal of Ethereum is always to be a centralized entity"
+    },
+    {
+      "start": 2448.48,
+      "duration": 4.56,
+      "text": "that has founders and those founders always should be accountable and in control? Are you"
+    },
+    {
+      "start": 2453.04,
+      "duration": 4.08,
+      "text": "actually saying that to everybody here that there will never be a time when Ethereum is as"
+    },
+    {
+      "start": 2457.2,
+      "duration": 5.68,
+      "text": "decentralized as Bitcoin or at least as mechanisms in such a case that there are no founders anymore?"
+    },
+    {
+      "start": 2463.68,
+      "duration": 2.48,
+      "text": "No, but the pre-mind is a is a is a"
+    },
+    {
+      "start": 2466.16,
+      "duration": 4.8,
+      "text": "why it's my role that because let's say let's say I mind a bunch of Bitcoin and die and give it to my"
+    },
+    {
+      "start": 2470.96,
+      "duration": 4.56,
+      "text": "kids. So they didn't earn it. They did no work for it. They just inherited it. How is that going to"
+    },
+    {
+      "start": 2475.52,
+      "duration": 6.16,
+      "text": "be any different than if we started 8% of pre-minds there and then after 25 years the founders sell"
+    },
+    {
+      "start": 2481.68,
+      "duration": 5.68,
+      "text": "all of it. It's been in total circulation there. You have this bizarre cult where the minute that"
+    },
+    {
+      "start": 2487.36,
+      "duration": 5.12,
+      "text": "somebody does something that coin is tainted for the rest of time. Even if the original people who"
+    },
+    {
+      "start": 2492.48,
+      "duration": 5.52,
+      "text": "did that thing die in a car accident are never around anymore, the minute somebody inherits a"
+    },
+    {
+      "start": 2498.0,
+      "duration": 5.84,
+      "text": "single Bitcoin they did no work for it. They just got it for free. It's basically the same as a pre-mind"
+    },
+    {
+      "start": 2503.84,
+      "duration": 7.68,
+      "text": "in that circumstance. You're trying to say that somebody creating the proof of work and then"
+    },
+    {
+      "start": 2513.52,
+      "duration": 7.68,
+      "text": "doing inheritance is the same as creating a token with a pre-mind with the ability to be the promoter,"
+    },
+    {
+      "start": 2521.2,
+      "duration": 6.08,
+      "text": "with the ability to do all the deception that can come of the reason that securities laws exist in"
+    },
+    {
+      "start": 2527.36,
+      "duration": 7.2,
+      "text": "the first place. A bunch of people say things, do things, don't disclose certain things. I'm not"
+    },
+    {
+      "start": 2534.56,
+      "duration": 4.8,
+      "text": "saying this solves it. The reason that these regulations exist in the first place is because"
+    },
+    {
+      "start": 2539.36,
+      "duration": 4.4,
+      "text": "people that got scammed go to the government and say why did you let this happen?"
+    },
+    {
+      "start": 2544.64,
+      "duration": 3.92,
+      "text": "Are you going to answer my question about Ethereum? If you're ever going to be a case where Ethereum is"
+    },
+    {
+      "start": 2548.56,
+      "duration": 7.04,
+      "text": "not a security in your mind? I don't think Ethereum is a security. I think the framework on the US"
+    },
+    {
+      "start": 2556.48,
+      "duration": 8.88,
+      "text": "is that you have lines of code which they've said aren't securities and then you have transactions"
+    },
+    {
+      "start": 2565.36,
+      "duration": 6.64,
+      "text": "which could be investment contracts. If somebody from the Ethereum foundation sells some of their"
+    },
+    {
+      "start": 2572.0,
+      "duration": 7.6,
+      "text": "ETH, then that may be engaging in a securities transaction. That's where the US is going. That's"
+    },
+    {
+      "start": 2579.6,
+      "duration": 4.88,
+      "text": "what the XRP case and that's what everything seems to be the direction. It looks like the"
+    },
+    {
+      "start": 2584.48,
+      "duration": 6.72,
+      "text": "underlying asset is an orange and the founder selling some of their tokens is an orange grave"
+    },
+    {
+      "start": 2591.2,
+      "duration": 4.64,
+      "text": "selling a security. I actually think this conversation, this like many debate that we're having here"
+    },
+    {
+      "start": 2595.84,
+      "duration": 7.2,
+      "text": "is a perfect example of why regulation in this space doesn't make sense. The reason is I think"
+    },
+    {
+      "start": 2603.04,
+      "duration": 5.12,
+      "text": "the conversation that Charles and Simon are having also in a way doesn't make sense."
+    },
+    {
+      "start": 2608.72,
+      "duration": 7.84,
+      "text": "The question of whether or not Ethereum issued part of the tokens to founders or sold them or if"
+    },
+    {
+      "start": 2616.56,
+      "duration": 6.24,
+      "text": "it was a pre-mine or not a pre-mine has an here I agree with Charles, basically zero relevance to the"
+    },
+    {
+      "start": 2622.8,
+      "duration": 4.08,
+      "text": "question of whether or not the system is decentralized. In fact, the real question isn't whether or not"
+    },
+    {
+      "start": 2626.88,
+      "duration": 4.72,
+      "text": "it's decentralized or not. Decentralization is merely a tool. It's a path that we use in order"
+    },
+    {
+      "start": 2631.6,
+      "duration": 4.16,
+      "text": "to create systems which are permissionless, censorship resistant, borderless."
+    },
+    {
+      "start": 2638.88,
+      "duration": 4.96,
+      "text": "Disagree with you Charles. Here is exactly the kind of nuance that will never be captured in"
+    },
+    {
+      "start": 2643.84,
+      "duration": 5.84,
+      "text": "regulation is in my view there's a very big difference between proof of stake and proof of work"
+    },
+    {
+      "start": 2649.68,
+      "duration": 6.88,
+      "text": "which actually does mean that the censorship resistance and the unchangeability of Bitcoin is"
+    },
+    {
+      "start": 2656.56,
+      "duration": 6.88,
+      "text": "always going to be superior to that of Ethereum. That is that you have the difference between"
+    },
+    {
+      "start": 2663.44,
+      "duration": 8.4,
+      "text": "landlords and peasants where Bitcoin miners are peasants. They have to work, that's why it's called"
+    },
+    {
+      "start": 2671.84,
+      "duration": 6.32,
+      "text": "proof of work, they constantly have to churn out effort in order to generate revenue for themselves"
+    },
+    {
+      "start": 2678.16,
+      "duration": 7.44,
+      "text": "and they are constantly, that costs them money on an ongoing basis. Whereas in proof of stake,"
+    },
+    {
+      "start": 2686.16,
+      "duration": 6.72,
+      "text": "you are just sitting as a renter, the difference between a landlord and the person"
+    },
+    {
+      "start": 2692.88,
+      "duration": 4.88,
+      "text": "who's working in the field. The landlord doesn't need to do anything and landlord or"
+    },
+    {
+      "start": 2697.76,
+      "duration": 6.56,
+      "text": "rentier societies and economies tend towards centralization and tend towards magnifying power"
+    },
+    {
+      "start": 2704.32,
+      "duration": 6.24,
+      "text": "and control in a way that highly competitive or peasant driven economies do not."
+    },
+    {
+      "start": 2711.44,
+      "duration": 5.44,
+      "text": "Right, okay, let's talk about that for a moment. First off, work has to be done in both the proof"
+    },
+    {
+      "start": 2716.88,
+      "duration": 4.88,
+      "text": "of work and proof of stake system. There are three fundamental characteristics. Both proof of work"
+    },
+    {
+      "start": 2721.76,
+      "duration": 6.16,
+      "text": "and proof of stake are similar in two and differ in one. You have to select who makes the block,"
+    },
+    {
+      "start": 2727.92,
+      "duration": 5.28,
+      "text": "somebody has to make the block and the network has to accept the block. Both an POS system and a"
+    },
+    {
+      "start": 2733.2,
+      "duration": 5.84,
+      "text": "proof of work system, making the block and distributing the block are the same. The difference is the"
+    },
+    {
+      "start": 2739.04,
+      "duration": 5.28,
+      "text": "lottery system upon which you select the person to make the block. In the case of proof of work,"
+    },
+    {
+      "start": 2744.32,
+      "duration": 7.12,
+      "text": "it's a meritocratic energy system. In the case of proof of stake, it's a synthetic lottery."
+    },
+    {
+      "start": 2753.12,
+      "duration": 4.24,
+      "text": "But here's the thing, you only get compensated, at least in sensible proof of stake systems,"
+    },
+    {
+      "start": 2757.36,
+      "duration": 6.16,
+      "text": "if somebody does actual work and that work increases over time. As you do more in these proof of stake"
+    },
+    {
+      "start": 2763.52,
+      "duration": 6.56,
+      "text": "systems, you're doing complex recursive snarks and you're spending a lot of energy and computation"
+    },
+    {
+      "start": 2770.08,
+      "duration": 5.36,
+      "text": "and you may be processing thousands of transactions and there's definitely a non-trivial cost to running"
+    },
+    {
+      "start": 2775.44,
+      "duration": 6.88,
+      "text": "a stake pool. Now, there are then differences between delegated proof of stake, style systems,"
+    },
+    {
+      "start": 2782.32,
+      "duration": 5.28,
+      "text": "and peer proof of stake systems. In the case of delegated, you create basically mining pools."
+    },
+    {
+      "start": 2787.6,
+      "duration": 5.52,
+      "text": "And so a group of people come together and they pool up resources to increase the probability that"
+    },
+    {
+      "start": 2793.12,
+      "duration": 6.56,
+      "text": "some actor who's designated by those people has a higher chance to get the right to do something."
+    },
+    {
+      "start": 2799.68,
+      "duration": 5.52,
+      "text": "But none of the people in that collective enterprise make any money at all if that block is not made."
+    },
+    {
+      "start": 2805.84,
+      "duration": 4.64,
+      "text": "So what the proof of work people do is they say there's somehow this magical difference"
+    },
+    {
+      "start": 2810.48,
+      "duration": 4.0,
+      "text": "between the two systems and that proof of stake is guaranteed to be passive income."
+    },
+    {
+      "start": 2815.04,
+      "duration": 4.88,
+      "text": "Well, not really, somebody still has to do work and if you bet on the wrong people, you make no"
+    },
+    {
+      "start": 2819.92,
+      "duration": 4.88,
+      "text": "money at all. So it's not a dividend, it's not a passive investment. Now, reasonable people can"
+    },
+    {
+      "start": 2824.8,
+      "duration": 5.2,
+      "text": "say that proof of work has superior properties and we spent over 10 years writing papers about the"
+    },
+    {
+      "start": 2830.0,
+      "duration": 4.32,
+      "text": "wonderful properties of proof of work and there certainly are. And in Synchronous Network Model,"
+    },
+    {
+      "start": 2834.32,
+      "duration": 4.8,
+      "text": "the ability to bootstrap from Genesis, the natural proof of equivocation, and"
+    },
+    {
+      "start": 2839.12,
+      "duration": 5.52,
+      "text": "and a symmetry attacks that you get from a proof of work system. You also get sidechains for free"
+    },
+    {
+      "start": 2844.64,
+      "duration": 4.88,
+      "text": "through an artifact called NIPA PALS, non-arachopruse of proof of work. There's hundreds of really"
+    },
+    {
+      "start": 2849.6,
+      "duration": 4.08,
+      "text": "nice protocol properties that proof of work has which are very expensive,"
+    },
+    {
+      "start": 2853.68,
+      "duration": 5.04,
+      "text": "cryptographically speaking, to attempt to synthesize on the proof of stake side of the system,"
+    },
+    {
+      "start": 2858.72,
+      "duration": 4.88,
+      "text": "which is why I believe there's always going to be a use case between proof of work and proof of stake."
+    },
+    {
+      "start": 2863.6,
+      "duration": 6.4,
+      "text": "But they are just a means to an end, which is you're trying to create a decentralized resource"
+    },
+    {
+      "start": 2870.0,
+      "duration": 5.68,
+      "text": "for people to use. And that could be a payment system that could be a giant computer in the sky,"
+    },
+    {
+      "start": 2875.68,
+      "duration": 4.08,
+      "text": "that could be a voting system, that that can be an intellectual property management system."
+    },
+    {
+      "start": 2879.76,
+      "duration": 6.24,
+      "text": "And ultimately the value of the token is connected long-term to whether that utility is used by lots"
+    },
+    {
+      "start": 2886.0,
+      "duration": 6.48,
+      "text": "of people and it does interesting things for all those people. Okay. Second, if you want to blend"
+    },
+    {
+      "start": 2892.48,
+      "duration": 4.48,
+      "text": "these algorithms together, we're now from a protocol perspective able to do that. We wrote"
+    },
+    {
+      "start": 2896.96,
+      "duration": 4.88,
+      "text": "another paper called Minotaur and actually the Eigen layer guys have been inspired by this and"
+    },
+    {
+      "start": 2901.92,
+      "duration": 3.28,
+      "text": "they've gone off and done it and you can actually create multi-resource consensus."
+    },
+    {
+      "start": 2905.2,
+      "duration": 4.56,
+      "text": "So you can put proof of work with proof of stake if you want. And in fact, I'd advise that for"
+    },
+    {
+      "start": 2909.76,
+      "duration": 4.24,
+      "text": "certain systems like I have people come to me all the time say how do I compete with OpenAI"
+    },
+    {
+      "start": 2914.0,
+      "duration": 4.4,
+      "text": "in Gemini and these other things. I want to create decentralized large language models."
+    },
+    {
+      "start": 2918.4,
+      "duration": 4.96,
+      "text": "Well, who's going to pay for the billions of dollars of compute power you need to train a model"
+    },
+    {
+      "start": 2923.36,
+      "duration": 6.0,
+      "text": "and also pay for the inference to use that model. You need some notion of useful proof of work."
+    },
+    {
+      "start": 2929.36,
+      "duration": 4.56,
+      "text": "And it turns out you can do that and you can combine that with a proof of stake algorithm so you"
+    },
+    {
+      "start": 2933.92,
+      "duration": 4.08,
+      "text": "get high throughput on the transaction side and you actually can then have the best of both worlds."
+    },
+    {
+      "start": 2938.0,
+      "duration": 6.24,
+      "text": "So where is an industry moving rapidly beyond just this idea of a single consensus algorithm"
+    },
+    {
+      "start": 2944.24,
+      "duration": 5.68,
+      "text": "and it's moving more towards to are you providing an adequate service and what level of performance"
+    },
+    {
+      "start": 2949.92,
+      "duration": 5.28,
+      "text": "cost and decentralization are you getting with that service and can anybody control that service"
+    },
+    {
+      "start": 2955.28,
+      "duration": 4.48,
+      "text": "in a way to control the price of it or shut it down. Those are the bigger questions in my mind."
+    },
+    {
+      "start": 2960.56,
+      "duration": 6.24,
+      "text": "So I think all right I'm glad we covered this debate. It's a debate which keeps in"
+    },
+    {
+      "start": 2966.8,
+      "duration": 4.4,
+      "text": "coming and it's not necessarily the most interesting debate in my view whether or not"
+    },
+    {
+      "start": 2971.2,
+      "duration": 6.0,
+      "text": "you know proof of work versus proof of stake or Bitcoin versus Ethereum."
+    },
+    {
+      "start": 2979.04,
+      "duration": 5.76,
+      "text": "My view is that while these are very very important debates right now they're not the most important"
+    },
+    {
+      "start": 2984.8,
+      "duration": 10.0,
+      "text": "debates because we are at this point have far more to gain as a community right as a society"
+    },
+    {
+      "start": 2994.8,
+      "duration": 6.48,
+      "text": "where everyone who's engaged in holding crypto trading crypto gambling and speculating on crypto"
+    },
+    {
+      "start": 3001.28,
+      "duration": 6.64,
+      "text": "or building crypto systems right which decentralized and further reduce the centralized powers in the"
+    },
+    {
+      "start": 3007.92,
+      "duration": 6.8,
+      "text": "world we have far more to gain by working together than apart. Now both you yeah a number of people"
+    },
+    {
+      "start": 3014.72,
+      "duration": 6.08,
+      "text": "on this on this call have spoken about regulatory capture and the shift and that we're seeing in"
+    },
+    {
+      "start": 3020.8,
+      "duration": 6.32,
+      "text": "our society and the economy and I'd like to try and suggest a slightly different take on it"
+    },
+    {
+      "start": 3027.12,
+      "duration": 6.32,
+      "text": "which is I do think that we're seeing a battle here of regulatory capture but the battle is not going"
+    },
+    {
+      "start": 3034.56,
+      "duration": 6.96,
+      "text": "the way it usually does right we're not seeing here the capture of Bitcoin or crypto by congress"
+    },
+    {
+      "start": 3041.52,
+      "duration": 7.2,
+      "text": "but rather we're seeing the capture of congress by bitcoin and crypto and that's because there's"
+    },
+    {
+      "start": 3048.72,
+      "duration": 10.24,
+      "text": "this new asset class which is so important to a subset of our society which is generationally"
+    },
+    {
+      "start": 3058.96,
+      "duration": 6.64,
+      "text": "based that the political rules the rules and regulations start to work around. We've already seen"
+    },
+    {
+      "start": 3065.6,
+      "duration": 10.16,
+      "text": "an example of this so in the 1970s the way regulation treated housing changed dramatically"
+    },
+    {
+      "start": 3076.32,
+      "duration": 7.28,
+      "text": "not just in the United States but across the world right mortgages became government subsidized or"
+    },
+    {
+      "start": 3086.56,
+      "duration": 8.24,
+      "text": "tax deductible or supported in in tax schemes each country dealt with it in a slightly different"
+    },
+    {
+      "start": 3094.8,
+      "duration": 7.36,
+      "text": "way but effectively everyone is encouraged to own a house and the result was our parents generation"
+    },
+    {
+      "start": 3102.16,
+      "duration": 7.68,
+      "text": "an entire generation who now own most of the real estate in the world and have as a generation become"
+    },
+    {
+      "start": 3109.84,
+      "duration": 6.96,
+      "text": "extremely wealthy and because so much of their wealth was locked up in this one particular asset"
+    },
+    {
+      "start": 3116.8,
+      "duration": 7.68,
+      "text": "class that asset class became particularly protected and governments around the world have been willing"
+    },
+    {
+      "start": 3124.48,
+      "duration": 4.72,
+      "text": "to do everything to make sure that the price of real estate never drops including making it very"
+    },
+    {
+      "start": 3129.2,
+      "duration": 4.64,
+      "text": "very expensive for younger generations and making sure that no new real estate and new houses get"
+    },
+    {
+      "start": 3133.84,
+      "duration": 7.12,
+      "text": "built but now we have a new generation people who are 45 years younger so that's two generations"
+    },
+    {
+      "start": 3140.96,
+      "duration": 6.0,
+      "text": "and a significant part of their wealth and for many of them most of their wealth is held in bitcoin"
+    },
+    {
+      "start": 3146.96,
+      "duration": 5.68,
+      "text": "and in crypto it's the primary asset that they hold and so I'd like to suggest and I'm interested in"
+    },
+    {
+      "start": 3152.64,
+      "duration": 4.72,
+      "text": "the views of the rest of your your panel I think that what we're looking at with bitcoin"
+    },
+    {
+      "start": 3157.36,
+      "duration": 7.28,
+      "text": "is effectively the new real estate from a societal perspective where we can expect and I think we"
+    },
+    {
+      "start": 3164.64,
+      "duration": 5.6,
+      "text": "can look at fit 21 as the first example of this but we can expect to start seeing regulation"
+    },
+    {
+      "start": 3170.8,
+      "duration": 6.8,
+      "text": "actually look to protect the value of these assets over the next 20 years rather than attacking it"
+    },
+    {
+      "start": 3177.6,
+      "duration": 4.72,
+      "text": "because the the voters have so much of their wealth in it"
+    },
+    {
+      "start": 3188.96,
+      "duration": 8.48,
+      "text": "Dan Bruce thoughts? Yeah I like that idea you know it's something we've talked about for"
+    },
+    {
+      "start": 3198.48,
+      "duration": 4.8,
+      "text": "a few years in the space you know once people started making money you know having some influence"
+    },
+    {
+      "start": 3203.36,
+      "duration": 4.56,
+      "text": "in politics and and now that there's so many numbers you know it's great to have these numbers"
+    },
+    {
+      "start": 3207.92,
+      "duration": 6.24,
+      "text": "like 50 million you know people and and it is nice that there's been a showing and Congress does care"
+    },
+    {
+      "start": 3216.48,
+      "duration": 4.4,
+      "text": "as much as I'd love to be a cheerleader you know I like these posts and I appreciate it and a lot"
+    },
+    {
+      "start": 3220.88,
+      "duration": 6.24,
+      "text": "of my friends are like rah rah go yay let's do it congress is paying attention to us now"
+    },
+    {
+      "start": 3227.12,
+      "duration": 3.36,
+      "text": "for one thing I don't agree with the bill so I don't you know I don't think that's an accomplishment"
+    },
+    {
+      "start": 3230.48,
+      "duration": 4.24,
+      "text": "but for another thing as much as I'd love to like say yeah we're really showing them"
+    },
+    {
+      "start": 3235.52,
+      "duration": 5.6,
+      "text": "factually I just don't think that's true you know having run for federal office and seen how it works"
+    },
+    {
+      "start": 3241.12,
+      "duration": 5.52,
+      "text": "firsthand races are really driven by money and despite all our big talk and the fact that we have"
+    },
+    {
+      "start": 3246.64,
+      "duration": 4.88,
+      "text": "this little niche of this thing called crypto twitter that we dominate we don't have that much real"
+    },
+    {
+      "start": 3251.52,
+      "duration": 4.72,
+      "text": "power in the real world sam did in a little bit of a way because he stole a couple hundred million"
+    },
+    {
+      "start": 3256.8,
+      "duration": 5.84,
+      "text": "from customers and gave a hundred to politicians so he had all the doors open for him and then"
+    },
+    {
+      "start": 3262.64,
+      "duration": 5.04,
+      "text": "people were buzzing like oh what other crypto people are there who might have money but aside"
+    },
+    {
+      "start": 3267.68,
+      "duration": 5.2,
+      "text": "from that weird anomaly which is bad for many reasons because he took you know his so-called"
+    },
+    {
+      "start": 3272.88,
+      "duration": 4.08,
+      "text": "pro crypto stance from the money stole and it gave it to people like Elizabeth Warren who are"
+    },
+    {
+      "start": 3276.96,
+      "duration": 5.52,
+      "text": "totally anti crypto so there's just problem on top of problem with it but reality wise other than"
+    },
+    {
+      "start": 3282.56,
+      "duration": 5.28,
+      "text": "that weird anomaly we're not that powerful we're not that important we're big talkers but we don't"
+    },
+    {
+      "start": 3287.84,
+      "duration": 4.88,
+      "text": "really raise that much show me the actual money you know some of the and show me some of these so-called"
+    },
+    {
+      "start": 3292.72,
+      "duration": 4.4,
+      "text": "pro crypto packs and I'll show you packs that give money to Elizabeth Warren or clones of Elizabeth"
+    },
+    {
+      "start": 3297.12,
+      "duration": 4.32,
+      "text": "Warren so you know there and there's numbers that are double counted and triple counted so there's"
+    },
+    {
+      "start": 3301.44,
+      "duration": 6.4,
+      "text": "not like tons of tons of money that's being given and therefore not a lot of real real real impact"
+    },
+    {
+      "start": 3307.92,
+      "duration": 5.6,
+      "text": "and yeah there's 50 million people who own crypto but they're not there's there's less than 10,000"
+    },
+    {
+      "start": 3313.52,
+      "duration": 4.32,
+      "text": "of them who are going to go out there and say I am going to the polls and voting on this because of"
+    },
+    {
+      "start": 3317.84,
+      "duration": 4.8,
+      "text": "this issue it's very very difficult to get people out you know there's been all kinds of efforts by"
+    },
+    {
+      "start": 3322.64,
+      "duration": 5.04,
+      "text": "you know since MTV 20 years ago has been trying to get young people out to vote and that that's very"
+    },
+    {
+      "start": 3327.68,
+      "duration": 3.76,
+      "text": "very difficult there's there's billionaires who spent you know tens of millions trying to get"
+    },
+    {
+      "start": 3331.44,
+      "duration": 3.84,
+      "text": "more college people especially republicans you know you know trying to build the republican"
+    },
+    {
+      "start": 3335.68,
+      "duration": 4.4,
+      "text": "colleges and get more people out you know there's a lot of money and effort that goes into politics"
+    },
+    {
+      "start": 3340.08,
+      "duration": 4.8,
+      "text": "and we're pretty early yet you know we're early we're not a big force yet it's easy to talk like"
+    },
+    {
+      "start": 3344.88,
+      "duration": 6.8,
+      "text": "we are but you know I don't want people to get rug pulled and think like we've won and everything's"
+    },
+    {
+      "start": 3351.68,
+      "duration": 4.64,
+      "text": "fine in the US or something we've got major major major problems everything's falling apart we need"
+    },
+    {
+      "start": 3356.32,
+      "duration": 5.36,
+      "text": "a complete and total reboot of the system it's a 1776 moment this isn't like oh y'all I think in"
+    },
+    {
+      "start": 3361.68,
+      "duration": 5.04,
+      "text": "third quarter it would be nice if we mildly decrease the regulatory pressure no no no no we"
+    },
+    {
+      "start": 3366.72,
+      "duration": 5.44,
+      "text": "need to blow this stuff up and completely redo it completely completely completely redo it or our"
+    },
+    {
+      "start": 3372.16,
+      "duration": 5.12,
+      "text": "country's gonna fail we may end up in world war three and all debt this is serious stuff so"
+    },
+    {
+      "start": 3378.08,
+      "duration": 7.36,
+      "text": "anyway that's my thought thank you Bruce good ending on world war three Dan"
+    },
+    {
+      "start": 3386.0,
+      "duration": 4.88,
+      "text": "yeah it's gonna say that you know a lot of people talk about the game theoretic security model of"
+    },
+    {
+      "start": 3390.88,
+      "duration": 6.72,
+      "text": "the protocols themselves but network effect is also the game theoretic security model where if you have"
+    },
+    {
+      "start": 3398.64,
+      "duration": 5.44,
+      "text": "you know 80 percent of a population owning bitcoin then it's extremely unlikely politicians would"
+    },
+    {
+      "start": 3404.08,
+      "duration": 6.08,
+      "text": "try to seize it or mess with it so you know that's why i'm so pro adoption is that while we do have"
+    },
+    {
+      "start": 3410.64,
+      "duration": 6.64,
+      "text": "bitcoin's blockchain has been designed to survive state level attacks ideally we try to defeat"
+    },
+    {
+      "start": 3417.28,
+      "duration": 6.32,
+      "text": "states in a multitude of different ways not just through the game theoretic factors on the protocol"
+    },
+    {
+      "start": 3423.6,
+      "duration": 5.2,
+      "text": "itself because ideally we never have to fight that battle versus like having you know we don't want"
+    },
+    {
+      "start": 3428.8,
+      "duration": 5.76,
+      "text": "exactly bombs dropped on nodes i think that that sort of environment would be less pleasant than the"
+    },
+    {
+      "start": 3434.64,
+      "duration": 8.32,
+      "text": "one around all right we have to start wrapping up then thank you very much i think what you were"
+    },
+    {
+      "start": 3442.96,
+      "duration": 6.16,
+      "text": "mentioning is you know for me the vmo central point right that we we can't just rely on proof of work"
+    },
+    {
+      "start": 3449.12,
+      "duration": 6.96,
+      "text": "or proof of stake we can't just rely on decentralization we need to build defense in layers around this"
+    },
+    {
+      "start": 3456.08,
+      "duration": 7.68,
+      "text": "entire economy and around these networks and that network effect the users you know self custody"
+    },
+    {
+      "start": 3463.76,
+      "duration": 6.08,
+      "text": "DeFi these are all layers of defense that we build which makes it more difficult to attack these"
+    },
+    {
+      "start": 3469.84,
+      "duration": 6.4,
+      "text": "systems and gives all of us the opportunity to be more sovereign and free and so on that note i'd"
+    },
+    {
+      "start": 3476.24,
+      "duration": 6.96,
+      "text": "like to give one minute of comment i'm interested in the view of of of of of sovereign you guys"
+    },
+    {
+      "start": 3484.24,
+      "duration": 8.32,
+      "text": "are are building DeFi so what how how are you thinking about the impact of this regulation because"
+    },
+    {
+      "start": 3492.64,
+      "duration": 5.92,
+      "text": "theoretically this this regulation might be pro-deFi"
+    },
+    {
+      "start": 3501.04,
+      "duration": 3.12,
+      "text": "well yeah i mean as a decentralized protocol built on bitcoin"
+    },
+    {
+      "start": 3505.92,
+      "duration": 3.84,
+      "text": "you know we're often just observers of what happens in the regulatory space which might"
+    },
+    {
+      "start": 3509.76,
+      "duration": 5.68,
+      "text": "accelerate use of DeFi which you know or maybe things just may stay the same but you know we're"
+    },
+    {
+      "start": 3515.44,
+      "duration": 6.24,
+      "text": "here to offer alternatives that are permissionless for for trading borrowing leveraging"
+    },
+    {
+      "start": 3522.24,
+      "duration": 5.36,
+      "text": "bitcoin so all we know is decentralized assets on on a permissionless network"
+    },
+    {
+      "start": 3530.48,
+      "duration": 6.32,
+      "text": "all right so yes one like yeah one thing on the DeFi regulation it's very important to understand"
+    },
+    {
+      "start": 3536.8,
+      "duration": 4.48,
+      "text": "that fit really does help out on the layer one side and it does try to create kind of an"
+    },
+    {
+      "start": 3541.84,
+      "duration": 6.4,
+      "text": "a framework for the cftc and the sec but it it kind of punts a bit on the broader DeFi space"
+    },
+    {
+      "start": 3548.8,
+      "duration": 4.56,
+      "text": "uh and generally speaking when you look at worldwide regulation whether it be what the"
+    },
+    {
+      "start": 3553.36,
+      "duration": 6.08,
+      "text": "adgm is doing in Abu Dhabi or what mica is doing in europe or the singapore monetary authority"
+    },
+    {
+      "start": 3559.44,
+      "duration": 7.12,
+      "text": "there is this demand or compliance for the value flows and the trading products at the very least"
+    },
+    {
+      "start": 3567.12,
+      "duration": 4.96,
+      "text": "and the problem is that blockchain technology is radically incompatible with this idea of"
+    },
+    {
+      "start": 3572.08,
+      "duration": 4.72,
+      "text": "identified wallets and identified transactions it's not going to be added in natively"
+    },
+    {
+      "start": 3576.8,
+      "duration": 6.88,
+      "text": "so there's a knee jerk reaction to basically but by extension make DeFi illegal or restrict"
+    },
+    {
+      "start": 3583.68,
+      "duration": 5.76,
+      "text": "access to DeFi so these are some things that are certainly challenges and in fit doesn't do"
+    },
+    {
+      "start": 3589.44,
+      "duration": 5.2,
+      "text": "much to resolve that so the next big legislative push has to be kind of reconciling how are you"
+    },
+    {
+      "start": 3594.64,
+      "duration": 5.76,
+      "text": "going to connect real world assets in the legacy world to the DeFi world but this requires identity"
+    },
+    {
+      "start": 3600.4,
+      "duration": 5.44,
+      "text": "and it requires some comp concept of computational privacy because you'll have both a private side"
+    },
+    {
+      "start": 3605.84,
+      "duration": 5.28,
+      "text": "in a public side with wallets and transactions in some form of disclosure regime but that's a"
+    },
+    {
+      "start": 3611.12,
+      "duration": 5.44,
+      "text": "much much more complicated rat's nest and uh and unfortunately we we've made very little progress on"
+    },
+    {
+      "start": 3616.56,
+      "duration": 6.32,
+      "text": "in fact many cases anti-progress as an industry in trying to resolve that i think broadly speaking"
+    },
+    {
+      "start": 3622.88,
+      "duration": 4.4,
+      "text": "from this conversation they've been two primary streams right there's sort of the more hardcore"
+    },
+    {
+      "start": 3627.28,
+      "duration": 7.28,
+      "text": "crypto stream which i'm going to say it was represented by uh Simon and Bruce uh which was uh we need"
+    },
+    {
+      "start": 3634.56,
+      "duration": 8.64,
+      "text": "to take the existing systems down um they are uh too corrupt um they they keep ratcheting up"
+    },
+    {
+      "start": 3643.2,
+      "duration": 4.96,
+      "text": "regulation so this is just another example of just more regulation being ratcheting up and there's no"
+    },
+    {
+      "start": 3648.16,
+      "duration": 4.64,
+      "text": "way to ratchet the amount of regulation down which just creates more centralization more distortions"
+    },
+    {
+      "start": 3652.8,
+      "duration": 6.48,
+      "text": "in the market more corruption uh Dan and Charles i think represented a different view a different way"
+    },
+    {
+      "start": 3659.28,
+      "duration": 5.92,
+      "text": "to attack this problem which is um yes we're going to build decentralized systems yes they're"
+    },
+    {
+      "start": 3665.2,
+      "duration": 5.76,
+      "text": "going to be able to defend themselves um but we also need to expand the envelope of what we think of"
+    },
+    {
+      "start": 3670.96,
+      "duration": 7.28,
+      "text": "as the layers of defense around bitcoin and crypto systems that's the social layer the use cases"
+    },
+    {
+      "start": 3678.24,
+      "duration": 6.08,
+      "text": "layer the regulatory layer and i think both of these are are are valuable philosophies the the"
+    },
+    {
+      "start": 3684.4,
+      "duration": 8.16,
+      "text": "hardcore uh sort of right wing of of the crypto bitcoin space is focused on hardening bitcoin"
+    },
+    {
+      "start": 3692.56,
+      "duration": 6.48,
+      "text": "and crypto against external attackers the left wing or you know what i'll describe the more"
+    },
+    {
+      "start": 3699.04,
+      "duration": 8.24,
+      "text": "conciliatory wing um it is focused on on making those attacks less likely and it's by doing both"
+    },
+    {
+      "start": 3707.36,
+      "duration": 6.96,
+      "text": "that i think we we introduce higher security greater utility uh more value and overall expand"
+    },
+    {
+      "start": 3714.88,
+      "duration": 6.08,
+      "text": "um the the bitcoin and the crypto space so i'd like to thank the speakers for joining us"
+    },
+    {
+      "start": 3720.96,
+      "duration": 6.56,
+      "text": "Charles Hoskinson then held Simon Dixon uh Bruce Fenton who i think unfortunately had to drop"
+    },
+    {
+      "start": 3728.32,
+      "duration": 7.28,
+      "text": "um and Armando as well as Sovereign um we uh you know hopefully you guys will join us again"
+    },
+    {
+      "start": 3735.6,
+      "duration": 8.08,
+      "text": "next thursday for more the the the the market and and the the news of what is happening in our space"
+    },
+    {
+      "start": 3743.68,
+      "duration": 7.36,
+      "text": "is just coming fast and furious at an accelerating pace um and so we'll continue to monitor it and"
+    },
+    {
+      "start": 3751.04,
+      "duration": 4.8,
+      "text": "and and try to bring speakers you can speak to what's happening um every thursday thank you"
+    },
+    {
+      "start": 3755.84,
+      "duration": 4.64,
+      "text": "very much everyone for joining and we'll see you next week"
+    }
+  ]
+}

@@ -1,0 +1,3173 @@
+{
+  "video_id": "x_1jMJgmXgQDqKL",
+  "title": "Crypto Roundtable - Tokenisation & RWA",
+  "date": "2024-05-23",
+  "url": "https://x.com/i/spaces/1jMJgmXgQDqKL",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.06,
+      "text": "you"
+    },
+    {
+      "start": 30.0,
+      "duration": 2.06,
+      "text": "you"
+    },
+    {
+      "start": 60.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 90.0,
+      "duration": 4.0,
+      "text": "go"
+    },
+    {
+      "start": 94.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 98.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 110.0,
+      "duration": 4.0,
+      "text": "you"
+    },
+    {
+      "start": 114.0,
+      "duration": 9.76,
+      "text": "Good morning. Welcome everyone to this space. Our next crypto roundtable has everyone doing."
+    },
+    {
+      "start": 123.76,
+      "duration": 13.68,
+      "text": "Hey guys, how are we? Hello. How are you? Can you hear me? We can hear you. Okay."
+    },
+    {
+      "start": 137.44,
+      "duration": 8.16,
+      "text": "This is the second time I've been on this sort of space. So you've got to be with them."
+    },
+    {
+      "start": 145.6,
+      "duration": 9.92,
+      "text": "The best one to use this. We're doing great. Welcome everyone. We're just a little bit of housekeeping"
+    },
+    {
+      "start": 155.52,
+      "duration": 4.16,
+      "text": "first and then we'll get into it. So my name is Shanice. I'm your host for today but I won't be"
+    },
+    {
+      "start": 159.68,
+      "duration": 6.88,
+      "text": "doing a lot of talking. Today's crypto roundtable is all about tokenization and real world assets."
+    },
+    {
+      "start": 166.56,
+      "duration": 4.96,
+      "text": "It's going to be a great topic. We've got some awesome things lined up to talk about today with"
+    },
+    {
+      "start": 171.52,
+      "duration": 6.4,
+      "text": "our speakers. We're joined today by Amy Rose from Blockchain Australia. Charles Hoskinson from"
+    },
+    {
+      "start": 177.92,
+      "duration": 5.28,
+      "text": "Kedano, Daniel Montoya from day by day. And of course our very own Dave Haslop. So Dave,"
+    },
+    {
+      "start": 183.2,
+      "duration": 4.8,
+      "text": "I'm going to throw it over to you. Guys, if you have any questions, please feel free to drop it in the"
+    },
+    {
+      "start": 188.0,
+      "duration": 8.24,
+      "text": "thread. Thanks Shanice. Welcome everyone. And I want to get started by saying Charles."
+    },
+    {
+      "start": 196.24,
+      "duration": 6.56,
+      "text": "Thank you very much for joining us on our very first Twitter space. I know that it's not always"
+    },
+    {
+      "start": 202.8,
+      "duration": 6.24,
+      "text": "easy to get guys like yourself on a space like this. So a warm welcome from us here in Australia."
+    },
+    {
+      "start": 209.04,
+      "duration": 5.36,
+      "text": "It's in the middle of the day here at the moment. So we've already got a pretty good turnout. So"
+    },
+    {
+      "start": 214.4,
+      "duration": 5.04,
+      "text": "thank you very much for joining us my friend. It's a pleasure to be here. Thank you for having me."
+    },
+    {
+      "start": 219.44,
+      "duration": 6.16,
+      "text": "It's about 8 p.m. here in the States. Perfect timing, right? The States is always probably the hardest"
+    },
+    {
+      "start": 225.6,
+      "duration": 4.24,
+      "text": "time zone for us to work with. So I really appreciate you jumping on so late in the day."
+    },
+    {
+      "start": 230.48,
+      "duration": 4.08,
+      "text": "We're also joined by Amy Rose from Blockchain Australia, tuning in from the Blockchain Australia"
+    },
+    {
+      "start": 234.56,
+      "duration": 6.32,
+      "text": "account. Thank you for joining us, AR. And as you just said, this is your second ever space. So if"
+    },
+    {
+      "start": 240.88,
+      "duration": 8.56,
+      "text": "you do drop out and come back in again, we won't hold it against you. Thanks Dave. That was nice."
+    },
+    {
+      "start": 249.92,
+      "duration": 6.64,
+      "text": "And we're joined by Daniel Montoya from Day by Day. Thank you for joining us, Daniel. Well,"
+    },
+    {
+      "start": 256.56,
+      "duration": 3.76,
+      "text": "big warm welcome mate. Thanks David. I appreciate it. Thanks for having me here."
+    },
+    {
+      "start": 262.48,
+      "duration": 6.4,
+      "text": "No worries. So guys, let's get started with a bit of a chat about some of the big news this week"
+    },
+    {
+      "start": 269.84,
+      "duration": 5.52,
+      "text": "and we'll address some of the biggest stuff before we really dive into today's topic of real world"
+    },
+    {
+      "start": 275.44,
+      "duration": 5.44,
+      "text": "asset tokenization. And obviously the biggest thing on everyone's lips at the moment is the"
+    },
+    {
+      "start": 280.88,
+      "duration": 7.28,
+      "text": "the pending Ethereum ETF approval, the spot ETF approval over in the States. Does anyone have any"
+    },
+    {
+      "start": 288.16,
+      "duration": 3.36,
+      "text": "information or anything they'd like to weigh in on on that at the moment?"
+    },
+    {
+      "start": 291.52,
+      "duration": 17.44,
+      "text": "Sorry Daniel and Joe. Can you try to speak there, mate? Yeah, yeah. You're right. I think it's"
+    },
+    {
+      "start": 308.96,
+      "duration": 4.88,
+      "text": "going to be a big mover for the market, right? Either way, it goes. I mean, I've been waiting"
+    },
+    {
+      "start": 313.84,
+      "duration": 5.12,
+      "text": "for these for a while and I'm pretty bullish myself personally. I don't know what the others think, but"
+    },
+    {
+      "start": 319.92,
+      "duration": 4.8,
+      "text": "yeah, I think it's closer than we think. Do you think the market's reacting more to"
+    },
+    {
+      "start": 325.44,
+      "duration": 5.2,
+      "text": "more off the back of the Ethereum news that it could be a pending approval or do you think"
+    },
+    {
+      "start": 330.64,
+      "duration": 6.64,
+      "text": "it's more coming off the back of some of the government and legislative moves that's happening"
+    },
+    {
+      "start": 337.28,
+      "duration": 6.0,
+      "text": "over in the States? Charles, I know you're quite an outspoken bloke on Twitter and I really love"
+    },
+    {
+      "start": 343.36,
+      "duration": 6.16,
+      "text": "that personally. I really like what you've said in public forums of light. What's your"
+    },
+    {
+      "start": 349.52,
+      "duration": 3.92,
+      "text": "opinion at the moment of what's happening over there in the House of Representatives and the"
+    },
+    {
+      "start": 353.44,
+      "duration": 5.52,
+      "text": "crypto bills and of course, Donald Trump is jumping on the crypto bandwagon in these last"
+    },
+    {
+      "start": 358.96,
+      "duration": 5.92,
+      "text": "couple weeks. Have you got any insights on that at all, mate? Well, I mean, Trump's support for"
+    },
+    {
+      "start": 364.88,
+      "duration": 6.72,
+      "text": "cryptocurrencies comes from a few different dimensions. One, he's sold crypto products and he"
+    },
+    {
+      "start": 371.68,
+      "duration": 4.32,
+      "text": "makes money from it and he's a capitalist. So anytime that guy can make money from something,"
+    },
+    {
+      "start": 377.04,
+      "duration": 5.68,
+      "text": "he's pretty in love with it and he understands the power of industry in that respect. Second,"
+    },
+    {
+      "start": 382.72,
+      "duration": 5.76,
+      "text": "Vivek Remaswami has been closely advising the Trump campaign and he's really helped sculpt and"
+    },
+    {
+      "start": 388.48,
+      "duration": 6.8,
+      "text": "inform Trump's views and policies on it. And third, Biden doesn't like crypto and Trump usually tries"
+    },
+    {
+      "start": 395.28,
+      "duration": 5.12,
+      "text": "to make himself the polar opposite of that. So it really is as simple as the Democrats don't really"
+    },
+    {
+      "start": 400.4,
+      "duration": 7.92,
+      "text": "like it and so be the opposite side. So he started accepting crypto donations for his campaign and"
+    },
+    {
+      "start": 408.32,
+      "duration": 7.68,
+      "text": "he's talking about some pretty standard crypto policy. The bigger thing is FIT-21, which is the"
+    },
+    {
+      "start": 416.0,
+      "duration": 7.28,
+      "text": "HR 70-4763, which is a pretty comprehensive bill that's reminiscent of what we worked with"
+    },
+    {
+      "start": 423.28,
+      "duration": 5.12,
+      "text": "Senator Lomas on years ago called the Financial Innovation Act, which was released in the Senate"
+    },
+    {
+      "start": 428.4,
+      "duration": 7.04,
+      "text": "back in 2022. And it got killed because of the collapse of STX and Luna. So we all had to wait"
+    },
+    {
+      "start": 435.44,
+      "duration": 6.08,
+      "text": "as an industry about two years for that. So this bill does have bipartisan support, 71 Democrats"
+    },
+    {
+      "start": 441.52,
+      "duration": 5.12,
+      "text": "voted for it. So about two thirds of the Congress and now it has to go to the Senate and it's going"
+    },
+    {
+      "start": 446.64,
+      "duration": 5.6,
+      "text": "to remain to be seen if Biden vetoes it or not. If he doesn't veto it, it will become law."
+    },
+    {
+      "start": 452.24,
+      "duration": 4.24,
+      "text": "If he does veto it, it remains to be seen how many Democrat senators there are because it actually"
+    },
+    {
+      "start": 456.48,
+      "duration": 7.52,
+      "text": "might be able to overcome a veto. But there's a political calculation here. At least 53 million"
+    },
+    {
+      "start": 464.0,
+      "duration": 5.68,
+      "text": "Americans up to 93 million, it's hard to get an exact number. Own crypto, most are young, and the"
+    },
+    {
+      "start": 469.68,
+      "duration": 5.6,
+      "text": "majority of younger Democrats. So this is an issue that could cost Biden the election if"
+    },
+    {
+      "start": 475.28,
+      "duration": 6.08,
+      "text": "3 to 5% get peeled off and either go to RFK or to Trump, just because he's anti-crypto"
+    },
+    {
+      "start": 482.16,
+      "duration": 5.2,
+      "text": "Biden. So it seems like Democrat Party is trying to get in front of it and moderate their tone a"
+    },
+    {
+      "start": 487.36,
+      "duration": 8.24,
+      "text": "little bit. Should fit 21 pass, it seems to be a significant repudiation of Gary Gensler and his"
+    },
+    {
+      "start": 495.6,
+      "duration": 6.24,
+      "text": "regime at the SEC because there's now a clear path for cryptocurrencies to go from securities"
+    },
+    {
+      "start": 501.84,
+      "duration": 5.68,
+      "text": "to commodities based upon the level of decentralization of it. So there's a D so within the legislation"
+    },
+    {
+      "start": 507.52,
+      "duration": 5.2,
+      "text": "specifically to that end. And there's a lot of other things. It's a large bill to basically clean"
+    },
+    {
+      "start": 512.72,
+      "duration": 5.36,
+      "text": "it up. So I'm getting a memo from our general counsel on what would the consequences of this bill be?"
+    },
+    {
+      "start": 518.08,
+      "duration": 5.04,
+      "text": "It still has to go through the Senate and typically the Senate is the harshest editor and marker."
+    },
+    {
+      "start": 523.12,
+      "duration": 4.24,
+      "text": "And there will be a lot of discussions at the Senate before something like this can pass. But"
+    },
+    {
+      "start": 527.36,
+      "duration": 5.6,
+      "text": "it's extremely encouraging to see 71 Democrats vote for what was perceived to be a Republican"
+    },
+    {
+      "start": 532.96,
+      "duration": 5.68,
+      "text": "piece of legislation. And I think it gives great pause to Biden. A wholesale rejection of this would"
+    },
+    {
+      "start": 538.64,
+      "duration": 6.16,
+      "text": "be probably politically catastrophic for him in November."
+    },
+    {
+      "start": 545.6,
+      "duration": 3.6,
+      "text": "Shanice, I'm going to have to get you to quote so much of that. That was brilliant, Charles. Thanks"
+    },
+    {
+      "start": 549.2,
+      "duration": 9.12,
+      "text": "for that input, mate. And do you think that if we can get the Ethereum spot ETF approved in the"
+    },
+    {
+      "start": 558.32,
+      "duration": 6.96,
+      "text": "coming weeks, do you think it'll open the door for other assets such as Cardano and Solano and"
+    },
+    {
+      "start": 565.28,
+      "duration": 4.64,
+      "text": "some of these other big coins out there? Do you think it will open that door for some of these large"
+    },
+    {
+      "start": 569.92,
+      "duration": 6.08,
+      "text": "funds to come in and start listing other assets? You know, a Bitcoin is safe. Ethereum is kind"
+    },
+    {
+      "start": 576.0,
+      "duration": 4.96,
+      "text": "of sort of safe. Everything else, nobody wants to touch until there's regulatory clarity. So"
+    },
+    {
+      "start": 580.96,
+      "duration": 4.88,
+      "text": "something like Fit 21 would be required to clean up everything. But once that happens, what you'll"
+    },
+    {
+      "start": 585.84,
+      "duration": 5.84,
+      "text": "see are indexes that kind of blend together collections of small cap cryptocurrencies and"
+    },
+    {
+      "start": 591.68,
+      "duration": 4.96,
+      "text": "mid cap cryptocurrencies. You have to kind of be over $100 billion in market capitalization with"
+    },
+    {
+      "start": 596.64,
+      "duration": 5.12,
+      "text": "at least a few billion dollars of turnaround and relatively stable markets before it makes sense to"
+    },
+    {
+      "start": 601.76,
+      "duration": 6.88,
+      "text": "pursue an ETF for retail. Like what BlackRock did with Bitcoin, for example. So yeah, these things"
+    },
+    {
+      "start": 608.64,
+      "duration": 4.08,
+      "text": "bring tremendous amount of liquidity in. They're a double edged sword because they create other"
+    },
+    {
+      "start": 612.72,
+      "duration": 6.08,
+      "text": "problems. But in general, there's an inevitability behind it because people want it. If you have a"
+    },
+    {
+      "start": 618.8,
+      "duration": 5.36,
+      "text": "financial product that's somewhere between 53 to 93 million Americans possess, mostly the young,"
+    },
+    {
+      "start": 624.16,
+      "duration": 5.28,
+      "text": "when the young don't buy commodities or stock, well, if you're offering financial products,"
+    },
+    {
+      "start": 629.44,
+      "duration": 4.32,
+      "text": "you want to create financial products to accommodate them that they can purchase easily over their"
+    },
+    {
+      "start": 633.76,
+      "duration": 6.48,
+      "text": "phone. So there's an inevitability to it, but the last barrier is going to be just getting some"
+    },
+    {
+      "start": 640.24,
+      "duration": 4.96,
+      "text": "regulatory certainty. And even if Biden tries to be an impediment to it, I think it's just going"
+    },
+    {
+      "start": 645.2,
+      "duration": 5.28,
+      "text": "to cost him the election and the new regime will be able to get that resolved in 2025."
+    },
+    {
+      "start": 652.96,
+      "duration": 5.28,
+      "text": "I think you're dead right, mate. It's something that I think the entire crypto world is very"
+    },
+    {
+      "start": 658.24,
+      "duration": 5.12,
+      "text": "excited to watch this year. So the election coincides really well with our event, actually. Our"
+    },
+    {
+      "start": 663.36,
+      "duration": 4.8,
+      "text": "events on the 23rd and the 24th of November. And I believe the elections at the beginning of November."
+    },
+    {
+      "start": 668.16,
+      "duration": 5.36,
+      "text": "So hopefully we'll see some pretty bullish action off the back of that and have a new,"
+    },
+    {
+      "start": 674.16,
+      "duration": 4.32,
+      "text": "as you put it before, a crypto regime at the helm there. So pretty exciting stuff."
+    },
+    {
+      "start": 679.2,
+      "duration": 5.6,
+      "text": "And I guess that's a good segue into our topic for today. And that's real world asset"
+    },
+    {
+      "start": 684.8,
+      "duration": 4.64,
+      "text": "tokenization. And I think a lot of the moves that are happening in government at the moment,"
+    },
+    {
+      "start": 690.32,
+      "duration": 6.4,
+      "text": "while it's only for the assets themselves, I think it will soon open the door for some"
+    },
+    {
+      "start": 696.72,
+      "duration": 6.32,
+      "text": "legislative pathways around actually using some of these tokens as real world assets. So,"
+    },
+    {
+      "start": 704.24,
+      "duration": 4.32,
+      "text": "Daniel, I'd like to get your take on this, mate. As a company that, and correct me if I'm wrong"
+    },
+    {
+      "start": 708.56,
+      "duration": 5.84,
+      "text": "here, is actually ensuring real world assets, I'd like to get your take on where you think the"
+    },
+    {
+      "start": 714.4,
+      "duration": 5.76,
+      "text": "industry is at the moment in RWA tokenization. And where you think it's going to go over the next 12 months?"
+    },
+    {
+      "start": 722.0,
+      "duration": 4.56,
+      "text": "Yeah, I think we already started out of UA a long time ago without even realizing by tokenizing"
+    },
+    {
+      "start": 726.56,
+      "duration": 4.64,
+      "text": "the US dollar, right? And all the stable coins. So I think the industry has already proven that the"
+    },
+    {
+      "start": 731.2,
+      "duration": 5.04,
+      "text": "case, the case for the is already there in the blockchain with real world assets,"
+    },
+    {
+      "start": 736.24,
+      "duration": 5.04,
+      "text": "I think is a matter of expanding. And the angle that we take on is ensuring your existing"
+    },
+    {
+      "start": 741.28,
+      "duration": 6.88,
+      "text": "RWA using blockchain technology. So we're starting with small assets such as electronics and personal"
+    },
+    {
+      "start": 748.16,
+      "duration": 6.32,
+      "text": "items, but we actually look into expand to bigger assets and other markets. So I think the way the"
+    },
+    {
+      "start": 754.56,
+      "duration": 6.08,
+      "text": "industry is going and with BlackRock's recent announcements and investments in the sector,"
+    },
+    {
+      "start": 760.64,
+      "duration": 4.8,
+      "text": "I think it's only going to be more and more from here. So starting with real estate, which is obviously"
+    },
+    {
+      "start": 766.08,
+      "duration": 6.64,
+      "text": "the obvious use case after stable coins, but even up to IP potentially or anything that is not even"
+    },
+    {
+      "start": 774.88,
+      "duration": 6.64,
+      "text": "transparently transparent nowadays. So I think of the next month, probably going to see a lot of new"
+    },
+    {
+      "start": 782.08,
+      "duration": 7.2,
+      "text": "projects come out and not only tokenizing assets, but also bringing the comes with"
+    },
+    {
+      "start": 789.28,
+      "duration": 7.52,
+      "text": "such as data feed, how do we certify evaluation and even regular looking around this. So I think"
+    },
+    {
+      "start": 796.8,
+      "duration": 5.84,
+      "text": "the space is just getting started, but it's definitely bright the way I see where the industry is heading."
+    },
+    {
+      "start": 802.64,
+      "duration": 3.28,
+      "text": "We shouldn't pay attention to it."
+    },
+    {
+      "start": 806.56,
+      "duration": 8.96,
+      "text": "Couldn't agree with you more, mate. And I think the NFT craze of a couple of years ago was really"
+    },
+    {
+      "start": 816.08,
+      "duration": 6.56,
+      "text": "something that bought the asset tokenization to the forefront of people's minds in the way that"
+    },
+    {
+      "start": 822.64,
+      "duration": 5.84,
+      "text": "NFT can actually be used in a different manner to just monkey pictures and things like that. So"
+    },
+    {
+      "start": 829.36,
+      "duration": 5.36,
+      "text": "Amy Rose, anything to add around asset tokenization and where you think we are at the moment from"
+    },
+    {
+      "start": 834.8,
+      "duration": 7.2,
+      "text": "maybe a regulatory perspective? Look, I have to agree with Daniel. I think we are already there"
+    },
+    {
+      "start": 842.0,
+      "duration": 7.36,
+      "text": "and have been there since prior to the NFT craze. I don't think the NFT did the tokenization of"
+    },
+    {
+      "start": 849.36,
+      "duration": 7.92,
+      "text": "reward assets, any justice. I think it was a good gateway drug. But I think we should probably"
+    },
+    {
+      "start": 857.28,
+      "duration": 6.0,
+      "text": "start to look broader. We absolutely have moved past the genesis. And so what I usually like to do"
+    },
+    {
+      "start": 863.28,
+      "duration": 5.6,
+      "text": "is zoom out a little bit. And it's difficult to think about 10 years in the future. But"
+    },
+    {
+      "start": 868.88,
+      "duration": 8.08,
+      "text": "it is undeniable that real world asset tokenization is inevitable. You can't imagine a digital economy"
+    },
+    {
+      "start": 876.96,
+      "duration": 7.2,
+      "text": "without the infrastructure of blockchain and that clarity and certainty and transparency that"
+    },
+    {
+      "start": 885.36,
+      "duration": 5.2,
+      "text": "tokenization offers for the future, particularly given all the, we're in a cloudy landscape with"
+    },
+    {
+      "start": 890.56,
+      "duration": 13.12,
+      "text": "respected data, especially. And also the need for a global ecosystem, cross-border ecosystem where"
+    },
+    {
+      "start": 903.68,
+      "duration": 8.0,
+      "text": "we can all access different assets across the world and to know that we do have ownership over"
+    },
+    {
+      "start": 911.68,
+      "duration": 7.68,
+      "text": "those irrespective of jurisdiction. On top of that as well, I like to look at, like I said,"
+    },
+    {
+      "start": 919.44,
+      "duration": 5.6,
+      "text": "pretty far in the future as to where different other technologies are going and different industries"
+    },
+    {
+      "start": 925.04,
+      "duration": 4.64,
+      "text": "that are emerging. And it's really good work the day by day are doing because it is setting the"
+    },
+    {
+      "start": 929.68,
+      "duration": 8.0,
+      "text": "groundwork for what we should expect over the next decade or so. But one of the things I'm looking at"
+    },
+    {
+      "start": 937.68,
+      "duration": 9.36,
+      "text": "at the moment is new industries with respect to like let's just talk about space and satellites"
+    },
+    {
+      "start": 947.04,
+      "duration": 6.56,
+      "text": "and mining and even perhaps asteroid mining, let's say, and let's say that,"
+    },
+    {
+      "start": 954.16,
+      "duration": 5.04,
+      "text": "I know I'm probably speaking a little bit out there at the moment, but I have been investigating"
+    },
+    {
+      "start": 960.08,
+      "duration": 7.84,
+      "text": "what sort of resources we can access outside of the world basically. But Earth will probably have"
+    },
+    {
+      "start": 968.0,
+      "duration": 10.96,
+      "text": "in each continent and each country will probably require equal access and benefits. So let's just say"
+    },
+    {
+      "start": 979.76,
+      "duration": 6.32,
+      "text": "that there might be an asteroid being mined, but that should benefit the whole of Earth and"
+    },
+    {
+      "start": 986.08,
+      "duration": 6.88,
+      "text": "everyone should have equal distribution of the benefits of that mining, whether it be for helium"
+    },
+    {
+      "start": 992.96,
+      "duration": 4.48,
+      "text": "obviously that's a, we don't have any more of that on Earth, we can't just mine it, but that's found"
+    },
+    {
+      "start": 997.44,
+      "duration": 8.16,
+      "text": "in asteroids for example. So I think the tokenization both on Earth and interstellar as well, I think"
+    },
+    {
+      "start": 1005.6,
+      "duration": 6.0,
+      "text": "we should seriously consider that. I think there might actually be some serious consequences in the"
+    },
+    {
+      "start": 1011.6,
+      "duration": 7.36,
+      "text": "future with respect to countries fighting for some of these resources, especially if we depend"
+    },
+    {
+      "start": 1018.96,
+      "duration": 5.44,
+      "text": "on these resources. So if we can tokenize that and set up that platform and that infrastructure"
+    },
+    {
+      "start": 1024.4,
+      "duration": 3.92,
+      "text": "and the framework now, I think we'll all benefit."
+    },
+    {
+      "start": 1032.32,
+      "duration": 6.4,
+      "text": "Thanks, Amy Rose. And Charles, I'd love to hear how the Kedana ecosystem is interacting with"
+    },
+    {
+      "start": 1038.72,
+      "duration": 4.8,
+      "text": "real world assets. I did just see one of the listeners comment this exact question"
+    },
+    {
+      "start": 1044.48,
+      "duration": 4.96,
+      "text": "in the comments section down below and they sort of took the words right out of my mouth. I'd love to"
+    },
+    {
+      "start": 1049.44,
+      "duration": 7.2,
+      "text": "hear what sort of role Kedana is playing in the RWA realm at the moment or what future plans for this?"
+    },
+    {
+      "start": 1057.84,
+      "duration": 5.92,
+      "text": "Yeah, so there's kind of two meta requirements before you talk about specific project level or"
+    },
+    {
+      "start": 1063.76,
+      "duration": 5.44,
+      "text": "statutory requirements to tokenize real world assets. And so one technological requirement,"
+    },
+    {
+      "start": 1069.2,
+      "duration": 4.0,
+      "text": "if you need a strong identity system, because regardless of the type of real world asset you're"
+    },
+    {
+      "start": 1073.2,
+      "duration": 5.68,
+      "text": "dealing with, it can be real estate, it can be gold, it can be a very exotic thing like a space mining"
+    },
+    {
+      "start": 1078.88,
+      "duration": 6.24,
+      "text": "claim or it can be a carbon credit, it could be intellectual property, it tethered to something"
+    },
+    {
+      "start": 1085.12,
+      "duration": 6.16,
+      "text": "real. It could be art, it's just stuff you can touch, it's stuff you can conceive that lives in our"
+    },
+    {
+      "start": 1091.28,
+      "duration": 5.28,
+      "text": "world or at least we can conceptualize in the legacy world, that requires an identity component"
+    },
+    {
+      "start": 1096.56,
+      "duration": 8.16,
+      "text": "to it. Because you have to be able to connect the metadata, the data, the ownership, the history and"
+    },
+    {
+      "start": 1104.8,
+      "duration": 6.0,
+      "text": "provenance and oftentimes there's a whole bunch of attestation that goes behind that. For example,"
+    },
+    {
+      "start": 1110.8,
+      "duration": 5.84,
+      "text": "that bar of gold you're asserting that is sitting in a vault somewhere who's vouching for that,"
+    },
+    {
+      "start": 1116.64,
+      "duration": 6.4,
+      "text": "because the blockchain can't know that. The second component is that almost all real world business"
+    },
+    {
+      "start": 1123.04,
+      "duration": 6.16,
+      "text": "that I can think of has a public component and a private component. So blockchains are super good"
+    },
+    {
+      "start": 1129.28,
+      "duration": 7.28,
+      "text": "at being auditable, time stamped and transparent. So we're in an irreversible and they have all"
+    },
+    {
+      "start": 1136.56,
+      "duration": 4.8,
+      "text": "these amazing properties and that's great. And then that means they're kind of dominate rule in the"
+    },
+    {
+      "start": 1141.36,
+      "duration": 5.36,
+      "text": "public sense. But what about the private sense? When you talk about, okay, if I'm running a McDonald's,"
+    },
+    {
+      "start": 1146.72,
+      "duration": 4.8,
+      "text": "I don't tell people how much cash is in the cash register. Well, analogously when you talk about"
+    },
+    {
+      "start": 1151.52,
+      "duration": 6.48,
+      "text": "security tokens, typically you want to be able to verify the ownership set but not revealed publicly"
+    },
+    {
+      "start": 1158.0,
+      "duration": 5.6,
+      "text": "who owns Microsoft stock. That's a privacy concern that we don't want to go ahead and roll"
+    },
+    {
+      "start": 1163.6,
+      "duration": 4.24,
+      "text": "through. So we thought about this really deeply in the Cardano space and we said, okay, let's"
+    },
+    {
+      "start": 1167.84,
+      "duration": 4.24,
+      "text": "build some capabilities up so that we can get to the next level where we can actually have a fair"
+    },
+    {
+      "start": 1172.08,
+      "duration": 4.88,
+      "text": "shot of attracting great projects that really have a desire to tokenize real world assets, whether"
+    },
+    {
+      "start": 1176.96,
+      "duration": 4.8,
+      "text": "it be real estate or stock or what have you. So we have a great identity framework called the Tallah"
+    },
+    {
+      "start": 1181.76,
+      "duration": 5.28,
+      "text": "Prism which we recently partnered with a hyperledger foundation embedded within the Linux"
+    },
+    {
+      "start": 1187.92,
+      "duration": 4.48,
+      "text": "Foundation and then became a product called Adentus and now that supports Cardano fully and it's"
+    },
+    {
+      "start": 1192.4,
+      "duration": 6.0,
+      "text": "complete SSI, it uses a dead standard and it's just probably the best in class identity stack you could"
+    },
+    {
+      "start": 1198.4,
+      "duration": 6.0,
+      "text": "ever have. And that works native with Cardano and you can build it into any Cardano asset or any"
+    },
+    {
+      "start": 1204.4,
+      "duration": 4.88,
+      "text": "Cardano application. The second thing is we're working with a partner chain connected to Cardano"
+    },
+    {
+      "start": 1209.28,
+      "duration": 5.68,
+      "text": "called Midnite. If you go to midnite.net work you can kind of read about it. And this chain is all"
+    },
+    {
+      "start": 1214.96,
+      "duration": 5.76,
+      "text": "about computational privacy. So you can write in TypeScript which is basically JavaScript,"
+    },
+    {
+      "start": 1220.72,
+      "duration": 5.36,
+      "text": "smart contracts that allow you to have private smart contracts. So you have public state to private"
+    },
+    {
+      "start": 1226.08,
+      "duration": 4.16,
+      "text": "state and you can manage both of these together with identity and what that allows you to do is"
+    },
+    {
+      "start": 1230.24,
+      "duration": 4.64,
+      "text": "create selective disclosure regimes and you can embed those into the logic of your application or your"
+    },
+    {
+      "start": 1234.88,
+      "duration": 6.96,
+      "text": "asset. So for example you can prove things like, hey, none of these users are US citizens or these"
+    },
+    {
+      "start": 1241.92,
+      "duration": 7.04,
+      "text": "are accredited Reg D exempt investors or we're doing a Reg S offering or this person meets the"
+    },
+    {
+      "start": 1248.96,
+      "duration": 7.12,
+      "text": "suitability guidelines to buy this asset. For example, they're not on an OFAC list or whatever have you"
+    },
+    {
+      "start": 1256.08,
+      "duration": 4.08,
+      "text": "or for real estate for example they're a citizen of my country because like for example in the"
+    },
+    {
+      "start": 1260.16,
+      "duration": 5.28,
+      "text": "Philippines you have to be a Filipino citizen to buy land there. So you can't really tokenize that"
+    },
+    {
+      "start": 1265.44,
+      "duration": 4.96,
+      "text": "real estate fractionalize it unless they meet a certain suitability guideline. But again you can"
+    },
+    {
+      "start": 1270.48,
+      "duration": 5.84,
+      "text": "do this with privacy so it doesn't reveal publicly all that data but it's verifiable for"
+    },
+    {
+      "start": 1276.32,
+      "duration": 6.24,
+      "text": "process called a non creds which is an open standard for the W3C alongside private smart contracts on"
+    },
+    {
+      "start": 1282.56,
+      "duration": 5.28,
+      "text": "midnight to do these types of things. So I think this straddles the world very beautifully between"
+    },
+    {
+      "start": 1287.84,
+      "duration": 5.68,
+      "text": "the legacy world and the real life world with physical assets and the web 3 world where they're"
+    },
+    {
+      "start": 1293.52,
+      "duration": 5.76,
+      "text": "non-physical and they're 24 7 always on always doing interesting things. So that's what we're doing"
+    },
+    {
+      "start": 1299.28,
+      "duration": 4.24,
+      "text": "and we have a lot of great partners including great jurisdictions we work with. We have a very"
+    },
+    {
+      "start": 1303.52,
+      "duration": 6.24,
+      "text": "strong presence in Dubai and Abu Dhabi. We work closely with VARA and the ADGM in particular we've"
+    },
+    {
+      "start": 1309.76,
+      "duration": 4.16,
+      "text": "been engaging them with the automation of regulation. So you actually can take your regulation and"
+    },
+    {
+      "start": 1313.92,
+      "duration": 4.08,
+      "text": "write it as code that blockchains can understand because that's another component that you'd"
+    },
+    {
+      "start": 1318.0,
+      "duration": 5.04,
+      "text": "like to plug in. And we've been talking a lot with many different daps and projects about"
+    },
+    {
+      "start": 1323.04,
+      "duration": 4.8,
+      "text": "how do they add these types of capabilities in so they can bridge that legacy world into"
+    },
+    {
+      "start": 1328.56,
+      "duration": 5.6,
+      "text": "the real world and to the web 3 world. And it's going to be really fun to kind of watch that"
+    },
+    {
+      "start": 1334.16,
+      "duration": 5.68,
+      "text": "world that's way through. You know the other side of it is governance. Generally speaking nobody"
+    },
+    {
+      "start": 1339.84,
+      "duration": 5.2,
+      "text": "wants to put real world assets on a chain that's unstable. So you have to have a certain"
+    },
+    {
+      "start": 1345.68,
+      "duration": 4.88,
+      "text": "envelope of reliability in case of cardot we've been operating for more than 2,400 days straight"
+    },
+    {
+      "start": 1350.56,
+      "duration": 5.04,
+      "text": "without a failure. They want to have good governance where you know how the system changes"
+    },
+    {
+      "start": 1355.68,
+      "duration": 3.12,
+      "text": "and under what conditions the system can be upgraded and changed because you don't want"
+    },
+    {
+      "start": 1358.8,
+      "duration": 5.76,
+      "text": "suddenly the ledger to completely disappear. And then also you want a pretty large community"
+    },
+    {
+      "start": 1364.56,
+      "duration": 4.32,
+      "text": "where you can get good liquidity for trading. And the cool part about the partner chains framework"
+    },
+    {
+      "start": 1368.88,
+      "duration": 5.2,
+      "text": "is it's going to reach into Ethereum and Bitcoin and other ecosystems and a lot of transactions into"
+    },
+    {
+      "start": 1374.08,
+      "duration": 5.04,
+      "text": "cardot I went back with that. So those bridges basically make this framework kind of look like"
+    },
+    {
+      "start": 1379.12,
+      "duration": 4.4,
+      "text": "a layer 2 to everyone. And I think that'll bring a lot of transactional volume into the cardot"
+    },
+    {
+      "start": 1383.6,
+      "duration": 5.28,
+      "text": "ecosystem. And real world assets are certainly a big pillar in that. I personally have several"
+    },
+    {
+      "start": 1388.88,
+      "duration": 4.88,
+      "text": "businesses in my portfolio that involve real world assets and we're going to use the Cardano"
+    },
+    {
+      "start": 1393.76,
+      "duration": 4.56,
+      "text": "blockchain to track them. And it's going to be a lot of fun to figure out how to do that with"
+    },
+    {
+      "start": 1398.32,
+      "duration": 8.32,
+      "text": "Atala Prism and Midnight. I think one of the biggest barriers or two of the biggest barriers to"
+    },
+    {
+      "start": 1407.44,
+      "duration": 7.84,
+      "text": "the adoption of RWA across the globe is the first one being the legal ownership of something. So"
+    },
+    {
+      "start": 1415.28,
+      "duration": 7.12,
+      "text": "how can you legally own a fraction of property in say Australia or in the States or in the UK?"
+    },
+    {
+      "start": 1423.68,
+      "duration": 6.96,
+      "text": "Where if that property was to become in dispute for whatever reason and you had to go to the courts"
+    },
+    {
+      "start": 1430.72,
+      "duration": 5.44,
+      "text": "to settle a dispute, how do you legally prove ownership of your share of that fractionalised"
+    },
+    {
+      "start": 1436.16,
+      "duration": 6.0,
+      "text": "ownership of the asset itself? For example, if it was housing. So I think the legal ownership"
+    },
+    {
+      "start": 1442.16,
+      "duration": 7.2,
+      "text": "in different jurisdictions is going to be a really complicated and difficult place to navigate RWA."
+    },
+    {
+      "start": 1449.36,
+      "duration": 4.88,
+      "text": "And the other thing is exactly what day by day is doing and that's ensuring real world assets."
+    },
+    {
+      "start": 1454.24,
+      "duration": 7.44,
+      "text": "How do you ensure a property that is owned by numerous entities or people and how do you ensure"
+    },
+    {
+      "start": 1461.68,
+      "duration": 5.2,
+      "text": "an NFT that's held on the blockchain and who's going to underwrite those insurances? So I think"
+    },
+    {
+      "start": 1466.88,
+      "duration": 6.16,
+      "text": "those two aspects of RWA is going to be the two biggest challenges. The technology side of things"
+    },
+    {
+      "start": 1473.04,
+      "duration": 5.36,
+      "text": "like what you're doing with Cardano and many other blockchains out there, I think that's going to be"
+    },
+    {
+      "start": 1479.28,
+      "duration": 6.0,
+      "text": "once perfected the easiest pathway into this. And it needs to get to a point where people are"
+    },
+    {
+      "start": 1485.28,
+      "duration": 4.72,
+      "text": "interacting with it without even knowing that it's on chain. And that's when we've really come"
+    },
+    {
+      "start": 1490.0,
+      "duration": 7.84,
+      "text": "to a certain level of use case and adoption there where the legalities around it and the"
+    },
+    {
+      "start": 1497.84,
+      "duration": 4.96,
+      "text": "insurances are really going to apply the biggest part. Well, you can't even get to insurance or"
+    },
+    {
+      "start": 1502.8,
+      "duration": 5.6,
+      "text": "legalities until you have some basic foundational concerns in place. Like identity is required"
+    },
+    {
+      "start": 1508.4,
+      "duration": 6.64,
+      "text": "for things like compliance because usually there's a KYC or KYB or an AML component that's there."
+    },
+    {
+      "start": 1515.04,
+      "duration": 5.52,
+      "text": "And then also you need that identity to be recognized within various jurisdictions. So that's"
+    },
+    {
+      "start": 1520.56,
+      "duration": 6.48,
+      "text": "one dimension of it. And so once you have that foundational capability, then it's typically a case"
+    },
+    {
+      "start": 1527.04,
+      "duration": 6.24,
+      "text": "that if you have a reciprocal legal structure that you can bound these things to in the legacy world"
+    },
+    {
+      "start": 1533.28,
+      "duration": 6.8,
+      "text": "that has basically interoperability on both sides. So for example, the ADGM and Abu Dhabi,"
+    },
+    {
+      "start": 1540.08,
+      "duration": 6.24,
+      "text": "we have things like the DLT Foundation law that they passed that creates legal character for a"
+    },
+    {
+      "start": 1546.32,
+      "duration": 6.16,
+      "text": "Web3 protocol, but also reciprocally because it's a registered business in Abu Dhabi is recognized by"
+    },
+    {
+      "start": 1552.48,
+      "duration": 6.0,
+      "text": "any jurisdiction that would recognize the business. We also did the exact same thing with Wyoming."
+    },
+    {
+      "start": 1558.48,
+      "duration": 5.6,
+      "text": "So we actually created working with the government there, the 31 laws were passed. We created a DAO"
+    },
+    {
+      "start": 1564.88,
+      "duration": 4.16,
+      "text": "structure. So just like in the United States where you can register a corporation and an LLC"
+    },
+    {
+      "start": 1569.04,
+      "duration": 5.68,
+      "text": "and a partnership, you actually can register a DAO and give it certain legal character agency and"
+    },
+    {
+      "start": 1574.72,
+      "duration": 6.56,
+      "text": "wire into that DAO recognition of a Web3 protocol. But it's an American corporate American business."
+    },
+    {
+      "start": 1581.36,
+      "duration": 5.76,
+      "text": "And so as a result, if you by treaty, by law, recognize an American business's standing to hold"
+    },
+    {
+      "start": 1587.12,
+      "duration": 7.36,
+      "text": "intellectual property or to hold a real-world asset, you basically created a compatibility bridge"
+    },
+    {
+      "start": 1594.48,
+      "duration": 5.68,
+      "text": "between those two layers. So the good news is most of these flows will be templatable. And then"
+    },
+    {
+      "start": 1600.16,
+      "duration": 4.56,
+      "text": "once you have identity and disclosure regimes, then you can start adding things like insurance"
+    },
+    {
+      "start": 1604.72,
+      "duration": 6.0,
+      "text": "because people know how to do the actuarial work. They just basically have a place to turn the"
+    },
+    {
+      "start": 1610.72,
+      "duration": 3.84,
+      "text": "crank in the model and they can say, okay, we know how to ensure this asset. The other thing is"
+    },
+    {
+      "start": 1614.56,
+      "duration": 5.76,
+      "text": "you can work around dispute resolution as well. By having all that data available, you can put"
+    },
+    {
+      "start": 1620.32,
+      "duration": 6.4,
+      "text": "what's called an ADR policy, alternative dispute resolution. So most nations signed what was"
+    },
+    {
+      "start": 1626.72,
+      "duration": 4.32,
+      "text": "called the New York Convention for Arbitration. And as back in the night, I think in the 1940s or"
+    },
+    {
+      "start": 1631.04,
+      "duration": 7.6,
+      "text": "50s, over 130 nations signed it. And it's basically saying courts will honor what an arbitrator decides."
+    },
+    {
+      "start": 1639.6,
+      "duration": 6.64,
+      "text": "So what you can do is over the horizon build an arbitration system that is mediated by smart"
+    },
+    {
+      "start": 1646.24,
+      "duration": 4.96,
+      "text": "contracts, the blockchain and a blockchain ecosystem. And it almost looks in a sense like"
+    },
+    {
+      "start": 1651.2,
+      "duration": 6.72,
+      "text": "maritime law, where you are private and transnational, but it has enough legal character that the"
+    },
+    {
+      "start": 1657.92,
+      "duration": 5.2,
+      "text": "judgments of that system are actually honored by the local courts of the actors for all the"
+    },
+    {
+      "start": 1663.12,
+      "duration": 4.4,
+      "text": "signatures of the New York Convention. So I think you could actually once you have some legal"
+    },
+    {
+      "start": 1667.52,
+      "duration": 5.52,
+      "text": "character in your operability, also put a dispute resolution system, which is a big component for"
+    },
+    {
+      "start": 1673.04,
+      "duration": 5.52,
+      "text": "international commerce. You have to have the ability to sue, you have to have the ability to uphold"
+    },
+    {
+      "start": 1678.56,
+      "duration": 4.48,
+      "text": "contracts that people signed with each other. And you also have to have the ability to trade"
+    },
+    {
+      "start": 1683.04,
+      "duration": 5.36,
+      "text": "risk. So you need to create marketplaces for risk, whether those be financial products or"
+    },
+    {
+      "start": 1688.4,
+      "duration": 5.84,
+      "text": "insurance products, for example, and you need legal character. But again, all of that requires a"
+    },
+    {
+      "start": 1694.24,
+      "duration": 4.96,
+      "text": "selective disclosure regime and all that requires identity. And then the blockchain basically acts"
+    },
+    {
+      "start": 1699.2,
+      "duration": 7.04,
+      "text": "as the accounting system, the payment system, the audit and oversight system, the message broker,"
+    },
+    {
+      "start": 1706.24,
+      "duration": 3.2,
+      "text": "and also the network upon which people find each other."
+    },
+    {
+      "start": 1714.48,
+      "duration": 3.68,
+      "text": "Yeah, I think you're absolutely correct. And I'm really interested in the"
+    },
+    {
+      "start": 1719.28,
+      "duration": 4.16,
+      "text": "Dow structures that are Wyoming. I only read about that about probably 12 months ago."
+    },
+    {
+      "start": 1723.52,
+      "duration": 3.84,
+      "text": "I believe it's the only place in the States that you can register a Dow. And I don't think I've"
+    },
+    {
+      "start": 1727.36,
+      "duration": 4.48,
+      "text": "managed to find many other places globally. So I thought that was quite interesting. So thanks for"
+    },
+    {
+      "start": 1731.84,
+      "duration": 6.48,
+      "text": "telling me that. Daniel, what sort of challenges are you guys facing in the insurance game mate with"
+    },
+    {
+      "start": 1738.88,
+      "duration": 5.84,
+      "text": "RWA tokenization? I can't imagine that it'll be a very easy thing to ensure."
+    },
+    {
+      "start": 1746.88,
+      "duration": 5.2,
+      "text": "It isn't. But I think it all comes down to getting the right data from the beginning. So when it comes to"
+    },
+    {
+      "start": 1753.44,
+      "duration": 6.32,
+      "text": "making sure each person is unique and there's no multiple accounts per user, we have to implement"
+    },
+    {
+      "start": 1759.76,
+      "duration": 6.48,
+      "text": "alternative identity verification methods. So we don't do KYC. We actually use biometrics to make"
+    },
+    {
+      "start": 1766.24,
+      "duration": 4.88,
+      "text": "sure that your face is only registered in system once. And we actually don't keep a photo of that. We"
+    },
+    {
+      "start": 1771.12,
+      "duration": 6.64,
+      "text": "use KipperHash. So the challenges start with how do we provide decentralized insurance in a way that"
+    },
+    {
+      "start": 1777.76,
+      "duration": 6.48,
+      "text": "is not invasive in respect to privacy, but also protects the underwriting pool and the"
+    },
+    {
+      "start": 1784.24,
+      "duration": 5.68,
+      "text": "laughing, right? So it all started with getting the right sort of identity verification. And then"
+    },
+    {
+      "start": 1789.92,
+      "duration": 5.28,
+      "text": "when it comes to avoiding fraud or reducing fraud, that's another interesting topic because we have"
+    },
+    {
+      "start": 1795.2,
+      "duration": 5.92,
+      "text": "to make sure that the assets are actually purchased within the last 12 months. So we need a valid"
+    },
+    {
+      "start": 1801.12,
+      "duration": 6.08,
+      "text": "receipt. So there's a number of parameters that we get a valid date before we can actually provide"
+    },
+    {
+      "start": 1807.28,
+      "duration": 4.64,
+      "text": "that insurance. And when it comes to claiming, it's the same sort of thing where you have to actually"
+    },
+    {
+      "start": 1811.92,
+      "duration": 5.2,
+      "text": "double check everything again in a way that is not invasive and not asking people private"
+    },
+    {
+      "start": 1817.12,
+      "duration": 5.6,
+      "text": "information because it all kind of should be decentralized. And anyone should be able to"
+    },
+    {
+      "start": 1822.72,
+      "duration": 5.68,
+      "text": "jump in and have a look at this PUSE case and have enough information, but not too much that"
+    },
+    {
+      "start": 1828.4,
+      "duration": 5.44,
+      "text": "it compromises the privacy. So the challenges have been mostly there and also just building a system that"
+    },
+    {
+      "start": 1834.56,
+      "duration": 5.68,
+      "text": "I guess rewards everyone. So not only the underwriters that put money for liquidity, but also creating"
+    },
+    {
+      "start": 1840.24,
+      "duration": 7.68,
+      "text": "a system that rewards or replaces the old traditional broker role. So we have NFTs that by holding them,"
+    },
+    {
+      "start": 1847.92,
+      "duration": 6.4,
+      "text": "you basically get a percentage of every premium that matches your product. So you essentially"
+    },
+    {
+      "start": 1854.32,
+      "duration": 7.12,
+      "text": "add the owner or partial owner of a product. And then you get asset basically income based on"
+    },
+    {
+      "start": 1861.44,
+      "duration": 5.76,
+      "text": "those premium. So getting a system that rewards everybody so that it incentivizes"
+    },
+    {
+      "start": 1867.2,
+      "duration": 5.52,
+      "text": "more and more people to join the ecosystem has been a challenge. And I guess going back to the whole"
+    },
+    {
+      "start": 1872.72,
+      "duration": 7.28,
+      "text": "governance entity, that's something that we need a bit of regulatory clarity in order to be able to"
+    },
+    {
+      "start": 1880.0,
+      "duration": 5.76,
+      "text": "support it better when it comes to having multiple owners and stuff like that. But yeah, basically"
+    },
+    {
+      "start": 1885.76,
+      "duration": 5.6,
+      "text": "the journeys of has been quite a few challenges in the way. But I think we managed to solve the"
+    },
+    {
+      "start": 1892.16,
+      "duration": 4.16,
+      "text": "in a nice way without compromising privacy, which is the main concern."
+    },
+    {
+      "start": 1899.04,
+      "duration": 4.56,
+      "text": "You both raised a really good point around the identity side of things. I've personally sat"
+    },
+    {
+      "start": 1903.6,
+      "duration": 9.44,
+      "text": "in a room of lawyers to discuss how to legalize or legally own assets on chain and how that's going"
+    },
+    {
+      "start": 1913.04,
+      "duration": 5.44,
+      "text": "to interact with the courts. And as I said before, in the middle of disputes and things like that. And"
+    },
+    {
+      "start": 1918.48,
+      "duration": 8.48,
+      "text": "one of the ideas put forward was using multi-sig. So having, for example, if we discuss housing or"
+    },
+    {
+      "start": 1926.96,
+      "duration": 7.52,
+      "text": "real estate or high ticket value items, then having a multi-sig set up with your lawyer or"
+    },
+    {
+      "start": 1934.48,
+      "duration": 4.4,
+      "text": "something so that you've got to have those two signatures signed for a transfer of ownership"
+    },
+    {
+      "start": 1940.24,
+      "duration": 5.2,
+      "text": "adds that extra layer of security there as well in terms of having wallets hacked and things like"
+    },
+    {
+      "start": 1945.44,
+      "duration": 7.68,
+      "text": "that. Because if we start using the blockchain as proof of ownership, we need to have those levels"
+    },
+    {
+      "start": 1953.12,
+      "duration": 6.64,
+      "text": "of security in place so that ownership of high value items isn't just stolen through some kind"
+    },
+    {
+      "start": 1959.76,
+      "duration": 6.16,
+      "text": "of phishing hack and things like that. So they did put forward the idea of doing multi-sigs where"
+    },
+    {
+      "start": 1965.92,
+      "duration": 5.84,
+      "text": "the second signatory is your lawyer or your company lawyer or something. So I thought that was a quite"
+    },
+    {
+      "start": 1971.76,
+      "duration": 5.12,
+      "text": "interesting approach. Amy Rose, do you have anything you'd like to weigh in on the legalizing"
+    },
+    {
+      "start": 1976.88,
+      "duration": 5.2,
+      "text": "or the regulatory side of things? I just want to agree with Charles. I think we can,"
+    },
+    {
+      "start": 1982.88,
+      "duration": 7.44,
+      "text": "we need to upgrade the legacy systems. We already have BrickX who are, I guess,"
+    },
+    {
+      "start": 1991.6,
+      "duration": 5.6,
+      "text": "they have a managed investment scheme and it's sort of the same sort of idea of tokenized real"
+    },
+    {
+      "start": 1997.2,
+      "duration": 5.92,
+      "text": "estate where you can buy a fraction of a property. And I think once we tie in the other technologies,"
+    },
+    {
+      "start": 2003.12,
+      "duration": 8.72,
+      "text": "so for example digital identity and I mean it seems inevitable that we will leverage from blockchain"
+    },
+    {
+      "start": 2011.84,
+      "duration": 5.52,
+      "text": "or distribute the ledger technology in one way or another for digital identity. And once we tie"
+    },
+    {
+      "start": 2017.36,
+      "duration": 7.12,
+      "text": "these all in together, I think it'll be much easier with respect to the security and the allocation"
+    },
+    {
+      "start": 2024.56,
+      "duration": 8.4,
+      "text": "of assets, inheritance, recovery and privacy because what it would mean is that you have"
+    },
+    {
+      "start": 2034.08,
+      "duration": 6.96,
+      "text": "an identifier and a certain amount of assets are allocated to a particular wallet within your"
+    },
+    {
+      "start": 2041.04,
+      "duration": 7.92,
+      "text": "digital ID. And I think I'm not saying that I'm 100% pro on digital ID, we're very, very much in the"
+    },
+    {
+      "start": 2049.04,
+      "duration": 7.36,
+      "text": "genesis stage of that. But I do think in the future we will have a digital representation"
+    },
+    {
+      "start": 2056.4,
+      "duration": 6.64,
+      "text": "of ourselves and we will have an allocation of various assets to our names and everything will be"
+    },
+    {
+      "start": 2064.32,
+      "duration": 7.2,
+      "text": "pretty streamlined and automated with respect to how those are allocated to us and our children"
+    },
+    {
+      "start": 2071.52,
+      "duration": 9.36,
+      "text": "and anyone associated with us in various contract forms. So I think it's only a matter of time and"
+    },
+    {
+      "start": 2080.88,
+      "duration": 4.48,
+      "text": "we're slowly upgrading all of our systems at the moment, particularly in Australia across"
+    },
+    {
+      "start": 2087.52,
+      "duration": 4.08,
+      "text": "a lot of our digital infrastructure. So I can probably after this I'll put some"
+    },
+    {
+      "start": 2092.56,
+      "duration": 4.96,
+      "text": "put some notes about what Australia is doing with respect to blockchain. There is a lot going on"
+    },
+    {
+      "start": 2097.6,
+      "duration": 6.64,
+      "text": "that we don't talk about and they don't talk about. Blockchain isn't the buzzword that it used to be"
+    },
+    {
+      "start": 2104.24,
+      "duration": 6.64,
+      "text": "so it's just a bit of a, you know, it's not disruptive, it's foundational now. So I think it's"
+    },
+    {
+      "start": 2111.84,
+      "duration": 5.12,
+      "text": "not anything that they scream from the rooftops. No one really shares a great deal about their"
+    },
+    {
+      "start": 2116.96,
+      "duration": 5.6,
+      "text": "tech stacks because it's just a part of the business. But I think we just need to acknowledge"
+    },
+    {
+      "start": 2122.56,
+      "duration": 5.2,
+      "text": "that out there within the government and across the globe in every single government"
+    },
+    {
+      "start": 2130.0,
+      "duration": 6.8,
+      "text": "they are investigating or utilising or leveraging and the global top 500 are also as well. So I think"
+    },
+    {
+      "start": 2136.8,
+      "duration": 6.16,
+      "text": "it's only a matter of time before the thing was integration of all of these services becomes the"
+    },
+    {
+      "start": 2142.96,
+      "duration": 6.32,
+      "text": "norm. At the moment we are laying the plumbing essentially for what this will look like. The"
+    },
+    {
+      "start": 2149.36,
+      "duration": 7.04,
+      "text": "regulation is like Daniel says a massive barrier particularly for insurance and that's because there's"
+    },
+    {
+      "start": 2157.04,
+      "duration": 6.08,
+      "text": "obviously there's a lot of risk and there are some insurance providers out there who don't quite"
+    },
+    {
+      "start": 2163.12,
+      "duration": 6.96,
+      "text": "understand and they're just waiting and I've spoken to a lot of insurers and this industry has had"
+    },
+    {
+      "start": 2170.08,
+      "duration": 4.08,
+      "text": "an issue with insurance for quite some time, don't you? Probably a green. It's probably where the"
+    },
+    {
+      "start": 2174.16,
+      "duration": 8.48,
+      "text": "solution comes from alongside de-banking. They're both up there. So they're waiting on the fence"
+    },
+    {
+      "start": 2183.28,
+      "duration": 6.56,
+      "text": "for this regulatory clarity before they can come in and start ensuring. But I think as soon as we"
+    },
+    {
+      "start": 2189.84,
+      "duration": 6.08,
+      "text": "get this all done and dusted the world will be a different place. I just want to add something"
+    },
+    {
+      "start": 2195.92,
+      "duration": 5.04,
+      "text": "about digital identity. It is one of the most promising but also one of the most dangerous"
+    },
+    {
+      "start": 2200.96,
+      "duration": 10.24,
+      "text": "things. So I just want to parrot. You can build a system. For example, Microsoft is doing this now"
+    },
+    {
+      "start": 2211.2,
+      "duration": 5.52,
+      "text": "with the recent announcement of snapshots on Windows where everything is remembered forever"
+    },
+    {
+      "start": 2216.72,
+      "duration": 4.16,
+      "text": "and it's tied to your identity and held against you the minute you do anything wrong."
+    },
+    {
+      "start": 2220.88,
+      "duration": 4.72,
+      "text": "Which for a country that has so many laws as the United States you will always commit a felony. In"
+    },
+    {
+      "start": 2225.6,
+      "duration": 3.6,
+      "text": "fact, I think there was a book like three or four felonies a day or something like I'll have to"
+    },
+    {
+      "start": 2229.2,
+      "duration": 5.28,
+      "text": "grab the title for you guys. But you also can design digital identity with characteristics. We"
+    },
+    {
+      "start": 2234.48,
+      "duration": 5.6,
+      "text": "call it self-sovereign identity and there exists standards where you're in the driver's seat about"
+    },
+    {
+      "start": 2240.08,
+      "duration": 6.8,
+      "text": "how you disclose and in many cases you use zero knowledge proofs to disclose the intent without"
+    },
+    {
+      "start": 2246.88,
+      "duration": 6.96,
+      "text": "revealing the personally identified viable information. So for example, the United States to drink at a bar"
+    },
+    {
+      "start": 2254.72,
+      "duration": 5.68,
+      "text": "you have to be at or over the age of 21. Well, normally we prove that by showing a breeder document"
+    },
+    {
+      "start": 2260.4,
+      "duration": 5.92,
+      "text": "like a passport, a military ID, a driver's license, a state ID card. But in all those cases you're"
+    },
+    {
+      "start": 2266.32,
+      "duration": 5.68,
+      "text": "revealing your name, your address, your exact age, if you're an organ donor and whatever else is on"
+    },
+    {
+      "start": 2272.0,
+      "duration": 7.12,
+      "text": "that document. Well, alternatively you could live in a world where you provide a proof that you're at"
+    },
+    {
+      "start": 2279.52,
+      "duration": 4.56,
+      "text": "or over the age of 21 but you don't reveal anything else and you don't even actually reveal your"
+    },
+    {
+      "start": 2284.08,
+      "duration": 5.2,
+      "text": "age just that you've crossed that threshold. That's what an anon credit is about and a zero"
+    },
+    {
+      "start": 2289.28,
+      "duration": 6.64,
+      "text": "knowledge proof is about. So these types of systems actually rapidly enhance privacy and they prevent"
+    },
+    {
+      "start": 2295.92,
+      "duration": 6.24,
+      "text": "linkability because what you're doing is you're looking at compliance as buckets and you're saying"
+    },
+    {
+      "start": 2302.16,
+      "duration": 6.0,
+      "text": "you're either in the bucket or out of the bucket. Typically how compliance works right now is it's"
+    },
+    {
+      "start": 2308.24,
+      "duration": 4.8,
+      "text": "a fact finding mission. So what you do is you go and grab somebody you learn as much as you can"
+    },
+    {
+      "start": 2313.04,
+      "duration": 5.44,
+      "text": "about them and then you're accountable for understanding a deeper meaning to that and then making a"
+    },
+    {
+      "start": 2318.48,
+      "duration": 5.52,
+      "text": "judgment call if they're in a bucket or not. The problem is that you're now a data custodian."
+    },
+    {
+      "start": 2324.0,
+      "duration": 3.92,
+      "text": "You actually are a warehouse of a personally identifiable information. You have to hold it"
+    },
+    {
+      "start": 2327.92,
+      "duration": 4.72,
+      "text": "for at least seven years in many jurisdictions and if you get hacked your customers lose all their"
+    },
+    {
+      "start": 2332.64,
+      "duration": 6.16,
+      "text": "information and also you are responsible for spying on your customers. If at any time you"
+    },
+    {
+      "start": 2338.8,
+      "duration": 6.24,
+      "text": "notice transaction patterns that are occurring that are structured in some way that it's counterproductive"
+    },
+    {
+      "start": 2345.04,
+      "duration": 4.16,
+      "text": "you have to file usually what's called a SAR in the United States. It stands for a suspicious"
+    },
+    {
+      "start": 2349.2,
+      "duration": 5.84,
+      "text": "activity report. So for example in the US all transactions over $10,000 by law must be reported"
+    },
+    {
+      "start": 2355.04,
+      "duration": 7.36,
+      "text": "to the IRS. What if one of your customers is sending a whole bunch of transactions $9,999.99?"
+    },
+    {
+      "start": 2363.6,
+      "duration": 5.68,
+      "text": "Technically by the spirit of by the letter of the law you're not obligated to report that but if"
+    },
+    {
+      "start": 2369.28,
+      "duration": 5.84,
+      "text": "they do this 10, 20, 30 times it's clear they're structuring transactions to avoid detection and"
+    },
+    {
+      "start": 2375.12,
+      "duration": 5.36,
+      "text": "reporting because they're probably laundering money. Well guess what you not the regulator"
+    },
+    {
+      "start": 2380.56,
+      "duration": 5.52,
+      "text": "you the bank the financial intermediary actually have to report that and if you don't you you've"
+    },
+    {
+      "start": 2386.08,
+      "duration": 5.04,
+      "text": "failed the file of SAR there's actually legal penalties including potentially criminal liability"
+    },
+    {
+      "start": 2391.12,
+      "duration": 4.48,
+      "text": "depending upon the licensure regime that you happen to live under the jurisdiction you live under."
+    },
+    {
+      "start": 2395.6,
+      "duration": 4.96,
+      "text": "Well the zero knowledge world the systems actually can basically have rules about them"
+    },
+    {
+      "start": 2400.56,
+      "duration": 4.64,
+      "text": "and if patterns occur on the blockchain the smart contract itself will have that logic"
+    },
+    {
+      "start": 2405.2,
+      "duration": 6.0,
+      "text": "and settlement is compliance and the providers of services are just basically pulling their"
+    },
+    {
+      "start": 2411.2,
+      "duration": 5.6,
+      "text": "library and saying okay what are the requirements and if the transaction settles it means you actually"
+    },
+    {
+      "start": 2416.8,
+      "duration": 5.52,
+      "text": "have succeeded in passing a threshold but you never have the personal identifiable information of the"
+    },
+    {
+      "start": 2422.32,
+      "duration": 5.44,
+      "text": "customer. That's the world we got to get to because it'll rapidly enhance privacy the other"
+    },
+    {
+      "start": 2427.76,
+      "duration": 5.84,
+      "text": "thing is then compliance becomes algorithmic and library based and API based. So you know you say"
+    },
+    {
+      "start": 2433.6,
+      "duration": 5.84,
+      "text": "okay Australia pull the Australia library US pull the US library Germany pull that you set a"
+    },
+    {
+      "start": 2439.44,
+      "duration": 3.76,
+      "text": "transaction it's got three parties in it one's in Germany one's in Australia one's in the United"
+    },
+    {
+      "start": 2443.2,
+      "duration": 6.0,
+      "text": "States no lawyers involved completely API driven and the smart contract just pulls the logic for"
+    },
+    {
+      "start": 2449.2,
+      "duration": 4.48,
+      "text": "that and if it settles it means the person's in full compliance and the regulator actually has"
+    },
+    {
+      "start": 2453.68,
+      "duration": 6.4,
+      "text": "the proof trail and congratulations you don't have to hire a compliance officer this is the super power"
+    },
+    {
+      "start": 2460.08,
+      "duration": 6.24,
+      "text": "that cryptocurrencies are bringing us as a you know in real life business and why banks care is"
+    },
+    {
+      "start": 2466.32,
+      "duration": 6.16,
+      "text": "they just they just can't get it right JP Morgan Chase paid 19 billion dollars in compliance fines"
+    },
+    {
+      "start": 2472.48,
+      "duration": 5.6,
+      "text": "since the year 2000 and they're the largest bank in the world and if the largest bank in the world"
+    },
+    {
+      "start": 2478.08,
+      "duration": 5.76,
+      "text": "has 19 billion dollars in fines from miffing up compliance that's telling you how pernicious"
+    },
+    {
+      "start": 2483.84,
+      "duration": 5.2,
+      "text": "the existing regulatory regime is and it's not contentable for global commerce it's why there's"
+    },
+    {
+      "start": 2489.04,
+      "duration": 5.2,
+      "text": "three billion unbanked people mostly it's because of the cost and complexity of compliance of those people"
+    },
+    {
+      "start": 2498.08,
+      "duration": 5.52,
+      "text": "it's a bit of a balancing act when you start talking about having your your identity added on"
+    },
+    {
+      "start": 2503.6,
+      "duration": 6.72,
+      "text": "chain it's you know there's there's probably at least 50% of the the crypto population that would"
+    },
+    {
+      "start": 2510.32,
+      "duration": 5.84,
+      "text": "be totally against the idea really so you've raised very good points there in terms of identity and"
+    },
+    {
+      "start": 2516.16,
+      "duration": 7.76,
+      "text": "how it's going to be used to interact with RWA it's something that as you said it can be so"
+    },
+    {
+      "start": 2523.92,
+      "duration": 6.64,
+      "text": "powerful but so dangerous and when you when you're going into ownership of high value items you kind"
+    },
+    {
+      "start": 2530.56,
+      "duration": 4.64,
+      "text": "of put your target on your back if your your digital identity becomes known or you've got that link"
+    },
+    {
+      "start": 2535.2,
+      "duration": 6.24,
+      "text": "ability to your your address so an interesting interesting topic and I think we're we're still"
+    },
+    {
+      "start": 2542.32,
+      "duration": 7.2,
+      "text": "a while away from from having that interaction with the chains in RWAs that is seamless and"
+    },
+    {
+      "start": 2551.44,
+      "duration": 6.24,
+      "text": "I suppose you don't really know you're using it so thanks for your commentary on that channel so I"
+    },
+    {
+      "start": 2557.68,
+      "duration": 6.88,
+      "text": "really appreciate it all right I think we're we're coming to a close here so I just want to open up"
+    },
+    {
+      "start": 2564.56,
+      "duration": 7.12,
+      "text": "some some questions let's have a quick look here we want second we got some questions lined up"
+    },
+    {
+      "start": 2571.68,
+      "duration": 5.36,
+      "text": "already have we should needs yeah there's been a lot of really good comments and questions coming"
+    },
+    {
+      "start": 2577.04,
+      "duration": 8.08,
+      "text": "through definitely you know a lot of questions on on real world asset tokenization there's a couple"
+    },
+    {
+      "start": 2585.12,
+      "duration": 6.88,
+      "text": "here for Charles as well so let's start with Phil Lewis so why is a secure this question is aimed"
+    },
+    {
+      "start": 2592.0,
+      "duration": 7.04,
+      "text": "as you Charles as well why is a secure reliable and decentralized blockchain like Cardano important"
+    },
+    {
+      "start": 2599.04,
+      "duration": 7.2,
+      "text": "for builders developing solutions that want to deliver value in the real world yeah you know it's"
+    },
+    {
+      "start": 2606.24,
+      "duration": 6.64,
+      "text": "kind of funny we're right now because of token appreciation and the the economics of how blockchains"
+    },
+    {
+      "start": 2612.88,
+      "duration": 6.64,
+      "text": "work so obsessed with adoption adoption adoption that we forget that the point of blockchains isn't"
+    },
+    {
+      "start": 2619.6,
+      "duration": 6.0,
+      "text": "to go and create a completely parallel economy and just pull hundreds of millions of people from one"
+    },
+    {
+      "start": 2625.6,
+      "duration": 5.68,
+      "text": "cave into another cave the reality is that blockchains will be useful once they hit a certain level"
+    },
+    {
+      "start": 2631.28,
+      "duration": 8.08,
+      "text": "functionality for marketplaces that already have billions of people you know and the point is that"
+    },
+    {
+      "start": 2639.36,
+      "duration": 6.96,
+      "text": "it's not about well that chain currently has 200 million users no it's can that chain satisfy my needs"
+    },
+    {
+      "start": 2646.4,
+      "duration": 4.96,
+      "text": "and I'm Microsoft and I have three billion customers or I'm Apple and I have about two and a half"
+    },
+    {
+      "start": 2651.36,
+      "duration": 4.16,
+      "text": "billion customers or I'm Google and I have three billion customers or I'm Facebook and I have two"
+    },
+    {
+      "start": 2655.52,
+      "duration": 5.6,
+      "text": "and a half billion customers and so what are they looking for they're looking for reliability good"
+    },
+    {
+      "start": 2661.12,
+      "duration": 5.84,
+      "text": "governance they're looking for high assurance they're looking for a certain set of features"
+    },
+    {
+      "start": 2666.96,
+      "duration": 5.28,
+      "text": "they're looking for the ability to build compliance regimes they're looking to preserve and protect"
+    },
+    {
+      "start": 2672.24,
+      "duration": 5.12,
+      "text": "their customer relationships they're looking to ensure that proprietary business information"
+    },
+    {
+      "start": 2677.36,
+      "duration": 4.8,
+      "text": "does not leak to their competitors they're looking for these basic things same for nation states"
+    },
+    {
+      "start": 2682.96,
+      "duration": 5.68,
+      "text": "you think that if some nation state wants to put its voting system on a blockchain they're saying"
+    },
+    {
+      "start": 2688.64,
+      "duration": 5.2,
+      "text": "okay well what's the price of Solana today or ether today and we'll make that decision based on"
+    },
+    {
+      "start": 2693.84,
+      "duration": 5.68,
+      "text": "that no they're asking security questions reliability questions they're saying what is the track record"
+    },
+    {
+      "start": 2699.52,
+      "duration": 5.2,
+      "text": "of this how does this change we can't have a situation where a national election is stalled"
+    },
+    {
+      "start": 2704.72,
+      "duration": 6.8,
+      "text": "because somebody fucked up a hard fork so it this is when you talk about real world assets"
+    },
+    {
+      "start": 2711.52,
+      "duration": 6.08,
+      "text": "enterprise adoption and migration of the billions of people that already live in digital systems"
+    },
+    {
+      "start": 2717.6,
+      "duration": 6.88,
+      "text": "today you're really talking about a game that has yet to be played in our industry it's very easy"
+    },
+    {
+      "start": 2724.48,
+      "duration": 5.44,
+      "text": "to attract hundreds of startups and create thousands of dabs and deploy lots of smart contracts"
+    },
+    {
+      "start": 2729.92,
+      "duration": 6.0,
+      "text": "and issued lots of real world assets we have seen this done at nauseam it's a lot harder to build"
+    },
+    {
+      "start": 2735.92,
+      "duration": 6.4,
+      "text": "an institution that's trusted and has been around for quite a long time and it doesn't fail it doesn't"
+    },
+    {
+      "start": 2742.32,
+      "duration": 6.0,
+      "text": "break down that people know that that institution is on the right path you know you look at Cardano"
+    },
+    {
+      "start": 2748.32,
+      "duration": 4.96,
+      "text": "we started with peer-reviewed research we've translated that as an ecosystem into code"
+    },
+    {
+      "start": 2753.28,
+      "duration": 5.12,
+      "text": "and now that code has been running for 2,400 days straight the only ecosystem that's been running"
+    },
+    {
+      "start": 2758.4,
+      "duration": 5.92,
+      "text": "longer is bitcoin and when you look at the core technologies they fit each of the categories a"
+    },
+    {
+      "start": 2764.32,
+      "duration": 4.88,
+      "text": "person would care about when they say is this thing going to be around in 10 years so there's a"
+    },
+    {
+      "start": 2769.2,
+      "duration": 5.28,
+      "text": "beautiful roadmap for scalability where they know if they disappear for two years and come back"
+    },
+    {
+      "start": 2774.48,
+      "duration": 4.32,
+      "text": "that everything in the ecosystem is going to be better faster and cheaper there's a beautiful"
+    },
+    {
+      "start": 2778.88,
+      "duration": 4.56,
+      "text": "roadmap for interoperability so they say if i go away for two or three years i come back"
+    },
+    {
+      "start": 2783.44,
+      "duration": 5.2,
+      "text": "this system will talk to more legacy systems and also web three systems and there's a beautiful"
+    },
+    {
+      "start": 2788.64,
+      "duration": 4.24,
+      "text": "roadmap for governance where they say if i come back in a few years there's actually an index it's"
+    },
+    {
+      "start": 2792.88,
+      "duration": 4.4,
+      "text": "called the Edinburgh decentralization index maintained by the University of Edinburgh and they know that"
+    },
+    {
+      "start": 2797.28,
+      "duration": 4.88,
+      "text": "the measurements of that index will look better in two or three years it'll be a more decentralized"
+    },
+    {
+      "start": 2802.16,
+      "duration": 6.96,
+      "text": "and resilient and secure ecosystem than it was two or three years earlier well if you get all of"
+    },
+    {
+      "start": 2809.12,
+      "duration": 5.44,
+      "text": "that you build on that infrastructure what are you saying you're saying that that's a free downstream"
+    },
+    {
+      "start": 2814.56,
+      "duration": 6.72,
+      "text": "benefit so i deploy once i run it year by year by year i get a better experience and i only pay"
+    },
+    {
+      "start": 2821.28,
+      "duration": 5.52,
+      "text": "the cost once to deploy inside a system like that it's a really cool thing and it's not a common"
+    },
+    {
+      "start": 2826.8,
+      "duration": 5.04,
+      "text": "thing and bitcoin it never evolves ethereum has moved sometimes in positive and sometimes in"
+    },
+    {
+      "start": 2831.84,
+      "duration": 6.4,
+      "text": "negative directions and other ecosystems basically they're chasing asset appreciation so they don't"
+    },
+    {
+      "start": 2838.24,
+      "duration": 5.68,
+      "text": "particularly care if 70 percent of their transactions fail they don't particularly care if 75 percent"
+    },
+    {
+      "start": 2843.92,
+      "duration": 4.4,
+      "text": "of their transactions aren't even real traffic their consensus overhead they don't particularly"
+    },
+    {
+      "start": 2848.32,
+      "duration": 5.44,
+      "text": "care if 93 percent of the token supply is owned by one entity and it's a proof of stake system so"
+    },
+    {
+      "start": 2853.76,
+      "duration": 5.04,
+      "text": "there's basically no governance in that system it's a totally centralized system they don't"
+    },
+    {
+      "start": 2858.8,
+      "duration": 7.68,
+      "text": "particularly care about these these details you know so i i think that's how you pitch those"
+    },
+    {
+      "start": 2866.48,
+      "duration": 5.76,
+      "text": "types of things it's not sexy it's not on a normal time horizon it's not like every week you get"
+    },
+    {
+      "start": 2872.24,
+      "duration": 4.88,
+      "text": "something new like the ais phase but it's the responsible adult thing and when you look at these"
+    },
+    {
+      "start": 2877.12,
+      "duration": 4.8,
+      "text": "slices of time whether it be five years or ten years or twenty years you actually make exponential"
+    },
+    {
+      "start": 2881.92,
+      "duration": 9.28,
+      "text": "progress during that uh those types of horizons incredible insights Charles thank you we have another"
+    },
+    {
+      "start": 2891.2,
+      "duration": 5.12,
+      "text": "question here which i'd love to open up to everyone it's an interesting question so Amy Rose and"
+    },
+    {
+      "start": 2896.32,
+      "duration": 7.04,
+      "text": "Daniel and Dave please feel free to jump in as well the biggest challenge for our WA solutions is"
+    },
+    {
+      "start": 2903.36,
+      "duration": 6.16,
+      "text": "solving the oracle problem given oracles can only offer very basic information at the moment what"
+    },
+    {
+      "start": 2909.6,
+      "duration": 6.48,
+      "text": "is the time frame for oracles being able to supply the complex data required for rwas without"
+    },
+    {
+      "start": 2916.08,
+      "duration": 5.28,
+      "text": "the expense of traditional auditing methods so open to anyone that wants to tackle this one"
+    },
+    {
+      "start": 2929.28,
+      "duration": 4.56,
+      "text": "i can jump in j so i think we're probably around 12 months away from getting solid products i mean we"
+    },
+    {
+      "start": 2934.0,
+      "duration": 6.08,
+      "text": "are the same chain leak take off on the spay with the so-called basic price fees and data fees but also"
+    },
+    {
+      "start": 2940.08,
+      "duration": 5.52,
+      "text": "being able to convert anything from the real world into the blockchain and recently PYTH Network came"
+    },
+    {
+      "start": 2945.6,
+      "duration": 5.6,
+      "text": "up as well and it's been strong competitor i think it's just a matter of getting the the need for us"
+    },
+    {
+      "start": 2951.2,
+      "duration": 5.44,
+      "text": "right now it's all still early right so once we start getting some projects requiring those services"
+    },
+    {
+      "start": 2956.64,
+      "duration": 6.24,
+      "text": "i'm sure to be more than one service provider coming up with the data but the data is already there so"
+    },
+    {
+      "start": 2962.96,
+      "duration": 4.72,
+      "text": "it's just a matter of converting it into something that smart contrast can read but i think the biggest"
+    },
+    {
+      "start": 2967.68,
+      "duration": 5.84,
+      "text": "problem that i can see is we're talking about adult ua but we have all these different blockchains so"
+    },
+    {
+      "start": 2973.52,
+      "duration": 4.48,
+      "text": "the bigger question is how do we interconnect them all right so you don't have to be worrying about"
+    },
+    {
+      "start": 2978.0,
+      "duration": 7.92,
+      "text": "every chain having its own set of set of standards so i think the way we should be thinking about it"
+    },
+    {
+      "start": 2985.92,
+      "duration": 5.52,
+      "text": "is about how do we standardize it to the point where it can be like the traditional web"
+    },
+    {
+      "start": 2991.52,
+      "duration": 5.04,
+      "text": "web tool where you can actually access any website hosted or any any hosting provider right so"
+    },
+    {
+      "start": 2997.36,
+      "duration": 5.52,
+      "text": "yeah i've been to see how we can tackle that as an industry and obviously when it comes to price"
+    },
+    {
+      "start": 3002.88,
+      "duration": 5.04,
+      "text": "fees and data fees i think the needs needs to come first and then we can come up with the solution"
+    },
+    {
+      "start": 3007.92,
+      "duration": 4.64,
+      "text": "that's my take on it i'm not sure what the others think you know we thought about this problem"
+    },
+    {
+      "start": 3012.56,
+      "duration": 4.88,
+      "text": "quite a bit and i think we have about 80% of the protocols that we would need to actually solve"
+    },
+    {
+      "start": 3017.44,
+      "duration": 5.68,
+      "text": "the Oracle problem completely inside the industry there's still some missing pieces but there's"
+    },
+    {
+      "start": 3023.12,
+      "duration": 5.84,
+      "text": "some poor technology we wrote a protocol called minotaur which involves multi-resource consensus"
+    },
+    {
+      "start": 3028.96,
+      "duration": 6.0,
+      "text": "but if you can create a system where multiple blockchains basically maintain the state of"
+    },
+    {
+      "start": 3034.96,
+      "duration": 4.88,
+      "text": "another blockchain you've actually created an incentive for observation and a compensation"
+    },
+    {
+      "start": 3039.84,
+      "duration": 6.4,
+      "text": "system to pay other people to maintain a universal layer and then if you combine that with trusted"
+    },
+    {
+      "start": 3046.32,
+      "duration": 6.24,
+      "text": "hardware for Oracle fees kind of like the town crier model that's been so popularized by the"
+    },
+    {
+      "start": 3052.56,
+      "duration": 5.92,
+      "text": "chain link people and you combine that with hooks that allow real-world data to be injected from"
+    },
+    {
+      "start": 3058.48,
+      "duration": 7.52,
+      "text": "aggregators like Wolfram for example you've solved the you know huge part of it but then also you need"
+    },
+    {
+      "start": 3066.0,
+      "duration": 6.32,
+      "text": "marketplaces for prediction when the data is not completely clear so robin hans work with prediction"
+    },
+    {
+      "start": 3072.72,
+      "duration": 6.24,
+      "text": "markets i think is another component so some combination of multi-resource consensus some combination"
+    },
+    {
+      "start": 3078.96,
+      "duration": 6.0,
+      "text": "of trusted execution environments and some combination of marketplaces for information and truth"
+    },
+    {
+      "start": 3084.96,
+      "duration": 6.16,
+      "text": "so veracity markets that use prediction market mechanics if those were put together as a partner"
+    },
+    {
+      "start": 3091.12,
+      "duration": 6.08,
+      "text": "chain on cardado and you built bridges that allow the injection of these things then i think"
+    },
+    {
+      "start": 3097.2,
+      "duration": 4.16,
+      "text": "you probably have the ultimate oracle system because everybody can use it you know the other side"
+    },
+    {
+      "start": 3101.44,
+      "duration": 5.84,
+      "text": "of it is that it's interoperability it isn't just about information injection into the system you"
+    },
+    {
+      "start": 3107.28,
+      "duration": 7.2,
+      "text": "have assets people in information and so information is what we think when we say what's the price of"
+    },
+    {
+      "start": 3114.48,
+      "duration": 5.36,
+      "text": "bitcoin relative to the dollar who won the super bowl who won the election was it Biden or Trump or"
+    },
+    {
+      "start": 3119.84,
+      "duration": 6.4,
+      "text": "JFK RFK but then also people it's like okay how do people move from one system to another system"
+    },
+    {
+      "start": 3126.24,
+      "duration": 5.52,
+      "text": "real world assets is super important because what we think about is suitability guidelines"
+    },
+    {
+      "start": 3131.76,
+      "duration": 6.32,
+      "text": "are you eligible to own this piece of real estate or this token or not and then when you talk about"
+    },
+    {
+      "start": 3138.08,
+      "duration": 5.2,
+      "text": "assets you think a lot about okay well how do i know it's not double spent how do i know it exists"
+    },
+    {
+      "start": 3144.08,
+      "duration": 4.56,
+      "text": "and under and what are the terms and conditions that go with that asset so let's say you're an"
+    },
+    {
+      "start": 3148.64,
+      "duration": 6.88,
+      "text": "nft project you've issued some special art or music or something you have an nst representing it"
+    },
+    {
+      "start": 3155.52,
+      "duration": 5.36,
+      "text": "and there's a perpetual 10% royalty that's paid to the author the artist so every time it's"
+    },
+    {
+      "start": 3160.88,
+      "duration": 4.96,
+      "text": "transacted you want those royalties to go back how do you guarantee that as that asset moves from"
+    },
+    {
+      "start": 3165.84,
+      "duration": 5.12,
+      "text": "system the system that that royalty tale is preserved and maintained perpetually because that was the"
+    },
+    {
+      "start": 3170.96,
+      "duration": 5.68,
+      "text": "original intent in that relationship so whatever you're talking about these cross-chain things"
+    },
+    {
+      "start": 3176.64,
+      "duration": 4.24,
+      "text": "and the injection information the oracle problem usually you're also talking about"
+    },
+    {
+      "start": 3181.84,
+      "duration": 4.56,
+      "text": "preserving the original intent of the smart contractor the asset as well"
+    },
+    {
+      "start": 3187.84,
+      "duration": 3.92,
+      "text": "and making sure that that follows regardless of the system it happens to live in"
+    },
+    {
+      "start": 3196.64,
+      "duration": 4.88,
+      "text": "Amy Rose Dave did you have anything you wanted to add to that question and answer?"
+    },
+    {
+      "start": 3202.08,
+      "duration": 2.88,
+      "text": "I'm not really sure I can add anything to those answers to be honest"
+    },
+    {
+      "start": 3205.92,
+      "duration": 7.68,
+      "text": "no worries okay cool well I think we've got time for another question this one's come through from"
+    },
+    {
+      "start": 3215.04,
+      "duration": 5.84,
+      "text": "JP Vincentzo I hope I've pronounced that correctly can we hear more about world mobile"
+    },
+    {
+      "start": 3220.88,
+      "duration": 7.76,
+      "text": "dpin slash rwa hybrid decentralizing internet service and bringing connectivity to the world"
+    },
+    {
+      "start": 3228.64,
+      "duration": 2.32,
+      "text": "and this is open to anyone that wants to tackle it"
+    },
+    {
+      "start": 3235.52,
+      "duration": 3.92,
+      "text": "I mean I can certainly talk forever about this but do you guys have any connection to world"
+    },
+    {
+      "start": 3239.44,
+      "duration": 4.32,
+      "text": "mobile because I can hunt a few guys or I can at least talk about what we're doing with world"
+    },
+    {
+      "start": 3243.76,
+      "duration": 5.36,
+      "text": "mobile I don't have anything to add to that actually I'd love to hear more about it Charles if you can"
+    },
+    {
+      "start": 3249.68,
+      "duration": 4.64,
+      "text": "yeah so world mobile is a decentralized ISP and this is one of our closest and nicest"
+    },
+    {
+      "start": 3254.32,
+      "duration": 4.0,
+      "text": "relationships I love Mickey he's the founder of world mobile you know we're the we're the bank"
+    },
+    {
+      "start": 3258.32,
+      "duration": 6.0,
+      "text": "the unbanked guys and Mickey is the connect the unconnected guys and so for me I've been very"
+    },
+    {
+      "start": 3264.4,
+      "duration": 5.76,
+      "text": "interested in seeing how do you build decentralized physical infrastructure in the real world"
+    },
+    {
+      "start": 3270.16,
+      "duration": 4.88,
+      "text": "so that we don't create a reality where four or five companies basically control the on and off"
+    },
+    {
+      "start": 3275.04,
+      "duration": 5.04,
+      "text": "ramps to everything we do in the crypto world you know it's deeply concerning to me if you live"
+    },
+    {
+      "start": 3280.08,
+      "duration": 5.2,
+      "text": "in an environment where there's like three or four ISPs yeah okay we have digital money but only"
+    },
+    {
+      "start": 3285.28,
+      "duration": 4.64,
+      "text": "three or four companies basically have to coordinate to completely shut us out of that digital money"
+    },
+    {
+      "start": 3289.92,
+      "duration": 4.56,
+      "text": "because they control the on and off ramp so how do you solve that you solve it by decentralized"
+    },
+    {
+      "start": 3294.48,
+      "duration": 5.28,
+      "text": "and physical infrastructure so what world mobile is done is they've created an economic model"
+    },
+    {
+      "start": 3299.76,
+      "duration": 6.16,
+      "text": "to build an ISP at the scale of an AT&T or Verizon but have the physical infrastructure"
+    },
+    {
+      "start": 3305.92,
+      "duration": 5.12,
+      "text": "actually just like a cryptocurrency owned by thousands if not millions of people who have"
+    },
+    {
+      "start": 3311.04,
+      "duration": 5.52,
+      "text": "never met each other which is a super powerful concept if you can pull it off so I learned by"
+    },
+    {
+      "start": 3316.56,
+      "duration": 6.0,
+      "text": "doing and what I've done is I have a construction company up in Gillette, Wyoming my brother and I"
+    },
+    {
+      "start": 3322.56,
+      "duration": 5.44,
+      "text": "run it I also want to clinic up in Gillette, Wyoming it's a small town of 34,000 people I'm"
+    },
+    {
+      "start": 3328.0,
+      "duration": 4.64,
+      "text": "opening up a micro ISP up there I'm going to be an air-at-service provider providing cell phone"
+    },
+    {
+      "start": 3332.64,
+      "duration": 5.04,
+      "text": "connectivity and data to people in Gillette, Wyoming and I'm going to use world mobile infrastructure"
+    },
+    {
+      "start": 3337.68,
+      "duration": 5.36,
+      "text": "to do that and license spectrum with the the mechanisms that world mobile has well what does"
+    },
+    {
+      "start": 3343.12,
+      "duration": 6.08,
+      "text": "this mean it means that I'm now a node in a physical decentralized network and I by doing"
+    },
+    {
+      "start": 3349.2,
+      "duration": 5.36,
+      "text": "that I've created a local business and if that's profitable then what I can do is roll that across"
+    },
+    {
+      "start": 3354.56,
+      "duration": 7.68,
+      "text": "all of Wyoming and if that's profitable then I can roll that across all of Montana and other"
+    },
+    {
+      "start": 3362.24,
+      "duration": 6.56,
+      "text": "places and here's what I'm going to do we have a law in Wyoming called Duma and it basically"
+    },
+    {
+      "start": 3368.8,
+      "duration": 7.36,
+      "text": "stands for decentralized unincorporated companies and basically Duma is about creating"
+    },
+    {
+      "start": 3376.16,
+      "duration": 6.4,
+      "text": "doubts in Wyoming that are not for profit so if that ISP is successful I'll turn it over to"
+    },
+    {
+      "start": 3382.56,
+      "duration": 5.44,
+      "text": "a not-for-profit and it can actually be owned and operated by the people of Wyoming and they'll be"
+    },
+    {
+      "start": 3388.0,
+      "duration": 5.76,
+      "text": "a benefit to them so what does that mean then you create a public good in this case an internet"
+    },
+    {
+      "start": 3393.76,
+      "duration": 6.08,
+      "text": "service provider that's run decentralized because every voter of Wyoming owns a piece of it and also"
+    },
+    {
+      "start": 3399.84,
+      "duration": 4.72,
+      "text": "it's decentralized in that it runs into centralized infrastructure and if that model works then I'll try"
+    },
+    {
+      "start": 3404.56,
+      "duration": 5.44,
+      "text": "to replicate it in all 50 states and what does that mean for the rest of time we've broken the"
+    },
+    {
+      "start": 3410.0,
+      "duration": 5.28,
+      "text": "monopoly of these four companies that basically control all cell phones in America and they"
+    },
+    {
+      "start": 3415.28,
+      "duration": 6.24,
+      "text": "can no longer mandate terms because there is always going to be a decentralized option decentralized"
+    },
+    {
+      "start": 3421.52,
+      "duration": 5.2,
+      "text": "by the political process and statutory process but then also decentralized by the"
+    },
+    {
+      "start": 3427.76,
+      "duration": 5.12,
+      "text": "protocols themselves and over time that infrastructure will get better faster cheaper and it evolves"
+    },
+    {
+      "start": 3432.88,
+      "duration": 5.92,
+      "text": "like software defined networking at that pace and the physical infrastructure is very commoditized"
+    },
+    {
+      "start": 3438.8,
+      "duration": 5.6,
+      "text": "so that's what we're doing there but we're really excited about it and also we've been trying to"
+    },
+    {
+      "start": 3444.4,
+      "duration": 4.72,
+      "text": "figure out how to get Africa deployments as well because banking on bank is a big part of our mission"
+    },
+    {
+      "start": 3449.12,
+      "duration": 5.92,
+      "text": "and I know Mickey's been in Zanzibar I met him there in Stoneytown and he's been doing stuff in"
+    },
+    {
+      "start": 3455.04,
+      "duration": 7.44,
+      "text": "Tanzania he's been doing stuff and I think Mozambique is another one of the countries that they're in"
+    },
+    {
+      "start": 3462.48,
+      "duration": 3.92,
+      "text": "and they have so many great plans especially with Arrow stats where they actually put up balloons"
+    },
+    {
+      "start": 3466.4,
+      "duration": 5.2,
+      "text": "that broadcast internet across the entire country so they're super innovative they have a great"
+    },
+    {
+      "start": 3471.6,
+      "duration": 5.52,
+      "text": "community they're very loyal and they're building this as a Cardano partner chain and it's real"
+    },
+    {
+      "start": 3477.12,
+      "duration": 6.4,
+      "text": "exciting to see how that evolves because it's going to serve as ISPs across the entire cryptocurrency space"
+    },
+    {
+      "start": 3485.84,
+      "duration": 5.44,
+      "text": "I love the idea of a decentralized internet and mobile infrastructure it's it's something that"
+    },
+    {
+      "start": 3491.28,
+      "duration": 4.32,
+      "text": "I've seen a few projects try to tackle over the years and none of them have really got going off"
+    },
+    {
+      "start": 3495.6,
+      "duration": 5.44,
+      "text": "off the ground or whether it's through lack of funding lack of ability I couldn't tell you but"
+    },
+    {
+      "start": 3501.04,
+      "duration": 3.92,
+      "text": "I have seen a few projects try and tackle this and it's good to see that that someone's doing it"
+    },
+    {
+      "start": 3504.96,
+      "duration": 5.52,
+      "text": "and doing it well and I think that you're 100 right it takes away that that control and power by"
+    },
+    {
+      "start": 3511.36,
+      "duration": 4.8,
+      "text": "you know the top ISPs in the world so it's something to really get excited about and again it just"
+    },
+    {
+      "start": 3516.16,
+      "duration": 7.76,
+      "text": "speaks more to that RWA side of the infrastructure of what crypto is so thank you for that Charles I've"
+    },
+    {
+      "start": 3523.92,
+      "duration": 5.68,
+      "text": "got a couple questions for you first one do you have any alpha drops any news that you haven't yet"
+    },
+    {
+      "start": 3529.6,
+      "duration": 5.92,
+      "text": "shared that you can share with the community with us today you guys always have to ask that"
+    },
+    {
+      "start": 3535.52,
+      "duration": 4.72,
+      "text": "question no I I'm the real guy in the world at Keeping Secrets so the minute I know something I"
+    },
+    {
+      "start": 3540.24,
+      "duration": 3.92,
+      "text": "reveal it like for example we weren't supposed to tell anybody that we were working on doom on"
+    },
+    {
+      "start": 3544.16,
+      "duration": 4.16,
+      "text": "Hydra in the minute they send me the video I'm like I'm just tweeting that shit I mean I share that"
+    },
+    {
+      "start": 3548.32,
+      "duration": 5.44,
+      "text": "with everybody there there are no information asymmetries with Charles Hoskins that I tried I"
+    },
+    {
+      "start": 3553.84,
+      "duration": 7.36,
+      "text": "try very hard to to let people know as I see him but in general I think most of the the alpha that"
+    },
+    {
+      "start": 3561.2,
+      "duration": 5.52,
+      "text": "we're going to be seeing is going to come through the statutory process in particular if that 21"
+    },
+    {
+      "start": 3566.72,
+      "duration": 7.68,
+      "text": "passes it probably will knock us into a turbo bull market so you know that's that's completely out"
+    },
+    {
+      "start": 3574.4,
+      "duration": 4.72,
+      "text": "of any of our control that's a legislative process but it's a it's a very important one to push through"
+    },
+    {
+      "start": 3580.08,
+      "duration": 2.96,
+      "text": "okay it was worth a shot"
+    },
+    {
+      "start": 3585.44,
+      "duration": 6.48,
+      "text": "all right second question is will we get the opportunity to meet you in Australia in November"
+    },
+    {
+      "start": 3591.92,
+      "duration": 4.24,
+      "text": "for the Australian crypto convention how do we get you to Australia my friend oh you know I"
+    },
+    {
+      "start": 3596.16,
+      "duration": 6.16,
+      "text": "wish I could go the closest I'm going to be is Singapore for token 2049 I'll be there too yeah"
+    },
+    {
+      "start": 3602.32,
+      "duration": 4.16,
+      "text": "you'll see me there and we could certainly do an interview but the problem is I'm just so"
+    },
+    {
+      "start": 3606.56,
+      "duration": 4.8,
+      "text": "Dan booked out every month I'm going somewhere and that month in particular I'm going to be in the"
+    },
+    {
+      "start": 3611.36,
+      "duration": 6.48,
+      "text": "Amazon River you know in Brazil and doing some crazy shit down there and then you know I got"
+    },
+    {
+      "start": 3617.84,
+      "duration": 5.44,
+      "text": "also the Cardano summit we're dealing with in Dubai and I think there's two or three other things"
+    },
+    {
+      "start": 3623.28,
+      "duration": 4.56,
+      "text": "that I have around that time period so I'm just all over the Dan place and there's just so many"
+    },
+    {
+      "start": 3627.84,
+      "duration": 5.04,
+      "text": "places to go and but you know I see me in Singapore and I'm doing the whole tour I'm going to be in"
+    },
+    {
+      "start": 3632.88,
+      "duration": 5.52,
+      "text": "Japan and we'll be in both Tokyo and Osaka then we're setting some of them South Korea and then"
+    },
+    {
+      "start": 3638.4,
+      "duration": 5.12,
+      "text": "we'll roll over to Singapore so we're hitting the three big areas there next year I'll definitely"
+    },
+    {
+      "start": 3643.52,
+      "duration": 3.68,
+      "text": "come to Australia though because I'd like to actually go to New Zealand as well and spend a"
+    },
+    {
+      "start": 3647.2,
+      "duration": 5.04,
+      "text": "little bit of time there and have some fun and we have a great community last time I went down to"
+    },
+    {
+      "start": 3652.24,
+      "duration": 3.92,
+      "text": "Australia the I met with some of the Cardano people there and they're just some of the nicest"
+    },
+    {
+      "start": 3656.16,
+      "duration": 4.96,
+      "text": "smartest, sweetest people you meet so I miss it and it's always fun to go down under"
+    },
+    {
+      "start": 3661.76,
+      "duration": 5.04,
+      "text": "we have a huge Cardano community here in Australia it's it's been quite popular for"
+    },
+    {
+      "start": 3667.44,
+      "duration": 3.92,
+      "text": "a number of years now so yeah we'd love to see if you can't make it this year 2025 we'd"
+    },
+    {
+      "start": 3671.36,
+      "duration": 5.28,
+      "text": "definitely love to see you down here you heard of E first folks Charles coming 2025 I'll hold you"
+    },
+    {
+      "start": 3676.64,
+      "duration": 5.84,
+      "text": "to it but I'll I'll be in token in Singapore as well so I'll definitely reach out and we'll"
+    },
+    {
+      "start": 3682.48,
+      "duration": 3.68,
+      "text": "we'll tap an interview and a time to to meet up over there in Singapore as well mate"
+    },
+    {
+      "start": 3687.12,
+      "duration": 10.08,
+      "text": "all right okay so guys thank you very much for listening in today I know that doing a midday"
+    },
+    {
+      "start": 3697.2,
+      "duration": 5.44,
+      "text": "session is a little bit out of the ordinary for us we were trying to tie in with Charles the best"
+    },
+    {
+      "start": 3702.64,
+      "duration": 4.08,
+      "text": "we could over in the States I think sorry I think you're in the States were you at 8pm yeah"
+    },
+    {
+      "start": 3708.08,
+      "duration": 4.16,
+      "text": "so thanks again for tuning in in the middle of the day I know some of you tuning in from work"
+    },
+    {
+      "start": 3713.2,
+      "duration": 5.44,
+      "text": "so I really appreciate that make sure you give us a like a follow retweet follow day by day"
+    },
+    {
+      "start": 3718.64,
+      "duration": 6.72,
+      "text": "block chain Australia and Charles on X and we'll I'll hand over to Janice to close out the"
+    },
+    {
+      "start": 3725.36,
+      "duration": 6.72,
+      "text": "the day and I'll chat to you guys next time cheers massive thank you to all of our speakers today"
+    },
+    {
+      "start": 3732.08,
+      "duration": 5.52,
+      "text": "incredible insights as always and we just also wanted to make a special mention to day by day"
+    },
+    {
+      "start": 3738.24,
+      "duration": 6.48,
+      "text": "for sponsoring two free general admission tickets to OzkryptoCon this November guys this is your"
+    },
+    {
+      "start": 3744.72,
+      "duration": 7.36,
+      "text": "chance to snag some free tickets so make sure you follow day by day OzkryptoCon retweet this space"
+    },
+    {
+      "start": 3752.08,
+      "duration": 6.08,
+      "text": "get on it get busy and we'll be picking two winners for yeah we'll be picking a winner for two"
+    },
+    {
+      "start": 3758.16,
+      "duration": 5.2,
+      "text": "ga tickets coming up soon for OzkryptoCon this November we're looking forward to it thanks everyone"
+    },
+    {
+      "start": 3763.36,
+      "duration": 4.08,
+      "text": "for tuning in we really appreciate your time and it's been an absolute pleasure as always"
+    },
+    {
+      "start": 3767.52,
+      "duration": 5.76,
+      "text": "we'll see you for the next crypto roundtable and Charles before we sign off I'm pretty sure that"
+    },
+    {
+      "start": 3773.28,
+      "duration": 4.16,
+      "text": "we're speaking with someone from kadano at the moment as well just over our own little alpha drop"
+    },
+    {
+      "start": 3778.24,
+      "duration": 5.04,
+      "text": "to hopefully have some representation at the event from kadano so I thank you for that as well"
+    },
+    {
+      "start": 3783.28,
+      "duration": 5.84,
+      "text": "and I look forward to working with you guys a little closer thanks everyone thanks for joining us"
+    },
+    {
+      "start": 3789.12,
+      "duration": 5.92,
+      "text": "cheers by the way guys there's a major kadano project it's called butane and I think they're based"
+    },
+    {
+      "start": 3795.04,
+      "duration": 7.84,
+      "text": "in australia what do they do chan there's synthetic marketplace for and they just raised eight"
+    },
+    {
+      "start": 3802.88,
+      "duration": 5.36,
+      "text": "figures so there it's it's funny and I started car Ethereum and we raised 18 million and I think"
+    },
+    {
+      "start": 3808.24,
+      "duration": 6.48,
+      "text": "butane's raised more than that and it's like a small dab on kadano but yeah let me let me let"
+    },
+    {
+      "start": 3814.72,
+      "duration": 3.84,
+      "text": "me google the founders real quickly and I don't know exactly where they're at yeah if you go to"
+    },
+    {
+      "start": 3818.56,
+      "duration": 6.24,
+      "text": "butane.dev it's a synthetic marketplace on kadano and I had a call within the other day and I"
+    },
+    {
+      "start": 3825.04,
+      "duration": 5.2,
+      "text": "they said they were based in australia yeah nice can you pm that to me is that all right"
+    },
+    {
+      "start": 3830.24,
+      "duration": 5.6,
+      "text": "I'd love to look at it at all yeah of course yeah awesome thanks for that ciao it's really"
+    },
+    {
+      "start": 3835.84,
+      "duration": 4.08,
+      "text": "appreciate it mate thanks for tuning in everyone we're gonna sign off we'll let ciao's get back"
+    },
+    {
+      "start": 3839.92,
+      "duration": 5.68,
+      "text": "it's pretty late there so you probably do for a nap so good night ciao thanks for joining us thank"
+    },
+    {
+      "start": 3845.6,
+      "duration": 7.76,
+      "text": "you Amy Rose thank you Daniel and we'll chat to you guys again soon cheers thank you"
+    },
+    {
+      "start": 3854.8,
+      "duration": 2.88,
+      "text": "you"
+    }
+  ]
+}

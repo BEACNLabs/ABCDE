@@ -1,0 +1,1028 @@
+{
+  "video_id": "x_1nAJEamDyvgJL",
+  "title": "📢Introducing Midnight - A new data protection blockchain🎙️",
+  "date": "2023-10-10",
+  "url": "https://x.com/i/spaces/1nAJEamDyvgJL",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.06,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 30.0,
+      "duration": 2.06,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 60.0,
+      "duration": 2.06,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 90.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 120.0,
+      "duration": 2.06,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 150.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 180.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 210.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 240.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 270.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 300.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 330.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 360.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 390.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 420.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 450.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 480.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 482.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 484.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 486.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 488.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 492.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 494.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 500.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 506.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 508.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 510.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 514.0,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 521.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 527.0,
+      "duration": 12.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 539.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 543.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 545.0,
+      "duration": 7.0,
+      "text": "I want to introduce our cohosts CEO and founder of IOG Charles Hoskinson and Midnight CEO around Brock."
+    },
+    {
+      "start": 552.0,
+      "duration": 5.0,
+      "text": "Well of course Charles needs no introduction for those of you new to our community."
+    },
+    {
+      "start": 557.0,
+      "duration": 14.0,
+      "text": "Iran joined the IOG family earlier this year to help lead and build out the business unit creating midnight the new data protection protocol we announced last year at Scott Fest gentlemen welcome."
+    },
+    {
+      "start": 571.0,
+      "duration": 3.0,
+      "text": "Thank you excited to be here."
+    },
+    {
+      "start": 574.0,
+      "duration": 2.0,
+      "text": "It's great to be here."
+    },
+    {
+      "start": 577.0,
+      "duration": 5.0,
+      "text": "We'd like to take a step back and first talk about why do we need midnight."
+    },
+    {
+      "start": 582.0,
+      "duration": 6.0,
+      "text": "So Charles do you want to share a little bit more about the story behind midnight."
+    },
+    {
+      "start": 588.0,
+      "duration": 13.0,
+      "text": "Oh absolutely you know actually midnight is is one of my favorite projects and we've been working on it now in the conceptual stage the prototype our D stage and now we're starting to get to the product level for almost five years."
+    },
+    {
+      "start": 602.0,
+      "duration": 11.0,
+      "text": "What's special about midnight is it's really a realization of kind of the model that we built card on for which is card on has this card on asset and settlement system."
+    },
+    {
+      "start": 613.0,
+      "duration": 2.0,
+      "text": "That's kind of the layer one."
+    },
+    {
+      "start": 615.0,
+      "duration": 7.0,
+      "text": "That's where or Boris lives an extended UTXO and plutus and really the intention there is that's like the best place in the world issue and asset."
+    },
+    {
+      "start": 622.0,
+      "duration": 6.0,
+      "text": "That's the best place of world to securely do smart contracts and to establish a secure consensus backbone."
+    },
+    {
+      "start": 628.0,
+      "duration": 3.0,
+      "text": "But it's not a service layer in that it does everything to everybody."
+    },
+    {
+      "start": 631.0,
+      "duration": 11.0,
+      "text": "So you have ventures like for example world mobile where they want to be a telco or maybe you have another venture like singularity where they want to be a big AI thing and eventually have a decentralized LOM or something like that."
+    },
+    {
+      "start": 642.0,
+      "duration": 3.0,
+      "text": "And it doesn't make a lot of sense to try to be everything to everybody."
+    },
+    {
+      "start": 645.0,
+      "duration": 11.0,
+      "text": "So we recognize very early on in 2016 this idea that you have to allow a service layer to form and that service layer basically is able to do interesting and very specialized things."
+    },
+    {
+      "start": 656.0,
+      "duration": 8.0,
+      "text": "So one of the things we recognized was that there really does need to be a system that kind of innovates in three different directions at the same time."
+    },
+    {
+      "start": 664.0,
+      "duration": 4.0,
+      "text": "So what about how Cardano innovated and scalability interoperability and governance."
+    },
+    {
+      "start": 668.0,
+      "duration": 12.0,
+      "text": "We needed to have a system that first it paid homage to all the advancements that were happening in the snark world which are some of the most exciting things you could see."
+    },
+    {
+      "start": 681.0,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 688.0,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 695.0,
+      "duration": 8.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 704.0,
+      "duration": 13.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 717.0,
+      "duration": 3.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 720.0,
+      "duration": 10.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 731.0,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 736.0,
+      "duration": 11.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 747.0,
+      "duration": 11.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 758.0,
+      "duration": 10.0,
+      "text": "And they're using it for example to mine Gemini and all these things for I or they use it to micro target you for ads and you don't own anything and you don't control that."
+    },
+    {
+      "start": 768.0,
+      "duration": 9.0,
+      "text": "So what's happening with GDPR and the self-serve and identity movement is that people are saying hey give me my data back I want to be in control of my identity my life."
+    },
+    {
+      "start": 777.0,
+      "duration": 2.0,
+      "text": "I want to be in control of my information."
+    },
+    {
+      "start": 779.0,
+      "duration": 4.0,
+      "text": "We see this realized with great products like brave for example and what they're trying to do with bats."
+    },
+    {
+      "start": 784.0,
+      "duration": 10.0,
+      "text": "Well the problem is there's no way to regulate this or govern this on a blockchain sense because we don't really understand how to combine those two concepts together yet when you look at the growth of the industry."
+    },
+    {
+      "start": 794.0,
+      "duration": 8.0,
+      "text": "This is where the greatest growth is going to be like trillions of dollars worth of assets are going to end up in our industry and they have to end up in this capacity."
+    },
+    {
+      "start": 802.0,
+      "duration": 8.0,
+      "text": "And then finally when you talk about that whole separation of an asset and settlement layer from a service layer you need to have a consensus model that allows you to do that."
+    },
+    {
+      "start": 811.0,
+      "duration": 15.0,
+      "text": "And so this is really the first case study in introducing a concept of partner chains where you're in a position where you have multi resource consensus so you can borrow security from Cardano but then you're also allowed to use additional consensus algorithms."
+    },
+    {
+      "start": 826.0,
+      "duration": 4.0,
+      "text": "So you'll see people say things like oh I'm proof of stake or I'm proof of work."
+    },
+    {
+      "start": 830.0,
+      "duration": 3.0,
+      "text": "I said well why do you have to separate your peanut butter and jelly."
+    },
+    {
+      "start": 833.0,
+      "duration": 1.0,
+      "text": "It'd be great to put them together."
+    },
+    {
+      "start": 834.0,
+      "duration": 2.0,
+      "text": "I like PB and J sandwiches."
+    },
+    {
+      "start": 836.0,
+      "duration": 4.0,
+      "text": "So how about we do proof of work and proof of stake at the same time or other components."
+    },
+    {
+      "start": 840.0,
+      "duration": 13.0,
+      "text": "So really what this does is it introduces this concept of Minotaur which is another piece of IP that we created years ago and it's a great piece of research that we and some professors at University of Illinois did together."
+    },
+    {
+      "start": 853.0,
+      "duration": 9.0,
+      "text": "And this will now bring that into the industry and allows us to have a much better service layer model than other competing ecosystems."
+    },
+    {
+      "start": 862.0,
+      "duration": 4.0,
+      "text": "And it kind of aligns all the incentives together towards interoperability."
+    },
+    {
+      "start": 866.0,
+      "duration": 10.0,
+      "text": "So it's it's from a technological viewpoint probably the most sophisticated product that input outputs ever worked on and it's the product of love the enormous amount of research here."
+    },
+    {
+      "start": 876.0,
+      "duration": 8.0,
+      "text": "And I dare say it's probably the first fourth generation cryptocurrency so cryptocurrency that inherits all those capabilities the last three generations."
+    },
+    {
+      "start": 884.0,
+      "duration": 10.0,
+      "text": "But it's the first to bring to the market multi resource consensus identity and snark technologies like roll ups and recursion and private smart contracts to bear."
+    },
+    {
+      "start": 894.0,
+      "duration": 16.0,
+      "text": "And I think this is the thing that is really going to supercharge our ability to move into completely new industries and kind of be the preferred bridge between trad fi and DeFi and allow us to talk about completely new concepts of intellectual property data economy and"
+    },
+    {
+      "start": 911.0,
+      "duration": 12.0,
+      "text": "these types of things. So it's a super exciting project and certainly the most complicated because there's just so much technology under the hood and it's really been the labor of love of an amazing team and amazing leadership, especially under Iran."
+    },
+    {
+      "start": 923.0,
+      "duration": 4.0,
+      "text": "He's built a great culture at night."
+    },
+    {
+      "start": 927.0,
+      "duration": 3.0,
+      "text": "Wonderful. Thank you so much for that overview Charles."
+    },
+    {
+      "start": 930.0,
+      "duration": 3.0,
+      "text": "I guess we should now discuss what is midnight."
+    },
+    {
+      "start": 934.0,
+      "duration": 10.0,
+      "text": "We know blockchains have been around for a while, but there have been concerns around the public nature of the technology with some saying that this has stifled its adoption."
+    },
+    {
+      "start": 944.0,
+      "duration": 5.0,
+      "text": "So, around, can you talk to us more about the technology behind midnight."
+    },
+    {
+      "start": 949.0,
+      "duration": 5.0,
+      "text": "Absolutely, Annie and excited to be here and share more details."
+    },
+    {
+      "start": 955.0,
+      "duration": 17.0,
+      "text": "As Charles laid out the vision of why we wanted to go and see how we can fulfill this vision and drive enterprise adoption. We understood that we needed to build a proposition that goes beyond what's available in the market today, because the regular elements or standard elements of"
+    },
+    {
+      "start": 973.0,
+      "duration": 15.0,
+      "text": "the centralization security and stability scalability are not enough. We needed to find how we can help enterprises deploy and use this technology. It's not just if you build it, they will come, but how do we make customers successful."
+    },
+    {
+      "start": 988.0,
+      "duration": 11.0,
+      "text": "So in that respect, we really looked at addressing some of the main pain points that enterprises see today with blockchain technology. First, we looked at confidentiality and sensitive data."
+    },
+    {
+      "start": 999.0,
+      "duration": 7.0,
+      "text": "No enterprise in their right mind is going to go and deploy that into the public sphere. They have to be protected."
+    },
+    {
+      "start": 1006.0,
+      "duration": 10.0,
+      "text": "We also looked at risks around service availability. You have to be able to access the resources when you need them. It's not enough that they are fast or scalable or great."
+    },
+    {
+      "start": 1016.0,
+      "duration": 6.0,
+      "text": "If they're not available, it doesn't mean anything. We needed to look at operating costs."
+    },
+    {
+      "start": 1023.0,
+      "duration": 11.0,
+      "text": "How do we can budget for what we're doing? How do we manage all the issues with tokens and wallets? And how do we support policies, business policies, whether they are for the business or regulatory compliance?"
+    },
+    {
+      "start": 1034.0,
+      "duration": 13.0,
+      "text": "We needed to do all that within the public chain infrastructure. So midnight is really trying to bring that all together to be a blockchain based technology that empowers data protection apps."
+    },
+    {
+      "start": 1047.0,
+      "duration": 10.0,
+      "text": "We want to help developers have the transparency of a public ledger, but at the same time, shield the sensitive data and use zero knowledge proofs and shielded tokens."
+    },
+    {
+      "start": 1057.0,
+      "duration": 7.0,
+      "text": "So looking back at what I just mentioned as main challenges, here's how midnight goes about to tackle them."
+    },
+    {
+      "start": 1065.0,
+      "duration": 17.0,
+      "text": "First, we built a data and metadata protection from the ground up. We wanted to keep both sensitive data protected so that participating parties can do what they need to do and also keep the participating activities and parties shielded as needed."
+    },
+    {
+      "start": 1082.0,
+      "duration": 9.0,
+      "text": "So we have both a public and a private ledger so you can do selective disclosure. You're getting essentially the best of both worlds."
+    },
+    {
+      "start": 1092.0,
+      "duration": 10.0,
+      "text": "Second, we needed to guarantee capacity. We wanted to have service availability when you need it. It's not enough that midnight is fast and it will be fast."
+    },
+    {
+      "start": 1102.0,
+      "duration": 8.0,
+      "text": "But imagine you building the fastest train possible, but if you can't get a ticket to that train, then it doesn't really matter how fast that train is."
+    },
+    {
+      "start": 1110.0,
+      "duration": 7.0,
+      "text": "We wanted to make sure you have access to the resources when you need them and then make sure that they're as fast as possible."
+    },
+    {
+      "start": 1118.0,
+      "duration": 14.0,
+      "text": "Third, we wanted to think about costs. We needed to really be innovative around our tokenomic design. We need to enable enterprises to know how much to budget for the next period when they're operating applications on midnight."
+    },
+    {
+      "start": 1133.0,
+      "duration": 11.0,
+      "text": "And we wanted to even give them the option to pay for that usage with fiat so they don't need to worry about holding crypto on their balance sheet or managing wallets."
+    },
+    {
+      "start": 1144.0,
+      "duration": 6.0,
+      "text": "They need to feel like this is yet another cloud service like anything else that they have out there."
+    },
+    {
+      "start": 1150.0,
+      "duration": 11.0,
+      "text": "And finally, we needed to be regulatory friendly. This is table stakes. We've got so many people covered today by privacy laws like GDPR,"
+    },
+    {
+      "start": 1161.0,
+      "duration": 9.0,
+      "text": "HIPAA, SOCKS, etc. We needed to enable DAPs that needed to have both the transparency and the compliance where is needed."
+    },
+    {
+      "start": 1170.0,
+      "duration": 7.0,
+      "text": "Shield whatever is needed, unshield whatever is not needed so they can be complied with whatever regulation is imposed on them."
+    },
+    {
+      "start": 1177.0,
+      "duration": 13.0,
+      "text": "So again, data protection for data and metadata, guaranteed capacity to ensure serviceability, predictable costs on a public chain with the option to pay with fiat."
+    },
+    {
+      "start": 1190.0,
+      "duration": 4.0,
+      "text": "And be regulatory friendly that meets business policies and compliance."
+    },
+    {
+      "start": 1194.0,
+      "duration": 8.0,
+      "text": "So you put all that together and you got something that is absolutely compelling for an enterprise to be able to roll out, deploy and use."
+    },
+    {
+      "start": 1202.0,
+      "duration": 9.0,
+      "text": "But we knew that was not going to be enough. It's not just to love the enterprises. We need to love our developers as well and make their life as easy as possible."
+    },
+    {
+      "start": 1211.0,
+      "duration": 6.0,
+      "text": "We didn't want to go into a domain specific language. We're using TypeScript for writing smart contracts."
+    },
+    {
+      "start": 1217.0,
+      "duration": 10.0,
+      "text": "This is one of the most widely available programming languages out there. We're going to provide plugins and tools and libraries for common use cases of smart contracts."
+    },
+    {
+      "start": 1227.0,
+      "duration": 11.0,
+      "text": "And we're going to build an amazing collaborative community from day one. We really feel all these things would come together to make something that the market would love, appreciate and adopt."
+    },
+    {
+      "start": 1239.0,
+      "duration": 9.0,
+      "text": "And I can't think enough. Charles and the team who've been working on this for so long as they brought this together and we're excited to see that in the market."
+    },
+    {
+      "start": 1248.0,
+      "duration": 10.0,
+      "text": "Thanks, Iran. The passion here is contagious. And it's always good to share some examples for those who are unfamiliar with such groundbreaking technology."
+    },
+    {
+      "start": 1258.0,
+      "duration": 7.0,
+      "text": "Charles, what are some of the use cases where you believe midnight will have a major impact on the world?"
+    },
+    {
+      "start": 1266.0,
+      "duration": 10.0,
+      "text": "Well, if you look at where the world is going, one of the biggest movements right now is rebuilding the entire world towards net zero. So a lot of people want to reduce carbon."
+    },
+    {
+      "start": 1276.0,
+      "duration": 12.0,
+      "text": "But really what they're talking about out of the hood is we want to rebuild business processes on a global basis towards a particular outcome where we remove or change things in our supply chains and our manufacturing processes towards particular at."
+    },
+    {
+      "start": 1288.0,
+      "duration": 8.0,
+      "text": "That really matter if your goals get rid of carbon or get rid of asbestos or get rid of CFCs or whatever that global treaty is."
+    },
+    {
+      "start": 1296.0,
+      "duration": 10.0,
+      "text": "You have to track stuff, monitor stuff, audit things. And so from a supply chain perspective, the issue is there's no real good way of getting supply chains blockchain quite together yet."
+    },
+    {
+      "start": 1306.0,
+      "duration": 9.0,
+      "text": "You know, there's been a lot of attempts with hyperledger fabric, for example, the famous deal that IBM did with Mariskin. They tried to pursue that."
+    },
+    {
+      "start": 1315.0,
+      "duration": 5.0,
+      "text": "And a litany of other false starts. But the reality is no one's cracked it yet."
+    },
+    {
+      "start": 1320.0,
+      "duration": 7.0,
+      "text": "And so when you talk about midnight, you say, well, data protection, data confidentiality, these types of things are regulating function."
+    },
+    {
+      "start": 1327.0,
+      "duration": 13.0,
+      "text": "We're not talking about compliance with necessarily the SEC or something like that. You're talking about, okay, a consortium of people get together and they want to prove that everybody in the supply chain is not lying."
+    },
+    {
+      "start": 1340.0,
+      "duration": 5.0,
+      "text": "They're actually being honest about what goes into the chain and how things move through it, who's touched it."
+    },
+    {
+      "start": 1345.0,
+      "duration": 12.0,
+      "text": "But you can't reveal on a public ledger all of that information or else you'll run into a situation where Samsung gets to know how many screens Apple is buying and producing for their iPhones."
+    },
+    {
+      "start": 1357.0,
+      "duration": 7.0,
+      "text": "Or you'll get to know your oil capacity if your shell and ExxonMobil now gets to know that or an oil trader gets to know that."
+    },
+    {
+      "start": 1364.0,
+      "duration": 7.0,
+      "text": "And so when you get to hedge fund, you get to know basically what the positions are of your competitors or these types of things."
+    },
+    {
+      "start": 1371.0,
+      "duration": 10.0,
+      "text": "So you can't disclose in a public global sense, but yet you need a public global infrastructure in order for everybody to play by that same set of rules."
+    },
+    {
+      "start": 1381.0,
+      "duration": 3.0,
+      "text": "So these are some examples. Another would be private medical records."
+    },
+    {
+      "start": 1384.0,
+      "duration": 4.0,
+      "text": "So one of the things we all want to do, I have a clinic, we have 4,000 patients."
+    },
+    {
+      "start": 1388.0,
+      "duration": 10.0,
+      "text": "I would love to be able to find a way to mine those medical records and work with other electronic medical records systems so we can ask population questions and treatment questions."
+    },
+    {
+      "start": 1398.0,
+      "duration": 13.0,
+      "text": "For example, how many of my patients have heart disease over the age of 50 who also suffer from diabetes and maybe they have mobility problems and what were the treatment outcomes based upon certain medication types."
+    },
+    {
+      "start": 1412.0,
+      "duration": 9.0,
+      "text": "That's a really expensive public health question to ask. And what if I'm able to just mine that get an answer to it, but I don't reveal any personally identifiable information of the people."
+    },
+    {
+      "start": 1421.0,
+      "duration": 7.0,
+      "text": "That's a great real life use case. It's worth trillions of dollars in aggregate across the entire world for drug development, public health decisions."
+    },
+    {
+      "start": 1428.0,
+      "duration": 4.0,
+      "text": "It ultimately makes us healthier and safer from a health care perspective."
+    },
+    {
+      "start": 1432.0,
+      "duration": 10.0,
+      "text": "Also, it enables us to share medical records and other things amongst each other without necessarily giving up the value of those underlying assets or the custody of those underlying assets."
+    },
+    {
+      "start": 1442.0,
+      "duration": 6.0,
+      "text": "But there's one thing that's important to understand about the use cases. None of these require a universal backdoor inside the system."
+    },
+    {
+      "start": 1448.0,
+      "duration": 12.0,
+      "text": "And I noticed early on when people were talking about midnight, there seemed to be this concept that there would be a compromised NARC or the government would actually have the ability to look at things inside the system."
+    },
+    {
+      "start": 1461.0,
+      "duration": 7.0,
+      "text": "That's not how you build these things. You build them just like Zcash was built or other things where it's a universal concern."
+    },
+    {
+      "start": 1468.0,
+      "duration": 7.0,
+      "text": "But the difference is because it's programmable, you, the application developer can decide to disclose your regime."
+    },
+    {
+      "start": 1475.0,
+      "duration": 9.0,
+      "text": "It's obviously you'd like to disclose if you're a corporation to members of your company, the business of your company, but you don't want your competitors to see that."
+    },
+    {
+      "start": 1484.0,
+      "duration": 4.0,
+      "text": "And so, you basically get to build those structures in a much easier way."
+    },
+    {
+      "start": 1488.0,
+      "duration": 11.0,
+      "text": "And as Aaron mentioned, doing that TypeScript with very familiar libraries and very familiar approaches means that you have a lot of developer productivity, the same type of productivity we have with normal web applications."
+    },
+    {
+      "start": 1499.0,
+      "duration": 14.0,
+      "text": "But then you gain all the hard stuff for free because that gets compiled down and kind of these elements of Kachina will take care of those types of things that make it really difficult practice to do zero knowledge cryptography."
+    },
+    {
+      "start": 1513.0,
+      "duration": 8.0,
+      "text": "I'm super excited about this because there's just so many things. Security tokens are another example where we want to treat stocks, but there's a broker dealing regime."
+    },
+    {
+      "start": 1521.0,
+      "duration": 12.0,
+      "text": "And so there has to be a third party that's involved in that. And that's just how regulation works. I'd love to see STOs on DEXs and trading there and have fully automated compliance on that side."
+    },
+    {
+      "start": 1533.0,
+      "duration": 15.0,
+      "text": "I'd love to see supply chain, especially on the ESG side. I'd love to see a litany of these types of use cases. Intellectual property is another example of licensing regime of the intellectual property where you can prove you know something, but you don't have to reveal what you know until people purchase it."
+    },
+    {
+      "start": 1548.0,
+      "duration": 12.0,
+      "text": "And then there's a secure way of transiting it. It's a super exciting next generation. And I think it's one of the biggest upgrades and enhancements to the broader Cardano ecosystem to have this service layer available."
+    },
+    {
+      "start": 1560.0,
+      "duration": 8.0,
+      "text": "And there are applications to be able to start being able to call that capability and use that capability amongst other ecosystems as well."
+    },
+    {
+      "start": 1568.0,
+      "duration": 15.0,
+      "text": "You know, the service layer is being designed to talk to Ethereum and Bitcoin and others. So it's really a universal stack for those private things that we want to do to bring blockchain into legacy business."
+    },
+    {
+      "start": 1583.0,
+      "duration": 4.0,
+      "text": "Wonderful. Those are some really powerful examples, Charles. Thank you."
+    },
+    {
+      "start": 1587.0,
+      "duration": 14.0,
+      "text": "I doubt that people will already be starting to think about how they can use midnight in their work or even their daily lives. And I understand that midnight is entering a really exciting time. It's testing phase."
+    },
+    {
+      "start": 1601.0,
+      "duration": 3.0,
+      "text": "And we're kicking it off with a DevNet campaign."
+    },
+    {
+      "start": 1604.0,
+      "duration": 3.0,
+      "text": "Aron, can you tell us more about that?"
+    },
+    {
+      "start": 1608.0,
+      "duration": 15.0,
+      "text": "So you can hear the excitement in my voice. We're finally bringing it to market. The technology is absolutely beautiful. Not trying to steal some of the steep jobs kind of nomenclature, but it's just amazing to see what the team has been able to put in place."
+    },
+    {
+      "start": 1623.0,
+      "duration": 13.0,
+      "text": "And we're rolling out a DevNet soon and we're going to start giving people access to our future main technology. Now, there's a roadmap well beyond this with DevNet coming this year, test net early next year, and we're going to follow up with"
+    },
+    {
+      "start": 1636.0,
+      "duration": 11.0,
+      "text": "the main net launch. But we're going to just gradually start exposing more and more of the technology that we've built and tested in-house and see how that rolls out into the market."
+    },
+    {
+      "start": 1647.0,
+      "duration": 4.0,
+      "text": "So I would call on everyone."
+    },
+    {
+      "start": 1651.0,
+      "duration": 12.0,
+      "text": "Come to our website. It's midnight.network. Again, midnight.network and sign up if you're excited and want to come and use and try out our DevNet."
+    },
+    {
+      "start": 1663.0,
+      "duration": 11.0,
+      "text": "Registration is open this October by the end of October. And we've already received hundreds of not a thousand. I mean, this is just unbelievable flow since we opened it up."
+    },
+    {
+      "start": 1674.0,
+      "duration": 13.0,
+      "text": "Amazing ideas already and asks from people to come on down and do things. We're slightly overwhelmed, but we hope to cater to all of you and have all of you come and join this fantastic case."
+    },
+    {
+      "start": 1687.0,
+      "duration": 12.0,
+      "text": "So, midnight.network and also follow us obviously on Twitter or X for the latest news, releases, updates, the usual stuff. So really excited about this."
+    },
+    {
+      "start": 1699.0,
+      "duration": 6.0,
+      "text": "Thanks, Iran. For anyone interested in participating, we're also including the links below in the thread."
+    },
+    {
+      "start": 1705.0,
+      "duration": 4.0,
+      "text": "Okay, so now we have a few minutes left. Let's dive into some questions."
+    },
+    {
+      "start": 1709.0,
+      "duration": 8.0,
+      "text": "As a reminder, we won't be able to take questions live given we're short on time, but we've grabbed a few from the community ahead of time. So let's dive in."
+    },
+    {
+      "start": 1717.0,
+      "duration": 9.0,
+      "text": "Charles, the first question is for you. In the past, you've referred to midnight as a side chain of Cardano. Can you say more on that?"
+    },
+    {
+      "start": 1727.0,
+      "duration": 7.0,
+      "text": "As I mentioned in earlier remarks, there's this concept of an asset and settlement layer, which is what Cardano is now."
+    },
+    {
+      "start": 1734.0,
+      "duration": 6.0,
+      "text": "Next year, you kind of start opening up that paradigm of service layers in these resource-based networks."
+    },
+    {
+      "start": 1740.0,
+      "duration": 5.0,
+      "text": "What they do is they basically give you the ability to do completely different things."
+    },
+    {
+      "start": 1745.0,
+      "duration": 8.0,
+      "text": "And so different transaction logic, different virtual machine notion, different accounting notion, different network stack, different notion of consensus."
+    },
+    {
+      "start": 1753.0,
+      "duration": 8.0,
+      "text": "So once you have that, what you can do is you can deviate the paradigm. So maybe determinism is not the most important thing."
+    },
+    {
+      "start": 1761.0,
+      "duration": 7.0,
+      "text": "Or maybe you want ultra high performance and fast finality. Maybe you want a different data availability model."
+    },
+    {
+      "start": 1768.0,
+      "duration": 8.0,
+      "text": "As a developer, maybe you want different languages or a different workflow, or maybe you want special provisions for event oriented programming or these types of things."
+    },
+    {
+      "start": 1777.0,
+      "duration": 9.0,
+      "text": "Well, the problem is that if we report all of that on the Cardano main chain, the issue there is that would conflate or make difficult some of the security guarantees that the entire system has."
+    },
+    {
+      "start": 1786.0,
+      "duration": 9.0,
+      "text": "That we've worked for over seven years to preserve and protect. But you could do this on a side chain because that's a encapsulated thing."
+    },
+    {
+      "start": 1795.0,
+      "duration": 10.0,
+      "text": "And what we're doing with midnight is not only developing this amazing technology stack, but we're also building at the same time, a side chain framework that will enable people to parameterize and instillize their own."
+    },
+    {
+      "start": 1805.0,
+      "duration": 6.0,
+      "text": "And it's instantiate that build on top of that and deploy their own side chains with custom logic."
+    },
+    {
+      "start": 1811.0,
+      "duration": 5.0,
+      "text": "And this is something we thought about it for almost eight years now, ever since the score X days."
+    },
+    {
+      "start": 1816.0,
+      "duration": 15.0,
+      "text": "So it's really exciting because you kind of get a two for one. You get this whole framework that the industry as a whole can use and all of our community can use for very well defined services that they want to offer, like the world mobiles or the data protection that we're doing with midnight."
+    },
+    {
+      "start": 1831.0,
+      "duration": 8.0,
+      "text": "But then also at the same time, we now gain all these brand new capabilities with Cardano that push Cardano to be the most advanced cryptocurrency in the world."
+    },
+    {
+      "start": 1839.0,
+      "duration": 9.0,
+      "text": "Why? Because we get everything that we currently have, but then we get other paradigms that we can put on that have been built up and developed across the broader cryptocurrency ecosystem."
+    },
+    {
+      "start": 1848.0,
+      "duration": 7.0,
+      "text": "So it's kind of like the bork, you know, you go around and start assimilating things and then some point you at all their technological distinctiveness to your own."
+    },
+    {
+      "start": 1855.0,
+      "duration": 5.0,
+      "text": "That's effectively what we're doing here."
+    },
+    {
+      "start": 1860.0,
+      "duration": 8.0,
+      "text": "Thanks Charles around question for you. Do you have to be a part of the Cardano community to use midnight."
+    },
+    {
+      "start": 1868.0,
+      "duration": 9.0,
+      "text": "The technology is open to everyone and I mean everyone from all ecosystems, Bitcoin, Ethereum, whatever it is web to web three."
+    },
+    {
+      "start": 1877.0,
+      "duration": 10.0,
+      "text": "We want to design midnight to be accessible for all really our passion is being focused on the customers and making the customer successful."
+    },
+    {
+      "start": 1887.0,
+      "duration": 11.0,
+      "text": "That's where we're going. That's what we are determined to do. And I can't wait to share more of that with you in the upcoming period."
+    },
+    {
+      "start": 1898.0,
+      "duration": 7.0,
+      "text": "Wonderful. These are great questions and thank you to everyone who reached out. Unfortunately, that's all the time we have for today."
+    },
+    {
+      "start": 1905.0,
+      "duration": 7.0,
+      "text": "So we're going to encourage you to follow midnight on X, formerly known as Twitter and LinkedIn to stay up to date on the latest developments."
+    },
+    {
+      "start": 1912.0,
+      "duration": 6.0,
+      "text": "And if you want to share any ideas or questions with the midnight team, please feel free to do so there."
+    },
+    {
+      "start": 1918.0,
+      "duration": 6.0,
+      "text": "You also can find a slew of resources on their bio in those sections."
+    },
+    {
+      "start": 1924.0,
+      "duration": 7.0,
+      "text": "Thank you again to Charles in Iran for joining us and see y'all next time where Charles will be sitting down with the LACE team."
+    },
+    {
+      "start": 1931.0,
+      "duration": 2.0,
+      "text": "Thank you everybody for joining today."
+    },
+    {
+      "start": 1934.0,
+      "duration": 9.0,
+      "text": "And one last thing everybody, please, please, please, if you want to see us in person come and visit us at the Cardano Summit that we're having over in Dubai will be there."
+    },
+    {
+      "start": 1943.0,
+      "duration": 7.0,
+      "text": "Iran will be there and the night team will be there. Lots of special cool stuff that's coming. And this is really a true dev net."
+    },
+    {
+      "start": 1950.0,
+      "duration": 7.0,
+      "text": "So we're super excited to see what people build, what they what they come up with. And we're going to learn just as much in this process."
+    },
+    {
+      "start": 1957.0,
+      "duration": 9.0,
+      "text": "And we're super excited to see how this paradigm is used. This is the first time it's ever really been done this way in the industry and this roll up of different features in the industry."
+    },
+    {
+      "start": 1966.0,
+      "duration": 11.0,
+      "text": "And there's a lot of love and passion that went into it. So your feedback is valuable, not just all of us, but to me personally, I just would love to see if you like what we got."
+    },
+    {
+      "start": 1977.0,
+      "duration": 3.0,
+      "text": "It's we think a pretty good stew."
+    },
+    {
+      "start": 1980.0,
+      "duration": 3.0,
+      "text": "Love it. All right, sounds good. Thank you everybody for your time."
+    },
+    {
+      "start": 1983.0,
+      "duration": 2.0,
+      "text": "Be well and have a great day."
+    }
+  ]
+}

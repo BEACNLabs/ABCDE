@@ -1,0 +1,2538 @@
+{
+  "video_id": "x_1mrGmkdlkpzxy",
+  "title": "Bulls, Bears, and Blockchain: BakerHostetler Fireside Chat Series",
+  "date": "2022-10-25",
+  "url": "https://x.com/i/spaces/1mrGmkdlkpzxy",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.06,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 30.0,
+      "duration": 2.06,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 60.0,
+      "duration": 2.06,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 90.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 150.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 180.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 210.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 240.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 270.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 300.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 330.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 332.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 334.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 336.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 338.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 340.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 342.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 344.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 348.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 350.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 354.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 358.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 388.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 418.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 420.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 422.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 424.0,
+      "duration": 4.0,
+      "text": "Good evening everybody thanks for joining I think we'll go ahead and get started."
+    },
+    {
+      "start": 428.0,
+      "duration": 2.0,
+      "text": "So welcome to"
+    },
+    {
+      "start": 430.0,
+      "duration": 4.0,
+      "text": "Bulls Bears and Blockchain which is Baker-Hoss Settlers Fireside Chat Series."
+    },
+    {
+      "start": 434.0,
+      "duration": 2.0,
+      "text": "Each of our"
+    },
+    {
+      "start": 436.0,
+      "duration": 4.0,
+      "text": "fireside chats addresses the latest developments impacting our capital markets"
+    },
+    {
+      "start": 440.0,
+      "duration": 4.0,
+      "text": "and their participants in the blockchain industry and will be on a variety of"
+    },
+    {
+      "start": 444.0,
+      "duration": 2.0,
+      "text": "platforms such as Twitter Spaces and Zoom."
+    },
+    {
+      "start": 446.0,
+      "duration": 2.0,
+      "text": "So I'm your"
+    },
+    {
+      "start": 448.0,
+      "duration": 4.0,
+      "text": "your host for today's kickoff event Teresa Goode-Gian, a partner at Baker-Hoss Settlers"
+    },
+    {
+      "start": 452.0,
+      "duration": 4.0,
+      "text": "and our headliner for this series launch is Peri and Boring."
+    },
+    {
+      "start": 456.0,
+      "duration": 4.0,
+      "text": "She is the founder and the CEO of the Chamber of Digital Commerce."
+    },
+    {
+      "start": 460.0,
+      "duration": 6.0,
+      "text": "So thank you for listening this evening you can tweet us your questions during this event and you can also join into conversation."
+    },
+    {
+      "start": 466.0,
+      "duration": 7.0,
+      "text": "So as I mentioned I'm a partner at Baker-Hoss Settlers one of the nation's largest law firms with a robust practice in"
+    },
+    {
+      "start": 473.0,
+      "duration": 6.0,
+      "text": "blockchain technologies and digital assets and white collar investigations and securities enforcement and litigation."
+    },
+    {
+      "start": 479.0,
+      "duration": 6.0,
+      "text": "So I myself I have a broad securities litigation investigations practice"
+    },
+    {
+      "start": 485.0,
+      "duration": 4.0,
+      "text": "and I represent people in securities enforcement and other government"
+    },
+    {
+      "start": 489.0,
+      "duration": 6.0,
+      "text": "investigations and my corporate practice is primarily with blockchain companies and guiding companies to"
+    },
+    {
+      "start": 495.0,
+      "duration": 7.0,
+      "text": "launch compliant networks and digital assets and I was previously counsel in the SEC's office at the general council."
+    },
+    {
+      "start": 502.0,
+      "duration": 4.0,
+      "text": "I am thrilled to talk this evening with Peri and Boring."
+    },
+    {
+      "start": 506.0,
+      "duration": 8.0,
+      "text": "She has been named one of America's top 50 women in tech by Forbes and one of the 10 most influential people in blockchain by Coindesk."
+    },
+    {
+      "start": 514.0,
+      "duration": 5.0,
+      "text": "She leads the world's largest trade association representing the blockchain industry."
+    },
+    {
+      "start": 519.0,
+      "duration": 7.0,
+      "text": "The mission of the Chamber of Digital Commerce is to promote the acceptance and the use of digital assets and blockchain based technologies."
+    },
+    {
+      "start": 526.0,
+      "duration": 2.0,
+      "text": "So let's get into this. Hi Peri-Ann."
+    },
+    {
+      "start": 528.0,
+      "duration": 9.0,
+      "text": "Hey, Theresa. It's awesome to be here for our inaugural Baker-Hoss Settler chat."
+    },
+    {
+      "start": 537.0,
+      "duration": 3.0,
+      "text": "We've got a lot of stuff to talk about. So let's jump in."
+    },
+    {
+      "start": 540.0,
+      "duration": 2.0,
+      "text": "Absolutely. We do."
+    },
+    {
+      "start": 542.0,
+      "duration": 15.0,
+      "text": "Now I know that with the Chamber's eight year history it would be a lot to describe but I think the listeners would be really interested as I am to know why you created the Chamber in the first place before we jump into all the substance."
+    },
+    {
+      "start": 557.0,
+      "duration": 6.0,
+      "text": "This is like such an existential question of just my existence on Planet Earth."
+    },
+    {
+      "start": 563.0,
+      "duration": 12.0,
+      "text": "But I grew up in Central Florida and I was studying economics at the University of Florida during the 2008 financial crisis, which really rocked my community."
+    },
+    {
+      "start": 575.0,
+      "duration": 4.0,
+      "text": "My family and everybody knew was impacted by that."
+    },
+    {
+      "start": 579.0,
+      "duration": 3.0,
+      "text": "So I really kind of studied economics."
+    },
+    {
+      "start": 582.0,
+      "duration": 4.0,
+      "text": "I understand what's going on in the economy during this historic moment."
+    },
+    {
+      "start": 586.0,
+      "duration": 14.0,
+      "text": "And what I learned was really upsetting. I learned about how our financial system works and how the monetary system works and how DC works."
+    },
+    {
+      "start": 600.0,
+      "duration": 9.0,
+      "text": "And I felt that this really wasn't commensurate with the values that I was brought up in my community back in Florida."
+    },
+    {
+      "start": 610.0,
+      "duration": 20.0,
+      "text": "So I moved to DC to devote my career to fighting for economic and public policies that would promote a sound and safe and sustainable monetary and financial system."
+    },
+    {
+      "start": 630.0,
+      "duration": 18.0,
+      "text": "So I interned at the White House and I worked on Capitol Hill and I was fighting for an advocating for things like auditing the Fed and competing currencies and other things to create a more sound financial system."
+    },
+    {
+      "start": 649.0,
+      "duration": 3.0,
+      "text": "And on that journey, I learned about Bitcoin."
+    },
+    {
+      "start": 652.0,
+      "duration": 7.0,
+      "text": "And I learned about Bitcoin in pretty early days. I first heard about this in like 2011 timeframe."
+    },
+    {
+      "start": 659.0,
+      "duration": 9.0,
+      "text": "And I kind of had to just study it on my own for a little bit. We didn't have the type of resources back then that we had today."
+    },
+    {
+      "start": 668.0,
+      "duration": 9.0,
+      "text": "But eventually I came to the conclusion that all the things from a policy perspective that I was fighting for, you could just enable people to have that."
+    },
+    {
+      "start": 677.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 683.0,
+      "duration": 12.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 695.0,
+      "duration": 3.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 699.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 703.0,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 708.0,
+      "duration": 7.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 715.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 721.0,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 726.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 730.0,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 735.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 737.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 743.0,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 748.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 754.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 760.0,
+      "duration": 5.0,
+      "text": "So I think this is an absolutely critical time for our industry."
+    },
+    {
+      "start": 765.0,
+      "duration": 10.0,
+      "text": "And the policy considerations are going to impact how businesses and other people can interact with this technology and build on it for years to come."
+    },
+    {
+      "start": 775.0,
+      "duration": 6.0,
+      "text": "Yeah, that's so fascinating. It's like you had a crystal ball, you know, back in 2011."
+    },
+    {
+      "start": 781.0,
+      "duration": 12.0,
+      "text": "And I think not many people at that point were thinking about the policy implications that this would have on this technology and also just really how revolutionary the technology was."
+    },
+    {
+      "start": 793.0,
+      "duration": 6.0,
+      "text": "It seems like so few people really kind of got it or even heard of it, right?"
+    },
+    {
+      "start": 799.0,
+      "duration": 3.0,
+      "text": "And so now."
+    },
+    {
+      "start": 802.0,
+      "duration": 2.0,
+      "text": "Yeah, we're still like figuring that out."
+    },
+    {
+      "start": 804.0,
+      "duration": 3.0,
+      "text": "You know, it's like we're in the early days of the internet."
+    },
+    {
+      "start": 807.0,
+      "duration": 8.0,
+      "text": "You know, when the internet was first created, I don't think anybody could have predicted how much the internet has completely changed our way of life."
+    },
+    {
+      "start": 815.0,
+      "duration": 5.0,
+      "text": "And I think Bitcoin and crypto and blockchains are going to be the same."
+    },
+    {
+      "start": 820.0,
+      "duration": 6.0,
+      "text": "And we're still in like really early days. We don't we don't have anything to solidify the policy framework for this technology."
+    },
+    {
+      "start": 826.0,
+      "duration": 10.0,
+      "text": "And once you have that, then that's going to invite more institutional adoption and investment further build out the infrastructure needed to take this to mass adoption."
+    },
+    {
+      "start": 836.0,
+      "duration": 22.0,
+      "text": "So I don't think anybody can really predict where this is going, but I think this is freedom enabling technology and anything that gives people a tool to exercise their freedoms and other fundamental rights is something that is going to be widely adopted"
+    },
+    {
+      "start": 858.0,
+      "duration": 5.0,
+      "text": "and have tremendous value for societies around the world."
+    },
+    {
+      "start": 863.0,
+      "duration": 7.0,
+      "text": "Yeah, I mean, I think that that's a really good point. And also the things that this technology is a locks."
+    },
+    {
+      "start": 870.0,
+      "duration": 7.0,
+      "text": "And so some of the things that I've seen people come up with being able to use blockchain technology is just just fascinating."
+    },
+    {
+      "start": 877.0,
+      "duration": 8.0,
+      "text": "And I can't think of any other way that you would be able to do it in such like a peer to peer manner, right?"
+    },
+    {
+      "start": 885.0,
+      "duration": 6.0,
+      "text": "Without all the intermediaries and not all the intermediaries are always needed, right?"
+    },
+    {
+      "start": 891.0,
+      "duration": 6.0,
+      "text": "And so people are able to come up with these creative new solutions for things because of the technology."
+    },
+    {
+      "start": 897.0,
+      "duration": 4.0,
+      "text": "And in your right, I think we are at a very early stage."
+    },
+    {
+      "start": 901.0,
+      "duration": 17.0,
+      "text": "But in terms of the policy, I mean, what are kind of what are you seeing and I'm happy to chime into with the things that I'm seeing with the policy with crypto and blockchain in this space right now in DC?"
+    },
+    {
+      "start": 918.0,
+      "duration": 8.0,
+      "text": "What is a lot going on? I mean, maybe just starting at the top with the executive branch."
+    },
+    {
+      "start": 926.0,
+      "duration": 17.0,
+      "text": "Earlier this year, we got the first executive order on digital assets and it was what the White House staff called the starting gun to developing the regulatory framework for digital assets about a month ago."
+    },
+    {
+      "start": 944.0,
+      "duration": 12.0,
+      "text": "So that's been like maybe six months underway. The executive order had all the agencies, the bell fees reports, a bunch of those reports have come in and then the White House issued another framework."
+    },
+    {
+      "start": 956.0,
+      "duration": 7.0,
+      "text": "I'm about a month ago, which kind of reiterated the text in the original, but then added a little bit more."
+    },
+    {
+      "start": 963.0,
+      "duration": 5.0,
+      "text": "So the executive order process isn't done."
+    },
+    {
+      "start": 968.0,
+      "duration": 4.0,
+      "text": "So there's a lot of recommendations throughout all of these reports."
+    },
+    {
+      "start": 972.0,
+      "duration": 5.0,
+      "text": "And I think a lot of that is ultimately going to get kicked over to Congress."
+    },
+    {
+      "start": 977.0,
+      "duration": 5.0,
+      "text": "Recommendations for Congress to then draft a bill and put into legislation."
+    },
+    {
+      "start": 982.0,
+      "duration": 4.0,
+      "text": "Meanwhile, there's already a lot of legislative efforts underway."
+    },
+    {
+      "start": 986.0,
+      "duration": 3.0,
+      "text": "The EO, I think was about five years late."
+    },
+    {
+      "start": 989.0,
+      "duration": 7.0,
+      "text": "We, a lot of things, the executive order kind of outlined of like this is going to be a critical technology."
+    },
+    {
+      "start": 996.0,
+      "duration": 9.0,
+      "text": "And so it's going to be a very big impact on the technology industry and the financial industry and we should continue to lead like duh, but you know, it took you kind of five years to get there."
+    },
+    {
+      "start": 1005.0,
+      "duration": 2.0,
+      "text": "But that's here nor there."
+    },
+    {
+      "start": 1007.0,
+      "duration": 13.0,
+      "text": "So Congress has been moving a lot quicker than the executive office and there's already some very significant legislative efforts for regulatory oversight of this phase."
+    },
+    {
+      "start": 1021.0,
+      "duration": 7.0,
+      "text": "I guess the main ones would be the Lumish Gillibrand bill. We have one of the drafters on. I see Tyler's on here. Hey, Tyler."
+    },
+    {
+      "start": 1028.0,
+      "duration": 15.0,
+      "text": "So we have Tyler maybe give me a few of that if we want to just put him on the spot, but there's the Lumish Gillibrand bill and then there's also the health ag committee bill, which gives thought market oversight to the CFTC."
+    },
+    {
+      "start": 1043.0,
+      "duration": 3.0,
+      "text": "And then there's stablecoin legislation."
+    },
+    {
+      "start": 1046.0,
+      "duration": 10.0,
+      "text": "I think those are kind of the big, the big more comprehensive bill. So there's been over 70 pieces of legislation introduced related to crypto or blockchain, just this Congress."
+    },
+    {
+      "start": 1056.0,
+      "duration": 9.0,
+      "text": "By the way, we're in a lame dog. I don't really think much is going to get done between now and the end of the year and then next year starts a whole new Congress."
+    },
+    {
+      "start": 1065.0,
+      "duration": 7.0,
+      "text": "So there's a lot of activity, but you know what, how much about kind of make it into law, probably not much of any."
+    },
+    {
+      "start": 1072.0,
+      "duration": 14.0,
+      "text": "And then there's the efforts within the regulatory agencies themselves. And I would argue that the mass majority of that activity is enforcement focused, which is, I think it's not kind of on par with what the, you know, kind of started with."
+    },
+    {
+      "start": 1086.0,
+      "duration": 11.0,
+      "text": "We need to ensure we have competitiveness for the space. And when you take an enforcement first approach without having regulatory clarity that creates a lot of challenges for business."
+    },
+    {
+      "start": 1097.0,
+      "duration": 14.0,
+      "text": "And so, I think that's a big part of where we are now as an industry and why the policy considerations have been so fundamental and center stage for our space."
+    },
+    {
+      "start": 1111.0,
+      "duration": 15.0,
+      "text": "Yeah, I know some of my clients have been really the fear of this enforcement regime is really scare them offshore. And so I think we are losing some really great technologies and some really great companies that could be in the US."
+    },
+    {
+      "start": 1126.0,
+      "duration": 20.0,
+      "text": "Because of the regulatory uncertainty and the aggressive enforcement stance. You know, and it's great if Tyler does want to pipe up because one of the like parts of the Lomis Gillibrand bill that I am particularly personally interested in is the introduction of a new asset class, the ancillary asset."
+    },
+    {
+      "start": 1146.0,
+      "duration": 9.0,
+      "text": "And so, you know, I think that because the way that digital assets are different digital assets are created."
+    },
+    {
+      "start": 1155.0,
+      "duration": 12.0,
+      "text": "There are and how they evolve. They don't always easily fit into, you know, this is a commodity or security or property or, you know, currency and all the different overlapping jurisdictions."
+    },
+    {
+      "start": 1168.0,
+      "duration": 11.0,
+      "text": "And for some it does seem like you need a separate asset class. So that's something that's really been interesting to me. And I thought was pretty insightful that came out of that piece of legislation."
+    },
+    {
+      "start": 1179.0,
+      "duration": 2.0,
+      "text": "And I think really helpful."
+    },
+    {
+      "start": 1184.0,
+      "duration": 10.0,
+      "text": "All right, it looks like Tyler's now I invited him to speak. Yeah, I mean, I think the Lomis Gillibrand bill has really put a massive marker down in Congress."
+    },
+    {
+      "start": 1194.0,
+      "duration": 9.0,
+      "text": "And it's got bipartisan support, which I think is absolutely critical. So there's been just a lot of great work from Lomis's office."
+    },
+    {
+      "start": 1204.0,
+      "duration": 8.0,
+      "text": "Tyler, I guess what do you see any update on the bill? Like where I mean we're reaching the kind of the last couple weeks of the legislative session."
+    },
+    {
+      "start": 1212.0,
+      "duration": 7.0,
+      "text": "What's the future for the responsible financial innovation act?"
+    },
+    {
+      "start": 1220.0,
+      "duration": 8.0,
+      "text": "Well, super good question. And thanks for the opportunity, Perry Ann really appreciate it. And thanks for the shout out for Senator Lomis."
+    },
+    {
+      "start": 1228.0,
+      "duration": 9.0,
+      "text": "You know, as you know, because you participated and helped us through the process of drafting Lomis Gillibrand."
+    },
+    {
+      "start": 1237.0,
+      "duration": 11.0,
+      "text": "It's been a long road and Senator Lomis is still out there working her tail off on top of visiting with groups like yours, the digital chamber and, you know, the different organizations across the other side."
+    },
+    {
+      "start": 1248.0,
+      "duration": 2.0,
+      "text": "And I think the other thing that I'm going to talk about is the"
+    },
+    {
+      "start": 1250.0,
+      "duration": 17.0,
+      "text": "organizations across the hills right now are main focus and concentration is if there is focus on other piece of legislation, as I'm sure you know, there is quite a bit on the staff and our Bozeman portion is making sure that that piece of legislation does as little harm as possible as far as our existing"
+    },
+    {
+      "start": 1268.0,
+      "duration": 11.0,
+      "text": "industries and makes it possible for, you know, any kind of industries move towards innovation. That's her big focus is making sure that the federal government does no harm."
+    },
+    {
+      "start": 1279.0,
+      "duration": 7.0,
+      "text": "As you can guess, I think we both kind of come from the same school of thought on the federal government doing harm."
+    },
+    {
+      "start": 1286.0,
+      "duration": 10.0,
+      "text": "That's a big task. That's a big lift. And she's been scooting all over the United States in her efforts during this recess, trying to make sure that the federal government is doing it's not."
+    },
+    {
+      "start": 1296.0,
+      "duration": 17.0,
+      "text": "And she's really, we might be in recess, but that just means her staff kind of gets to take a break while she hustles around the United States. So it's, you know, getting ready to refile next January in her partnership with Senator Gillibrand."
+    },
+    {
+      "start": 1314.0,
+      "duration": 12.0,
+      "text": "But also her big look right now is looking towards the house as far as who can get their arms around this because as you know, it's a big lift that ancillary asset portion that was brought up by Teresa."
+    },
+    {
+      "start": 1326.0,
+      "duration": 16.0,
+      "text": "That is a big part of it. And that is a big hole that we see in other pieces of legislation is there's other folks out there saying, you know, this is this is a commodity, this is a security, but without definitions."
+    },
+    {
+      "start": 1342.0,
+      "duration": 10.0,
+      "text": "And we believe, you know, thanks to Senator Lummister's guidance that that definitions are important and they should be laid down by by Congress."
+    },
+    {
+      "start": 1352.0,
+      "duration": 13.0,
+      "text": "I don't believe that anybody's a huge fan of of of an agency just shooting from the hip. Those definitions belong to Congress and that is that is the biggest."
+    },
+    {
+      "start": 1365.0,
+      "duration": 13.0,
+      "text": "Yeah. And you know, one of the things I really like that you were talking about too with that ancillary asset is, you know, in something Perien and I have talked about before is how important it is to go back to what is the underlying purpose of this?"
+    },
+    {
+      "start": 1378.0,
+      "duration": 16.0,
+      "text": "Like, why do we even have this in the first place? And are we fulfilling that purpose? And I think one of the things that struck me and was was really, I think so important with the ancillary asset is it gets to what is the underlying purpose of the of the securities laws,"
+    },
+    {
+      "start": 1394.0,
+      "duration": 14.0,
+      "text": "which is a disclosure regime, right? And it's like, you know, for a lot of these assets that are on their way to decentralization, maybe not fully decentralized, have some security as type of aspects to them."
+    },
+    {
+      "start": 1408.0,
+      "duration": 11.0,
+      "text": "There you can't comply with the disclosure regime, that owner is disclosure regime. It's literally impossible because the information asymmetry is not there. There is no material non public information."
+    },
+    {
+      "start": 1419.0,
+      "duration": 14.0,
+      "text": "And so, you know, to force somebody to totally change their business construct, to be able to comply with a disclosure regime that they wouldn't be able to comply with."
+    },
+    {
+      "start": 1433.0,
+      "duration": 13.0,
+      "text": "And force information asymmetry basically to occur, you know, doesn't make any sense. So it's like, I really applaud that, especially that aspect of it to look at it."
+    },
+    {
+      "start": 1446.0,
+      "duration": 6.0,
+      "text": "What is it and how do we fulfill the whole purpose of the disclosure regime?"
+    },
+    {
+      "start": 1452.0,
+      "duration": 5.0,
+      "text": "That was really obviously made a huge impact on me."
+    },
+    {
+      "start": 1457.0,
+      "duration": 9.0,
+      "text": "Well, you know, it's kind of an interesting, Senator Lomas likes to call her kind of a stair step regime, because you're absolutely spot on."
+    },
+    {
+      "start": 1467.0,
+      "duration": 16.0,
+      "text": "There's a lot of entities out there that it would change their entire way of doing business. And it would honestly, it would wreck a lot of businesses by immediately dumping into one classification or another because of the decentralized nature of this of this space."
+    },
+    {
+      "start": 1483.0,
+      "duration": 8.0,
+      "text": "And it is, I mean, I guess we say a lot of different posts about you're a security. We're not a security and all these things."
+    },
+    {
+      "start": 1492.0,
+      "duration": 7.0,
+      "text": "And the reality is that kind of line of thought exists in a nature, until which there's no direction from Congress."
+    },
+    {
+      "start": 1499.0,
+      "duration": 8.0,
+      "text": "All of a sudden, if you could imagine Lomas, Jill O'Brien passing them all, that'd be great. It'd be wonderful. It'd be really good for me because I could rest a little bit."
+    },
+    {
+      "start": 1507.0,
+      "duration": 4.0,
+      "text": "Senator Lomas could get off the road a little bit."
+    },
+    {
+      "start": 1511.0,
+      "duration": 10.0,
+      "text": "The big hook on that on why that would be so important is because under those classifications, it wouldn't be about lawsuits with the SEC anymore."
+    },
+    {
+      "start": 1521.0,
+      "duration": 7.0,
+      "text": "It'd be filling out a few pieces of paperwork and calling it a day, and you're welcome to do business in the United States without any gray area."
+    },
+    {
+      "start": 1528.0,
+      "duration": 9.0,
+      "text": "Regardless, if you're a security, a commodity or an ancillary asset. And so, you know, any and all is a win in my regard on that."
+    },
+    {
+      "start": 1538.0,
+      "duration": 14.0,
+      "text": "On the disclosure piece. So our team at the Chamber, we just published a report last month called the crypto conundrum, why the SEC won't approve a spot that coined ETF."
+    },
+    {
+      "start": 1552.0,
+      "duration": 13.0,
+      "text": "And this is one very specific example of where the SEC has not acted within its mandate. So for the securities regulators like Teresa on the phone."
+    },
+    {
+      "start": 1566.0,
+      "duration": 10.0,
+      "text": "The 1934 act outlines the SEC's authority and how it's supposed to operate and it gets its authority from Congress, obviously."
+    },
+    {
+      "start": 1576.0,
+      "duration": 11.0,
+      "text": "And the SEC is it's a disclosure regulator. It's not a merit regulator. Its job is not to pick winners and losers."
+    },
+    {
+      "start": 1588.0,
+      "duration": 13.0,
+      "text": "And with our industry and specifically with with Bitcoin ETF spot, the cleaning, tough products. This is an area where the SEC has acted as a merit regulator."
+    },
+    {
+      "start": 1601.0,
+      "duration": 12.0,
+      "text": "And this has implications for the entire capital markets industry. If it's not kept in check and there's been very little oversight of the SEC."
+    },
+    {
+      "start": 1614.0,
+      "duration": 10.0,
+      "text": "Acting outside of its statutory authority. So that's why we issued our report to bring awareness to this."
+    },
+    {
+      "start": 1624.0,
+      "duration": 16.0,
+      "text": "But it also highlights some other issues, which is, you know, there are calls from policymakers across the aisle to increase consumer protections and investor protections for cryptocurrency."
+    },
+    {
+      "start": 1641.0,
+      "duration": 23.0,
+      "text": "But at the same time, the most effective way of achieving, you know, getting investors and consumer protections would be to have a spot that coined ETF because then retail investors could invest under the securities, the regulatory protections that the security framework provide."
+    },
+    {
+      "start": 1665.0,
+      "duration": 14.0,
+      "text": "So, so this has been one of the biggest conundrums of our industry and really highlights the kind of the double speak that we're hearing from Washington."
+    },
+    {
+      "start": 1679.0,
+      "duration": 9.0,
+      "text": "So it's another area that we're trying to bring more awareness to and certainly believe Congress has a role in providing oversight."
+    },
+    {
+      "start": 1689.0,
+      "duration": 17.0,
+      "text": "And in the meantime, this has gone into litigation. And there's now, you know, companies suing over the SEC's arbitrary and capricious way they're handling these spot that coin ETF applications."
+    },
+    {
+      "start": 1706.0,
+      "duration": 10.0,
+      "text": "Yeah, I think it's something too. I mean, I know that chamber, right, you guys filed a an amicus brief in the grayscale case."
+    },
+    {
+      "start": 1716.0,
+      "duration": 17.0,
+      "text": "And then you don't always get this, but you had, you know, you have academics and former SEC chairman and commissioners agreeing with those positions filing their own amicus brief, but was, you know, really the same type of arguments."
+    },
+    {
+      "start": 1734.0,
+      "duration": 15.0,
+      "text": "And that's not something that you always see that much support behind kind of that, you know, the arbitrary and capriciousness of or alleged arbitrary and capriciousness right of the SEC's actions."
+    },
+    {
+      "start": 1750.0,
+      "duration": 11.0,
+      "text": "Yeah, and we've, you know, we've shared this report. We've we've reached a lot of different congressional offices on it over the past month and month and a half since our report has been published."
+    },
+    {
+      "start": 1761.0,
+      "duration": 10.0,
+      "text": "And we've got support from policymakers across the aisle saying that they agree with what our position is that we should have a thought that coin ETF now and there."
+    },
+    {
+      "start": 1771.0,
+      "duration": 16.0,
+      "text": "There's a lot of support from Congress to bring one to market. We're already seeing a number of letters being developed, written that will be sent to the SEC, inquiring more into kind of like what, you know, what is going on."
+    },
+    {
+      "start": 1787.0,
+      "duration": 13.0,
+      "text": "And if you guys remember earlier this year, chair, Chancellor testified in Senate banking and Senator to me asked chair, you know, what's the hold up and you know why don't we have one."
+    },
+    {
+      "start": 1800.0,
+      "duration": 16.0,
+      "text": "And he essentially said that he wants to have oversight of the Bitcoin markets before it's not going to be TF would move forward, which just is an unbelievable statement because Bitcoin is clearly not a security."
+    },
+    {
+      "start": 1816.0,
+      "duration": 2.0,
+      "text": "It's like it's a commodity."
+    },
+    {
+      "start": 1818.0,
+      "duration": 4.0,
+      "text": "So there's not really a realistic profit forward at this time to achieve that."
+    },
+    {
+      "start": 1823.0,
+      "duration": 7.0,
+      "text": "And, you know, the SEC keeps moving the goal post on the issue is of what it's going to take to bring one of these to market."
+    },
+    {
+      "start": 1830.0,
+      "duration": 12.0,
+      "text": "Yeah, I mean, that's a pretty, I agree with you astonishing statement to want to regulate it when it's already clearly under another jurisdiction or another agency's jurisdiction, which."
+    },
+    {
+      "start": 1842.0,
+      "duration": 7.0,
+      "text": "You know, I think goes to the continued turf war between this SEC and the CFTC on this."
+    },
+    {
+      "start": 1850.0,
+      "duration": 9.0,
+      "text": "And, you know, what I've seen two more is the the CFTC seems to be bringing more enforcement actions."
+    },
+    {
+      "start": 1859.0,
+      "duration": 6.0,
+      "text": "So, you know, I'm kind of curious to see what in the absence of legislation."
+    },
+    {
+      "start": 1865.0,
+      "duration": 13.0,
+      "text": "How these agencies are going to continue with kind of this more of an enforcement type of approach rather than providing more guidance."
+    },
+    {
+      "start": 1879.0,
+      "duration": 8.0,
+      "text": "Yeah, we're absolutely seeing that it is an enforcement first approach from the SEC and from other agencies."
+    },
+    {
+      "start": 1887.0,
+      "duration": 8.0,
+      "text": "And then you also saw that in the tone from a lot of the reports that came back from the executive order."
+    },
+    {
+      "start": 1895.0,
+      "duration": 12.0,
+      "text": "And, you know, it's to me, it's really disappointing because I see Bitcoin and open blockchains as"
+    },
+    {
+      "start": 1907.0,
+      "duration": 7.0,
+      "text": "a way for people to have more control and direct ownership of their money and of their assets."
+    },
+    {
+      "start": 1914.0,
+      "duration": 10.0,
+      "text": "And that is really embodies our values as a nation, right, where a nation founded on liberty and freedom."
+    },
+    {
+      "start": 1924.0,
+      "duration": 10.0,
+      "text": "And why would the government get in the way of people being able to have more control over things that are legally and rightfully belong to them."
+    },
+    {
+      "start": 1935.0,
+      "duration": 6.0,
+      "text": "So this enforcement first posture, I think is at its heart, it's un-American."
+    },
+    {
+      "start": 1941.0,
+      "duration": 12.0,
+      "text": "And it's really could impact our community and more broadly, like the whole, you know, you asked them what we're kind of founded on."
+    },
+    {
+      "start": 1953.0,
+      "duration": 4.0,
+      "text": "This is really outside of how we should be approaching it of Asia."
+    },
+    {
+      "start": 1958.0,
+      "duration": 13.0,
+      "text": "Yeah, I mean, because there's some laudable kind of reasons for the protections, you know, and all of the purposes of these intermediaries"
+    },
+    {
+      "start": 1971.0,
+      "duration": 4.0,
+      "text": "and the protections that they give consumers and investors."
+    },
+    {
+      "start": 1975.0,
+      "duration": 9.0,
+      "text": "But I think, you know, when you do look at this technology, like which of these are actually necessary and which are protecting consumers"
+    },
+    {
+      "start": 1984.0,
+      "duration": 5.0,
+      "text": "rather than inhibiting their liberty, their liberties, you know."
+    },
+    {
+      "start": 1989.0,
+      "duration": 14.0,
+      "text": "And I think because it's so new, well, it's not even as new, but still in its early stages, I guess the question is the best way forward to kind of analyze that issue."
+    },
+    {
+      "start": 2004.0,
+      "duration": 11.0,
+      "text": "And what is necessary just for protection of investors and purchasers and consumers rather than just unnecessary cost prohibitive restrictions?"
+    },
+    {
+      "start": 2015.0,
+      "duration": 10.0,
+      "text": "Well, I think you need to go back to, you know, like the internet and where we are today in terms of internet infrastructure."
+    },
+    {
+      "start": 2026.0,
+      "duration": 5.0,
+      "text": "So 30 years ago when the internet pioneers were building the infrastructure of the internet."
+    },
+    {
+      "start": 2031.0,
+      "duration": 16.0,
+      "text": "So people like Mark Andreessen, the co-founder of Mestape and Peter Teal and Eli Muts, the co-founders of PayPal, they all tried to create software to enable the transfer of value here to peer through the internet."
+    },
+    {
+      "start": 2047.0,
+      "duration": 2.0,
+      "text": "But they couldn't figure out how to do it."
+    },
+    {
+      "start": 2049.0,
+      "duration": 5.0,
+      "text": "Some of the smartest people still alive today from Mark Andreessen and Eli Muts."
+    },
+    {
+      "start": 2054.0,
+      "duration": 10.0,
+      "text": "They all tried to do this and they could not figure out how to enable peer to peer value transfer online."
+    },
+    {
+      "start": 2064.0,
+      "duration": 10.0,
+      "text": "A quote that I share from Mark Andreessen is, if we would have had this technology 20 years ago, we would have built it into the browser."
+    },
+    {
+      "start": 2074.0,
+      "duration": 6.0,
+      "text": "An e-commerce would have built on top of this instead of getting built on top of the credit card network."
+    },
+    {
+      "start": 2080.0,
+      "duration": 4.0,
+      "text": "We knew we were missing this. We just didn't know what it was."
+    },
+    {
+      "start": 2084.0,
+      "duration": 10.0,
+      "text": "So all these intermediaries that we're using today on top of the internet, this isn't how it was supposed to be."
+    },
+    {
+      "start": 2094.0,
+      "duration": 8.0,
+      "text": "And these central intermediaries are susceptible to cyber attacks and corruption and all sorts of other issues."
+    },
+    {
+      "start": 2102.0,
+      "duration": 5.0,
+      "text": "Cybercrime is a $6 trillion industry globally."
+    },
+    {
+      "start": 2107.0,
+      "duration": 7.0,
+      "text": "So it's very obvious that there are fundamental problems with how we use the internet today."
+    },
+    {
+      "start": 2114.0,
+      "duration": 8.0,
+      "text": "But now with Bitcoin, which solves the double-stend problem, we can now transfer value peer to peer online."
+    },
+    {
+      "start": 2122.0,
+      "duration": 13.0,
+      "text": "And this has created a Cambrian explosion of innovation of all sorts of developers and entrepreneurs who have taken the open source code of Bitcoin"
+    },
+    {
+      "start": 2135.0,
+      "duration": 3.0,
+      "text": "and created all sorts of other applications. We have one of these people here."
+    },
+    {
+      "start": 2138.0,
+      "duration": 4.0,
+      "text": "I see Charles Hodgkin, who's here, the founder of Cardano, one of the co-founders of Ethereum."
+    },
+    {
+      "start": 2142.0,
+      "duration": 6.0,
+      "text": "Charles, thanks for joining. Please feel free to jump in."
+    },
+    {
+      "start": 2148.0,
+      "duration": 6.0,
+      "text": "But all these intermediaries, this is not how it was supposed to be."
+    },
+    {
+      "start": 2154.0,
+      "duration": 8.0,
+      "text": "And I think it's more important that we recognize the bright future that's ahead of us if we embrace cryptocurrencies and blockchains."
+    },
+    {
+      "start": 2162.0,
+      "duration": 5.0,
+      "text": "Well, it's great to be here. It's my favorite topic these days, crypto regulation."
+    },
+    {
+      "start": 2167.0,
+      "duration": 5.0,
+      "text": "I think I've gone to Washington, DC more this year than I've ever gone my entire life."
+    },
+    {
+      "start": 2172.0,
+      "duration": 4.0,
+      "text": "And I spoke before the House Ag Committee. JJ, when was it June?"
+    },
+    {
+      "start": 2176.0,
+      "duration": 1.0,
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 2177.0,
+      "duration": 3.0,
+      "text": "Yeah, it was June. Yeah, I'm right now just closing up here in the office."
+    },
+    {
+      "start": 2180.0,
+      "duration": 4.0,
+      "text": "Good to see the other crypto cowboy, Tyler Lindholm. Glad to have you here."
+    },
+    {
+      "start": 2185.0,
+      "duration": 5.0,
+      "text": "Well, anyway, it's an interesting thing."
+    },
+    {
+      "start": 2190.0,
+      "duration": 8.0,
+      "text": "So we've had a chance to look at the Stabnow bill, the Lummus bill, a lot of these bills that have been proposed."
+    },
+    {
+      "start": 2198.0,
+      "duration": 9.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2207.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2213.0,
+      "duration": 12.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2225.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2229.0,
+      "duration": 17.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2246.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2251.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2255.0,
+      "duration": 9.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2264.0,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2269.0,
+      "duration": 8.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2278.0,
+      "duration": 9.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2287.0,
+      "duration": 9.0,
+      "text": "There's a line item for cybersecurity because of our infrastructure so far behind, and one of the items that a lot of people bring up is blockchain technology."
+    },
+    {
+      "start": 2296.0,
+      "duration": 10.0,
+      "text": "So you have to look at it holistically, and you have to understand that there's at least nine different types of assets that a crypto token could be if you look at digital asset revolution."
+    },
+    {
+      "start": 2306.0,
+      "duration": 3.0,
+      "text": "Don Tapscott's book, he actually enumerates all of them."
+    },
+    {
+      "start": 2309.0,
+      "duration": 8.0,
+      "text": "At any given day, they can go from one type of asset to another type of asset to a dependent upon use case."
+    },
+    {
+      "start": 2317.0,
+      "duration": 10.0,
+      "text": "It really is problematic when you have legislation that likes buckets, and it doesn't give you a lot of clarity about how you move between buckets, and it says just leave it up to the regulator to figure out."
+    },
+    {
+      "start": 2327.0,
+      "duration": 8.0,
+      "text": "That means every time we have a disagreement, you'll end up like Ripple and spend $100 million to resolve the disagreement, and if it's resolved the wrong way,"
+    },
+    {
+      "start": 2335.0,
+      "duration": 8.0,
+      "text": "it could completely destroy an American business or an entire sector of the economy, similar to what BitLice did to the New York cryptocurrency business."
+    },
+    {
+      "start": 2343.0,
+      "duration": 6.0,
+      "text": "So we have a long way to go. There's certainly a long way, but globally speaking, regulation is looking interesting."
+    },
+    {
+      "start": 2349.0,
+      "duration": 9.0,
+      "text": "There's Mika in Europe, which is probably the most comprehensive regulatory overhaul of crypto's done, and should be fully online by 2025."
+    },
+    {
+      "start": 2358.0,
+      "duration": 12.0,
+      "text": "Actually, the UAE is rolling out a very aggressive crypto framework, and they should have the entire regulatory set done within the next 180 days to 270 days, depending on how quickly the government can do it."
+    },
+    {
+      "start": 2370.0,
+      "duration": 5.0,
+      "text": "So we're at least getting some clarity, especially in areas where there are extreme trust in information asymmetries."
+    },
+    {
+      "start": 2375.0,
+      "duration": 6.0,
+      "text": "For example, asset-backed stablecoins are probably the first to get tightly regulated."
+    },
+    {
+      "start": 2381.0,
+      "duration": 2.0,
+      "text": "It looks like that's going the way of banks."
+    },
+    {
+      "start": 2383.0,
+      "duration": 10.0,
+      "text": "There's also a lot of discussion since Luna about what to do in Celsius, about what to do with algorithmic stablecoins and peer-to-peer lending, and whether we want to have certain standards there or not."
+    },
+    {
+      "start": 2393.0,
+      "duration": 5.0,
+      "text": "It remains to be seen what FADF is going to force upon exchanges for travel rule compliance."
+    },
+    {
+      "start": 2398.0,
+      "duration": 8.0,
+      "text": "In other words, can you withdraw your cryptocurrency from a coinbase to a normal address, or do you have to authenticate that address in some way,"
+    },
+    {
+      "start": 2406.0,
+      "duration": 6.0,
+      "text": "as well as how are we going to use emerging technologies like DIDS, and that whole ecosystem of self-sauvered identity?"
+    },
+    {
+      "start": 2412.0,
+      "duration": 6.0,
+      "text": "Can that actually be used to adhere for compliance reporting, and can those techniques be given any legal agency or not?"
+    },
+    {
+      "start": 2418.0,
+      "duration": 12.0,
+      "text": "But it's a very vibrant time, and it's surprising how much progress has been made, and surprising how much more work we have to do to kind of get a regulated value flow throughout the cryptocurrency space."
+    },
+    {
+      "start": 2430.0,
+      "duration": 8.0,
+      "text": "No, that's... you've made some really excellent points."
+    },
+    {
+      "start": 2438.0,
+      "duration": 6.0,
+      "text": "And I think the US, we try and take the lead in these things, right?"
+    },
+    {
+      "start": 2444.0,
+      "duration": 10.0,
+      "text": "And we try and kind of take forage a path forward, and in this instance, it seems like we're the ones who are kind of behind and maybe trying to learn from what other jurisdictions are doing."
+    },
+    {
+      "start": 2455.0,
+      "duration": 12.0,
+      "text": "And I guess one of the things that I'm curious of what people's kind of feedback is, is I think when industry can come together and give these recommendations to the government,"
+    },
+    {
+      "start": 2467.0,
+      "duration": 6.0,
+      "text": "that's when we really get the best type of regulation going forward."
+    },
+    {
+      "start": 2473.0,
+      "duration": 8.0,
+      "text": "And I know we have a lot of that, and I applaud the Chamber for putting people together so that that voice is louder."
+    },
+    {
+      "start": 2482.0,
+      "duration": 9.0,
+      "text": "I guess I wanted to get some feedback too with some of the different things that I've seen in the responses to the EOS, the executive order and the reports and stuff,"
+    },
+    {
+      "start": 2491.0,
+      "duration": 11.0,
+      "text": "especially with the DOJ report, it really calls for enhanced increased statute of limitations, enhanced penalties, and things like that."
+    },
+    {
+      "start": 2503.0,
+      "duration": 11.0,
+      "text": "So, you know, I guess just any kind of like thoughts on, you know, a way to forge forward with the approach that the White House has taken with this executive order,"
+    },
+    {
+      "start": 2514.0,
+      "duration": 9.0,
+      "text": "calling in all of these different agencies and their reports, and how this could actually be used to streamline things to, you know, like you said, Charles,"
+    },
+    {
+      "start": 2524.0,
+      "duration": 12.0,
+      "text": "with the different types of assets and really classifying them in a way where you don't end up disagreeing with the government and ending up like Ripple or Telegram or, you know,"
+    },
+    {
+      "start": 2536.0,
+      "duration": 2.0,
+      "text": "or anybody else."
+    },
+    {
+      "start": 2538.0,
+      "duration": 7.0,
+      "text": "The reason the government disagrees with itself, you know, you ask one agency, it's a commodity, it's a fence and it's a currency,"
+    },
+    {
+      "start": 2545.0,
+      "duration": 5.0,
+      "text": "yes, yes, you see, it's a security, and apparently under U.S. law can be all of these things at the same time."
+    },
+    {
+      "start": 2551.0,
+      "duration": 7.0,
+      "text": "It's like the Schrodinger's cat of assets, both alive and dead, it's both a commodity and a security, it's just bizarre, and it's"
+    },
+    {
+      "start": 2558.0,
+      "duration": 3.0,
+      "text": "asinine because you have contradictory regulations."
+    },
+    {
+      "start": 2561.0,
+      "duration": 4.0,
+      "text": "In some cases, you have very strong regulations behind reporting and transparency."
+    },
+    {
+      "start": 2565.0,
+      "duration": 6.0,
+      "text": "In other cases, you have Bank Secrecy Act comply, so you have to be both private and transparent."
+    },
+    {
+      "start": 2571.0,
+      "duration": 2.0,
+      "text": "You know, it's just hogwash."
+    },
+    {
+      "start": 2573.0,
+      "duration": 9.0,
+      "text": "And the issue is that the agencies are not required to coordinate at the moment by statute or by tradition on this topic,"
+    },
+    {
+      "start": 2582.0,
+      "duration": 3.0,
+      "text": "and as a result, they can just act independently of each other."
+    },
+    {
+      "start": 2585.0,
+      "duration": 6.0,
+      "text": "And you have situations where the CFTC and the SEC have actually publicly feuded, which is unprecedented."
+    },
+    {
+      "start": 2591.0,
+      "duration": 7.0,
+      "text": "They normally don't do that over Twitter and having commissioners go at each other's throats over things, which is just extraordinary."
+    },
+    {
+      "start": 2598.0,
+      "duration": 2.0,
+      "text": "But it isn't unprecedented time."
+    },
+    {
+      "start": 2600.0,
+      "duration": 7.0,
+      "text": "Now, with respect to executive order, it was a great sampling where each of the different branches just kind of worked their way through"
+    },
+    {
+      "start": 2607.0,
+      "duration": 2.0,
+      "text": "parts of the administration."
+    },
+    {
+      "start": 2609.0,
+      "duration": 4.0,
+      "text": "So, for example, EPA and predictably, the Department of Energy said,"
+    },
+    {
+      "start": 2613.0,
+      "duration": 2.0,
+      "text": "hey, we've got to do something about crypto mining."
+    },
+    {
+      "start": 2615.0,
+      "duration": 3.0,
+      "text": "It's really wasteful, so figure out a way to make it more efficient."
+    },
+    {
+      "start": 2618.0,
+      "duration": 4.0,
+      "text": "So that's going to be a tough one for the proof of work side."
+    },
+    {
+      "start": 2622.0,
+      "duration": 7.0,
+      "text": "And then obviously the DOJ, they say, well, we would like really much to have every transaction have identity connected to it."
+    },
+    {
+      "start": 2629.0,
+      "duration": 5.0,
+      "text": "If you kind of read between the lines, you know, it's illegal, it's in a bureaucrat speak."
+    },
+    {
+      "start": 2634.0,
+      "duration": 7.0,
+      "text": "But basically what they're saying is we can't have a global money system that doesn't have native AML and KYC."
+    },
+    {
+      "start": 2641.0,
+      "duration": 8.0,
+      "text": "We're pretty comfortable with intermediaries and suspicious activity reports, and we're very comfortable with all the inflows and outflows"
+    },
+    {
+      "start": 2649.0,
+      "duration": 3.0,
+      "text": "having watchers that we have regulated and trusted."
+    },
+    {
+      "start": 2652.0,
+      "duration": 6.0,
+      "text": "If we go to a cash-like digital economy, the problem is we don't have the same reporting collection,"
+    },
+    {
+      "start": 2658.0,
+      "duration": 7.0,
+      "text": "so there's going to be big blind spots that make it prohibitively expensive for us to conduct investigations the way that we do."
+    },
+    {
+      "start": 2665.0,
+      "duration": 9.0,
+      "text": "And they're kind of lamenting over the fact that they don't have those AML KYC points and trying to figure out creative ways to install them"
+    },
+    {
+      "start": 2674.0,
+      "duration": 9.0,
+      "text": "or get as much money as possible into custodial hands because then those intermediaries respond a lot more like a traditional financial institution with,"
+    },
+    {
+      "start": 2683.0,
+      "duration": 5.0,
+      "text": "and then you can push AML KYC requirements for all the customer base in that respect."
+    },
+    {
+      "start": 2692.0,
+      "duration": 8.0,
+      "text": "Yeah, you know, I have just my own personal experience too in representing people who, you know,"
+    },
+    {
+      "start": 2700.0,
+      "duration": 8.0,
+      "text": "have different types of swap arrangements where the SEC took the position that it was, the underlying asset was a security,"
+    },
+    {
+      "start": 2708.0,
+      "duration": 3.0,
+      "text": "and the CFTC took the position, it was a commodity."
+    },
+    {
+      "start": 2711.0,
+      "duration": 6.0,
+      "text": "And so, you know, they were in an untenable position of having to try to comply with two regimes,"
+    },
+    {
+      "start": 2717.0,
+      "duration": 9.0,
+      "text": "and neither one would give up their turf, which, you know, is kind of unheard of, and it's unworkable, right?"
+    },
+    {
+      "start": 2726.0,
+      "duration": 6.0,
+      "text": "And I think you made a really great point, especially, you know, with the coin base action, and then you had the CFTC commissioner,"
+    },
+    {
+      "start": 2732.0,
+      "duration": 7.0,
+      "text": "a fan who came out saying it was regulation by enforcement, I mean, noting that they had like 20% of their enforcement was crypto at the CFTC,"
+    },
+    {
+      "start": 2739.0,
+      "duration": 9.0,
+      "text": "but still, yeah, you don't see that kind of like, you know, public fighting of sister agency commissioners, right?"
+    },
+    {
+      "start": 2748.0,
+      "duration": 2.0,
+      "text": "So that's telling."
+    },
+    {
+      "start": 2751.0,
+      "duration": 7.0,
+      "text": "Yeah, well, at least with the CFTC enforcement there, they're trying to force the industry to innovate a little bit."
+    },
+    {
+      "start": 2758.0,
+      "duration": 7.0,
+      "text": "Like, for example, going after DAOs, what they're doing is they will, unless you guys can figure out how to put a legal wrapper on it,"
+    },
+    {
+      "start": 2765.0,
+      "duration": 7.0,
+      "text": "we're just going to call it an unincorporated association, and then actually remove a corporate veil and hold you personally liable as members of it."
+    },
+    {
+      "start": 2772.0,
+      "duration": 5.0,
+      "text": "And, you know, we'll just let the courts decide, because the problem is we don't have legal agency for these things,"
+    },
+    {
+      "start": 2778.0,
+      "duration": 7.0,
+      "text": "so the best that we can do is just treat it as some sort of club, and because you never bothered to file it, you have maximum liability."
+    },
+    {
+      "start": 2785.0,
+      "duration": 9.0,
+      "text": "That's why Wyoming, Tyler and Ogden and a few others, they created the DAO law, and at least there, there was some attempt to create a legal wrapper over the DAO side."
+    },
+    {
+      "start": 2794.0,
+      "duration": 7.0,
+      "text": "And, you know, actually, Chris Bromer at Georgetown law wrote a lovely paper kind of describing the problem of these types of things."
+    },
+    {
+      "start": 2802.0,
+      "duration": 8.0,
+      "text": "So the enforcement there has been much more reasonable from the perspective of, I think, these things, there's over a trillion dollars of trading that was done with DEXES."
+    },
+    {
+      "start": 2810.0,
+      "duration": 9.0,
+      "text": "There's about $1.6 billion of assets, excuse me, there's 1.6 million participants and tens of billions of dollars of assets in DAOs."
+    },
+    {
+      "start": 2819.0,
+      "duration": 7.0,
+      "text": "So this is an area where it seems to be evading any notion of regulatory capture or liability."
+    },
+    {
+      "start": 2826.0,
+      "duration": 9.0,
+      "text": "And a government agency says you can't just go and take something that would be a regulated business, and then because air quotes decentralized, suddenly it just goes away completely."
+    },
+    {
+      "start": 2835.0,
+      "duration": 4.0,
+      "text": "Yet there's insiders who benefit tremendously from its operations."
+    },
+    {
+      "start": 2839.0,
+      "duration": 5.0,
+      "text": "You know, if it looks like a duck, it quacks like a duck. There's a substance over form argument."
+    },
+    {
+      "start": 2844.0,
+      "duration": 6.0,
+      "text": "So, you know, figure out how to put a legal wrapper on it so that we can all live with the consequences of it."
+    },
+    {
+      "start": 2851.0,
+      "duration": 3.0,
+      "text": "So I can understand where the CFTC is coming from there."
+    },
+    {
+      "start": 2854.0,
+      "duration": 8.0,
+      "text": "Where the SEC, they're taking an insane position with a registration of layer ones, basically say, well, we've been clear, come and register."
+    },
+    {
+      "start": 2862.0,
+      "duration": 5.0,
+      "text": "I'm sorry, Microsoft stock doesn't survive Microsoft the company going out of business."
+    },
+    {
+      "start": 2867.0,
+      "duration": 12.0,
+      "text": "It's not like you'd have a trillion dollar zombie asset floating around, and then I can also use Microsoft stock to pay for, you know, super computer credits and issue MFTs and run exchanges and all these other things."
+    },
+    {
+      "start": 2879.0,
+      "duration": 8.0,
+      "text": "It's just, it's absurd. And yet that's basically the position that Gensler is currently taking, is that all these things are that."
+    },
+    {
+      "start": 2887.0,
+      "duration": 5.0,
+      "text": "You know, if you disagree, then come fight us for $100 million, and, you know, we'll just litigate and litigate."
+    },
+    {
+      "start": 2892.0,
+      "duration": 6.0,
+      "text": "And if we can't get our way with direct enforcement, we'll go to the exchanges and bully them to destroy liquidity."
+    },
+    {
+      "start": 2898.0,
+      "duration": 7.0,
+      "text": "That's not an appropriate action, and it's worlds apart different from the CFTC's actions that they've taken so far."
+    },
+    {
+      "start": 2906.0,
+      "duration": 17.0,
+      "text": "Well, while we were on the CFTC, I mean, just another thing that I would highlight is, you know, we talked about the congressional significant congressional proposals for the regulation of digital assets and one of them is."
+    },
+    {
+      "start": 2923.0,
+      "duration": 4.0,
+      "text": "It's a bill that was introduced by the Senate Ag Committee."
+    },
+    {
+      "start": 2927.0,
+      "duration": 4.0,
+      "text": "So it was the Ag committees that oversee and have jurisdiction over the CFTC."
+    },
+    {
+      "start": 2931.0,
+      "duration": 7.0,
+      "text": "So, stab and now Bozeman introduced the DCC PA."
+    },
+    {
+      "start": 2938.0,
+      "duration": 11.0,
+      "text": "And that bill, the core to that bill is that it would be of the CFTC's spot market oversight over digital asset commodities like the coin in Ethereum."
+    },
+    {
+      "start": 2949.0,
+      "duration": 18.0,
+      "text": "So if this is not something that you're following, I would like to put it on your radar and just bring it up for a quick discussion here because I think it's really important that we understand how much of a precedent this would set and how how important this would be for the CFTC's role in this space."
+    },
+    {
+      "start": 2967.0,
+      "duration": 5.0,
+      "text": "So today the CFTC does not have smart market oversight of commodity markets."
+    },
+    {
+      "start": 2972.0,
+      "duration": 2.0,
+      "text": "So what is spot market oversight?"
+    },
+    {
+      "start": 2974.0,
+      "duration": 4.0,
+      "text": "So the CFTC's authority is really with the futures market."
+    },
+    {
+      "start": 2978.0,
+      "duration": 16.0,
+      "text": "So once you're trading on margin, like trading futures contracts, all that stuff has to be registered by the CFTC and they essentially have surveillance level oversight into those futures markets, but not the underlying spot markets for the spot markets."
+    },
+    {
+      "start": 2994.0,
+      "duration": 8.0,
+      "text": "They just have fraud and manipulation authority, but it's pretty much exercised after the fact, not in real time."
+    },
+    {
+      "start": 3002.0,
+      "duration": 5.0,
+      "text": "So the CFTC hasn't had smart market oversight of commodity markets in the past."
+    },
+    {
+      "start": 3007.0,
+      "duration": 9.0,
+      "text": "This would give them that authority and only for crypto, which means they would have the ability to surveil the crypto market."
+    },
+    {
+      "start": 3016.0,
+      "duration": 5.0,
+      "text": "So it changes who the CFTC is fundamentally as a regulator."
+    },
+    {
+      "start": 3021.0,
+      "duration": 8.0,
+      "text": "And this has been met with a lot of support by a lot of people in groups and policymakers."
+    },
+    {
+      "start": 3030.0,
+      "duration": 13.0,
+      "text": "So I think it's important that we as a community talk about that because increasing in agencies statutory authority is a big decision to make."
+    },
+    {
+      "start": 3043.0,
+      "duration": 9.0,
+      "text": "And I think one reason why some people are very supportive of this is because they think it will address some of the problems that the CFTC are at the SEC."
+    },
+    {
+      "start": 3053.0,
+      "duration": 18.0,
+      "text": "And that maybe gives the CFTC more of a leading role, but it does not address the fundamental issue that we have with the SEC, which is being able to define and have clarity around which assets or in its jurisdiction and which assets are in the CFTC's jurisdiction."
+    },
+    {
+      "start": 3072.0,
+      "duration": 9.0,
+      "text": "You know, I just had a meeting with the CFTC chairman and two of the CFTC commissioners a few weeks back."
+    },
+    {
+      "start": 3081.0,
+      "duration": 9.0,
+      "text": "And he actually did mention, as Chairman Benham did mention the Stabnow bill, and I was surprised because it was the first time I've heard someone talk about it."
+    },
+    {
+      "start": 3090.0,
+      "duration": 3.0,
+      "text": "And there's actually a lot of buzz right now in DC about it."
+    },
+    {
+      "start": 3093.0,
+      "duration": 6.0,
+      "text": "And the word on the street is it seems to have better political prospects than potentially FIA does."
+    },
+    {
+      "start": 3100.0,
+      "duration": 11.0,
+      "text": "The issue, as you just mentioned, is that while the bill does expand the scope of authority of the CFTC and give it more budget and certainly more powers, the issues the bill does nothing for asset classification."
+    },
+    {
+      "start": 3111.0,
+      "duration": 11.0,
+      "text": "So basically, if you're over the fence in your commodity, it says, so say it's the CFTC, then now we actually have a regulatory system that may provide some degree of clarity."
+    },
+    {
+      "start": 3122.0,
+      "duration": 7.0,
+      "text": "But that's never been the issue. The issue is that we don't know how to get over the fence and when you are, when you're not."
+    },
+    {
+      "start": 3129.0,
+      "duration": 6.0,
+      "text": "And then facts and circumstances change. And U.S. law doesn't give you the ability to change with it."
+    },
+    {
+      "start": 3135.0,
+      "duration": 16.0,
+      "text": "So for example, Ethereum used to be a proof of work system. And there seems to be consensus among some of the commissioners that at that moment, Ethereum was not a security or at least didn't have enough security like properties to make it a policy consider."
+    },
+    {
+      "start": 3151.0,
+      "duration": 10.0,
+      "text": "No policy consideration could be satisfied by pursuing. But that now it's a proof of stake system. In fact, and circumstances with its operation are different."
+    },
+    {
+      "start": 3161.0,
+      "duration": 8.0,
+      "text": "And then perhaps now it is a security. Who knows? They're not going to actually take an official position one way or the other."
+    },
+    {
+      "start": 3169.0,
+      "duration": 7.0,
+      "text": "And so we need some form of guidance from lawmakers about how we're going to decide this one way or the other."
+    },
+    {
+      "start": 3176.0,
+      "duration": 9.0,
+      "text": "This has been a core deficiency in all proposed legislation outside of some bills that were proposed much earlier like the token taxonomy act or other things."
+    },
+    {
+      "start": 3185.0,
+      "duration": 8.0,
+      "text": "But those don't have any political prospects behind them. So it's frustrating for me because I just want to know what the standards are and how to adhere to them and what to do."
+    },
+    {
+      "start": 3193.0,
+      "duration": 12.0,
+      "text": "And if those are tenable, sustainable standards and the issues, I'm still living in a regulation by enforcement environment and a trust us environment when we have radical differences in policy every two to four years."
+    },
+    {
+      "start": 3205.0,
+      "duration": 3.0,
+      "text": "And I want to thank you to to political changes."
+    },
+    {
+      "start": 3208.0,
+      "duration": 7.0,
+      "text": "Yeah, no, certainly understand that. I see a couple of ways that he and for questions."
+    },
+    {
+      "start": 3215.0,
+      "duration": 7.0,
+      "text": "Chair bear got a hand raised unveil yourself."
+    },
+    {
+      "start": 3222.0,
+      "duration": 10.0,
+      "text": "Hi, Charles. I'm a very big fan of your work and I just like off by saying thank you for everything you've done for the space."
+    },
+    {
+      "start": 3232.0,
+      "duration": 10.0,
+      "text": "Yeah, you're an amazing human being and words cannot describe how grateful I am for the things you've done. I just have a question for you and I'd like to ask."
+    },
+    {
+      "start": 3242.0,
+      "duration": 11.0,
+      "text": "How is Cardano progressing with non interactive proof of proof of state? Where are you guys in development regarding that?"
+    },
+    {
+      "start": 3253.0,
+      "duration": 10.0,
+      "text": "And as well, maybe you could speak to some of the other things that you're building in the ecosystem. Maybe any other cool nerdy shit."
+    },
+    {
+      "start": 3263.0,
+      "duration": 7.0,
+      "text": "My comments restricted to regulation because this is a regulatory space."
+    },
+    {
+      "start": 3270.0,
+      "duration": 8.0,
+      "text": "And so the question was related to a proof system that we've kind of been groking with some researchers at Stanford University."
+    },
+    {
+      "start": 3278.0,
+      "duration": 6.0,
+      "text": "And actually, these proof systems are super important from a regulatory, but we tend to look at them from a scalability viewpoint."
+    },
+    {
+      "start": 3284.0,
+      "duration": 4.0,
+      "text": "And it's something that you'd use for a cell phone to access a cryptocurrency."
+    },
+    {
+      "start": 3288.0,
+      "duration": 9.0,
+      "text": "But that same technology could be reapplied for people to actually have proofs about individuals given some trusted namespace."
+    },
+    {
+      "start": 3297.0,
+      "duration": 7.0,
+      "text": "Like for example, are you under US jurisdiction? Or are you a reg D exempt investor or these types of things?"
+    },
+    {
+      "start": 3304.0,
+      "duration": 6.0,
+      "text": "And so there's actually a great marketplace of reg tech that's being built out of necessity in our industry."
+    },
+    {
+      "start": 3310.0,
+      "duration": 7.0,
+      "text": "And it's something we're looking very closely with the prism protocol, the atala prism framework that we've developed and its derivatives."
+    },
+    {
+      "start": 3317.0,
+      "duration": 5.0,
+      "text": "And it comes to our fence all the time for fundraising considerations."
+    },
+    {
+      "start": 3322.0,
+      "duration": 6.0,
+      "text": "Like simple things like ispo's for example, where state pools are used to raise capital for project finance."
+    },
+    {
+      "start": 3328.0,
+      "duration": 3.0,
+      "text": "And they say, well, if you're US resident, you can't participate."
+    },
+    {
+      "start": 3331.0,
+      "duration": 10.0,
+      "text": "Well, how do you determine a decentralized system who is a US resident, who's not a US resident, to the extent where you'd feel comfortable getting a no action letter or something like that?"
+    },
+    {
+      "start": 3341.0,
+      "duration": 2.0,
+      "text": "What do you need to do to prove these types of things?"
+    },
+    {
+      "start": 3343.0,
+      "duration": 11.0,
+      "text": "So the thing you've just mentioned proof of proof of stake, it tends to live in the same category of technology where you would be able to overlay a system to start sorting all of this out, but preserve privacy."
+    },
+    {
+      "start": 3355.0,
+      "duration": 11.0,
+      "text": "Meaning that the issuer and the person doing the financing would be able to create a proof log that all the people that he or she has done business with, they were allowed to do business with."
+    },
+    {
+      "start": 3366.0,
+      "duration": 2.0,
+      "text": "Namely, they were not on an OFAC list."
+    },
+    {
+      "start": 3368.0,
+      "duration": 2.0,
+      "text": "They were eligible to invest."
+    },
+    {
+      "start": 3370.0,
+      "duration": 5.0,
+      "text": "They met whatever suitability guidelines, the fundraising event, satisfied."
+    },
+    {
+      "start": 3375.0,
+      "duration": 8.0,
+      "text": "And they'd be able to give that out to a supervising authority, whether it be the SEC or FINMA or whatever jurisdiction they have to be under."
+    },
+    {
+      "start": 3383.0,
+      "duration": 8.0,
+      "text": "But they wouldn't actually have personally identifiable information and potentially the entire fundraising event could be done online."
+    },
+    {
+      "start": 3391.0,
+      "duration": 10.0,
+      "text": "And so if you want some light reading, there's a great report from Broadbridge, about 19 pages long entitled the Digital Asset Revolution preparing for the next generation of financial markets."
+    },
+    {
+      "start": 3401.0,
+      "duration": 10.0,
+      "text": "And the paper surveyed 275 different financial firms that were either inside or outside of the cryptocurrency space."
+    },
+    {
+      "start": 3411.0,
+      "duration": 3.0,
+      "text": "And they asked them where do they think the industry is going to go?"
+    },
+    {
+      "start": 3414.0,
+      "duration": 8.0,
+      "text": "And they think the vast majority of securities will be issued and settled and traded on cryptocurrency rails permission to permission list by 2030."
+    },
+    {
+      "start": 3422.0,
+      "duration": 7.0,
+      "text": "Well, the problem is that any time a security moves, you have an incredibly onerous trail of reporting that's required."
+    },
+    {
+      "start": 3429.0,
+      "duration": 11.0,
+      "text": "And to do that in a public sense, especially when you have hedge funds trading and proprietary trading strategies, you require some degree of zero knowledge cryptography to make all of that work at scale."
+    },
+    {
+      "start": 3440.0,
+      "duration": 13.0,
+      "text": "So the tech you're mentioning is kind of in that category and it's definitely something we're looking at and other people in the industry are looking at very closely because that's how we're going to get all those transactions and firms into the ecosystem."
+    },
+    {
+      "start": 3453.0,
+      "duration": 5.0,
+      "text": "Awesome. Thank you for that, Charles. What did you say the reading was again?"
+    },
+    {
+      "start": 3458.0,
+      "duration": 6.0,
+      "text": "It's from Broadridge. And there's a lot of these papers floating around, but it's just the one I just read this morning."
+    },
+    {
+      "start": 3464.0,
+      "duration": 4.0,
+      "text": "It's the digital asset revolution preparing for the next generation of financial markets."
+    },
+    {
+      "start": 3468.0,
+      "duration": 5.0,
+      "text": "And it's a nice little survey. It's not too hard to get through and it's a free paper on their website."
+    },
+    {
+      "start": 3473.0,
+      "duration": 6.0,
+      "text": "Broadridge, for those who don't know, is a massive firm that does a lot of the plumbing for financial institutions."
+    },
+    {
+      "start": 3479.0,
+      "duration": 7.0,
+      "text": "And they work with pretty much every major financial house and they're the ones who kind of move all the data and do a lot of research and so forth."
+    },
+    {
+      "start": 3486.0,
+      "duration": 5.0,
+      "text": "And so they're kind of in the same business as the blockchain business. They're just the web to version of it."
+    },
+    {
+      "start": 3491.0,
+      "duration": 12.0,
+      "text": "And so they talked to all these guys and all of them are asking who's going to get disintermediated and who's going to stay and how will issuance and custody and all these other things work and broker dealers work once the blockchain revolution happened."
+    },
+    {
+      "start": 3503.0,
+      "duration": 6.0,
+      "text": "And they kind of will pine on that report."
+    },
+    {
+      "start": 3509.0,
+      "duration": 12.0,
+      "text": "So, Charles, to your kind of point on the merge event. So I interviewed CFTC Commissioner, Christy Goldsmith Romero, the day after the merge."
+    },
+    {
+      "start": 3521.0,
+      "duration": 8.0,
+      "text": "And I asked her what policy implications does she think this has for us."
+    },
+    {
+      "start": 3529.0,
+      "duration": 22.0,
+      "text": "And she said from the CFTC perspective, there was not any efforts underway at that time to reevaluate their decision that is a commodity. So, Chair Benham made some kind of comments yesterday. I think he spoke, spoke somewhere this week, and kind of hinted that."
+    },
+    {
+      "start": 3551.0,
+      "duration": 10.0,
+      "text": "And she was like, they're questioning that. So, I think the different commissioners have different kind of perspectives on that."
+    },
+    {
+      "start": 3561.0,
+      "duration": 13.0,
+      "text": "Theresa had asked a question earlier about the executive order reports. We have Tom Meeb's here. Tom leads our energy policy at the Chamber."
+    },
+    {
+      "start": 3574.0,
+      "duration": 17.0,
+      "text": "You had mentioned some of the reports related to energy. So, Tom, if you're here, I gave you an invite to speak, but we have Tom give us his perspective on the proof of work and the energy conversations around that."
+    },
+    {
+      "start": 3592.0,
+      "duration": 10.0,
+      "text": "Yeah, hey, everyone. And thanks for having me on. And appreciate the conversation so far. And I know Charles also mentioned kind of the EPA and the DOE aspect of some of this."
+    },
+    {
+      "start": 3602.0,
+      "duration": 18.0,
+      "text": "And I could speak to the kind of the proof of work focus and the energy focus coming from the White House, particularly the Office of Science Technology Policy, OSTP, which back in May put out a request for information and several of our members and our."
+    },
+    {
+      "start": 3620.0,
+      "duration": 19.0,
+      "text": "The digital chamber responded on behalf of industry, highlighting all the opportunities, which mining brings to the energy potential energy transition, energy build out, grid modernization, stabilization, all, you know, a lot of great stories coming from this."
+    },
+    {
+      "start": 3640.0,
+      "duration": 12.0,
+      "text": "From this industry, and we wanted to highlight that for the White House in their report. A few weeks back, the report became public came from the Office of Science Technology Policy."
+    },
+    {
+      "start": 3653.0,
+      "duration": 12.0,
+      "text": "There are some highlights and low lights as many people, particularly on this call, no, or on the spaces, no, a lot of questionable data, we believe was used here."
+    },
+    {
+      "start": 3666.0,
+      "duration": 10.0,
+      "text": "So what we're doing kind of the main focus here is, particularly with our mining initiative, is engagement with these key stakeholders and policy makers."
+    },
+    {
+      "start": 3677.0,
+      "duration": 7.0,
+      "text": "We have engaged with, upon Capitol Hill, several members, particularly focusing on the Energy and Commerce Committee."
+    },
+    {
+      "start": 3685.0,
+      "duration": 24.0,
+      "text": "We've been heavily engaged with the EPA, DOE, and FERC, which were three of the main agencies highlighted in this report and some of the suggestions made by OSTP and the White House were for agencies such as those to establish kind of working groups, take a look at this industry and really get to the bottom of some of this."
+    },
+    {
+      "start": 3710.0,
+      "duration": 4.0,
+      "text": "And just in the essence of time, there's some more people can talk."
+    },
+    {
+      "start": 3714.0,
+      "duration": 10.0,
+      "text": "Our kind of key takeaways from it are, you know, the more data that the industry could supply, these key stakeholders, the better."
+    },
+    {
+      "start": 3725.0,
+      "duration": 9.0,
+      "text": "That's kind of the, I don't want to say the missing link, because there is some out there, but they definitely are requesting more and more information and the more engagement."
+    },
+    {
+      "start": 3734.0,
+      "duration": 3.0,
+      "text": "Yeah, the more transparent the industry can be, the better."
+    },
+    {
+      "start": 3737.0,
+      "duration": 8.0,
+      "text": "And that's kind of the high level takeaway from the mining and energy perspective here from the digital chamber."
+    },
+    {
+      "start": 3748.0,
+      "duration": 1.0,
+      "text": "Thanks, Tom."
+    },
+    {
+      "start": 3749.0,
+      "duration": 7.0,
+      "text": "All right, we've got just a couple more minutes before our state this time concludes."
+    },
+    {
+      "start": 3756.0,
+      "duration": 3.0,
+      "text": "Bit toads had a hand up for a bit."
+    },
+    {
+      "start": 3759.0,
+      "duration": 1.0,
+      "text": "Bit toads."
+    },
+    {
+      "start": 3761.0,
+      "duration": 1.0,
+      "text": "Bit town."
+    },
+    {
+      "start": 3762.0,
+      "duration": 1.0,
+      "text": "Bit town."
+    },
+    {
+      "start": 3764.0,
+      "duration": 1.0,
+      "text": "Who are you?"
+    },
+    {
+      "start": 3765.0,
+      "duration": 1.0,
+      "text": "Black by the hand."
+    },
+    {
+      "start": 3766.0,
+      "duration": 1.0,
+      "text": "What's your question?"
+    },
+    {
+      "start": 3767.0,
+      "duration": 1.0,
+      "text": "Thanks."
+    },
+    {
+      "start": 3768.0,
+      "duration": 9.0,
+      "text": "I'm just a, you know, just a normal American out here trying to learn and educate myself among a lot of other people on mainly Bitcoin."
+    },
+    {
+      "start": 3777.0,
+      "duration": 2.0,
+      "text": "And that's what my question is around."
+    },
+    {
+      "start": 3779.0,
+      "duration": 5.0,
+      "text": "I was just curious, I'm not sure if this is best answered by you, Perriander, Tyler, Theresa."
+    },
+    {
+      "start": 3784.0,
+      "duration": 7.0,
+      "text": "But I was just curious, what are, what is the government consider, you know, you hear a lot about Bitcoin being a commodity already today."
+    },
+    {
+      "start": 3791.0,
+      "duration": 10.0,
+      "text": "What are the legal sort of parameters or regulation that may exist today that, that, you know, approves that Bitcoin as a commodity."
+    },
+    {
+      "start": 3801.0,
+      "duration": 8.0,
+      "text": "And also, was there any discussion around regulation or legislation about making something a little smaller?"
+    },
+    {
+      "start": 3809.0,
+      "duration": 11.0,
+      "text": "I know the, the, the, the Loomis bill is very comprehensive among a couple of others, but maybe just to kind of speed things up a little bit for, you know, Bitcoin is sort of, you know, a smaller form of legislation."
+    },
+    {
+      "start": 3820.0,
+      "duration": 9.0,
+      "text": "Around that and qualifying that and clarifying that so that that we can move forward at least on, on that asset to begin with."
+    },
+    {
+      "start": 3829.0,
+      "duration": 6.0,
+      "text": "Theresa, since you're the lawyer out of the group here, do you want to take that?"
+    },
+    {
+      "start": 3835.0,
+      "duration": 9.0,
+      "text": "Yeah. So, well, you know, the, the CFTC came out and said Bitcoin said it's commodity. So that's why it's being treated basically as a commodity."
+    },
+    {
+      "start": 3845.0,
+      "duration": 9.0,
+      "text": "And it, I mean, it does the definition of a commodity is super broad. So it's, you know, it can pull a lot of things into that."
+    },
+    {
+      "start": 3854.0,
+      "duration": 7.0,
+      "text": "And so I think, you know, that's why we see the, you know, the CFTC has taken the position that it's, that it's a commodity."
+    },
+    {
+      "start": 3861.0,
+      "duration": 12.0,
+      "text": "And then you had Bill Hinman, who's the former director of the Division of Corporation Finance for the SEC, who also had indicated that Bitcoin was not a security, which left it to the turf board"
+    },
+    {
+      "start": 3873.0,
+      "duration": 12.0,
+      "text": "or the CFTC. You know, he, and the chairs have come out and said Bitcoin is not a security. And Hinman had also said that Ethereum, you know, pre-merge was not a, was not a security."
+    },
+    {
+      "start": 3885.0,
+      "duration": 6.0,
+      "text": "This is kind of a side note going back a little bit to what Charles was saying, which I do want to touch on quickly before we end."
+    },
+    {
+      "start": 3892.0,
+      "duration": 19.0,
+      "text": "But so I think, you know, it's really kind of being able to get into how these definitions, because they all are legal definitions apply to assets that don't really easily fit into any of them."
+    },
+    {
+      "start": 3911.0,
+      "duration": 13.0,
+      "text": "And I think, you know, even for a commodity, for example, is just so broad that I think there does have to be some narrowing, even if you look at some of the definitions, you know, like it accepts out corn."
+    },
+    {
+      "start": 3924.0,
+      "duration": 15.0,
+      "text": "So, I mean, it's under the agricultural committee. And so if you, you know, there's different interest groups that have come forward and had specific exclusions, you know, before the CFTC for their different type of commodities."
+    },
+    {
+      "start": 3939.0,
+      "duration": 8.0,
+      "text": "So I think, you know, that is a possibility here. I'm not sure if that answers your question."
+    },
+    {
+      "start": 3947.0,
+      "duration": 9.0,
+      "text": "No, it does. So there's no law or official regulation right now besides people saying that is the commodity."
+    },
+    {
+      "start": 3956.0,
+      "duration": 12.0,
+      "text": "Well, there's the, there's the Commodities Exchange Act, and you know, which, which defines commodities and all the regulations they're at, they're under. And then there's also, you know, the Securities Exchange Act of"
+    },
+    {
+      "start": 3968.0,
+      "duration": 12.0,
+      "text": "or the Securities Act of 1933 and the Securities Exchange Act of 1934. So it's, those are like the definitions that are being applied now. And they were created, you know, many, many decades ago."
+    },
+    {
+      "start": 3980.0,
+      "duration": 17.0,
+      "text": "So that's, that's the legal regime that we're trying to, to apply, you know, the, the Howie case that is the, is basically the test for whether or not some things in investment contract, which is the security, which is how most digital assets are,"
+    },
+    {
+      "start": 3997.0,
+      "duration": 11.0,
+      "text": "are analyzed under the securities laws is from 1946, you know. And so there are the rules in these laws, but it's, it's how these digital assets apply."
+    },
+    {
+      "start": 4008.0,
+      "duration": 9.0,
+      "text": "You know, in those regimes that were created far before this was even, you know, any kind of a thought in anybody's mind."
+    },
+    {
+      "start": 4018.0,
+      "duration": 22.0,
+      "text": "And I just, I did want to note one thing that I think is really interesting that Charles had brought up was, you know, with the merge and, you know, the SEC, I think, Chair Gensler is taking the opportunity that any time there is a change, you know, a big change that that's a change in circumstances which can then call into question a prior analysis that was done."
+    },
+    {
+      "start": 4040.0,
+      "duration": 11.0,
+      "text": "And so taking this opportunity to say that, you know, that, that now, ETH might be a, a security because of the change in the consensus mechanism."
+    },
+    {
+      "start": 4051.0,
+      "duration": 15.0,
+      "text": "And, you know, the distinction there that I think is trying to be made is to distinguish between, you know, a world now versus when Bill Hinman made his speech that Ethereum was, that it was not a security."
+    },
+    {
+      "start": 4067.0,
+      "duration": 13.0,
+      "text": "And even though it's not a commission statement, it was a statement by somebody, you know, obviously a very well respected, knowledgeable securities lawyer saying that it was his position that this was not a security."
+    },
+    {
+      "start": 4080.0,
+      "duration": 10.0,
+      "text": "And from his speech, he didn't go into an in-depth analysis, but basically he was looking at if you, if you take the Howie as three prongs, right? Some say it's four, some say it's three."
+    },
+    {
+      "start": 4090.0,
+      "duration": 10.0,
+      "text": "I'll just go with three. You know, he was really getting, I think, at the decentralization and the third part that basically there is nobody who could do the disclosures."
+    },
+    {
+      "start": 4100.0,
+      "duration": 15.0,
+      "text": "And there's nobody on which you're relying for a profit for an expectation of profits. And so changing the consensus mechanism does not impact that third or the fourth prong if you do it that way."
+    },
+    {
+      "start": 4115.0,
+      "duration": 16.0,
+      "text": "So, you know, I think it's, it's really interesting. And then also with the ripple case, and I saw a question about the ripple case, if you read the summary judgment oppositions that were made public, you know, you have the former SEC chair and the former SEC division of enforcement."
+    },
+    {
+      "start": 4131.0,
+      "duration": 13.0,
+      "text": "You know, their firm is representing ripple and they've been making all these requests of documents. A lot of people don't know exist in the SEC, but because it's inside baseball now, they're able to, you know, get access to these things to use them."
+    },
+    {
+      "start": 4144.0,
+      "duration": 10.0,
+      "text": "And showing kind of how there is a lot of questions about how to apply these rules by some of the most well respected securities lawyers."
+    },
+    {
+      "start": 4154.0,
+      "duration": 15.0,
+      "text": "And so, you know, I think all of that coming to light is also hopefully going to push the policy discussion and hopefully push the regulation and the guidance to something more discernible for industry."
+    },
+    {
+      "start": 4170.0,
+      "duration": 13.0,
+      "text": "I just have a quick question. Have we ever passed a law defining something as a commodity? I think we just passed the commodity act, but we didn't actually pass a law saying gold is commodity or silver is a commodity."
+    },
+    {
+      "start": 4184.0,
+      "duration": 8.0,
+      "text": "Well, we have the definition of a commodity, which I don't have at my fingertips right now, but which is super ambiguous and broad."
+    },
+    {
+      "start": 4193.0,
+      "duration": 11.0,
+      "text": "I'm not going to disagree with you. It is very broad. But I mean, there is a definition that's applied, but it is far overreaching."
+    },
+    {
+      "start": 4204.0,
+      "duration": 9.0,
+      "text": "The reason why I'm asking is that it sounds like the person asking the question wanted a Bitcoin specific law passed to make a Bitcoin something."
+    },
+    {
+      "start": 4214.0,
+      "duration": 8.0,
+      "text": "And I think we've never done that for an asset class, where we've picked a certain thing like wheat or corn that said, hey, this is a commodity by law."
+    },
+    {
+      "start": 4222.0,
+      "duration": 8.0,
+      "text": "Instead, I think we just worked at the definition and then left it to prosecutorial discretion whether to apply that definition or not."
+    },
+    {
+      "start": 4233.0,
+      "duration": 7.0,
+      "text": "You know, that's true, but there have been some exclusions, you know, so they have like, there are some weird exclusions, for example, for corn."
+    },
+    {
+      "start": 4241.0,
+      "duration": 9.0,
+      "text": "If you look into that, but where, you know, people have put forward things before the commission and they've gotten some sort of exclusion."
+    },
+    {
+      "start": 4250.0,
+      "duration": 19.0,
+      "text": "I mean, there are also exclusions that, you know, under the CAA and the 33 and the 34 Act where you can kind of exclude things from being characterized as a certain way, but it is very difficult to get those exclusions, which is kind of the other side of the coin that you're talking about as opposed to."
+    },
+    {
+      "start": 4270.0,
+      "duration": 2.0,
+      "text": "You know, defining something itself."
+    },
+    {
+      "start": 4275.0,
+      "duration": 4.0,
+      "text": "But yeah, the legislation doesn't typically get that granular."
+    },
+    {
+      "start": 4279.0,
+      "duration": 13.0,
+      "text": "It usually gives the agencies and the regulators jurisdiction to, you know, they give broad jurisdiction and then they interpret it."
+    },
+    {
+      "start": 4293.0,
+      "duration": 17.0,
+      "text": "So having a list of what is a commodity is not really something we would expect to see, but the DCPA, the Senate Ag Bill that we talked about, it does declare that Bitcoin is a commodity and it defines a new asset."
+    },
+    {
+      "start": 4310.0,
+      "duration": 3.0,
+      "text": "Or a new term of a digital commodity."
+    },
+    {
+      "start": 4314.0,
+      "duration": 1.0,
+      "text": "Okay."
+    },
+    {
+      "start": 4318.0,
+      "duration": 14.0,
+      "text": "Well, I think we've gone over our time a little bit. So I do really appreciate that everybody joining and, you know, Perry Ann and, you know, everybody Charles Tyler. This has been an amazing conversation."
+    },
+    {
+      "start": 4333.0,
+      "duration": 11.0,
+      "text": "So I really appreciate everybody joining and we are going to be doing, you know, more of these. So the Bulls Bears and Blockchain is going to be a fireside chat series."
+    },
+    {
+      "start": 4345.0,
+      "duration": 3.0,
+      "text": "And if anybody has questions, please feel free to email me."
+    },
+    {
+      "start": 4350.0,
+      "duration": 11.0,
+      "text": "And it's it's T. Goody Guillen at Bakerlaw.com. So T. G. O. O. D. Y. G U. I L L E N at Bakerlaw.com and you can see me on here."
+    },
+    {
+      "start": 4362.0,
+      "duration": 12.0,
+      "text": "And I do have to give our disclaimer before you go that that comments heard on Bulls Bears and Blockchain are for informational purposes and shouldn't be construed as legal advice regarding any specific facts or circumstances."
+    },
+    {
+      "start": 4375.0,
+      "duration": 7.0,
+      "text": "And listeners should not act upon the information provided on Bulls Bears and Blockchain with Blockchain without first consulting with a lawyer directly."
+    },
+    {
+      "start": 4382.0,
+      "duration": 22.0,
+      "text": "And that the opinions expressed here are just those of the participants and not necessarily reflect those of the firm. So for more information on our practice and experience, please visit BakerHossettler at Bakerlaw.com and please visit the Chamber of Digital Commerce and consider assisting with the great work that they do there."
+    },
+    {
+      "start": 4404.0,
+      "duration": 6.0,
+      "text": "So thank you everybody and a big thank you Perry Ann for being our launching headliner."
+    },
+    {
+      "start": 4410.0,
+      "duration": 12.0,
+      "text": "Yeah, thank you Teresa and thanks Charles and Tyler and Tom Mapes for jumping on. I know we didn't get to all the questions. So you can feel free to email Teresa or just send us a tweet and the group here."
+    },
+    {
+      "start": 4422.0,
+      "duration": 4.0,
+      "text": "We're happy that continue the conversation over Twitter."
+    },
+    {
+      "start": 4426.0,
+      "duration": 7.0,
+      "text": "Next time next time I will catch you all next time with Charles in the building all of us together again."
+    },
+    {
+      "start": 4433.0,
+      "duration": 4.0,
+      "text": "All right, so nice to meet you. All right, have a great night everybody."
+    },
+    {
+      "start": 4437.0,
+      "duration": 3.0,
+      "text": "Thanks."
+    }
+  ]
+}

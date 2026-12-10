@@ -49,6 +49,9 @@ jobs:
       - name: Match scoreboard unit tests
         run: python -m unittest discover -s tests -p 'test_match_snapshot.py'
 
+      - name: Verify offline Hoskinson transcript search
+        run: python -m unittest discover -s tests -p 'test_hosk_index.py'
+
       - name: Verify static web pages
         run: python scripts/verify_web_pages.py
 

@@ -1,0 +1,6413 @@
+{
+  "video_id": "x_1OyKAWQLVwyJb",
+  "title": "Securing tomorrow EP1: Insights From Industry Leaders",
+  "date": "2024-05-03",
+  "url": "https://x.com/i/spaces/1OyKAWQLVwyJb",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 30.0,
+      "duration": 7.3,
+      "text": "Time goes"
+    },
+    {
+      "start": 90.0,
+      "duration": 2.0,
+      "text": "So"
+    },
+    {
+      "start": 120.0,
+      "duration": 2.0,
+      "text": "So"
+    },
+    {
+      "start": 150.0,
+      "duration": 19.0,
+      "text": "Okay, let's do this. Thanks for joining us today everyone and happy Friday. We've got an amazing space for you with some very exciting guests and before we"
+    },
+    {
+      "start": 169.0,
+      "duration": 7.42,
+      "text": "Again go ahead and like share the space out. Let's get some more people in here so we can spread the message and also if you have any questions"
+    },
+    {
+      "start": 176.42,
+      "duration": 6.0,
+      "text": "Go ahead toss them down in the comments. We may be able to get to some comments a little bit later on in the space and"
+    },
+    {
+      "start": 183.26,
+      "duration": 6.56,
+      "text": "So today we're gonna be discussing web three security and the current state of crypto with"
+    },
+    {
+      "start": 190.46,
+      "duration": 4.84,
+      "text": "Three really special guests who likely don't need much introduction"
+    },
+    {
+      "start": 195.86,
+      "duration": 3.64,
+      "text": "But let's go ahead and dive right into it and"
+    },
+    {
+      "start": 200.18,
+      "duration": 7.4,
+      "text": "All of our guests are here for a very specific reason to they're they're known to not sacrifice the ideals of web three"
+    },
+    {
+      "start": 207.58,
+      "duration": 2.68,
+      "text": "Even if it requires going against the grain"
+    },
+    {
+      "start": 210.74,
+      "duration": 5.52,
+      "text": "So we're super excited to have these people with us today starting with Charles Hoskinson"
+    },
+    {
+      "start": 216.66,
+      "duration": 3.84,
+      "text": "Co-founder of input output global and the Cardano blockchain"
+    },
+    {
+      "start": 221.54,
+      "duration": 2.52,
+      "text": "Welcome Charles. Thanks for joining us today. How you doing?"
+    },
+    {
+      "start": 224.3,
+      "duration": 5.12,
+      "text": "Thank you so much for having me here. Thank you. It's good to see everybody and in some great communities"
+    },
+    {
+      "start": 229.94,
+      "duration": 4.52,
+      "text": "Yes, definitely glad to have the three different communities together for a great space"
+    },
+    {
+      "start": 234.46,
+      "duration": 4.92,
+      "text": "And we also have Dan Hughes here founder of the Radix blockchain. How you doing Dan?"
+    },
+    {
+      "start": 240.66,
+      "duration": 6.08,
+      "text": "Hey, I'm doing good. How are you doing? Wonderful on this gorgeous Friday. Thanks again for joining us"
+    },
+    {
+      "start": 247.46,
+      "duration": 6.2,
+      "text": "My word and then last but not least we have Robert Sasso core developer of multiverse acts"
+    },
+    {
+      "start": 253.66,
+      "duration": 2.0,
+      "text": "How are you doing today Robert?"
+    },
+    {
+      "start": 258.62,
+      "duration": 2.0,
+      "text": "I know he was having issues"
+    },
+    {
+      "start": 261.06,
+      "duration": 2.88,
+      "text": "With the mic earlier you go there Robert can hear us"
+    },
+    {
+      "start": 265.34,
+      "duration": 2.16,
+      "text": "His problem is he's running the mic on Solana"
+    },
+    {
+      "start": 269.38,
+      "duration": 2.0,
+      "text": "Wow, Charles"
+    },
+    {
+      "start": 277.34,
+      "duration": 5.24,
+      "text": "Let's see Robert, I don't know if you can hear us you might have to drop and come back, but we can"
+    },
+    {
+      "start": 283.66,
+      "duration": 5.48,
+      "text": "Jump right into it anyways, but first so I'm gonna send it over to my co-host Rad Riese Tom"
+    },
+    {
+      "start": 289.14,
+      "duration": 3.68,
+      "text": "Who is gonna share a little more information on the series that we're starting up here?"
+    },
+    {
+      "start": 293.82,
+      "duration": 5.12,
+      "text": "Yeah, thank you Dave. Yeah, and thanks everyone for coming. This is an amazing space. Thanks for the guests"
+    },
+    {
+      "start": 299.18,
+      "duration": 4.32,
+      "text": "We have well, they don't need introductions really they are incredible anyways"
+    },
+    {
+      "start": 303.74,
+      "duration": 2.72,
+      "text": "So I just wanted to start out by saying thank you everyone for coming"
+    },
+    {
+      "start": 306.94,
+      "duration": 4.88,
+      "text": "This is X spaces. We are web free centric X spaces series that promotes builders"
+    },
+    {
+      "start": 312.22,
+      "duration": 2.32,
+      "text": "Cross chain for building the products of the future"
+    },
+    {
+      "start": 315.5,
+      "duration": 3.28,
+      "text": "Securing tomorrow is a new monthly series that we are running"
+    },
+    {
+      "start": 318.86,
+      "duration": 4.64,
+      "text": "So this is the first episode today and the whole point of it is to promote safe chains"
+    },
+    {
+      "start": 323.74,
+      "duration": 6.0,
+      "text": "These are chains that take security of their blockchain and users funds seriously too many times"
+    },
+    {
+      "start": 329.74,
+      "duration": 4.92,
+      "text": "We see a hundred million dollar plus exploits or founders of blockchains"
+    },
+    {
+      "start": 335.1,
+      "duration": 4.04,
+      "text": "recommending their users to use multiple wallets just in case one gets drained and"
+    },
+    {
+      "start": 339.86,
+      "duration": 3.6,
+      "text": "With institutions and companies taking web free more seriously"
+    },
+    {
+      "start": 343.46,
+      "duration": 6.96,
+      "text": "We believe now is the time to really push this narrative before we start seeing billion plus dollar hacks that should be avoidable"
+    },
+    {
+      "start": 350.94,
+      "duration": 3.88,
+      "text": "So as Dave stated, we had we have some amazing hosts"
+    },
+    {
+      "start": 355.66,
+      "duration": 1.76,
+      "text": "speakers today builders"
+    },
+    {
+      "start": 357.42,
+      "duration": 5.68,
+      "text": "mega builders and the intention of this conversation is not about focusing on the very niche topics of scrutiny"
+    },
+    {
+      "start": 363.42,
+      "duration": 8.24,
+      "text": "But to discuss between master builders how the space should be viewed as security and how the conversation around it should be situated"
+    },
+    {
+      "start": 372.22,
+      "duration": 6.08,
+      "text": "We realize it may inevitably spark healthy debate, but it should also bring communities and builders together in shared beliefs"
+    },
+    {
+      "start": 378.78,
+      "duration": 2.24,
+      "text": "I also just want to quickly ask everyone"
+    },
+    {
+      "start": 382.22,
+      "duration": 3.6,
+      "text": "If you want to support us in this initiative, we will be having more episodes"
+    },
+    {
+      "start": 386.3,
+      "duration": 2.0,
+      "text": "Go ahead and follow X spaces account"
+    },
+    {
+      "start": 388.94,
+      "duration": 4.72,
+      "text": "And you know, maybe we'll get some great builders from other ecosystems on as well"
+    },
+    {
+      "start": 394.22,
+      "duration": 6.0,
+      "text": "So thank you to the amazing guests again for joining us for the initial roundtable and I'll pass it back over to you Dave"
+    },
+    {
+      "start": 402.14,
+      "duration": 1.68,
+      "text": "Awesome. Thanks for that Tom"
+    },
+    {
+      "start": 403.82,
+      "duration": 4.96,
+      "text": "And we're still trying to get Robert up here. Hopefully he's able to join us and not having too many issues"
+    },
+    {
+      "start": 408.78,
+      "duration": 2.8,
+      "text": "I think you're right though Charles. He's probably running Solana right now, but"
+    },
+    {
+      "start": 412.38,
+      "duration": 2.48,
+      "text": "We'll see maybe they'll put through a quick fix quick enough"
+    },
+    {
+      "start": 415.74,
+      "duration": 3.28,
+      "text": "But so yeah, let's uh kind of dive in and kick off things"
+    },
+    {
+      "start": 419.02,
+      "duration": 2.08,
+      "text": "What I want to do is have each of our guests"
+    },
+    {
+      "start": 421.58,
+      "duration": 5.76,
+      "text": "If you could provide us a quick kind of 60 to 90 second rundown of the project you're involved in"
+    },
+    {
+      "start": 427.82,
+      "duration": 6.88,
+      "text": "And what the unique selling point is and also maybe something that you're excited for that's in the pipeline and coming up soon"
+    },
+    {
+      "start": 435.5,
+      "duration": 5.44,
+      "text": "We're still missing Robert at this point. So Dan or Charles. Why don't you one of you take it over?"
+    },
+    {
+      "start": 441.34,
+      "duration": 2.16,
+      "text": "Good"
+    },
+    {
+      "start": 445.1,
+      "duration": 2.4,
+      "text": "Okay, very gentlemanly. I'll go first"
+    },
+    {
+      "start": 448.3,
+      "duration": 2.96,
+      "text": "Uh, so I'm done Hughes founder of radix"
+    },
+    {
+      "start": 451.5,
+      "duration": 4.24,
+      "text": "Uh, I've been involved with crypto for while over a decade now"
+    },
+    {
+      "start": 457.66,
+      "duration": 2.0,
+      "text": "Started off in bitcoin like most people did"
+    },
+    {
+      "start": 460.06,
+      "duration": 3.6,
+      "text": "Uh, and then realize there potentially going to be some issues"
+    },
+    {
+      "start": 464.46,
+      "duration": 0.96,
+      "text": "around"
+    },
+    {
+      "start": 465.42,
+      "duration": 2.0,
+      "text": "Security being one thing"
+    },
+    {
+      "start": 467.66,
+      "duration": 2.4,
+      "text": "Scalability centralization that kind of stuff"
+    },
+    {
+      "start": 470.62,
+      "duration": 2.64,
+      "text": "um, and so embarked on a long journey of"
+    },
+    {
+      "start": 474.54,
+      "duration": 2.56,
+      "text": "Heavy research for seven or eight years"
+    },
+    {
+      "start": 477.82,
+      "duration": 2.0,
+      "text": "Looking at the entire stack"
+    },
+    {
+      "start": 479.82,
+      "duration": 2.0,
+      "text": "from scale security"
+    },
+    {
+      "start": 482.38,
+      "duration": 2.64,
+      "text": "Centralization user experience developer experience"
+    },
+    {
+      "start": 485.5,
+      "duration": 2.0,
+      "text": "um and came up with"
+    },
+    {
+      "start": 488.06,
+      "duration": 1.76,
+      "text": "uh a lot of ideas with the team"
+    },
+    {
+      "start": 490.94,
+      "duration": 2.24,
+      "text": "lots of iterations around how should"
+    },
+    {
+      "start": 494.3,
+      "duration": 5.68,
+      "text": "The user experience Luke how should the developer experience blue what the scalability look like what are the important fundamentals?"
+    },
+    {
+      "start": 500.06,
+      "duration": 2.96,
+      "text": "That you need to maintain to achieve that kind of"
+    },
+    {
+      "start": 503.9,
+      "duration": 1.52,
+      "text": "um"
+    },
+    {
+      "start": 505.5,
+      "duration": 2.56,
+      "text": "triple whammy of of things that"
+    },
+    {
+      "start": 509.26,
+      "duration": 2.0,
+      "text": "We strongly believe you need"
+    },
+    {
+      "start": 511.74,
+      "duration": 1.52,
+      "text": "in order to"
+    },
+    {
+      "start": 513.26,
+      "duration": 4.24,
+      "text": "Kind of capture the mainstream and make it easier for developers make it easy for users"
+    },
+    {
+      "start": 517.5,
+      "duration": 8.16,
+      "text": "And if you're going to track them you obviously the scalability as well, um, and so that's kind of where we're focused in terms of"
+    },
+    {
+      "start": 526.54,
+      "duration": 2.32,
+      "text": "uh, developer experience we started out with"
+    },
+    {
+      "start": 529.42,
+      "duration": 1.68,
+      "text": "um a new"
+    },
+    {
+      "start": 531.1,
+      "duration": 5.12,
+      "text": "Scripting language and use my contract language. It's it's based off of us but with some good extensions"
+    },
+    {
+      "start": 536.86,
+      "duration": 8.64,
+      "text": "Uh, it's asset oriented. Um, so the protocol understands that asset have certain properties as they do in real life"
+    },
+    {
+      "start": 545.58,
+      "duration": 3.76,
+      "text": "You know a $10 bill can't be in two different pockets at the same time"
+    },
+    {
+      "start": 549.9,
+      "duration": 2.8,
+      "text": "Um, roskins and nice baseline"
+    },
+    {
+      "start": 553.58,
+      "duration": 2.0,
+      "text": "for a lot of things that cause"
+    },
+    {
+      "start": 555.82,
+      "duration": 6.08,
+      "text": "Security issues such as re-entricity attacks and ownership issues of of objects at the"
+    },
+    {
+      "start": 563.5,
+      "duration": 2.0,
+      "text": "at the kind of execution layer"
+    },
+    {
+      "start": 565.9,
+      "duration": 4.8,
+      "text": "um lots of guardrails constraints make it makes it very easy for developers to"
+    },
+    {
+      "start": 571.66,
+      "duration": 3.6,
+      "text": "Build and not have to worry quite so much about audits and"
+    },
+    {
+      "start": 577.02,
+      "duration": 5.2,
+      "text": "Last many bugs and things that might catch them out that should be obvious but sometimes we miss them"
+    },
+    {
+      "start": 582.62,
+      "duration": 3.28,
+      "text": "Because developers are human might the best of us to try to fight"
+    },
+    {
+      "start": 586.54,
+      "duration": 4.24,
+      "text": "Um, and so really radix is a a a full stack"
+    },
+    {
+      "start": 591.26,
+      "duration": 1.2,
+      "text": "um"
+    },
+    {
+      "start": 592.46,
+      "duration": 5.52,
+      "text": "From the ground looking at all the fundamentals across the complete spectrum of what a cryptocurrency"
+    },
+    {
+      "start": 598.54,
+      "duration": 2.0,
+      "text": "Web 3 decentralized legacy forgiving"
+    },
+    {
+      "start": 602.22,
+      "duration": 3.6,
+      "text": "Awesome. Yeah, no, that's great. Uh, so let's send it over to charles"
+    },
+    {
+      "start": 606.54,
+      "duration": 6.8,
+      "text": "Well, uh, cardano is a labor of love, you know, I've been in the cryptocurrency industry for a very long time"
+    },
+    {
+      "start": 613.58,
+      "duration": 4.32,
+      "text": "And uh, I've had the great privilege kind of witnessed the different generations of cryptocurrency"
+    },
+    {
+      "start": 617.9,
+      "duration": 4.32,
+      "text": "So bitcoin was the first uh, it was really just about the trustless movement about you"
+    },
+    {
+      "start": 622.86,
+      "duration": 2.56,
+      "text": "Ethereum said hey moving value around is great"
+    },
+    {
+      "start": 625.5,
+      "duration": 5.92,
+      "text": "But we'd like programmability kind of like when javascript came to the web browser and you went from these static websites to"
+    },
+    {
+      "start": 631.9,
+      "duration": 4.72,
+      "text": "Beautiful experiences like facebook and youtube and other places that were really dynamic"
+    },
+    {
+      "start": 636.78,
+      "duration": 6.32,
+      "text": "So we wanted smart contracts which gave us programmable money and then finally we entered the third generation"
+    },
+    {
+      "start": 643.5,
+      "duration": 6.48,
+      "text": "Right around when cardano was founded in 2015 where we said well smart contracts are great movement of value and decentralized ways great"
+    },
+    {
+      "start": 650.06,
+      "duration": 2.64,
+      "text": "But we'd like scalability interoperability and governance"
+    },
+    {
+      "start": 653.26,
+      "duration": 5.6,
+      "text": "So from a scalability perspective no matter how many users you have or daps you have or transactions you have going on"
+    },
+    {
+      "start": 659.34,
+      "duration": 3.6,
+      "text": "You'd like to have a protocol that keeps up with your users. It's kind of like bit torrent does"
+    },
+    {
+      "start": 663.34,
+      "duration": 4.48,
+      "text": "You notice when you use bit torrent more people downloading something the faster gets slower"
+    },
+    {
+      "start": 668.22,
+      "duration": 2.88,
+      "text": "Interoperability means you just need to talk to all the people that matter"
+    },
+    {
+      "start": 671.42,
+      "duration": 4.0,
+      "text": "So you need to be able to talk to other blockchains and you need to be able to talk to legacy systems"
+    },
+    {
+      "start": 675.82,
+      "duration": 2.0,
+      "text": "To move assets information and people"
+    },
+    {
+      "start": 678.3,
+      "duration": 7.76,
+      "text": "Uh, and then finally governance is is really about having the community around ecosystem be able to have a say and where the ecosystem goes"
+    },
+    {
+      "start": 686.78,
+      "duration": 5.04,
+      "text": "So, uh, this was just a conception in 2015 and you know fast forward the clock to 2024"
+    },
+    {
+      "start": 692.3,
+      "duration": 4.08,
+      "text": "Hard i don't spend operational for about seven years. We've been up for over 2300 days plus"
+    },
+    {
+      "start": 696.86,
+      "duration": 3.6,
+      "text": "Uh, never been down, uh, you know written 210 papers now"
+    },
+    {
+      "start": 700.78,
+      "duration": 3.44,
+      "text": "Made massive contributions across all three of those different domains"
+    },
+    {
+      "start": 704.62,
+      "duration": 6.0,
+      "text": "And we have community of millions of people all around the world and uh, we're just about to enter into our governance era"
+    },
+    {
+      "start": 710.62,
+      "duration": 5.2,
+      "text": "Where we actually have an entire decentralized nation so on chain constitution and delegated representatives"
+    },
+    {
+      "start": 716.06,
+      "duration": 1.36,
+      "text": "constitutional committee"
+    },
+    {
+      "start": 717.42,
+      "duration": 6.72,
+      "text": "Uh, we have about a billion dollar sovereign wealth fund floating around that is completely blockchain based and controlled by the card on blockchain"
+    },
+    {
+      "start": 724.14,
+      "duration": 1.28,
+      "text": "Which will open up"
+    },
+    {
+      "start": 725.42,
+      "duration": 2.0,
+      "text": "uh towards the end of the year and"
+    },
+    {
+      "start": 727.66,
+      "duration": 6.88,
+      "text": "We have a lot of great protocols that we've developed in all of those categories whether it be zk recursion techniques for interoperability"
+    },
+    {
+      "start": 734.94,
+      "duration": 7.12,
+      "text": "Partner chains allow hybrid applications to talk to and interact with other cryptocurrencies like a theory in bitcoin, etc"
+    },
+    {
+      "start": 742.62,
+      "duration": 3.76,
+      "text": "And uh on the scalability side we were just about to drop or horse layoffs"
+    },
+    {
+      "start": 746.38,
+      "duration": 4.4,
+      "text": "Which actually is an optimizing protocol and it has what we call a one-minus delta resolve"
+    },
+    {
+      "start": 751.02,
+      "duration": 4.64,
+      "text": "Which means actually it's the fastest you can make a protocol, uh as a single-shot environment"
+    },
+    {
+      "start": 756.06,
+      "duration": 7.6,
+      "text": "So it's just been a privilege of a lifetime 168 scientists have contributed to cardano from more than 20 academic institutions and"
+    },
+    {
+      "start": 764.06,
+      "duration": 2.32,
+      "text": "Hundreds of engineers and millions of lines of code"
+    },
+    {
+      "start": 766.7,
+      "duration": 6.8,
+      "text": "We have very robust resilient depth and defy ecosystem over 300 projects have launched or are building on cardano"
+    },
+    {
+      "start": 773.58,
+      "duration": 3.52,
+      "text": "We have uh tbl's gone up over 300 since last year"
+    },
+    {
+      "start": 777.74,
+      "duration": 5.84,
+      "text": "Uh eight million assets have been issued mostly nft's but a lot of real cool things like singularity net world mobile"
+    },
+    {
+      "start": 783.9,
+      "duration": 4.72,
+      "text": "Um, amongst a lot of other community projects and we're growing rapidly and very organically"
+    },
+    {
+      "start": 789.1,
+      "duration": 2.72,
+      "text": "So, uh, so that's cardano kind of in a nutshell"
+    },
+    {
+      "start": 791.9,
+      "duration": 3.6,
+      "text": "It started with a very simple dream, but I I believe in the paul halmos"
+    },
+    {
+      "start": 795.5,
+      "duration": 3.6,
+      "text": "He was a famous Hungarian mathematician view of how to do things"
+    },
+    {
+      "start": 799.1,
+      "duration": 3.04,
+      "text": "He says tell them what you're going to do do it and tell them what you did"
+    },
+    {
+      "start": 802.54,
+      "duration": 5.6,
+      "text": "So we thought a lot about third generation and we said scalability interoperability and governance"
+    },
+    {
+      "start": 808.46,
+      "duration": 3.36,
+      "text": "We went and did it and now we're going around telling everybody that we did it"
+    },
+    {
+      "start": 811.98,
+      "duration": 4.4,
+      "text": "So uh cardano is uh pretty cool and and it's exciting this part of our our phases"
+    },
+    {
+      "start": 816.38,
+      "duration": 1.92,
+      "text": "We step into governance and interoperability"
+    },
+    {
+      "start": 818.7,
+      "duration": 3.52,
+      "text": "Because now we're trying to reach out to every different project and every different chain"
+    },
+    {
+      "start": 822.62,
+      "duration": 8.32,
+      "text": "Is we're going beyond maximalism and uh, this is one big internet of blockchains and all of these projects can benefit each other in terms of users transactions and assets"
+    },
+    {
+      "start": 832.62,
+      "duration": 6.0,
+      "text": "Awesome. So so clearly nothing going on in a ghost chain like everyone says right? Yeah, not much"
+    },
+    {
+      "start": 840.46,
+      "duration": 4.8,
+      "text": "But yeah, no, that's awesome to hear we'll definitely dive into some more of that stuff in a little bit and robert"
+    },
+    {
+      "start": 845.34,
+      "duration": 5.68,
+      "text": "I don't know if you were around for the question, but basically looking for a quick rundown of"
+    },
+    {
+      "start": 851.98,
+      "duration": 4.8,
+      "text": "What multiple sex is and what is coming that you might be really excited for as well?"
+    },
+    {
+      "start": 858.62,
+      "duration": 5.84,
+      "text": "Yeah, if I hello everyone, uh, I hope you can hear me. I had some uh problems with my setup"
+    },
+    {
+      "start": 865.5,
+      "duration": 0.96,
+      "text": "uh"
+    },
+    {
+      "start": 866.46,
+      "duration": 1.76,
+      "text": "Yeah, um"
+    },
+    {
+      "start": 868.22,
+      "duration": 4.4,
+      "text": "So hello, uh welcome everyone. Uh, I'm robert from multivore six"
+    },
+    {
+      "start": 873.42,
+      "duration": 2.0,
+      "text": "I've been here since"
+    },
+    {
+      "start": 875.42,
+      "duration": 1.44,
+      "text": "2018"
+    },
+    {
+      "start": 876.86,
+      "duration": 4.08,
+      "text": "and multivore six back then as arron started as"
+    },
+    {
+      "start": 881.74,
+      "duration": 2.56,
+      "text": "the first chain to resolve the blockchain trilammon"
+    },
+    {
+      "start": 885.34,
+      "duration": 2.0,
+      "text": "meaning security"
+    },
+    {
+      "start": 887.66,
+      "duration": 2.96,
+      "text": "decentralization and scalability cannot happen"
+    },
+    {
+      "start": 891.42,
+      "duration": 3.28,
+      "text": "All all three just choose to that was the trilammon"
+    },
+    {
+      "start": 896.14,
+      "duration": 4.48,
+      "text": "We believe we solved it through sharding and through new consensus mechanism"
+    },
+    {
+      "start": 901.42,
+      "duration": 2.0,
+      "text": "to actually rewriting the whole"
+    },
+    {
+      "start": 904.14,
+      "duration": 5.52,
+      "text": "blockchain as a concept from zero a lot of engineering happening there"
+    },
+    {
+      "start": 910.62,
+      "duration": 4.72,
+      "text": "and uh, this was in 2018 and 19 large in 2010"
+    },
+    {
+      "start": 916.3,
+      "duration": 4.8,
+      "text": "Um, see, uh, we are on the main at since then with full capabilities"
+    },
+    {
+      "start": 921.9,
+      "duration": 2.0,
+      "text": "fully shabby architecture"
+    },
+    {
+      "start": 924.94,
+      "duration": 2.0,
+      "text": "virtual machine based on wasm"
+    },
+    {
+      "start": 927.82,
+      "duration": 1.12,
+      "text": "um"
+    },
+    {
+      "start": 928.94,
+      "duration": 3.6,
+      "text": "Where developers can write any applications"
+    },
+    {
+      "start": 933.58,
+      "duration": 3.36,
+      "text": "in over 30 languages. We actually focus on"
+    },
+    {
+      "start": 937.98,
+      "duration": 2.0,
+      "text": "creating our own SDK"
+    },
+    {
+      "start": 940.38,
+      "duration": 2.64,
+      "text": "We call it spacecraft as decay. It's a"
+    },
+    {
+      "start": 943.82,
+      "duration": 2.56,
+      "text": "dlt and sdk on top of rust"
+    },
+    {
+      "start": 946.94,
+      "duration": 5.68,
+      "text": "But it's getting better and better especially with the new additions of unified syntax"
+    },
+    {
+      "start": 953.42,
+      "duration": 2.0,
+      "text": "and um"
+    },
+    {
+      "start": 956.14,
+      "duration": 5.84,
+      "text": "But uh, we see right now that people from community start to build uh"
+    },
+    {
+      "start": 962.78,
+      "duration": 4.4,
+      "text": "One other languages as well like type sweep and now sweep"
+    },
+    {
+      "start": 967.98,
+      "duration": 1.44,
+      "text": "from apple"
+    },
+    {
+      "start": 969.42,
+      "duration": 4.64,
+      "text": "Uh, which is quite awesome. It makes it even easier to write smart contracts"
+    },
+    {
+      "start": 975.1,
+      "duration": 0.88,
+      "text": "um"
+    },
+    {
+      "start": 975.98,
+      "duration": 5.52,
+      "text": "At one point we figured out that security scalability and decentralization is not enough"
+    },
+    {
+      "start": 982.46,
+      "duration": 6.48,
+      "text": "Because there were so many hacks and scams and uh, wallet drains happening on chains"
+    },
+    {
+      "start": 989.82,
+      "duration": 2.32,
+      "text": "That somebody had to do something aggressive"
+    },
+    {
+      "start": 993.1,
+      "duration": 1.84,
+      "text": "so we"
+    },
+    {
+      "start": 994.94,
+      "duration": 4.48,
+      "text": "This designed our token systems to be native to the protocol"
+    },
+    {
+      "start": 1000.22,
+      "duration": 2.48,
+      "text": "Every kind of token can be completely native"
+    },
+    {
+      "start": 1003.82,
+      "duration": 2.8,
+      "text": "uh with this we resolve the issues of"
+    },
+    {
+      "start": 1006.78,
+      "duration": 1.6,
+      "text": "um"
+    },
+    {
+      "start": 1008.38,
+      "duration": 2.56,
+      "text": "the approved functions. There are no approved functions"
+    },
+    {
+      "start": 1011.98,
+      "duration": 2.0,
+      "text": "You have multi transfers"
+    },
+    {
+      "start": 1014.86,
+      "duration": 2.16,
+      "text": "composable actions"
+    },
+    {
+      "start": 1017.02,
+      "duration": 1.76,
+      "text": "relayers"
+    },
+    {
+      "start": 1018.78,
+      "duration": 4.16,
+      "text": "on chain guardians for users to have multi signature for every"
+    },
+    {
+      "start": 1023.58,
+      "duration": 1.36,
+      "text": "account"
+    },
+    {
+      "start": 1024.94,
+      "duration": 3.28,
+      "text": "Uh, a new upcoming feature is in the batch transactions"
+    },
+    {
+      "start": 1028.78,
+      "duration": 4.0,
+      "text": "Actually, you would have all the features you have on that too that too"
+    },
+    {
+      "start": 1033.74,
+      "duration": 4.88,
+      "text": "And you can build web three applications just as you will do for web"
+    },
+    {
+      "start": 1038.62,
+      "duration": 1.6,
+      "text": "effective"
+    },
+    {
+      "start": 1040.22,
+      "duration": 3.28,
+      "text": "uh new additions are uh, the set P"
+    },
+    {
+      "start": 1044.3,
+      "duration": 1.04,
+      "text": "to"
+    },
+    {
+      "start": 1045.34,
+      "duration": 1.52,
+      "text": "58"
+    },
+    {
+      "start": 1046.86,
+      "duration": 2.0,
+      "text": "256"
+    },
+    {
+      "start": 1049.34,
+      "duration": 1.84,
+      "text": "Air one curve"
+    },
+    {
+      "start": 1051.18,
+      "duration": 3.44,
+      "text": "Which will enable the usage of uh, pescues"
+    },
+    {
+      "start": 1055.58,
+      "duration": 2.0,
+      "text": "Uh, yeah pescues from your phone"
+    },
+    {
+      "start": 1057.82,
+      "duration": 2.0,
+      "text": "so no more seed phrases"
+    },
+    {
+      "start": 1060.62,
+      "duration": 6.16,
+      "text": "and a big new addition to the whole system are the sovereign chains"
+    },
+    {
+      "start": 1067.82,
+      "duration": 3.52,
+      "text": "which actually leverage all our technology"
+    },
+    {
+      "start": 1072.3,
+      "duration": 7.12,
+      "text": "We've built, uh, all our conscious innovations and put together inside one SDK"
+    },
+    {
+      "start": 1080.38,
+      "duration": 2.0,
+      "text": "Uh, which SDK is"
+    },
+    {
+      "start": 1082.94,
+      "duration": 2.0,
+      "text": "integrated modularity"
+    },
+    {
+      "start": 1085.82,
+      "duration": 2.0,
+      "text": "And then you can add"
+    },
+    {
+      "start": 1088.06,
+      "duration": 5.36,
+      "text": "multiple VM inside that we have already two VMs the space VM then a EVM"
+    },
+    {
+      "start": 1094.3,
+      "duration": 2.16,
+      "text": "and other VMs are coming as well"
+    },
+    {
+      "start": 1097.66,
+      "duration": 3.28,
+      "text": "And you can add multiple interoperability"
+    },
+    {
+      "start": 1101.74,
+      "duration": 3.68,
+      "text": "modules as well in order to connect with all the ecosystems"
+    },
+    {
+      "start": 1106.14,
+      "duration": 4.24,
+      "text": "And it will be up to the new builders to come and join these kind of things"
+    },
+    {
+      "start": 1111.18,
+      "duration": 2.0,
+      "text": "and even in terms of like"
+    },
+    {
+      "start": 1113.82,
+      "duration": 0.96,
+      "text": "um"
+    },
+    {
+      "start": 1114.78,
+      "duration": 2.88,
+      "text": "scaling even the sovereign chains are"
+    },
+    {
+      "start": 1119.74,
+      "duration": 3.52,
+      "text": "Much faster than most of the chains out there on the"
+    },
+    {
+      "start": 1124.22,
+      "duration": 2.0,
+      "text": "crypto space"
+    },
+    {
+      "start": 1126.54,
+      "duration": 1.2,
+      "text": "Sorry for this"
+    },
+    {
+      "start": 1127.74,
+      "duration": 3.92,
+      "text": "But uh, let's actually touch on that a little bit later as well. All right, so"
+    },
+    {
+      "start": 1132.7,
+      "duration": 6.48,
+      "text": "Let's kind of dive into the the meat of the the conversation here and as we mentioned this is about security"
+    },
+    {
+      "start": 1139.74,
+      "duration": 2.72,
+      "text": "And as i'm sure everyone here is aware"
+    },
+    {
+      "start": 1143.66,
+      "duration": 3.76,
+      "text": "The space seems to be very lacking when it comes to security"
+    },
+    {
+      "start": 1148.22,
+      "duration": 2.0,
+      "text": "We have over two million"
+    },
+    {
+      "start": 1150.46,
+      "duration": 5.6,
+      "text": "Drain two million dollars in drains every single day and in fact just this morning we had an 81 million dollar"
+    },
+    {
+      "start": 1157.1,
+      "duration": 4.56,
+      "text": "Hack, uh poison address attack which basically someone a scammer"
+    },
+    {
+      "start": 1162.22,
+      "duration": 6.16,
+      "text": "Cloned uh an address almost the beginning and the end sent it to someone someone copied that address and then sent away"
+    },
+    {
+      "start": 1169.1,
+      "duration": 2.16,
+      "text": "150 bitcoin"
+    },
+    {
+      "start": 1171.26,
+      "duration": 6.0,
+      "text": "So it's there's so many issues constantly in the space and the first question we really wanted to get into is"
+    },
+    {
+      "start": 1178.14,
+      "duration": 6.08,
+      "text": "What do you guys see as what's missing in the conversation around blockchain security today?"
+    },
+    {
+      "start": 1184.86,
+      "duration": 5.04,
+      "text": "And this is open up to all three of you dan i see you got your hand up. So why don't you jump in here first i guess"
+    },
+    {
+      "start": 1191.98,
+      "duration": 7.6,
+      "text": "Yeah, i'm gonna just add a little bit of maybe context around security because security is very broad topic, right?"
+    },
+    {
+      "start": 1200.14,
+      "duration": 2.0,
+      "text": "Um, so i think"
+    },
+    {
+      "start": 1202.38,
+      "duration": 8.48,
+      "text": "It'd be good to define we're the different layers. Yeah, so we're probably talking more on the the user level security here"
+    },
+    {
+      "start": 1211.1,
+      "duration": 3.44,
+      "text": "We'll also get a blockchain security as well and decentralization"
+    },
+    {
+      "start": 1214.62,
+      "duration": 4.8,
+      "text": "But yeah right now more the user security and you mentioned native assets and stuff like that which"
+    },
+    {
+      "start": 1220.14,
+      "duration": 3.44,
+      "text": "All of the blockchain and people here have a big focus on which is great"
+    },
+    {
+      "start": 1224.86,
+      "duration": 2.48,
+      "text": "Yeah, so like go for the top down when you've got you've got user"
+    },
+    {
+      "start": 1227.98,
+      "duration": 4.56,
+      "text": "Security, right which is how do they interact with the network like things like addresses yet"
+    },
+    {
+      "start": 1233.26,
+      "duration": 4.0,
+      "text": "Are they human readable or are they you know hexagonal output or whatever?"
+    },
+    {
+      "start": 1237.74,
+      "duration": 3.12,
+      "text": "What what's the wallet experience look like how is that wallet secure?"
+    },
+    {
+      "start": 1240.86,
+      "duration": 2.24,
+      "text": "You know two factor authentication ledges"
+    },
+    {
+      "start": 1243.66,
+      "duration": 5.12,
+      "text": "You be keys all that kind of stuff then a step down from that you've got the developer"
+    },
+    {
+      "start": 1249.18,
+      "duration": 5.2,
+      "text": "Security from the point of view of virtual development, right? What tools do they have available so that they can ensure"
+    },
+    {
+      "start": 1255.1,
+      "duration": 2.0,
+      "text": "that the smart contracts are there writing?"
+    },
+    {
+      "start": 1257.66,
+      "duration": 3.92,
+      "text": "I was book free as possible and there's no kind of exploits possible within them"
+    },
+    {
+      "start": 1262.22,
+      "duration": 6.16,
+      "text": "Then underneath that you've got the security of the actual smart contract language to the platform, right?"
+    },
+    {
+      "start": 1268.62,
+      "duration": 3.52,
+      "text": "Like how does it represent objects? How does it interact between?"
+    },
+    {
+      "start": 1272.86,
+      "duration": 7.04,
+      "text": "the ledger and the ledger state and how do the developers use that language in order to achieve what they want to achieve"
+    },
+    {
+      "start": 1280.86,
+      "duration": 2.0,
+      "text": "And beneath that you've kind of got"
+    },
+    {
+      "start": 1283.9,
+      "duration": 2.0,
+      "text": "a little"
+    },
+    {
+      "start": 1286.06,
+      "duration": 2.88,
+      "text": "Security service you need to think about where one is your kind of"
+    },
+    {
+      "start": 1289.74,
+      "duration": 9.44,
+      "text": "your civil which is around you know kind of malicious actors people who potentially have a lot of control in the network people who can subvert the network"
+    },
+    {
+      "start": 1299.74,
+      "duration": 0.96,
+      "text": "malicious actors"
+    },
+    {
+      "start": 1300.7,
+      "duration": 4.4,
+      "text": "Dishonant actors stuff like that people who would potentially try and do doubles benefits for example"
+    },
+    {
+      "start": 1305.98,
+      "duration": 0.96,
+      "text": "um"
+    },
+    {
+      "start": 1306.94,
+      "duration": 1.12,
+      "text": "and then"
+    },
+    {
+      "start": 1308.06,
+      "duration": 4.48,
+      "text": "The flip of that is your consensus mechanism as well right consensus mechanism"
+    },
+    {
+      "start": 1313.1,
+      "duration": 5.2,
+      "text": "It provides various, you know safety guarantees within some bounds of failure tolerance"
+    },
+    {
+      "start": 1318.3,
+      "duration": 4.32,
+      "text": "What does that look like what happens when that fails? What happens if there's a petition in the network Steve?"
+    },
+    {
+      "start": 1323.34,
+      "duration": 5.44,
+      "text": "You've got all of these kind of security topics stacked upon top of one another and all of them are"
+    },
+    {
+      "start": 1329.34,
+      "duration": 3.36,
+      "text": "as important as the rest if one of them fails you have a problem"
+    },
+    {
+      "start": 1333.1,
+      "duration": 1.12,
+      "text": "um"
+    },
+    {
+      "start": 1334.22,
+      "duration": 1.36,
+      "text": "so"
+    },
+    {
+      "start": 1335.58,
+      "duration": 0.96,
+      "text": "I think"
+    },
+    {
+      "start": 1336.54,
+      "duration": 4.8,
+      "text": "Just that bit of context might give listeners, you know a good idea where this might go"
+    },
+    {
+      "start": 1341.74,
+      "duration": 0.64,
+      "text": "um"
+    },
+    {
+      "start": 1342.38,
+      "duration": 3.36,
+      "text": "And the other speakers, you know, maybe you can hint"
+    },
+    {
+      "start": 1346.38,
+      "duration": 4.08,
+      "text": "To the listeners which piece of that stack you are talking about and if"
+    },
+    {
+      "start": 1351.1,
+      "duration": 2.4,
+      "text": "any other speakers have"
+    },
+    {
+      "start": 1353.5,
+      "duration": 3.12,
+      "text": "some other bits that i've missed then feel free to"
+    },
+    {
+      "start": 1357.26,
+      "duration": 2.0,
+      "text": "to add a bit more"
+    },
+    {
+      "start": 1359.26,
+      "duration": 2.0,
+      "text": "flame into that context"
+    },
+    {
+      "start": 1362.22,
+      "duration": 3.12,
+      "text": "Yeah, that's a great point and i'm glad you brought that up Dan"
+    },
+    {
+      "start": 1365.82,
+      "duration": 2.0,
+      "text": "because a lot of this"
+    },
+    {
+      "start": 1367.82,
+      "duration": 2.0,
+      "text": "without making this a"
+    },
+    {
+      "start": 1371.1,
+      "duration": 7.2,
+      "text": "Issue among virtual machines a lot of this can stem from evm and erc tokens and"
+    },
+    {
+      "start": 1379.02,
+      "duration": 2.16,
+      "text": "What some people including myself i'll be"
+    },
+    {
+      "start": 1381.82,
+      "duration": 3.28,
+      "text": "forth right here think is very outdated tack and"
+    },
+    {
+      "start": 1385.9,
+      "duration": 2.08,
+      "text": "flawed tack at this point that"
+    },
+    {
+      "start": 1388.7,
+      "duration": 2.0,
+      "text": "there are better primitives and"
+    },
+    {
+      "start": 1392.22,
+      "duration": 7.84,
+      "text": "Sometimes the it seems like the space doesn't realize that there's other options besides smart contract options or smart contract based assets"
+    },
+    {
+      "start": 1401.02,
+      "duration": 1.12,
+      "text": "and"
+    },
+    {
+      "start": 1402.14,
+      "duration": 7.68,
+      "text": "erc 20 tokens or erc tokens in general that have approval and re-entering seeing all these issues we seek pop up on a daily basis"
+    },
+    {
+      "start": 1410.94,
+      "duration": 3.2,
+      "text": "And having the discussion around that can be tricky sometimes"
+    },
+    {
+      "start": 1414.7,
+      "duration": 8.24,
+      "text": "Because it seems a lot aren't aware of what is available out there since evm and eth is the dominant player in the space right now"
+    },
+    {
+      "start": 1423.66,
+      "duration": 0.88,
+      "text": "and"
+    },
+    {
+      "start": 1424.54,
+      "duration": 1.36,
+      "text": "u3"
+    },
+    {
+      "start": 1425.9,
+      "duration": 3.04,
+      "text": "Definitely took things in a very different direction. So go ahead Charles"
+    },
+    {
+      "start": 1430.22,
+      "duration": 7.36,
+      "text": "Well, you know, it's important to have uh, you know a security conversation from the perspective that we look at it from an information security or cryptographic way"
+    },
+    {
+      "start": 1437.66,
+      "duration": 2.8,
+      "text": "So security is always referential to an adversary"
+    },
+    {
+      "start": 1441.02,
+      "duration": 6.16,
+      "text": "So basically an adversary is sitting there and you have to talk about well, what capabilities do they have?"
+    },
+    {
+      "start": 1447.58,
+      "duration": 6.16,
+      "text": "Are they uh, just a script kitty is an organized crime gang is it uh, is in a nation state"
+    },
+    {
+      "start": 1454.3,
+      "duration": 4.64,
+      "text": "And then you have to kind of reason your way to what your capabilities are"
+    },
+    {
+      "start": 1459.42,
+      "duration": 5.36,
+      "text": "And then you can kind of look at that pairing and make a decision whether you can have a secure system or not"
+    },
+    {
+      "start": 1465.26,
+      "duration": 4.56,
+      "text": "So the frustrating thing about being a protocol developer is that there's only so much"
+    },
+    {
+      "start": 1469.9,
+      "duration": 6.24,
+      "text": "We can do to create a secure environment and we make a lot of assumptions about your level of knowledge and education"
+    },
+    {
+      "start": 1476.3,
+      "duration": 4.24,
+      "text": "And we make a lot of assumptions about your infrastructure. So you're running this on a phone"
+    },
+    {
+      "start": 1480.7,
+      "duration": 1.68,
+      "text": "Are you running this on a computer?"
+    },
+    {
+      "start": 1482.38,
+      "duration": 3.76,
+      "text": "Is it a Mac computer? Is it a windows computer is an Linux computer?"
+    },
+    {
+      "start": 1486.22,
+      "duration": 2.88,
+      "text": "Are you using like graphin o s or just stock android?"
+    },
+    {
+      "start": 1489.58,
+      "duration": 1.44,
+      "text": "Is this an apple phone?"
+    },
+    {
+      "start": 1491.02,
+      "duration": 1.2,
+      "text": "etc, etc"
+    },
+    {
+      "start": 1492.22,
+      "duration": 1.68,
+      "text": "So that's that's what makes security fun"
+    },
+    {
+      "start": 1493.98,
+      "duration": 5.76,
+      "text": "But ultimately incredibly challenging and I think as an industry one of the things that we're not doing a great job"
+    },
+    {
+      "start": 1500.06,
+      "duration": 2.16,
+      "text": "with with respect to user security"
+    },
+    {
+      "start": 1503.18,
+      "duration": 6.24,
+      "text": "Is creating experiences in education around kind of a more graceful entry point for wallets"
+    },
+    {
+      "start": 1509.98,
+      "duration": 7.68,
+      "text": "So you say almost all these wallet hacks are typically not flaws in smart contracts or protocol design flaws or issues with the EVM"
+    },
+    {
+      "start": 1517.74,
+      "duration": 5.68,
+      "text": "As you're mentioning think some of them are for example, the parody multi-sig plug was an example that years ago"
+    },
+    {
+      "start": 1523.5,
+      "duration": 2.16,
+      "text": "But there but usually it's the case where"
+    },
+    {
+      "start": 1526.22,
+      "duration": 3.28,
+      "text": "Just like a spearfishing attack or something you've got a link and you've"
+    },
+    {
+      "start": 1530.38,
+      "duration": 5.6,
+      "text": "Clicked it and you've accidentally sent your money to somebody who shouldn't get it or give away scam or these types of things"
+    },
+    {
+      "start": 1535.98,
+      "duration": 6.88,
+      "text": "In fact the bulk of these types of hacks typically revolve around that because even if there are sophisticated attacks that exist"
+    },
+    {
+      "start": 1543.26,
+      "duration": 5.12,
+      "text": "It's a quantity issue where the majority of attackers are low tech and not super sophisticated"
+    },
+    {
+      "start": 1548.7,
+      "duration": 3.2,
+      "text": "Many cases are actually in places like the philippines or india"
+    },
+    {
+      "start": 1552.14,
+      "duration": 4.56,
+      "text": "Organized crime syndicates there and they even use human trafficking to facilitate this"
+    },
+    {
+      "start": 1556.7,
+      "duration": 4.48,
+      "text": "So they have call centers into the philippines where basically slaves are sitting at keyboards"
+    },
+    {
+      "start": 1561.5,
+      "duration": 5.52,
+      "text": "And they're randomly calling people or texting people or impersonating the iris or whatever"
+    },
+    {
+      "start": 1567.58,
+      "duration": 3.84,
+      "text": "Uh to go and steal money from uh from people who are at risk"
+    },
+    {
+      "start": 1571.98,
+      "duration": 5.12,
+      "text": "So when you think about that you say, okay, well, maybe multi-sig has a play maybe hardware wallets have a play"
+    },
+    {
+      "start": 1577.1,
+      "duration": 4.0,
+      "text": "Maybe in the ux of the wallet adding layers of confirmations"
+    },
+    {
+      "start": 1581.58,
+      "duration": 6.4,
+      "text": "Has a play or subscription products that overlains sit on and say hey by the way that address you're sending to is not actually coinbase"
+    },
+    {
+      "start": 1588.38,
+      "duration": 4.32,
+      "text": "Or finance what have you it's say it's something else are you sure you really want to do this?"
+    },
+    {
+      "start": 1592.78,
+      "duration": 4.4,
+      "text": "You say well hang on a second here. So there's no real ux antivirus in our industry"
+    },
+    {
+      "start": 1597.42,
+      "duration": 4.96,
+      "text": "Now on the protocol side we think a lot about that and that's one of the reasons why we wrote 210 papers"
+    },
+    {
+      "start": 1602.86,
+      "duration": 6.96,
+      "text": "We were very rigorous about the security model and there we don't really care if the avis areas a nation state or it's a script kitty"
+    },
+    {
+      "start": 1610.06,
+      "duration": 3.52,
+      "text": "You know, we're looking for an absolute result from the math"
+    },
+    {
+      "start": 1614.3,
+      "duration": 4.56,
+      "text": "So when we model things we typically look at Byzantine resistance at the consensus level"
+    },
+    {
+      "start": 1619.02,
+      "duration": 4.96,
+      "text": "I say is it half is it a third is it a you know is it a quarter and typically when you shard"
+    },
+    {
+      "start": 1624.7,
+      "duration": 5.36,
+      "text": "You go from half to a third or a quarter and then you just start talking about different operating models and different attack vectors"
+    },
+    {
+      "start": 1630.14,
+      "duration": 3.04,
+      "text": "It's not just double spend you look at there's a clips attacks and"
+    },
+    {
+      "start": 1633.58,
+      "duration": 4.72,
+      "text": "And that they exist within the network stack and dozens of other effectors that are that are there"
+    },
+    {
+      "start": 1638.86,
+      "duration": 4.4,
+      "text": "And then there are certain attacks that don't attack money, but they attack the networks quality and performance"
+    },
+    {
+      "start": 1643.66,
+      "duration": 6.4,
+      "text": "Protocol burs are example of that as our message equivocations, which are notorious and proof of stake systems"
+    },
+    {
+      "start": 1650.38,
+      "duration": 6.72,
+      "text": "Uh, so you kind of have to go through that grinding attacks another example of that classical POS systems like NXT and other stuff for Trump"
+    },
+    {
+      "start": 1657.1,
+      "duration": 2.0,
+      "text": "But we sold that with VRF"
+    },
+    {
+      "start": 1659.18,
+      "duration": 6.88,
+      "text": "Uh, so then you know you you also look at the smart can track layer and this is one of the reasons why Cardano used extended UTXO and Haskell"
+    },
+    {
+      "start": 1666.54,
+      "duration": 6.72,
+      "text": "Um because we wanted to be able to create specifications for smart contracts and by the accounting model of the code show"
+    },
+    {
+      "start": 1674.3,
+      "duration": 4.16,
+      "text": "Basically with a high degree of certainty that what you think the app is doing"
+    },
+    {
+      "start": 1678.46,
+      "duration": 3.04,
+      "text": "It's what it does and you have a lower attack surface"
+    },
+    {
+      "start": 1681.98,
+      "duration": 5.6,
+      "text": "The challenge is that these types of techniques typically are not very accessible from a developer"
+    },
+    {
+      "start": 1688.06,
+      "duration": 5.28,
+      "text": "So the game is how how do you take a step back and actually relax a little bit"
+    },
+    {
+      "start": 1693.74,
+      "duration": 6.56,
+      "text": "These very restrictive techniques that are typically reserved for the aerospace industry or the health care industry or for military"
+    },
+    {
+      "start": 1700.6,
+      "duration": 4.58,
+      "text": "Contracting or things like that for the failure of the system results and billions of dollars of loss or death"
+    },
+    {
+      "start": 1705.74,
+      "duration": 6.8,
+      "text": "And make it much more developer accessible. So the first two years of Cardano's devx were quite restrictive and and really hard"
+    },
+    {
+      "start": 1712.94,
+      "duration": 4.48,
+      "text": "But it's relaxed quite a bit now we have rust through a again and uh TypeScript is coming"
+    },
+    {
+      "start": 1717.82,
+      "duration": 5.04,
+      "text": "And people are starting to figure out how to build applications in a little bit more intelligible way"
+    },
+    {
+      "start": 1723.26,
+      "duration": 7.28,
+      "text": "And what we've done on the the high assurance aside is actually build a deeper stack there to bring some the formal methods techniques that you see from the active community"
+    },
+    {
+      "start": 1730.94,
+      "duration": 5.12,
+      "text": "In particular into the Cardano ecosystem, but it's still a bear of a problem because"
+    },
+    {
+      "start": 1736.62,
+      "duration": 2.48,
+      "text": "Unfortunately, and this is what Brendan ik talks about"
+    },
+    {
+      "start": 1739.58,
+      "duration": 5.6,
+      "text": "When you hear every interview him and he talks about the history of javascript because he was the guy who created javascript"
+    },
+    {
+      "start": 1745.42,
+      "duration": 2.0,
+      "text": "He says sometimes the wrong way is the right way"
+    },
+    {
+      "start": 1747.82,
+      "duration": 5.76,
+      "text": "So javascript kind of broke every law of being a latin good language and he built it in 53 days"
+    },
+    {
+      "start": 1753.98,
+      "duration": 4.08,
+      "text": "Yet it's still around and not only it's still around it's the lingua franca of the internet"
+    },
+    {
+      "start": 1758.38,
+      "duration": 6.48,
+      "text": "Indulguably what happened is that people kind of built it up and made it a gradually work and now you can write really nice"
+    },
+    {
+      "start": 1765.34,
+      "duration": 3.52,
+      "text": "Applications and TypeScript which are reasonably secure"
+    },
+    {
+      "start": 1769.5,
+      "duration": 6.16,
+      "text": "So unfortunately when you look to the evm it does sometimes feel that way that the wrong way is the right way where?"
+    },
+    {
+      "start": 1776.14,
+      "duration": 2.72,
+      "text": "despite the fact that uh people are"
+    },
+    {
+      "start": 1780.06,
+      "duration": 5.84,
+      "text": "Universally acknowledged that it's not built the right way even the founder who created the evm because i was working with him at the time"
+    },
+    {
+      "start": 1785.98,
+      "duration": 7.52,
+      "text": "Gavin blood he's created a new variant of it called jam and he's trying to push that through and when we did the formal modeling of the evm with"
+    },
+    {
+      "start": 1793.82,
+      "duration": 2.0,
+      "text": "Gregoria roshu at university of vl anoy"
+    },
+    {
+      "start": 1796.14,
+      "duration": 3.36,
+      "text": "You know we were the first to do a formal specification for the evm"
+    },
+    {
+      "start": 1799.58,
+      "duration": 4.08,
+      "text": "You nef didn't do it. We front ran them on that we found a whole bunch of issues with it"
+    },
+    {
+      "start": 1804.22,
+      "duration": 5.52,
+      "text": "And created a framework called yellow that should have been what the evm is today"
+    },
+    {
+      "start": 1810.22,
+      "duration": 1.84,
+      "text": "So how do you get around that as an ecosystem?"
+    },
+    {
+      "start": 1812.06,
+      "duration": 6.48,
+      "text": "Well, basically what you do should build bridges and you allow bad code or unsafe environments to exist in a bulkhead"
+    },
+    {
+      "start": 1818.94,
+      "duration": 5.28,
+      "text": "And that's kind of a safe area to do that but you don't expose that to the core of your layer one"
+    },
+    {
+      "start": 1824.3,
+      "duration": 7.6,
+      "text": "Which is what we've basically done with our partner chains framework and other blockchains are following very similar models whether it be iCP or"
+    },
+    {
+      "start": 1832.3,
+      "duration": 7.28,
+      "text": "Solana or what have you they're finding ways to kind of create state the pockets where badness can exist for legacy or interoperability reasons"
+    },
+    {
+      "start": 1839.98,
+      "duration": 3.76,
+      "text": "Uh, and you know we kind of learn this from the web world too when you chain wasm with"
+    },
+    {
+      "start": 1844.22,
+      "duration": 7.36,
+      "text": "With the javascript interpreter, you know, there are ways to isolate these processes and make sure they don't create cascading failure in the system"
+    },
+    {
+      "start": 1853.58,
+      "duration": 2.0,
+      "text": "Yeah, I think"
+    },
+    {
+      "start": 1856.7,
+      "duration": 5.04,
+      "text": "I think I would complete I tend to disagree on some of the things"
+    },
+    {
+      "start": 1862.78,
+      "duration": 2.0,
+      "text": "you both mentioned"
+    },
+    {
+      "start": 1865.26,
+      "duration": 2.0,
+      "text": "because I think that the"
+    },
+    {
+      "start": 1867.98,
+      "duration": 1.28,
+      "text": "Space"
+    },
+    {
+      "start": 1869.26,
+      "duration": 5.2,
+      "text": "as it is built by high engineers or developers or academics"
+    },
+    {
+      "start": 1875.1,
+      "duration": 5.84,
+      "text": "They tend to forget that the users who will actually use the systems are"
+    },
+    {
+      "start": 1881.74,
+      "duration": 1.04,
+      "text": "not"
+    },
+    {
+      "start": 1882.78,
+      "duration": 1.92,
+      "text": "technical people"
+    },
+    {
+      "start": 1884.7,
+      "duration": 3.2,
+      "text": "and some of them think that facebook is the internet"
+    },
+    {
+      "start": 1888.78,
+      "duration": 2.0,
+      "text": "and some of them think that"
+    },
+    {
+      "start": 1891.34,
+      "duration": 2.0,
+      "text": "they don't know what a is"
+    },
+    {
+      "start": 1893.98,
+      "duration": 10.16,
+      "text": "And there are over 8 billion people out there in the world and you cannot educate those kind of people about all the security issues"
+    },
+    {
+      "start": 1904.94,
+      "duration": 2.0,
+      "text": "Security problems they can have"
+    },
+    {
+      "start": 1907.66,
+      "duration": 5.28,
+      "text": "And I always say that when one wallet is drained per year"
+    },
+    {
+      "start": 1914.62,
+      "duration": 1.84,
+      "text": "Then it's the user's call"
+    },
+    {
+      "start": 1916.46,
+      "duration": 3.28,
+      "text": "But when there are daily wallet drains"
+    },
+    {
+      "start": 1920.38,
+      "duration": 2.16,
+      "text": "then it's a systematic failure and"
+    },
+    {
+      "start": 1923.98,
+      "duration": 6.48,
+      "text": "It's a such a bad system failure that it has to be stopped not necessary stop because you cannot stop"
+    },
+    {
+      "start": 1931.02,
+      "duration": 2.0,
+      "text": "But you have to create alternatives"
+    },
+    {
+      "start": 1933.74,
+      "duration": 6.4,
+      "text": "Which are better for the users and once you start to build apps for the users as well"
+    },
+    {
+      "start": 1941.18,
+      "duration": 4.72,
+      "text": "Then you get out a little bit from this super theoretical"
+    },
+    {
+      "start": 1946.78,
+      "duration": 4.8,
+      "text": "side of the things which yes, they should that they must be done"
+    },
+    {
+      "start": 1952.14,
+      "duration": 6.08,
+      "text": "So I completely agree that the protocol has to be designed to resolve all the"
+    },
+    {
+      "start": 1959.02,
+      "duration": 2.24,
+      "text": "Big attack vectors from network state"
+    },
+    {
+      "start": 1962.3,
+      "duration": 3.6,
+      "text": "And everything charts have mentioned and all others"
+    },
+    {
+      "start": 1966.54,
+      "duration": 5.04,
+      "text": "But for the users you have to create and not only for the users but"
+    },
+    {
+      "start": 1973.26,
+      "duration": 5.68,
+      "text": "For the developers as well, you have to create a system in which they can build products"
+    },
+    {
+      "start": 1979.58,
+      "duration": 4.0,
+      "text": "which are safe to be used by the users and"
+    },
+    {
+      "start": 1984.54,
+      "duration": 1.68,
+      "text": "I cannot"
+    },
+    {
+      "start": 1986.22,
+      "duration": 7.04,
+      "text": "EVM is and the earthy tokens are so bad in this in this sense that I just don't see them"
+    },
+    {
+      "start": 1994.46,
+      "duration": 4.32,
+      "text": "At at all as only a small bad thing. No"
+    },
+    {
+      "start": 1999.34,
+      "duration": 2.48,
+      "text": "Like every day is there is a wallet drain"
+    },
+    {
+      "start": 2002.3,
+      "duration": 5.52,
+      "text": "You cannot actually function on that when you have approval functions or increase allowance"
+    },
+    {
+      "start": 2008.3,
+      "duration": 2.0,
+      "text": "and transfer funds and"
+    },
+    {
+      "start": 2010.7,
+      "duration": 2.32,
+      "text": "especially if we think about only like"
+    },
+    {
+      "start": 2014.14,
+      "duration": 2.0,
+      "text": "from primitive side of the"
+    },
+    {
+      "start": 2016.46,
+      "duration": 2.64,
+      "text": "token standard of the erc token standard"
+    },
+    {
+      "start": 2019.74,
+      "duration": 6.16,
+      "text": "It's like it doesn't even represent like digital cash its erc tokens are"
+    },
+    {
+      "start": 2026.94,
+      "duration": 2.0,
+      "text": "third party deposit books"
+    },
+    {
+      "start": 2029.5,
+      "duration": 6.0,
+      "text": "Where I give the keys to the third party deposit books to all the devs"
+    },
+    {
+      "start": 2035.98,
+      "duration": 4.16,
+      "text": "I am interacting with and after that I have to revoke the keys from that"
+    },
+    {
+      "start": 2040.78,
+      "duration": 1.76,
+      "text": "this is like"
+    },
+    {
+      "start": 2042.54,
+      "duration": 5.04,
+      "text": "from a primitive standard perspective. This is wrong and better ones can be done"
+    },
+    {
+      "start": 2048.3,
+      "duration": 7.44,
+      "text": "Why why people don't do that because you know we live in a bubble and we actually live in a"
+    },
+    {
+      "start": 2056.54,
+      "duration": 2.0,
+      "text": "developers world or"
+    },
+    {
+      "start": 2059.34,
+      "duration": 4.08,
+      "text": "Engineering world world where we think that these things are like"
+    },
+    {
+      "start": 2064.3,
+      "duration": 6.4,
+      "text": "Natural and people will learn and they will know what's an approval function and what's a wallet drain"
+    },
+    {
+      "start": 2071.18,
+      "duration": 2.0,
+      "text": "But that's not true"
+    },
+    {
+      "start": 2073.26,
+      "duration": 6.8,
+      "text": "We have to get a little bit be among the people and see how they use the products"
+    },
+    {
+      "start": 2081.02,
+      "duration": 4.08,
+      "text": "Then design some fundamental things in such a way"
+    },
+    {
+      "start": 2085.98,
+      "duration": 4.64,
+      "text": "That they don't fall non-stop into the same and same problems"
+    },
+    {
+      "start": 2091.42,
+      "duration": 3.12,
+      "text": "Yeah, great great points from both for sure"
+    },
+    {
+      "start": 2094.54,
+      "duration": 1.92,
+      "text": "And this is something we definitely want to dive into"
+    },
+    {
+      "start": 2097.18,
+      "duration": 6.96,
+      "text": "More because this is kind of the the heart of the conversation here and I kind of lean towards what Robert was saying as well"
+    },
+    {
+      "start": 2104.78,
+      "duration": 4.48,
+      "text": "That there there do seem to be some flaws in the architecture that make"
+    },
+    {
+      "start": 2110.14,
+      "duration": 3.84,
+      "text": "being drained or being hacked far more easy on some chains"
+    },
+    {
+      "start": 2114.7,
+      "duration": 1.2,
+      "text": "Yeah"
+    },
+    {
+      "start": 2115.98,
+      "duration": 4.88,
+      "text": "Hang on I I I think there might have been some misrepresentation of what I was saying"
+    },
+    {
+      "start": 2121.34,
+      "duration": 4.08,
+      "text": "I was not advocating for the EVM or saying the EVM is secure"
+    },
+    {
+      "start": 2125.5,
+      "duration": 2.0,
+      "text": "Which is exactly why I said"
+    },
+    {
+      "start": 2127.58,
+      "duration": 3.28,
+      "text": "Reference Brendan ick about JavaScript saying the wrong way is the right way"
+    },
+    {
+      "start": 2131.34,
+      "duration": 4.56,
+      "text": "The problem guys is that standards or standards if the market decides to go down a particular road"
+    },
+    {
+      "start": 2135.98,
+      "duration": 2.0,
+      "text": "Like for example TCP IP"
+    },
+    {
+      "start": 2138.06,
+      "duration": 3.36,
+      "text": "Even if you want to do things in a different way and there's a network effect there"
+    },
+    {
+      "start": 2141.66,
+      "duration": 4.16,
+      "text": "You have to accept that that seems to be where the majority of users in value are"
+    },
+    {
+      "start": 2146.3,
+      "duration": 3.84,
+      "text": "And of course it's always easy to say that there's something else of course there's something else"
+    },
+    {
+      "start": 2150.14,
+      "duration": 4.32,
+      "text": "We have the Cardano native assets standard on Cardano and extended UTxO and Cardano"
+    },
+    {
+      "start": 2154.54,
+      "duration": 3.12,
+      "text": "Which is worked differently and it's dramatically more secure"
+    },
+    {
+      "start": 2158.06,
+      "duration": 3.44,
+      "text": "The issue is that this does not have broad-scale industry adoption"
+    },
+    {
+      "start": 2161.9,
+      "duration": 3.84,
+      "text": "And and so typically what you end up having to do is put a meta layer"
+    },
+    {
+      "start": 2166.14,
+      "duration": 4.8,
+      "text": "Between the user experience and the bad infrastructure to attempt to correct"
+    },
+    {
+      "start": 2171.18,
+      "duration": 4.0,
+      "text": "some of the infrastructural deficiencies like Google did this with quick"
+    },
+    {
+      "start": 2175.98,
+      "duration": 6.96,
+      "text": "Overlayed on UDP and you can do the exact same thing to try to put some meta layer on top of erc 20 or the EVM"
+    },
+    {
+      "start": 2183.42,
+      "duration": 2.88,
+      "text": "To reduce the scope of things that can go wrong"
+    },
+    {
+      "start": 2186.3,
+      "duration": 5.44,
+      "text": "And I fully agree with Robert that it's not designed correctly assets should be first-class citizens"
+    },
+    {
+      "start": 2191.74,
+      "duration": 3.28,
+      "text": "They should not be a smart contract and you should think really carefully"
+    },
+    {
+      "start": 2195.34,
+      "duration": 5.28,
+      "text": "About who has access control and what the asset flows look like and if you can model that in a Turing"
+    },
+    {
+      "start": 2200.7,
+      "duration": 7.12,
+      "text": "Incomplete language ought to because then you can use a set solver to get a proof that there are no execution paths that result in the theft of funds"
+    },
+    {
+      "start": 2208.46,
+      "duration": 2.64,
+      "text": "But you can't do that with the EVM right now"
+    },
+    {
+      "start": 2211.1,
+      "duration": 7.68,
+      "text": "And unfortunately this is exacerbated by the layer two concerns where when you try to go between a layer two or a state channel or something"
+    },
+    {
+      "start": 2218.78,
+      "duration": 3.04,
+      "text": "Off-chain and bring it back on chain. It actually adds even more"
+    },
+    {
+      "start": 2222.14,
+      "duration": 5.92,
+      "text": "Security issues to the matter so it's bad security on top of bad security on top of bad security for"
+    },
+    {
+      "start": 2228.54,
+      "duration": 5.6,
+      "text": "Transaction cost. I'm just trying to be pragmatic where I say look interoperability isn't about perfection"
+    },
+    {
+      "start": 2234.22,
+      "duration": 4.32,
+      "text": "It's just more about accepting the industry as it is and then asking yourself"
+    },
+    {
+      "start": 2238.54,
+      "duration": 7.28,
+      "text": "Okay, is there anything we can do to improve the state of affairs like certik for example created a security overlay layer on top of the EVM"
+    },
+    {
+      "start": 2245.82,
+      "duration": 5.68,
+      "text": "And they audit most of the dabs and a lot of wallet makers are now starting to try to figure out ways that they can create additional"
+    },
+    {
+      "start": 2251.5,
+      "duration": 5.12,
+      "text": "Security and user flows on top of the EVM to avoid these types of wallet drains that occur"
+    },
+    {
+      "start": 2257.18,
+      "duration": 8.08,
+      "text": "But the issue is that the underlying standard itself has to be upgraded in some way and they may even have to break backward compatibility to"
+    },
+    {
+      "start": 2265.74,
+      "duration": 2.56,
+      "text": "Resolve some of the bad security issues that exist"
+    },
+    {
+      "start": 2269.74,
+      "duration": 4.4,
+      "text": "Yeah, I completely agree with that. I think you and Robert are really hitting that home with a great note"
+    },
+    {
+      "start": 2274.22,
+      "duration": 5.44,
+      "text": "I think it's also almost what you're saying that Charles important to also bear in mind what the"
+    },
+    {
+      "start": 2280.14,
+      "duration": 2.96,
+      "text": "What the ecosystem broadly is looking at the moment"
+    },
+    {
+      "start": 2283.42,
+      "duration": 5.12,
+      "text": "And although we do want the safe chains and the safe standards and everything you have to also"
+    },
+    {
+      "start": 2289.74,
+      "duration": 4.48,
+      "text": "Represent what builders are doing right now and as you say a few builders are trying to build around these problems"
+    },
+    {
+      "start": 2294.86,
+      "duration": 3.52,
+      "text": "Um, but I'll pass it over to Dan now because Dan you've had to end up for a while there"
+    },
+    {
+      "start": 2300.46,
+      "duration": 9.12,
+      "text": "Cheers. Yeah, I just what a lot of a lot of great great insight great topics there. I'll probably mess or forget some other ones I wanted to make comment on"
+    },
+    {
+      "start": 2309.98,
+      "duration": 8.32,
+      "text": "Um, but you know, it's like sure there are there are issues with the EVM right there are things messing that"
+    },
+    {
+      "start": 2319.02,
+      "duration": 3.52,
+      "text": "Maybe shouldn't be messing in four sides and shouldn't be messing in hindsight"
+    },
+    {
+      "start": 2323.58,
+      "duration": 4.72,
+      "text": "Um, and as Charles says, that's where the value is at the moment"
+    },
+    {
+      "start": 2329.02,
+      "duration": 3.76,
+      "text": "Um, so developers are going to to find you know"
+    },
+    {
+      "start": 2333.98,
+      "duration": 3.36,
+      "text": "Interesting work around for someone the restrictions that they're facing"
+    },
+    {
+      "start": 2337.98,
+      "duration": 4.88,
+      "text": "Like imagine if if you had a CPU that didn't have a multiply function"
+    },
+    {
+      "start": 2343.34,
+      "duration": 5.2,
+      "text": "So there was no instruction for this CPU that did a multiply the way you would get around that is you would have a loop"
+    },
+    {
+      "start": 2349.02,
+      "duration": 2.32,
+      "text": "That does a number of addition iterations"
+    },
+    {
+      "start": 2352.06,
+      "duration": 4.0,
+      "text": "Uh assuming you went with an integer a bit more difficult with a floating point"
+    },
+    {
+      "start": 2356.38,
+      "duration": 1.04,
+      "text": "Um"
+    },
+    {
+      "start": 2357.42,
+      "duration": 3.68,
+      "text": "And the trade-off there would be performance right you need to multiply it's gonna be very slow"
+    },
+    {
+      "start": 2361.5,
+      "duration": 3.44,
+      "text": "Um, and so in the EVM you want to try and apply these"
+    },
+    {
+      "start": 2365.82,
+      "duration": 4.8,
+      "text": "Constraints around assets you want to make them behave like real-world assets"
+    },
+    {
+      "start": 2371.18,
+      "duration": 4.64,
+      "text": "Um, but it doesn't have that capability. So you're going to find these ingenious ways to make that happen"
+    },
+    {
+      "start": 2376.54,
+      "duration": 2.0,
+      "text": "Um, but then it gets complicated"
+    },
+    {
+      "start": 2379.26,
+      "duration": 3.6,
+      "text": "You're trading off various things performance security whatever you might be"
+    },
+    {
+      "start": 2383.34,
+      "duration": 6.24,
+      "text": "Um, but it's also very interesting what Charles was saying about JavaScript and and and time right?"
+    },
+    {
+      "start": 2390.06,
+      "duration": 1.04,
+      "text": "Um"
+    },
+    {
+      "start": 2391.18,
+      "duration": 7.12,
+      "text": "Time is the is the great healer from any things and bad programming languages is also one of them as as Charles pointed out"
+    },
+    {
+      "start": 2398.62,
+      "duration": 2.0,
+      "text": "um, and if you look at some of the"
+    },
+    {
+      "start": 2401.1,
+      "duration": 3.28,
+      "text": "the newer ERC 20 standards that have"
+    },
+    {
+      "start": 2405.66,
+      "duration": 4.56,
+      "text": "Come out recently and I was talking with Fabian the other day on some of the stuff that he's working on"
+    },
+    {
+      "start": 2410.7,
+      "duration": 1.04,
+      "text": "um"
+    },
+    {
+      "start": 2411.74,
+      "duration": 2.0,
+      "text": "on uh logso"
+    },
+    {
+      "start": 2414.62,
+      "duration": 2.0,
+      "text": "Very interesting much"
+    },
+    {
+      "start": 2416.94,
+      "duration": 4.56,
+      "text": "Huge leap forward in terms of from where the ERC 20 was for those"
+    },
+    {
+      "start": 2421.5,
+      "duration": 4.32,
+      "text": "You know, no thing it was a guy who who uh, they're all the ERC 20 standards"
+    },
+    {
+      "start": 2426.14,
+      "duration": 0.96,
+      "text": "um"
+    },
+    {
+      "start": 2427.1,
+      "duration": 3.76,
+      "text": "but it still has these quirks of of the"
+    },
+    {
+      "start": 2431.9,
+      "duration": 2.4,
+      "text": "the things that I'm meeting from from the EVM the"
+    },
+    {
+      "start": 2434.7,
+      "duration": 4.32,
+      "text": "Well issues that you have to try and work around and those complexities that you have to overcome"
+    },
+    {
+      "start": 2439.42,
+      "duration": 3.28,
+      "text": "Uh, which may you know later on buy back"
+    },
+    {
+      "start": 2443.66,
+      "duration": 1.84,
+      "text": "but then you also have"
+    },
+    {
+      "start": 2445.58,
+      "duration": 2.0,
+      "text": "uh, there's a point in the Robert made where"
+    },
+    {
+      "start": 2448.14,
+      "duration": 1.36,
+      "text": "the protocol should"
+    },
+    {
+      "start": 2449.5,
+      "duration": 4.48,
+      "text": "Should endeavour to solve all of these issues, but there are some areas of security where the protocol"
+    },
+    {
+      "start": 2454.7,
+      "duration": 1.2,
+      "text": "can't"
+    },
+    {
+      "start": 2455.9,
+      "duration": 5.04,
+      "text": "Solve these issues all the way from the consensus stack all the way up to the user experience"
+    },
+    {
+      "start": 2461.34,
+      "duration": 6.16,
+      "text": "Um, so for example, there is a concrete upper bound on how much bison team tolerance you can"
+    },
+    {
+      "start": 2468.06,
+      "duration": 6.96,
+      "text": "Handle within a particular consensus algorithm and it's a number of bison team actors within that consensus mechanism reaches that bound"
+    },
+    {
+      "start": 2475.34,
+      "duration": 4.0,
+      "text": "All bets are up. There's nothing you can do. Um, so then you have to"
+    },
+    {
+      "start": 2479.98,
+      "duration": 2.0,
+      "text": "make strides in trying to"
+    },
+    {
+      "start": 2481.98,
+      "duration": 2.4,
+      "text": "put friction in front of any adversaries"
+    },
+    {
+      "start": 2484.86,
+      "duration": 4.08,
+      "text": "That want to try and achieve that level of control in a network which breaks it"
+    },
+    {
+      "start": 2489.34,
+      "duration": 4.88,
+      "text": "Um, and then you have to make assumptions you make an assumptions on how how strong is the adversary?"
+    },
+    {
+      "start": 2494.38,
+      "duration": 5.28,
+      "text": "Do they have complete view of the network or are they weak? Are they strong what resources might they have?"
+    },
+    {
+      "start": 2500.22,
+      "duration": 4.0,
+      "text": "All of these kind of things and you're applying these assumptions as child with him"
+    },
+    {
+      "start": 2504.78,
+      "duration": 6.24,
+      "text": "Endless assumptions all the other staff you have to make these kind of calculated assessments of what could an attacker do here?"
+    },
+    {
+      "start": 2511.58,
+      "duration": 3.6,
+      "text": "What makes it difficult for them to achieve this particular"
+    },
+    {
+      "start": 2515.74,
+      "duration": 2.72,
+      "text": "Attack surface that they're interested in in trying to"
+    },
+    {
+      "start": 2519.26,
+      "duration": 0.88,
+      "text": "exploit"
+    },
+    {
+      "start": 2520.14,
+      "duration": 7.44,
+      "text": "Um, but then ultimately you can do all of that stuff and you can you can you can spend forever and you can have the best protocol on the planet"
+    },
+    {
+      "start": 2528.78,
+      "duration": 4.8,
+      "text": "But then you get to the user and the user can simply be compromised by a friction attack"
+    },
+    {
+      "start": 2533.9,
+      "duration": 5.68,
+      "text": "and the only real solution for that there is education, um, and"
+    },
+    {
+      "start": 2540.54,
+      "duration": 2.0,
+      "text": "the problem there is the"
+    },
+    {
+      "start": 2543.18,
+      "duration": 2.0,
+      "text": "uh, one of the speakers"
+    },
+    {
+      "start": 2545.18,
+      "duration": 2.0,
+      "text": "what they're sort of is the you know,"
+    },
+    {
+      "start": 2548.46,
+      "duration": 2.0,
+      "text": "the people that are"
+    },
+    {
+      "start": 2550.7,
+      "duration": 7.44,
+      "text": "Fishing the people who are attempting these scams, etc are all low tech, but the users are also low tech, right?"
+    },
+    {
+      "start": 2558.62,
+      "duration": 2.0,
+      "text": "Like the mainstream"
+    },
+    {
+      "start": 2560.62,
+      "duration": 3.52,
+      "text": "User base doesn't have the time in their lives to"
+    },
+    {
+      "start": 2564.7,
+      "duration": 6.0,
+      "text": "You know, to say it and read a technical document on how to keep your private keys safe and set up on leg year and do all this to"
+    },
+    {
+      "start": 2570.7,
+      "duration": 3.12,
+      "text": "fact to authentication stuff, etc, etc. So"
+    },
+    {
+      "start": 2574.7,
+      "duration": 5.84,
+      "text": "You need to educate them but educate them in a way that isn't technical. It's kind of best practice"
+    },
+    {
+      "start": 2581.1,
+      "duration": 6.96,
+      "text": "It's you need to you know, be aware of these things human readable addresses would be a really good"
+    },
+    {
+      "start": 2588.62,
+      "duration": 2.0,
+      "text": "uh, good way to stop"
+    },
+    {
+      "start": 2591.1,
+      "duration": 7.84,
+      "text": "A large amount of these fission attacks by you know, scammer send addresses that look similar a bit like, you know scammy internet addresses, right?"
+    },
+    {
+      "start": 2599.26,
+      "duration": 3.2,
+      "text": "There's a single character change and people don't spot it, etc"
+    },
+    {
+      "start": 2602.94,
+      "duration": 1.52,
+      "text": "um"
+    },
+    {
+      "start": 2604.46,
+      "duration": 6.32,
+      "text": "There's there's so many different different components of just user security at the top of this pyramid"
+    },
+    {
+      "start": 2611.34,
+      "duration": 2.0,
+      "text": "um, just"
+    },
+    {
+      "start": 2614.3,
+      "duration": 4.24,
+      "text": "You can't solve them all there will always be scams that will always be fission attacks"
+    },
+    {
+      "start": 2618.54,
+      "duration": 2.64,
+      "text": "There will always be social engineering in all of these things"
+    },
+    {
+      "start": 2622.62,
+      "duration": 6.0,
+      "text": "Um, but the protocol hunger a long way to get us there and then the last leap of that is is around education and"
+    },
+    {
+      "start": 2629.18,
+      "duration": 4.48,
+      "text": "Good wallet experiences more human well human interactions with ledgers"
+    },
+    {
+      "start": 2633.82,
+      "duration": 3.28,
+      "text": "Uh, I'm sure many of you have used met him ask it"
+    },
+    {
+      "start": 2637.18,
+      "duration": 2.72,
+      "text": "If you want to try and figure out what a particular transaction is doing"
+    },
+    {
+      "start": 2640.46,
+      "duration": 6.64,
+      "text": "And you're not technical. It's it's basically impossible that those kind of things need to change you need human readable"
+    },
+    {
+      "start": 2647.9,
+      "duration": 6.16,
+      "text": "um manifests of okay this trash is this transaction is going to be this it's going to do this step next and"
+    },
+    {
+      "start": 2654.54,
+      "duration": 5.12,
+      "text": "These are the things and then at the end of it you're going to receive this back to your wallet or this particular action"
+    },
+    {
+      "start": 2659.9,
+      "duration": 3.2,
+      "text": "This particular action will be executed in a group final"
+    },
+    {
+      "start": 2663.82,
+      "duration": 7.6,
+      "text": "Well, yeah, that's that's uh exactly right in and with respect to human readable addresses"
+    },
+    {
+      "start": 2671.42,
+      "duration": 2.0,
+      "text": "You know, we have in a hand olin"
+    },
+    {
+      "start": 2673.66,
+      "duration": 7.44,
+      "text": "And most ecosystems have developed a namespace that people can register and ultimately how this is probably going to be sorted out is"
+    },
+    {
+      "start": 2681.42,
+      "duration": 3.44,
+      "text": "You need some form of consumer antivirus like notion"
+    },
+    {
+      "start": 2685.26,
+      "duration": 6.32,
+      "text": "So what antivirus is did is there's clearing security holes and operating systems throughout the 90s and 2000s"
+    },
+    {
+      "start": 2691.98,
+      "duration": 3.52,
+      "text": "So they basically added a security layer back at that you have to pay, you know"
+    },
+    {
+      "start": 2695.5,
+      "duration": 2.96,
+      "text": "A certain amount of money to buy the software for or a monthly subscription"
+    },
+    {
+      "start": 2698.94,
+      "duration": 6.8,
+      "text": "Well, that's probably going to be what ends up happening in the cryptocurrency space is that there's a whole list of things like a state planning"
+    },
+    {
+      "start": 2705.98,
+      "duration": 2.0,
+      "text": "Like what happens you lose your keys or you die"
+    },
+    {
+      "start": 2708.46,
+      "duration": 6.32,
+      "text": "Maybe we sweep all the funds in your wallet to a trusted custodian after 180 days if you don't trigger a dead man switch"
+    },
+    {
+      "start": 2715.26,
+      "duration": 1.36,
+      "text": "uh to"
+    },
+    {
+      "start": 2716.7,
+      "duration": 6.16,
+      "text": "Basically giving you a human readable way of peeking through where you're about to send your money to and giving you some advice"
+    },
+    {
+      "start": 2722.94,
+      "duration": 4.32,
+      "text": "Probably AI assisted on whether that that makes sense or not"
+    },
+    {
+      "start": 2727.82,
+      "duration": 2.72,
+      "text": "So there's a collection of security activities"
+    },
+    {
+      "start": 2731.18,
+      "duration": 6.24,
+      "text": "And also the custom namespace business that started to evolve and materialize that I think tremendously will help things"
+    },
+    {
+      "start": 2737.58,
+      "duration": 2.56,
+      "text": "Yeah, the other thing is dids are really need to be"
+    },
+    {
+      "start": 2740.78,
+      "duration": 5.52,
+      "text": "Percolated throughout the industry we start needing to verify wallets and transactions and selective disclosure"
+    },
+    {
+      "start": 2746.62,
+      "duration": 3.04,
+      "text": "These types of things we need dids for apps. We need dids for users"
+    },
+    {
+      "start": 2750.14,
+      "duration": 4.88,
+      "text": "Uh, and that'll give us the ability to know that you're actually communicating with somebody when I look at a web browser"
+    },
+    {
+      "start": 2755.18,
+      "duration": 3.52,
+      "text": "I got that little lock in the corner and if you guys click the lock"
+    },
+    {
+      "start": 2758.86,
+      "duration": 2.8,
+      "text": "It allows you to see the ssl certificate go through that whole thing"
+    },
+    {
+      "start": 2762.06,
+      "duration": 2.48,
+      "text": "Most consumers don't know how to do that or care to do that"
+    },
+    {
+      "start": 2764.78,
+      "duration": 3.76,
+      "text": "But what the browser does is if that lock's not there it makes the url red"
+    },
+    {
+      "start": 2769.02,
+      "duration": 3.76,
+      "text": "And it says hey, there's an issue here. This is this doesn't look legit"
+    },
+    {
+      "start": 2773.26,
+      "duration": 6.64,
+      "text": "In many cases it scares the user enough for them not to get engaged the transaction, especially if they're sending money with something"
+    },
+    {
+      "start": 2780.22,
+      "duration": 5.92,
+      "text": "So I'm optimistic that these solutions will come and I think multi-billion dollar companies will be formed"
+    },
+    {
+      "start": 2786.54,
+      "duration": 5.92,
+      "text": "To offer these solutions which will eventually get gobbled up by the traditional security people like the maccafees and the north and so the world"
+    },
+    {
+      "start": 2795.58,
+      "duration": 4.08,
+      "text": "That last point of charge on as a south certificate says is really"
+    },
+    {
+      "start": 2800.46,
+      "duration": 2.0,
+      "text": "Key here like um"
+    },
+    {
+      "start": 2803.58,
+      "duration": 3.92,
+      "text": "So my wife is very non-technical"
+    },
+    {
+      "start": 2809.18,
+      "duration": 1.84,
+      "text": "And so"
+    },
+    {
+      "start": 2811.02,
+      "duration": 2.96,
+      "text": "Over the years I've kind of tried to educate her on"
+    },
+    {
+      "start": 2814.62,
+      "duration": 3.28,
+      "text": "You know websites and fish eating and bad emails and all that stuff"
+    },
+    {
+      "start": 2818.46,
+      "duration": 1.04,
+      "text": "um"
+    },
+    {
+      "start": 2819.5,
+      "duration": 3.44,
+      "text": "And now when she goes to a website for any reason, you know"
+    },
+    {
+      "start": 2823.5,
+      "duration": 2.0,
+      "text": "somewhat doesn't she wants to buy or"
+    },
+    {
+      "start": 2826.06,
+      "duration": 5.36,
+      "text": "A friend has sent her a lane call or something and she goes there and that little lock is it in the corner"
+    },
+    {
+      "start": 2831.98,
+      "duration": 4.0,
+      "text": "Then I immediately get a message over telegram. Can you check this website for me?"
+    },
+    {
+      "start": 2836.3,
+      "duration": 6.16,
+      "text": "Somebody sent me this and there's no lock and is it a scam? Is it is it trying to you know steal money from you and stuff?"
+    },
+    {
+      "start": 2843.02,
+      "duration": 7.28,
+      "text": "So and a really simple thing like just knowing if if this particular thing isn't in this particular place"
+    },
+    {
+      "start": 2851.02,
+      "duration": 2.0,
+      "text": "When you go to do this action"
+    },
+    {
+      "start": 2853.34,
+      "duration": 1.68,
+      "text": "Take caution"
+    },
+    {
+      "start": 2855.02,
+      "duration": 3.36,
+      "text": "That that can that that can have a huge impact on"
+    },
+    {
+      "start": 2858.94,
+      "duration": 6.96,
+      "text": "On mainstream users because they don't have to think anymore. They're just looking for a hint. This thing isn't there. They might be a problem"
+    },
+    {
+      "start": 2867.82,
+      "duration": 0.8,
+      "text": "And"
+    },
+    {
+      "start": 2868.62,
+      "duration": 2.56,
+      "text": "If we can apply that somehow to"
+    },
+    {
+      "start": 2872.06,
+      "duration": 2.72,
+      "text": "Cryptocurrency and web3 and wallets and stuff"
+    },
+    {
+      "start": 2875.66,
+      "duration": 3.12,
+      "text": "That'll immediately carve out a lot of these issues around"
+    },
+    {
+      "start": 2879.74,
+      "duration": 1.04,
+      "text": "And"
+    },
+    {
+      "start": 2880.78,
+      "duration": 2.16,
+      "text": "especially in the range of exports stuff"
+    },
+    {
+      "start": 2883.5,
+      "duration": 4.16,
+      "text": "Yeah, we developed a dap store for lace which one of these days will eventually launch it"
+    },
+    {
+      "start": 2887.66,
+      "duration": 2.0,
+      "text": "We actually I think we'll get it done this year"
+    },
+    {
+      "start": 2889.66,
+      "duration": 4.88,
+      "text": "But the dap store actually has this idea of dap certification and there's three different levels of it"
+    },
+    {
+      "start": 2894.7,
+      "duration": 5.04,
+      "text": "but basically allows users to look at what's certified and what's uncertified and"
+    },
+    {
+      "start": 2900.14,
+      "duration": 4.4,
+      "text": "Then it gives you kind of that a user experience of the lock and the look through and"
+    },
+    {
+      "start": 2905.02,
+      "duration": 4.96,
+      "text": "And the higher the level certification the more certainty you have that that that dap is secure"
+    },
+    {
+      "start": 2910.46,
+      "duration": 3.84,
+      "text": "And so at the lower levels is about impersonation and at the higher levels"
+    },
+    {
+      "start": 2914.3,
+      "duration": 3.76,
+      "text": "It's about sementable correctness as verified by against certain criteria"
+    },
+    {
+      "start": 2918.38,
+      "duration": 5.6,
+      "text": "But I think there needs to be industry-wide standards about this and at the dap store level and at the wallet level"
+    },
+    {
+      "start": 2924.22,
+      "duration": 4.4,
+      "text": "We integrate those industry-wide experiences kind of like a super SSL notion"
+    },
+    {
+      "start": 2929.1,
+      "duration": 5.28,
+      "text": "And and then there can be an industry in a marketplace that forms for certification and consumer protection"
+    },
+    {
+      "start": 2934.86,
+      "duration": 4.88,
+      "text": "And that will probably resolve a big chunk of the concerns that most people have"
+    },
+    {
+      "start": 2940.3,
+      "duration": 6.24,
+      "text": "Uh, you know with respect to their wallets being drained or other things and then there's going to be of course more sophisticated attacks"
+    },
+    {
+      "start": 2946.62,
+      "duration": 2.48,
+      "text": "But in the vast majority attacks are unsophisticated"
+    },
+    {
+      "start": 2952.06,
+      "duration": 4.48,
+      "text": "Great points by both of you guys again, and we lost robert unfortunately. Hopefully he can come back"
+    },
+    {
+      "start": 2956.86,
+      "duration": 2.0,
+      "text": "Not sure what's going on with his connection"
+    },
+    {
+      "start": 2959.34,
+      "duration": 4.32,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2963.98,
+      "duration": 2.16,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2966.86,
+      "duration": 4.32,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2971.18,
+      "duration": 4.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2975.66,
+      "duration": 3.44,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2980.14,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2982.86,
+      "duration": 1.84,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2984.7,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2986.86,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2989.5,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2992.46,
+      "duration": 2.32,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2996.06,
+      "duration": 4.8,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3001.42,
+      "duration": 5.52,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3007.5,
+      "duration": 7.68,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3016.38,
+      "duration": 4.24,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3021.18,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3023.74,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3026.06,
+      "duration": 6.24,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3033.02,
+      "duration": 5.52,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3039.18,
+      "duration": 2.24,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3043.42,
+      "duration": 3.76,
+      "text": "Yeah, I think I think there's two sides to this coin point intended"
+    },
+    {
+      "start": 3047.34,
+      "duration": 1.04,
+      "text": "um"
+    },
+    {
+      "start": 3048.38,
+      "duration": 2.48,
+      "text": "So on one hand you got ethereum"
+    },
+    {
+      "start": 3051.74,
+      "duration": 1.76,
+      "text": "uh, and"
+    },
+    {
+      "start": 3053.5,
+      "duration": 1.84,
+      "text": "I guess the the top 10 right"
+    },
+    {
+      "start": 3056.46,
+      "duration": 2.0,
+      "text": "of kleimani gap"
+    },
+    {
+      "start": 3058.46,
+      "duration": 3.44,
+      "text": "rankings where most of the value is there right um"
+    },
+    {
+      "start": 3062.86,
+      "duration": 7.28,
+      "text": "And bit you know bitcoin is the king of them all in terms of stored value and now there's you know efforts in order to"
+    },
+    {
+      "start": 3071.18,
+      "duration": 5.76,
+      "text": "Defy bitcoin in order to get some of that total value locked from ethereum and other chains that have"
+    },
+    {
+      "start": 3077.26,
+      "duration": 2.0,
+      "text": "smart contract program ability and stuff"
+    },
+    {
+      "start": 3079.66,
+      "duration": 1.52,
+      "text": "um"
+    },
+    {
+      "start": 3081.18,
+      "duration": 3.04,
+      "text": "But that top 10 is where most of your"
+    },
+    {
+      "start": 3085.02,
+      "duration": 4.0,
+      "text": "right now developers and users are going to probably end up because"
+    },
+    {
+      "start": 3089.9,
+      "duration": 2.0,
+      "text": "our space"
+    },
+    {
+      "start": 3092.3,
+      "duration": 4.4,
+      "text": "The the keller app in our space is speculation right people"
+    },
+    {
+      "start": 3097.26,
+      "duration": 8.08,
+      "text": "People read something on the internet and influencer you can turn $10 into a million in five days and all that bullshit"
+    },
+    {
+      "start": 3105.9,
+      "duration": 7.84,
+      "text": "um, and the first place they're going to go is to you know, ethereum, uniswap, pancake swap all the kind of meme coins and that kind of stuff"
+    },
+    {
+      "start": 3114.54,
+      "duration": 1.6,
+      "text": "um"
+    },
+    {
+      "start": 3116.14,
+      "duration": 3.2,
+      "text": "And I don't think that's going to change no matter how much"
+    },
+    {
+      "start": 3120.06,
+      "duration": 2.32,
+      "text": "Was poor guys down in the lower rankings?"
+    },
+    {
+      "start": 3123.34,
+      "duration": 6.56,
+      "text": "Do our marketing and we we preach from the rooftops that there's a better way in all these things right people"
+    },
+    {
+      "start": 3130.7,
+      "duration": 4.24,
+      "text": "Speculating people want returns and the place to go for returns is"
+    },
+    {
+      "start": 3135.82,
+      "duration": 2.0,
+      "text": "the top 10 the top 20 up there"
+    },
+    {
+      "start": 3139.18,
+      "duration": 8.16,
+      "text": "But your point around there's only you know 1% of the the global population or 2% you know, whatever is a small number"
+    },
+    {
+      "start": 3147.82,
+      "duration": 1.04,
+      "text": "um"
+    },
+    {
+      "start": 3148.86,
+      "duration": 8.32,
+      "text": "There's another 19% that to draw them in into this better way that us three guys here think we have"
+    },
+    {
+      "start": 3157.74,
+      "duration": 5.04,
+      "text": "Um, I'm not gonna say think we do have we all have a better way of doing things here"
+    },
+    {
+      "start": 3163.74,
+      "duration": 7.6,
+      "text": "But we need a different color app, I think to get these people that because the mindset of those people is different because in the same way the"
+    },
+    {
+      "start": 3171.98,
+      "duration": 2.0,
+      "text": "90% of the population"
+    },
+    {
+      "start": 3174.06,
+      "duration": 6.0,
+      "text": "are non-technical and don't have the time in their lives in order to go and read technical documents on how to be"
+    },
+    {
+      "start": 3180.78,
+      "duration": 7.76,
+      "text": "Submaringly secure. They also don't have the time all the means to go speculating and lose money on meme coins and all that kind of stuff"
+    },
+    {
+      "start": 3189.02,
+      "duration": 7.36,
+      "text": "So you need a killer active means there's people in a different color up not the speculation something else that may be the"
+    },
+    {
+      "start": 3196.62,
+      "duration": 2.48,
+      "text": "speculation for the way through in the comfortable ecosystems"
+    },
+    {
+      "start": 3199.66,
+      "duration": 4.96,
+      "text": "but something different than just speculation and and it kind of"
+    },
+    {
+      "start": 3206.3,
+      "duration": 0.32,
+      "text": "a"
+    },
+    {
+      "start": 3206.62,
+      "duration": 1.28,
+      "text": "hard code"
+    },
+    {
+      "start": 3207.9,
+      "duration": 4.88,
+      "text": "DeFi stuff, you know swaps and then fts and that kind of stuff something you need to come on"
+    },
+    {
+      "start": 3213.42,
+      "duration": 1.28,
+      "text": "and if"
+    },
+    {
+      "start": 3214.7,
+      "duration": 1.36,
+      "text": "That happens"
+    },
+    {
+      "start": 3216.14,
+      "duration": 4.16,
+      "text": "And there's an app that people want there's an interesting app that people want that isn't"
+    },
+    {
+      "start": 3221.1,
+      "duration": 2.0,
+      "text": "Speculating and gambling"
+    },
+    {
+      "start": 3223.34,
+      "duration": 5.2,
+      "text": "They'll guess their attention, but you can bring them in you can follow them through the app"
+    },
+    {
+      "start": 3228.86,
+      "duration": 0.88,
+      "text": "like"
+    },
+    {
+      "start": 3229.74,
+      "duration": 2.8,
+      "text": "I'm I'm very strongly believe it'll be some kind of social"
+    },
+    {
+      "start": 3233.1,
+      "duration": 6.32,
+      "text": "Amplitation not in a sense of like a social network and it's such but you know social and creators and"
+    },
+    {
+      "start": 3240.7,
+      "duration": 2.32,
+      "text": "monetizing content and that kind of stuff and"
+    },
+    {
+      "start": 3243.58,
+      "duration": 2.72,
+      "text": "I think that would play a large part in the next"
+    },
+    {
+      "start": 3246.94,
+      "duration": 4.24,
+      "text": "kind of iteration of what web three is and and how you can pull these people"
+    },
+    {
+      "start": 3251.74,
+      "duration": 2.0,
+      "text": "from the mainstream into the space"
+    },
+    {
+      "start": 3255.02,
+      "duration": 4.96,
+      "text": "You can bring them into these better systems and they will be able to play around in this better system"
+    },
+    {
+      "start": 3260.46,
+      "duration": 2.0,
+      "text": "with these rich applications"
+    },
+    {
+      "start": 3263.18,
+      "duration": 5.36,
+      "text": "They're covering many different domains and because it's not purely speculation"
+    },
+    {
+      "start": 3269.18,
+      "duration": 4.56,
+      "text": "The risk element will be much lower like who's going to fish me from my profile picture?"
+    },
+    {
+      "start": 3273.74,
+      "duration": 6.0,
+      "text": "Nobody right so I can I can be a bit more comfortable playing around and trying things out and learning what I'm doing"
+    },
+    {
+      "start": 3279.9,
+      "duration": 3.84,
+      "text": "Then when I get comfortable, yeah, maybe then I start to dip into the DeFi stuff a little bit"
+    },
+    {
+      "start": 3284.22,
+      "duration": 2.0,
+      "text": "um and I think I think that's"
+    },
+    {
+      "start": 3287.02,
+      "duration": 3.6,
+      "text": "the path of least resistance in order to capture this mainstream"
+    },
+    {
+      "start": 3291.26,
+      "duration": 1.04,
+      "text": "and then"
+    },
+    {
+      "start": 3292.3,
+      "duration": 3.28,
+      "text": "Get them into something better and just value away from"
+    },
+    {
+      "start": 3296.06,
+      "duration": 4.16,
+      "text": "Bongathir because if that starts to happen and you will see all the speculators suddenly"
+    },
+    {
+      "start": 3301.02,
+      "duration": 3.44,
+      "text": "overnight you won't leave Ethereum for this network, which is you know"
+    },
+    {
+      "start": 3305.1,
+      "duration": 3.44,
+      "text": "now competing in terms of value in the network and"
+    },
+    {
+      "start": 3309.18,
+      "duration": 4.4,
+      "text": "Network and potential in terms of income and uh we can"
+    },
+    {
+      "start": 3315.42,
+      "duration": 4.72,
+      "text": "Yeah, you know, I I've never once woken up and said god, how do I still users from ethereum?"
+    },
+    {
+      "start": 3320.7,
+      "duration": 4.0,
+      "text": "You know, I want to broaden the pie instead of these slices from the pie"
+    },
+    {
+      "start": 3325.26,
+      "duration": 3.84,
+      "text": "Yeah, it's a tiny slice of the pie, right? Look at the big pie"
+    },
+    {
+      "start": 3329.66,
+      "duration": 1.04,
+      "text": "It's yeah"
+    },
+    {
+      "start": 3330.7,
+      "duration": 5.68,
+      "text": "Yeah, so, you know, we built partner chains as a framework because I think the service layer of cardano is where we're going to touch"
+    },
+    {
+      "start": 3336.78,
+      "duration": 5.68,
+      "text": "Millions to billions of people through just building decentralized versions of protocols that millions to billions of people already use"
+    },
+    {
+      "start": 3343.18,
+      "duration": 4.96,
+      "text": "So really I'd love to see in the next three years targeting decentralized infrastructure social media"
+    },
+    {
+      "start": 3348.46,
+      "duration": 4.56,
+      "text": "uh decentralized large language models and right now with midnight we get computational privacy"
+    },
+    {
+      "start": 3353.5,
+      "duration": 4.72,
+      "text": "By the way is one of the single most important things in real world assets and actual business"
+    },
+    {
+      "start": 3358.7,
+      "duration": 3.04,
+      "text": "We like saying boy. We want real life stuff on blockchain"
+    },
+    {
+      "start": 3361.74,
+      "duration": 4.96,
+      "text": "But the problem is that businesses always have a private side in a public side. There is no business"
+    },
+    {
+      "start": 3366.7,
+      "duration": 2.4,
+      "text": "It's a hundred percent public or a hundred percent private"
+    },
+    {
+      "start": 3369.58,
+      "duration": 2.8,
+      "text": "They always have some blending of the two even if you're mik donalds"
+    },
+    {
+      "start": 3372.46,
+      "duration": 3.92,
+      "text": "You know how much money that's in the cash register and the hours your workers work"
+    },
+    {
+      "start": 3376.7,
+      "duration": 2.56,
+      "text": "You probably don't tweak that on a daily basis"
+    },
+    {
+      "start": 3379.58,
+      "duration": 7.04,
+      "text": "But blockchains by their design currently are completely public systems that are transparent audible and timestamp and that's awesome"
+    },
+    {
+      "start": 3386.94,
+      "duration": 6.16,
+      "text": "Uh, but that doesn't really map one-to-one for your your needs for regulated business activities security tokens"
+    },
+    {
+      "start": 3393.98,
+      "duration": 7.84,
+      "text": "tokenized real estate whatever have you and typically what we do is we craft on some centralized service to add that privacy end"
+    },
+    {
+      "start": 3402.14,
+      "duration": 3.44,
+      "text": "But then you've collapsed the entire blockchain to a centralized service"
+    },
+    {
+      "start": 3406.14,
+      "duration": 5.36,
+      "text": "So, you know, we said let's do computational privacy and that's what midnight brings to the to the table private smart contracts"
+    },
+    {
+      "start": 3411.74,
+      "duration": 6.48,
+      "text": "What we think that can bring a whole new class of users that currently are not in the ethereum space with blockchain industry as a whole"
+    },
+    {
+      "start": 3418.62,
+      "duration": 2.88,
+      "text": "And we're going to do the exact same thing through partners or directly"
+    },
+    {
+      "start": 3421.9,
+      "duration": 2.8,
+      "text": "Uh with social media and with decentralized ll"
+    },
+    {
+      "start": 3424.7,
+      "duration": 7.52,
+      "text": "We we wrote a proof of work algorithm a useful proof of work that we think has a path to becoming a useful proof of work for AI inference and AI training"
+    },
+    {
+      "start": 3432.7,
+      "duration": 6.32,
+      "text": "So you can turn all these large language models the training of them the tuning of them and the use of them and to approve of work puzzles"
+    },
+    {
+      "start": 3439.26,
+      "duration": 4.88,
+      "text": "Uh that people basically can create a centralized computer for because compute is the single most expensive"
+    },
+    {
+      "start": 3444.94,
+      "duration": 3.44,
+      "text": "And a difficult thing to get to be competitive in the AI business"
+    },
+    {
+      "start": 3448.54,
+      "duration": 2.96,
+      "text": "Well, the largest computer in the world right now is the bitcoin mining"
+    },
+    {
+      "start": 3451.98,
+      "duration": 2.4,
+      "text": "You know, it just doesn't do anything because it's asics"
+    },
+    {
+      "start": 3454.46,
+      "duration": 6.56,
+      "text": "So if you make it useful you can do something with that and with minotaur we actually allow you to change multiple consensus algorithms together"
+    },
+    {
+      "start": 3461.34,
+      "duration": 5.28,
+      "text": "So you can put proof of work with proof of state with bft here or whatever have you and they can all coexist there"
+    },
+    {
+      "start": 3466.7,
+      "duration": 6.72,
+      "text": "So it also means we can cover up a lot of smaller projects that are having difficulty being a layer one onto themselves"
+    },
+    {
+      "start": 3473.42,
+      "duration": 2.48,
+      "text": "But have a very clear and well-defined usp"
+    },
+    {
+      "start": 3476.54,
+      "duration": 3.44,
+      "text": "And they're they're trying to struggle maintaining the network effective"
+    },
+    {
+      "start": 3480.38,
+      "duration": 4.24,
+      "text": "Maintaining internal consensus and growing their usp and bring them into the orbit"
+    },
+    {
+      "start": 3484.94,
+      "duration": 5.04,
+      "text": "So that's how i'd like to grow is not to say god. How do we steal some stuff from bitcoin or from ethereum?"
+    },
+    {
+      "start": 3490.06,
+      "duration": 1.28,
+      "text": "You know"
+    },
+    {
+      "start": 3491.34,
+      "duration": 1.68,
+      "text": "I rather I want to say gosh"
+    },
+    {
+      "start": 3493.02,
+      "duration": 6.32,
+      "text": "How do we go build something where there's already billions of people and offer a better faster cheaper and more interesting and compelling and safer"
+    },
+    {
+      "start": 3499.9,
+      "duration": 7.68,
+      "text": "For people and then bring that to the masses and hopefully we can we can get that done either directly or through partnership with other ecosystems"
+    },
+    {
+      "start": 3508.94,
+      "duration": 1.84,
+      "text": "100% like"
+    },
+    {
+      "start": 3510.78,
+      "duration": 1.36,
+      "text": "going after"
+    },
+    {
+      "start": 3512.14,
+      "duration": 3.76,
+      "text": "A tv as pieces of pie is like everybody finds in over a few quums"
+    },
+    {
+      "start": 3515.98,
+      "duration": 2.0,
+      "text": "Right, it's it's so small"
+    },
+    {
+      "start": 3518.06,
+      "duration": 5.04,
+      "text": "Let them keep it, you know the aetherium killer that that Monica that's been around for a few years"
+    },
+    {
+      "start": 3523.74,
+      "duration": 4.8,
+      "text": "You don't need to be an aetherium killer. You just need to grab a different piece of the market share"
+    },
+    {
+      "start": 3529.34,
+      "duration": 2.0,
+      "text": "provide a good product a good service"
+    },
+    {
+      "start": 3532.22,
+      "duration": 0.88,
+      "text": "um"
+    },
+    {
+      "start": 3533.1,
+      "duration": 0.96,
+      "text": "and"
+    },
+    {
+      "start": 3534.06,
+      "duration": 3.6,
+      "text": "You'll you'll take the market just by"
+    },
+    {
+      "start": 3538.94,
+      "duration": 4.0,
+      "text": "Doing and following the vision that you have for whatever that product also is it"
+    },
+    {
+      "start": 3543.5,
+      "duration": 1.2,
+      "text": "um"
+    },
+    {
+      "start": 3545.02,
+      "duration": 2.0,
+      "text": "so"
+    },
+    {
+      "start": 3547.02,
+      "duration": 1.52,
+      "text": "Yeah"
+    },
+    {
+      "start": 3548.54,
+      "duration": 2.0,
+      "text": "these whole"
+    },
+    {
+      "start": 3550.94,
+      "duration": 4.96,
+      "text": "Kind of aetherium killer change that they're missing the bigger picture of what this industry"
+    },
+    {
+      "start": 3557.34,
+      "duration": 3.92,
+      "text": "The potential is right it's the potential is so huge here. It's"
+    },
+    {
+      "start": 3562.22,
+      "duration": 4.24,
+      "text": "It's insane in terms of when you really set and think about"
+    },
+    {
+      "start": 3568.22,
+      "duration": 5.12,
+      "text": "How how how much value there is that could be ingested into this network"
+    },
+    {
+      "start": 3573.74,
+      "duration": 2.0,
+      "text": "in real-world assets"
+    },
+    {
+      "start": 3576.14,
+      "duration": 2.0,
+      "text": "B2B B2C C2C"
+    },
+    {
+      "start": 3579.02,
+      "duration": 2.0,
+      "text": "Markets all those things"
+    },
+    {
+      "start": 3581.82,
+      "duration": 5.6,
+      "text": "It's currently sitting just outside because their friction point some of the friction points like what Charles said, you know"
+    },
+    {
+      "start": 3587.42,
+      "duration": 1.2,
+      "text": "I'm a business. I've got a"
+    },
+    {
+      "start": 3589.26,
+      "duration": 4.8,
+      "text": "private element to my business that I don't want everybody to know about I've got a public element which would be fine"
+    },
+    {
+      "start": 3594.06,
+      "duration": 4.64,
+      "text": "But how do we how do we integrate the two so that I can still keep those things"
+    },
+    {
+      "start": 3599.26,
+      "duration": 3.36,
+      "text": "satiric and private then some users also"
+    },
+    {
+      "start": 3603.9,
+      "duration": 2.0,
+      "text": "I don't want all of my"
+    },
+    {
+      "start": 3606.14,
+      "duration": 2.0,
+      "text": "information on this"
+    },
+    {
+      "start": 3608.7,
+      "duration": 5.68,
+      "text": "It's public ledger that if anybody finds out who I am they can go and look or everything I've ever done"
+    },
+    {
+      "start": 3614.78,
+      "duration": 3.92,
+      "text": "So in this particular neighborhood about that as well because privacy is important, right?"
+    },
+    {
+      "start": 3619.18,
+      "duration": 2.48,
+      "text": "But then at the same time that there's all of this friction"
+    },
+    {
+      "start": 3622.94,
+      "duration": 4.0,
+      "text": "If you are a very previously sentry protocol, you know"
+    },
+    {
+      "start": 3627.02,
+      "duration": 2.48,
+      "text": "There's currently staring down the bowler for gone"
+    },
+    {
+      "start": 3630.3,
+      "duration": 2.0,
+      "text": "um, so"
+    },
+    {
+      "start": 3632.46,
+      "duration": 1.28,
+      "text": "it's"
+    },
+    {
+      "start": 3633.74,
+      "duration": 3.52,
+      "text": "I think it's going to be a very interesting next cycle to see"
+    },
+    {
+      "start": 3639.02,
+      "duration": 3.76,
+      "text": "But these different technologies mold and triple things together"
+    },
+    {
+      "start": 3643.5,
+      "duration": 6.8,
+      "text": "So that we can pull in more of the mainstream that sit outside of the crypto board that we're in right now"
+    },
+    {
+      "start": 3651.42,
+      "duration": 3.76,
+      "text": "Yeah, I couldn't agree more with you and Dan with you and Charles"
+    },
+    {
+      "start": 3655.26,
+      "duration": 2.48,
+      "text": "I think um robert can I just uh real quick?"
+    },
+    {
+      "start": 3658.3,
+      "duration": 1.68,
+      "text": "Uh because I know that we're at the hour mark"
+    },
+    {
+      "start": 3660.14,
+      "duration": 2.8,
+      "text": "I just want to check if uh everyone is still good for time"
+    },
+    {
+      "start": 3663.34,
+      "duration": 4.72,
+      "text": "And uh we can go on for a little bit over the hour mark so we're good just thumbs up if that's fine"
+    },
+    {
+      "start": 3668.86,
+      "duration": 1.04,
+      "text": "Yeah"
+    },
+    {
+      "start": 3669.9,
+      "duration": 3.36,
+      "text": "Yeah, perfect cool. Well, yeah robert you go ahead man"
+    },
+    {
+      "start": 3675.74,
+      "duration": 2.0,
+      "text": "uh, I"
+    },
+    {
+      "start": 3677.74,
+      "duration": 3.04,
+      "text": "agree very much with uh, chars and uh"
+    },
+    {
+      "start": 3680.86,
+      "duration": 2.0,
+      "text": "uh"
+    },
+    {
+      "start": 3683.9,
+      "duration": 2.0,
+      "text": "Then as uh"
+    },
+    {
+      "start": 3686.7,
+      "duration": 1.52,
+      "text": "There are more"
+    },
+    {
+      "start": 3688.22,
+      "duration": 5.04,
+      "text": "Killer apps which can be built on top of blockchain than what exists right now"
+    },
+    {
+      "start": 3693.9,
+      "duration": 4.64,
+      "text": "And then the space outside of the crypto world is bigger than the one inside"
+    },
+    {
+      "start": 3699.5,
+      "duration": 2.48,
+      "text": "uh from one side I think that"
+    },
+    {
+      "start": 3702.7,
+      "duration": 1.2,
+      "text": "Firstly"
+    },
+    {
+      "start": 3703.9,
+      "duration": 5.44,
+      "text": "Not firstly, but let's not forget that crypto should have resolved the payment systems"
+    },
+    {
+      "start": 3710.22,
+      "duration": 4.8,
+      "text": "So that's one of the killer apps, uh, which has to get"
+    },
+    {
+      "start": 3716.3,
+      "duration": 0.96,
+      "text": "uh"
+    },
+    {
+      "start": 3717.26,
+      "duration": 1.44,
+      "text": "like"
+    },
+    {
+      "start": 3718.7,
+      "duration": 6.88,
+      "text": "on the overall of the on the world and to be used by billions of people because uh, we"
+    },
+    {
+      "start": 3726.06,
+      "duration": 1.04,
+      "text": "know"
+    },
+    {
+      "start": 3727.1,
+      "duration": 2.72,
+      "text": "that the primitives that blockchain gives"
+    },
+    {
+      "start": 3730.7,
+      "duration": 3.92,
+      "text": "In terms of payments are much more powerful than what"
+    },
+    {
+      "start": 3735.26,
+      "duration": 2.0,
+      "text": "sepa or other bank"
+    },
+    {
+      "start": 3737.82,
+      "duration": 0.56,
+      "text": "uh"
+    },
+    {
+      "start": 3738.38,
+      "duration": 2.0,
+      "text": "banking technologies offer"
+    },
+    {
+      "start": 3740.86,
+      "duration": 0.96,
+      "text": "So"
+    },
+    {
+      "start": 3741.82,
+      "duration": 4.16,
+      "text": "And it's cheap much cheaper to do it on blockchain and much faster"
+    },
+    {
+      "start": 3746.78,
+      "duration": 7.44,
+      "text": "Much more secure with finality and everything around it. So from my perspective payments is one of the things"
+    },
+    {
+      "start": 3755.58,
+      "duration": 1.04,
+      "text": "then"
+    },
+    {
+      "start": 3756.62,
+      "duration": 3.04,
+      "text": "uh, if we look just about the"
+    },
+    {
+      "start": 3760.62,
+      "duration": 2.4,
+      "text": "like those primitives of"
+    },
+    {
+      "start": 3764.22,
+      "duration": 2.0,
+      "text": "Trust authenticity"
+    },
+    {
+      "start": 3767.82,
+      "duration": 4.32,
+      "text": "Autonomous small applications which are non-stop running"
+    },
+    {
+      "start": 3773.1,
+      "duration": 2.0,
+      "text": "No, sensor sheet"
+    },
+    {
+      "start": 3775.74,
+      "duration": 2.0,
+      "text": "peer-to-peer connections"
+    },
+    {
+      "start": 3778.3,
+      "duration": 6.48,
+      "text": "Decentalizations all the know all these put together and when these are offered by"
+    },
+    {
+      "start": 3786.38,
+      "duration": 1.44,
+      "text": "service layer"
+    },
+    {
+      "start": 3787.82,
+      "duration": 2.0,
+      "text": "In this case a service layer is a blockchain"
+    },
+    {
+      "start": 3790.7,
+      "duration": 5.6,
+      "text": "Then a lot of the applications which is built on top of it can inherit these"
+    },
+    {
+      "start": 3797.26,
+      "duration": 2.64,
+      "text": "properties and can actually"
+    },
+    {
+      "start": 3800.7,
+      "duration": 3.28,
+      "text": "create much more value for their customers for their"
+    },
+    {
+      "start": 3804.54,
+      "duration": 3.84,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3810.86,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3813.42,
+      "duration": 3.2,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3817.42,
+      "duration": 3.6,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3822.14,
+      "duration": 3.36,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3826.46,
+      "duration": 3.6,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3830.94,
+      "duration": 0.8,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3831.74,
+      "duration": 4.48,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3837.26,
+      "duration": 3.84,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3842.22,
+      "duration": 3.84,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3847.18,
+      "duration": 5.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3853.1,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3855.58,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3858.38,
+      "duration": 1.36,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3859.74,
+      "duration": 3.12,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3863.5,
+      "duration": 6.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3870.22,
+      "duration": 1.36,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3871.58,
+      "duration": 1.92,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3873.5,
+      "duration": 1.2,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3874.7,
+      "duration": 4.4,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3880.62,
+      "duration": 3.6,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3885.02,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3887.74,
+      "duration": 2.0,
+      "text": "Add so much more value"
+    },
+    {
+      "start": 3890.3,
+      "duration": 4.08,
+      "text": "Uh, that businesses will come and use it"
+    },
+    {
+      "start": 3897.58,
+      "duration": 6.24,
+      "text": "Yeah, great great point, but we're still so early and there's so many use cases that we're still yet to see for sure go ahead, Dan"
+    },
+    {
+      "start": 3905.26,
+      "duration": 1.44,
+      "text": "Yeah, this uh"
+    },
+    {
+      "start": 3906.7,
+      "duration": 5.2,
+      "text": "Another point that's important here. I think it's kind of going off the security tangent a little"
+    },
+    {
+      "start": 3912.7,
+      "duration": 1.04,
+      "text": "Maybe"
+    },
+    {
+      "start": 3913.74,
+      "duration": 2.0,
+      "text": "Um, but I think it's important to raise"
+    },
+    {
+      "start": 3916.62,
+      "duration": 2.0,
+      "text": "So let's imagine that"
+    },
+    {
+      "start": 3919.18,
+      "duration": 5.92,
+      "text": "You know, we have a better protocol, right? There's three better protocols here than what's out there right now"
+    },
+    {
+      "start": 3925.74,
+      "duration": 2.8,
+      "text": "And all the users are educated all the developers"
+    },
+    {
+      "start": 3929.1,
+      "duration": 4.32,
+      "text": "Are building with the tools and they're and they're creating these really great applications"
+    },
+    {
+      "start": 3934.7,
+      "duration": 3.6,
+      "text": "And everybody wants to get in that other 90 percent of the world wants to get in"
+    },
+    {
+      "start": 3939.1,
+      "duration": 4.56,
+      "text": "Don't they don't want to pay 300 dollar fee because the network is congested"
+    },
+    {
+      "start": 3944.3,
+      "duration": 4.0,
+      "text": "even if you solve all of the security issues which is"
+    },
+    {
+      "start": 3949.42,
+      "duration": 2.0,
+      "text": "That large assumption but let's say that you have"
+    },
+    {
+      "start": 3952.38,
+      "duration": 1.84,
+      "text": "Let's get a bit of them to come support"
+    },
+    {
+      "start": 3954.22,
+      "duration": 4.32,
+      "text": "Right because then you've got all of these people that want to come in and use the network"
+    },
+    {
+      "start": 3958.54,
+      "duration": 1.68,
+      "text": "But you don't have to scale"
+    },
+    {
+      "start": 3960.22,
+      "duration": 3.52,
+      "text": "So then your security solutions that would allow them to have"
+    },
+    {
+      "start": 3964.46,
+      "duration": 4.08,
+      "text": "An enjoyable experience and a good experience and a comfortable experience"
+    },
+    {
+      "start": 3969.02,
+      "duration": 6.32,
+      "text": "They can't apply them because they they just cannot interact with the network because the internet the network is is congested"
+    },
+    {
+      "start": 3975.34,
+      "duration": 6.88,
+      "text": "So then your scalability factor becomes extremely important and with scalability you can make much more rich"
+    },
+    {
+      "start": 3982.78,
+      "duration": 2.0,
+      "text": "in such applications"
+    },
+    {
+      "start": 3984.78,
+      "duration": 4.8,
+      "text": "Um that your users can use it say you'll pull it more and more and more more because you have the capacity for them"
+    },
+    {
+      "start": 3990.06,
+      "duration": 0.88,
+      "text": "um"
+    },
+    {
+      "start": 3991.02,
+      "duration": 2.8,
+      "text": "Like just a simple thought experiment like supply chain"
+    },
+    {
+      "start": 3994.3,
+      "duration": 6.48,
+      "text": "Supply chain, you know boring topic, but you imagine if say the sues canal or the panamark canal"
+    },
+    {
+      "start": 4001.02,
+      "duration": 1.92,
+      "text": "They suddenly decided tomorrow"
+    },
+    {
+      "start": 4002.94,
+      "duration": 0.8,
+      "text": "Hey, you know what?"
+    },
+    {
+      "start": 4003.74,
+      "duration": 5.52,
+      "text": "They've been really cool if we could track all of these containers and the manifest of these containers within them"
+    },
+    {
+      "start": 4009.66,
+      "duration": 1.44,
+      "text": "On on a block too"
+    },
+    {
+      "start": 4011.1,
+      "duration": 4.24,
+      "text": "And then all of our customers can see where things are going and where they can be and etc etc"
+    },
+    {
+      "start": 4015.9,
+      "duration": 4.88,
+      "text": "How many transactions per second do you need to do that just with one of those two canals?"
+    },
+    {
+      "start": 4021.42,
+      "duration": 4.24,
+      "text": "You need tens of thousands if not hundreds of thousands of transactions per second"
+    },
+    {
+      "start": 4026.38,
+      "duration": 4.88,
+      "text": "To to accommodate that entire supply chain because then it wouldn't just be the panamark canal"
+    },
+    {
+      "start": 4031.5,
+      "duration": 5.76,
+      "text": "It'd be all their customers too want to go on there and then rich team products that then get on the trucks and then talks to go into the port"
+    },
+    {
+      "start": 4037.26,
+      "duration": 4.48,
+      "text": "And the port is rich from the receipt of them. They get on the ship or continue their in"
+    },
+    {
+      "start": 4042.46,
+      "duration": 4.56,
+      "text": "Where that ship is now which port is at stop tower what's come off what's going on etc etc etc"
+    },
+    {
+      "start": 4047.9,
+      "duration": 2.64,
+      "text": "The scale just for that is is is crazy"
+    },
+    {
+      "start": 4051.1,
+      "duration": 2.72,
+      "text": "Then you start to think about social application and"
+    },
+    {
+      "start": 4054.7,
+      "duration": 4.32,
+      "text": "You know large scale B2B businesses like if if my goals did put there"
+    },
+    {
+      "start": 4059.98,
+      "duration": 3.44,
+      "text": "We're happy for this to be public transactions onto the blockchain"
+    },
+    {
+      "start": 4064.14,
+      "duration": 3.68,
+      "text": "How many big hacks are bought every second? You know those kind of things right so"
+    },
+    {
+      "start": 4068.78,
+      "duration": 7.28,
+      "text": "Security is important, but then once you solve that you then have a different friction point which is your scale so"
+    },
+    {
+      "start": 4077.1,
+      "duration": 2.24,
+      "text": "That's also a really large piece of the pie"
+    },
+    {
+      "start": 4080.62,
+      "duration": 2.0,
+      "text": "to capture the pie"
+    },
+    {
+      "start": 4082.62,
+      "duration": 1.52,
+      "text": "in a"
+    },
+    {
+      "start": 4084.14,
+      "duration": 3.76,
+      "text": "Roundabout way right security feeds scale and scale feeds secures"
+    },
+    {
+      "start": 4091.9,
+      "duration": 2.0,
+      "text": "Yeah, you know talking about"
+    },
+    {
+      "start": 4094.06,
+      "duration": 5.6,
+      "text": "Performance the throughput is something I think so much about everybody in the blockchain industry talks about throughput"
+    },
+    {
+      "start": 4099.9,
+      "duration": 2.64,
+      "text": "I'm pretty much at daily basis and you hear it again and again again"
+    },
+    {
+      "start": 4102.86,
+      "duration": 3.92,
+      "text": "Scalability scalability scalability all these types of things"
+    },
+    {
+      "start": 4107.9,
+      "duration": 4.48,
+      "text": "Really you have to look at it. What is the user doing and why are they doing that and"
+    },
+    {
+      "start": 4113.1,
+      "duration": 5.92,
+      "text": "Who is this important to that's very specific in case infactual to that user so you bring up supply chains?"
+    },
+    {
+      "start": 4119.66,
+      "duration": 5.2,
+      "text": "Well, okay, let's say we're talking about global shipping so global logistics you're moving billions of items on a yearly basis"
+    },
+    {
+      "start": 4125.26,
+      "duration": 5.52,
+      "text": "But when a ship gets into harbor, do you need to have everything check in in the state of your system update"
+    },
+    {
+      "start": 4131.58,
+      "duration": 2.32,
+      "text": "Instantly or within three to five seconds"
+    },
+    {
+      "start": 4133.98,
+      "duration": 9.04,
+      "text": "No, because it's going to take days sometimes weeks to unload that chip check everything in and for the humans to actually go and check and make sure the cargo is okay"
+    },
+    {
+      "start": 4143.5,
+      "duration": 3.92,
+      "text": "So your settlement time is much longer whereas you're a cash register"
+    },
+    {
+      "start": 4148.14,
+      "duration": 2.0,
+      "text": "Or an vending machine or an ATM"
+    },
+    {
+      "start": 4150.54,
+      "duration": 6.16,
+      "text": "You'd like to be able to withdraw your money or you'd like that transaction to clear at the cash register as quickly as possible"
+    },
+    {
+      "start": 4156.78,
+      "duration": 3.12,
+      "text": "Because you don't want to create any consumer latency for that"
+    },
+    {
+      "start": 4160.3,
+      "duration": 0.8,
+      "text": "like"
+    },
+    {
+      "start": 4161.1,
+      "duration": 4.24,
+      "text": "Amazon sells about a million books a minute you take a look at their their books"
+    },
+    {
+      "start": 4165.34,
+      "duration": 2.4,
+      "text": "That was just extraordinary number of books"
+    },
+    {
+      "start": 4168.06,
+      "duration": 3.52,
+      "text": "Could you imagine kindle if it took 30 minutes to buy a book?"
+    },
+    {
+      "start": 4172.06,
+      "duration": 6.96,
+      "text": "Like what would that million books a minute look like and that's the problem with blockchain systems is that the layer one itself is one size fits"
+    },
+    {
+      "start": 4179.02,
+      "duration": 5.36,
+      "text": "All and as protocol designers what we try to do is make that as as comfortable as possible and elastic as possible"
+    },
+    {
+      "start": 4184.78,
+      "duration": 4.56,
+      "text": "But you have too many competing demands for that to be useful in all of those different use cases"
+    },
+    {
+      "start": 4189.58,
+      "duration": 5.28,
+      "text": "So naturally you have to have the ability to have things operate off chain and wreck itself back on chain"
+    },
+    {
+      "start": 4195.18,
+      "duration": 3.52,
+      "text": "So one of the things we did is we created the extended utxo model and hydra"
+    },
+    {
+      "start": 4198.78,
+      "duration": 4.8,
+      "text": "And we kind of made them like hand-in-glove and the idea of hydra is it's kind of a token free overlay"
+    },
+    {
+      "start": 4204.06,
+      "duration": 5.12,
+      "text": "Where you can run a state channel and then you can kind of decide some of those things like how much"
+    },
+    {
+      "start": 4209.18,
+      "duration": 3.76,
+      "text": "Finality you need and how much throughput do you need inside that system in fact?"
+    },
+    {
+      "start": 4212.94,
+      "duration": 3.44,
+      "text": "We're even exploring right now running video games inside hydra channels"
+    },
+    {
+      "start": 4216.38,
+      "duration": 2.24,
+      "text": "Which is a really intriguing and interesting concept"
+    },
+    {
+      "start": 4219.02,
+      "duration": 5.28,
+      "text": "But I think this plus the the roll-up economy and recursion economy that we're getting from zk"
+    },
+    {
+      "start": 4224.7,
+      "duration": 4.64,
+      "text": "These are two super important off chain prototypes that basically allow us to"
+    },
+    {
+      "start": 4229.9,
+      "duration": 5.2,
+      "text": "Have on a dap by dap basis people to have a deep conversation about the level of privacy"
+    },
+    {
+      "start": 4235.42,
+      "duration": 4.88,
+      "text": "The settlement time that they require the overall throughput that they require and then when you ask yourself"
+    },
+    {
+      "start": 4240.3,
+      "duration": 1.2,
+      "text": "What's the point of the layer one?"
+    },
+    {
+      "start": 4241.5,
+      "duration": 4.32,
+      "text": "Well layer one is there for time stamping for auditability for immutability?"
+    },
+    {
+      "start": 4246.22,
+      "duration": 2.48,
+      "text": "And ultimately your your root of security"
+    },
+    {
+      "start": 4249.26,
+      "duration": 4.56,
+      "text": "So basically while you're inside the channel you get one set of user experience"
+    },
+    {
+      "start": 4254.14,
+      "duration": 2.0,
+      "text": "And then things eventually reconcile"
+    },
+    {
+      "start": 4256.7,
+      "duration": 4.72,
+      "text": "Usually in the minutes to hours time frame on the main chain as a batch"
+    },
+    {
+      "start": 4262.06,
+      "duration": 6.24,
+      "text": "And and then you as a user get to decide well, what is your security parameter and you typically look at that by the value at risk"
+    },
+    {
+      "start": 4268.94,
+      "duration": 6.32,
+      "text": "So there's a world of difference of your security needs for a micro transaction like you're watching a live stream on twitch"
+    },
+    {
+      "start": 4275.42,
+      "duration": 5.12,
+      "text": "And you really like a game earn you want to give him a tip because he just did something super cool in the video game"
+    },
+    {
+      "start": 4280.86,
+      "duration": 2.56,
+      "text": "Versus you're dealing with a multi-billion dollar trade"
+    },
+    {
+      "start": 4285.42,
+      "duration": 2.88,
+      "text": "A transaction between nation states involving oil"
+    },
+    {
+      "start": 4288.86,
+      "duration": 6.72,
+      "text": "Obviously these are radically different things and so you have to have a system that's robust enough to allow you to kind of tune your settlement time and security"
+    },
+    {
+      "start": 4295.58,
+      "duration": 1.2,
+      "text": "parameters"
+    },
+    {
+      "start": 4296.78,
+      "duration": 4.48,
+      "text": "Such that you're able to do both of those transactions within the same framework"
+    },
+    {
+      "start": 4301.58,
+      "duration": 3.68,
+      "text": "You just kind of program in your security guarantees your overlay and these other things"
+    },
+    {
+      "start": 4305.58,
+      "duration": 6.16,
+      "text": "One final point is the existence of metadata and this comes up so much in the in the space when you look at transactions"
+    },
+    {
+      "start": 4311.82,
+      "duration": 3.36,
+      "text": "They're typically between people they involve assets"
+    },
+    {
+      "start": 4315.66,
+      "duration": 2.48,
+      "text": "They typically have metadata the why you're doing it"
+    },
+    {
+      "start": 4318.14,
+      "duration": 7.44,
+      "text": "They typically have a contractual understanding and they typically have regulation behind them even the absence of regulation is regulation unregulated"
+    },
+    {
+      "start": 4325.58,
+      "duration": 5.52,
+      "text": "Transaction and these change based upon the assets the jurisdictions and the contractual"
+    },
+    {
+      "start": 4332.22,
+      "duration": 5.44,
+      "text": "Representations every protocol tends to handle metadata really differently. Some don't have any of it"
+    },
+    {
+      "start": 4337.98,
+      "duration": 3.76,
+      "text": "Other ones are very rich for it. Like when you look at the legacy financial system"
+    },
+    {
+      "start": 4341.74,
+      "duration": 2.96,
+      "text": "There's quite a bit of information that flows through with wire transfers"
+    },
+    {
+      "start": 4345.66,
+      "duration": 5.68,
+      "text": "And so the one of the things we haven't done cross industry and I would love to see this on the interoperability side"
+    },
+    {
+      "start": 4351.74,
+      "duration": 6.08,
+      "text": "Is some universal metadata standards in semantics and ontologies behind transaction logic?"
+    },
+    {
+      "start": 4358.14,
+      "duration": 4.72,
+      "text": "So when something comes in from bitcoin or ethereum or ferratics or from"
+    },
+    {
+      "start": 4363.34,
+      "duration": 2.16,
+      "text": "Multiverse x or or any chain"
+    },
+    {
+      "start": 4365.9,
+      "duration": 5.04,
+      "text": "We're able to look at that and then the system and the machine and understandable way or self-descriptive way can say, okay"
+    },
+    {
+      "start": 4371.26,
+      "duration": 6.0,
+      "text": "We understand the intent why they're doing this all these things and how to treat it and also how to prioritize this"
+    },
+    {
+      "start": 4378.06,
+      "duration": 7.2,
+      "text": "Because you know these systems have to fill a mempool and they have to decide who gets in the block right now our throttling mechanism for most blockchains actually is"
+    },
+    {
+      "start": 4386.06,
+      "duration": 5.28,
+      "text": "Transashive ease economic throttling well we wrote a paper called tiered pricing that said well there might be different ways to do that"
+    },
+    {
+      "start": 4391.34,
+      "duration": 3.76,
+      "text": "You have fee markets in ethereum you have all kinds of different approaches for this"
+    },
+    {
+      "start": 4395.1,
+      "duration": 4.4,
+      "text": "But metadata tells you a lot about how to treat certain things and the level of urgency"
+    },
+    {
+      "start": 4399.82,
+      "duration": 7.12,
+      "text": "In medicine, you know we have for radiology if they do an MRI they can put stat and the radiologist will drop everything he's doing"
+    },
+    {
+      "start": 4407.26,
+      "duration": 5.76,
+      "text": "And read the stat MRI before the other MRIs the flow because there's some urgency that's been declared by another physician"
+    },
+    {
+      "start": 4413.42,
+      "duration": 3.76,
+      "text": "Well, now obviously there's certain transactions you may have to push through stat"
+    },
+    {
+      "start": 4417.74,
+      "duration": 5.68,
+      "text": "And that hierarchy would be best served if it's in a if it's in kind of more universal language"
+    },
+    {
+      "start": 4423.42,
+      "duration": 5.36,
+      "text": "And I really hope that we can work with other blockchain founders and have that conversation because in the process of doing it"
+    },
+    {
+      "start": 4428.78,
+      "duration": 5.92,
+      "text": "We can also talk about interoperability through state channels and interoperability through zk bridges and other such things"
+    },
+    {
+      "start": 4434.86,
+      "duration": 6.24,
+      "text": "Kind of the internet of blockchain's logic which is everyone's concerned because that's really going to heal and clean up the user experience"
+    },
+    {
+      "start": 4443.34,
+      "duration": 3.36,
+      "text": "Yeah, another great point and you've got three of the most forward thinking"
+    },
+    {
+      "start": 4447.26,
+      "duration": 5.04,
+      "text": "Chains developers founders right here. So great great start to that. Go ahead, Dan"
+    },
+    {
+      "start": 4454.46,
+      "duration": 5.84,
+      "text": "Yeah, I was I actually put my hand up for something else but then Charles made another great point about metadata and stuff"
+    },
+    {
+      "start": 4460.86,
+      "duration": 7.52,
+      "text": "And I completely agree we've spent a lot of time thinking about how do you represent you know the intent of this transaction is"
+    },
+    {
+      "start": 4469.9,
+      "duration": 3.28,
+      "text": "What is it carrying? What is it trying to do? Is it is it important?"
+    },
+    {
+      "start": 4473.66,
+      "duration": 6.32,
+      "text": "Is it critical what kind of priority does it have what are all the things that it needs to touch upon from a metadata point of view?"
+    },
+    {
+      "start": 4479.98,
+      "duration": 3.04,
+      "text": "What is it referencing where the dependence is all that kind of stuff?"
+    },
+    {
+      "start": 4484.3,
+      "duration": 4.16,
+      "text": "And I definitely agree that you know, we need some kind of standard"
+    },
+    {
+      "start": 4488.46,
+      "duration": 6.56,
+      "text": "Especially when you have all these kind of interoperating bridges and side chains and layer 2 layer ones, etc"
+    },
+    {
+      "start": 4495.5,
+      "duration": 2.4,
+      "text": "And they're all talking a different language right now, which"
+    },
+    {
+      "start": 4498.62,
+      "duration": 1.04,
+      "text": "or"
+    },
+    {
+      "start": 4499.66,
+      "duration": 6.8,
+      "text": "Ultimately puts burden on the developer and the more complex it is for the developer the more mistakes they're going to make and then that"
+    },
+    {
+      "start": 4507.26,
+      "duration": 2.4,
+      "text": "Funnily enough leads all the way back to security gap. So"
+    },
+    {
+      "start": 4510.3,
+      "duration": 1.76,
+      "text": "I mean"
+    },
+    {
+      "start": 4512.06,
+      "duration": 5.84,
+      "text": "Charles if ever you want a deeper discussion and we can bash out some ideas then feel free to"
+    },
+    {
+      "start": 4518.46,
+      "duration": 2.48,
+      "text": "To reach out on what will pan something in yeah"
+    },
+    {
+      "start": 4521.5,
+      "duration": 7.12,
+      "text": "It would be great for you to join intersect the members based organization for Cardano because we are starting to put together some cross-chain working groups to talk about"
+    },
+    {
+      "start": 4529.18,
+      "duration": 3.12,
+      "text": "Interoperability especially with our partner chains and we have some papers"
+    },
+    {
+      "start": 4532.3,
+      "duration": 5.52,
+      "text": "We're writing on hybrid applications where an application can live on a chain like radix for example"
+    },
+    {
+      "start": 4537.82,
+      "duration": 4.4,
+      "text": "Or ethereum and then calls into Cardano for certain things and vice versa"
+    },
+    {
+      "start": 4542.54,
+      "duration": 5.84,
+      "text": "So it creates a transactional traffic and really it's a standards game at the end of the day because there's all the"
+    },
+    {
+      "start": 4548.78,
+      "duration": 5.2,
+      "text": "Technological options and basically we have to get a sense of what other blockchain ecosystems want to do"
+    },
+    {
+      "start": 4555.18,
+      "duration": 2.16,
+      "text": "Yeah, yeah, sure. Yeah, if you can send me some details"
+    },
+    {
+      "start": 4558.3,
+      "duration": 3.2,
+      "text": "I'll probably jump in there and I can see everything you've got"
+    },
+    {
+      "start": 4563.98,
+      "duration": 9.6,
+      "text": "Uh, we would be interested as well. So let's try to do that. All right. I think the standardization and uh seamless interoperability and seamless"
+    },
+    {
+      "start": 4574.3,
+      "duration": 1.44,
+      "text": "Interactions"
+    },
+    {
+      "start": 4575.82,
+      "duration": 4.32,
+      "text": "Would make the pie bigger and it would not be about stealing"
+    },
+    {
+      "start": 4580.86,
+      "duration": 5.04,
+      "text": "lot of people think that uh this kind of uh bridging or stuff would uh"
+    },
+    {
+      "start": 4586.94,
+      "duration": 3.04,
+      "text": "Mean that you steal users from one"
+    },
+    {
+      "start": 4590.94,
+      "duration": 1.84,
+      "text": "One place to another"
+    },
+    {
+      "start": 4592.78,
+      "duration": 1.76,
+      "text": "But actually"
+    },
+    {
+      "start": 4594.54,
+      "duration": 4.08,
+      "text": "In this way, I think the pie is actually growing not stealing"
+    },
+    {
+      "start": 4598.94,
+      "duration": 5.76,
+      "text": "Hey guys like we can all take 32 percent of the pie and most 50 in times bigger than ethereum. So we all went"
+    },
+    {
+      "start": 4604.7,
+      "duration": 4.16,
+      "text": "So, you know, we think traffic off equally and it's all good. Um,"
+    },
+    {
+      "start": 4609.58,
+      "duration": 2.56,
+      "text": "The other point I was going to make just quickly is uh"
+    },
+    {
+      "start": 4613.82,
+      "duration": 2.16,
+      "text": "The whole scalability topic again, right?"
+    },
+    {
+      "start": 4616.54,
+      "duration": 4.0,
+      "text": "Like a lot of people just think about scalability as being pure throughput"
+    },
+    {
+      "start": 4620.62,
+      "duration": 4.32,
+      "text": "How many how many transactions and interactions per second is this chain doing?"
+    },
+    {
+      "start": 4625.42,
+      "duration": 2.16,
+      "text": "But it's it's not just that"
+    },
+    {
+      "start": 4627.9,
+      "duration": 4.64,
+      "text": "Scalability really is about being able to accommodate all the different use cases"
+    },
+    {
+      "start": 4633.02,
+      "duration": 6.64,
+      "text": "All the different parameters all the different desires and requirements that your users need some of some of that"
+    },
+    {
+      "start": 4640.14,
+      "duration": 0.88,
+      "text": "maybe"
+    },
+    {
+      "start": 4641.02,
+      "duration": 2.0,
+      "text": "Longer finality some of that may be"
+    },
+    {
+      "start": 4643.58,
+      "duration": 5.84,
+      "text": "Greater security metrics, right? Um, so for example if you you could say to the network"
+    },
+    {
+      "start": 4649.9,
+      "duration": 3.2,
+      "text": "I actually don't want this to settle for 15 minutes because"
+    },
+    {
+      "start": 4653.82,
+      "duration": 2.08,
+      "text": "If there is an intent goes into the network"
+    },
+    {
+      "start": 4656.54,
+      "duration": 1.04,
+      "text": "That is"
+    },
+    {
+      "start": 4657.58,
+      "duration": 4.8,
+      "text": "enshrined into the ledger that this transaction is going to happen and then the time the the transact"
+    },
+    {
+      "start": 4662.54,
+      "duration": 2.0,
+      "text": "Has committed there's been"
+    },
+    {
+      "start": 4665.1,
+      "duration": 3.52,
+      "text": "You know 200 blocks in between in the intent and the permit"
+    },
+    {
+      "start": 4669.42,
+      "duration": 5.44,
+      "text": "That means that between the intent and the permit there's x amount of economic security"
+    },
+    {
+      "start": 4675.34,
+      "duration": 7.28,
+      "text": "That has enshrined the intent and the commit so my my transaction is it just guarded by by one block"
+    },
+    {
+      "start": 4683.34,
+      "duration": 6.24,
+      "text": "It's guarded by say 200 blocks, but that's proof of work or proof of stake or whatever the economic metric is"
+    },
+    {
+      "start": 4690.06,
+      "duration": 6.24,
+      "text": "Um, and then you have some transactions that are low value and it doesn't matter. They sell it quickly. So that's fine"
+    },
+    {
+      "start": 4697.02,
+      "duration": 6.88,
+      "text": "Scalability is meeting the requirements and the demands of all of your users all of the time. It's not just about three"
+    },
+    {
+      "start": 4706.46,
+      "duration": 2.0,
+      "text": "Uh, sorry guys. I do have to drop off"
+    },
+    {
+      "start": 4708.54,
+      "duration": 2.8,
+      "text": "I I committed for an hour, but I gave an extra 20 minutes"
+    },
+    {
+      "start": 4711.34,
+      "duration": 3.76,
+      "text": "This was a heck of a lot of fun Dan and robert and uh, yeah intersect mbo"
+    },
+    {
+      "start": 4715.58,
+      "duration": 4.72,
+      "text": "And i'll have my people reach out to you guys and uh send you sending an invite for it"
+    },
+    {
+      "start": 4720.3,
+      "duration": 0.96,
+      "text": "I'd love to see you there"
+    },
+    {
+      "start": 4721.26,
+      "duration": 7.2,
+      "text": "We're trying to get to know all of our neighbors and there's of course your ecosystems have a lot of really interesting and compelling ideas"
+    },
+    {
+      "start": 4728.94,
+      "duration": 4.56,
+      "text": "And I want to make sure that we understand them and you can understand some of the things that we're working on"
+    },
+    {
+      "start": 4733.74,
+      "duration": 5.76,
+      "text": "So thanks everybody for listening and thanks host. This was a heck of a lot of fun. I'm sorry. I don't have more time to stick around"
+    },
+    {
+      "start": 4741.02,
+      "duration": 2.0,
+      "text": "Yeah, we really appreciate it"
+    },
+    {
+      "start": 4743.26,
+      "duration": 3.68,
+      "text": "Definitely a great chat and uh, thank you forward to chatting again in the future"
+    },
+    {
+      "start": 4748.22,
+      "duration": 2.64,
+      "text": "Yeah, thank you for all the time and thank you to the other"
+    },
+    {
+      "start": 4751.18,
+      "duration": 6.16,
+      "text": "Um guests as well for everything. Uh, we will start to wrap up then. Um, I think we just have"
+    },
+    {
+      "start": 4757.9,
+      "duration": 3.36,
+      "text": "Maybe one final question dave and then we can start closing up"
+    },
+    {
+      "start": 4767.26,
+      "duration": 1.52,
+      "text": "So, uh, sorry"
+    },
+    {
+      "start": 4768.78,
+      "duration": 3.6,
+      "text": "Uh, bit of x issues there muting and unmuting so"
+    },
+    {
+      "start": 4773.1,
+      "duration": 3.68,
+      "text": "One one thing with security that we've always discussed a lot of is"
+    },
+    {
+      "start": 4778.3,
+      "duration": 2.0,
+      "text": "People don't necessarily"
+    },
+    {
+      "start": 4780.86,
+      "duration": 2.0,
+      "text": "Understand"
+    },
+    {
+      "start": 4782.86,
+      "duration": 3.36,
+      "text": "How important it is until they get hacked or anything like this"
+    },
+    {
+      "start": 4786.54,
+      "duration": 5.28,
+      "text": "And a lot of people say that it'll only be once someone gets drained that they actually take it seriously"
+    },
+    {
+      "start": 4792.3,
+      "duration": 3.68,
+      "text": "So the final question that I kind of had for both of you guys is"
+    },
+    {
+      "start": 4796.94,
+      "duration": 3.6,
+      "text": "How do you guys see security going in the future? What do you think?"
+    },
+    {
+      "start": 4800.94,
+      "duration": 4.0,
+      "text": "Um, almost if you gave like a conclusion of a lot of the discussion today"
+    },
+    {
+      "start": 4805.42,
+      "duration": 7.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4812.62,
+      "duration": 4.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4817.18,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4820.7,
+      "duration": 3.28,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4825.26,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4827.82,
+      "duration": 6.8,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4835.34,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4837.34,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4839.98,
+      "duration": 5.52,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4846.86,
+      "duration": 4.48,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4852.3,
+      "duration": 3.76,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4856.06,
+      "duration": 1.84,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4857.9,
+      "duration": 5.44,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4864.22,
+      "duration": 2.88,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4868.46,
+      "duration": 6.64,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4876.06,
+      "duration": 3.28,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4879.98,
+      "duration": 4.16,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4884.7,
+      "duration": 5.36,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 4890.86,
+      "duration": 4.0,
+      "text": "with the current situation in the crypto space is that"
+    },
+    {
+      "start": 4895.58,
+      "duration": 2.4,
+      "text": "It most definitely will happen to you at some point"
+    },
+    {
+      "start": 4898.62,
+      "duration": 7.28,
+      "text": "It absolutely will it's it's not a case of if it's kind of a case of when right? Um, and so"
+    },
+    {
+      "start": 4906.38,
+      "duration": 5.44,
+      "text": "But but that alone still isn't enough to get people to"
+    },
+    {
+      "start": 4912.94,
+      "duration": 4.0,
+      "text": "Really take security seriously because it's inconvenient and it can be hard as well"
+    },
+    {
+      "start": 4917.18,
+      "duration": 4.32,
+      "text": "Like we see all the time that crypto over G's people have been around the space for"
+    },
+    {
+      "start": 4921.9,
+      "duration": 1.84,
+      "text": "pretend years I'm all"
+    },
+    {
+      "start": 4923.74,
+      "duration": 6.56,
+      "text": "Post on Twitter shit guys. I was I was drained today. I put the wrong thing or I wasn't quite paying attention"
+    },
+    {
+      "start": 4930.3,
+      "duration": 5.52,
+      "text": "I was tired. I don't have a coffee yet. Whatever, right? Um, and so there's definitely just"
+    },
+    {
+      "start": 4935.9,
+      "duration": 4.4,
+      "text": "some responsibility on part of the user, but there's also responsibility in terms of"
+    },
+    {
+      "start": 4940.86,
+      "duration": 3.92,
+      "text": "Oz is as developers and protocol engineers to"
+    },
+    {
+      "start": 4945.5,
+      "duration": 6.88,
+      "text": "Almost force that upon people to to some degree. Right. It's like you can't do anything in this network unless"
+    },
+    {
+      "start": 4953.5,
+      "duration": 5.44,
+      "text": "Your security is at least somewhat competent. Yes, it's an inconvenience, but"
+    },
+    {
+      "start": 4959.58,
+      "duration": 2.0,
+      "text": "That's a small price to pay for"
+    },
+    {
+      "start": 4961.66,
+      "duration": 4.72,
+      "text": "You're getting drained five 10 15 20 thousand dollars or and beyond right?"
+    },
+    {
+      "start": 4967.34,
+      "duration": 1.28,
+      "text": "And"
+    },
+    {
+      "start": 4968.62,
+      "duration": 6.56,
+      "text": "The developers in this space everybody in this space is as smart and intelligent as well. So I'm sure we can come up with"
+    },
+    {
+      "start": 4976.54,
+      "duration": 5.76,
+      "text": "Lessing convenient ways to and kind of enforce this security onto the users"
+    },
+    {
+      "start": 4983.42,
+      "duration": 7.44,
+      "text": "Um, so that they have a better experience. I I think that education alone is a good start"
+    },
+    {
+      "start": 4991.42,
+      "duration": 7.36,
+      "text": "and better tools in terms of the wallets is a good start, but I think everybody all the way from the bottom to the top of the stack"
+    },
+    {
+      "start": 4999.5,
+      "duration": 2.0,
+      "text": "Who's got to be working together?"
+    },
+    {
+      "start": 5001.5,
+      "duration": 4.56,
+      "text": "Collaborating and thinking about how can we how can we make security almost unavoidable?"
+    },
+    {
+      "start": 5006.38,
+      "duration": 6.32,
+      "text": "But don't in such a way where it's not too intrusive soon and people are either put off because of the complexity"
+    },
+    {
+      "start": 5013.34,
+      "duration": 6.56,
+      "text": "Um, and then they just don't don't join the ecosystem is a really fine balance that we've got to play here because if you make it too"
+    },
+    {
+      "start": 5019.9,
+      "duration": 5.36,
+      "text": "difficult to get in people aren't going to come if you if it's not to scratch people are going to come"
+    },
+    {
+      "start": 5025.98,
+      "duration": 6.56,
+      "text": "They're going to get drained and they're going to leave and just go back to whatever they had before which unfortunately is the backs so"
+    },
+    {
+      "start": 5033.1,
+      "duration": 2.0,
+      "text": "um, we don't want that I think so"
+    },
+    {
+      "start": 5037.1,
+      "duration": 2.0,
+      "text": "It's just kind of just keep pushing"
+    },
+    {
+      "start": 5039.66,
+      "duration": 2.66,
+      "text": "from the user experience the value for experience"
+    },
+    {
+      "start": 5042.7,
+      "duration": 7.04,
+      "text": "protocol engineers and just keep binding this drum about if you want self-siberinity it comes with something responsibility"
+    },
+    {
+      "start": 5050.46,
+      "duration": 3.84,
+      "text": "Yeah, yeah, great great point. Uh, I"
+    },
+    {
+      "start": 5056.62,
+      "duration": 2.0,
+      "text": "Think from multiverse excited. I"
+    },
+    {
+      "start": 5059.74,
+      "duration": 7.92,
+      "text": "Think we are in a really good path on understanding what security especially for users and developers"
+    },
+    {
+      "start": 5068.62,
+      "duration": 3.6,
+      "text": "Um, if if you look at your mobile phone"
+    },
+    {
+      "start": 5073.26,
+      "duration": 4.16,
+      "text": "Especially your laptop, especially if you use mac or apple"
+    },
+    {
+      "start": 5078.14,
+      "duration": 2.0,
+      "text": "Security is somewhat"
+    },
+    {
+      "start": 5080.94,
+      "duration": 2.0,
+      "text": "um"
+    },
+    {
+      "start": 5082.94,
+      "duration": 5.6,
+      "text": "Um invisible but still there and the system is designed pretty well"
+    },
+    {
+      "start": 5089.34,
+      "duration": 1.76,
+      "text": "in order for"
+    },
+    {
+      "start": 5091.1,
+      "duration": 1.76,
+      "text": "for the user"
+    },
+    {
+      "start": 5092.86,
+      "duration": 2.0,
+      "text": "the user can still make mistake"
+    },
+    {
+      "start": 5096.14,
+      "duration": 2.64,
+      "text": "But it's really hard for them to make mistakes"
+    },
+    {
+      "start": 5099.58,
+      "duration": 2.0,
+      "text": "and this is one of the things"
+    },
+    {
+      "start": 5102.62,
+      "duration": 1.68,
+      "text": "which"
+    },
+    {
+      "start": 5104.38,
+      "duration": 5.2,
+      "text": "When we started to discuss about these things and try to figure out how to make"
+    },
+    {
+      "start": 5110.94,
+      "duration": 2.0,
+      "text": "user security better"
+    },
+    {
+      "start": 5113.42,
+      "duration": 1.52,
+      "text": "if"
+    },
+    {
+      "start": 5114.94,
+      "duration": 7.04,
+      "text": "It seemed impossible, but after steps we saw that okay, we can do and make"
+    },
+    {
+      "start": 5123.18,
+      "duration": 2.0,
+      "text": "security invisible but still"
+    },
+    {
+      "start": 5126.06,
+      "duration": 2.0,
+      "text": "super good for users"
+    },
+    {
+      "start": 5128.62,
+      "duration": 2.0,
+      "text": "That's why the native assets"
+    },
+    {
+      "start": 5131.26,
+      "duration": 7.2,
+      "text": "That's why in every wallet when you send anything you see directly what kind of"
+    },
+    {
+      "start": 5140.3,
+      "duration": 6.64,
+      "text": "Assets and what amount and what value are you sending to somebody"
+    },
+    {
+      "start": 5147.74,
+      "duration": 2.0,
+      "text": "or to a contract"
+    },
+    {
+      "start": 5149.9,
+      "duration": 3.52,
+      "text": "Then you have simulate simulated transactions as well"
+    },
+    {
+      "start": 5154.38,
+      "duration": 3.04,
+      "text": "Then you have the guardians"
+    },
+    {
+      "start": 5158.38,
+      "duration": 4.72,
+      "text": "Which can be either an on-chain to a fa or an invisible guardian"
+    },
+    {
+      "start": 5163.74,
+      "duration": 6.72,
+      "text": "in which you have the secondary key for your account directly on your device and"
+    },
+    {
+      "start": 5171.74,
+      "duration": 2.0,
+      "text": "uh, but hidden from the user"
+    },
+    {
+      "start": 5174.46,
+      "duration": 6.24,
+      "text": "but it acts as invisible secure security for them and and actually it's good because"
+    },
+    {
+      "start": 5181.1,
+      "duration": 2.0,
+      "text": "People are not drained"
+    },
+    {
+      "start": 5183.42,
+      "duration": 1.12,
+      "text": "uh"
+    },
+    {
+      "start": 5184.54,
+      "duration": 3.04,
+      "text": "I think these are some of the must"
+    },
+    {
+      "start": 5188.86,
+      "duration": 6.8,
+      "text": "Or some of the things which can be done and actually can make the users to be secure"
+    },
+    {
+      "start": 5196.46,
+      "duration": 2.72,
+      "text": "and to feel secure and even going further"
+    },
+    {
+      "start": 5199.9,
+      "duration": 3.44,
+      "text": "after introducing the pesky pesky support"
+    },
+    {
+      "start": 5204.7,
+      "duration": 1.04,
+      "text": "having"
+    },
+    {
+      "start": 5205.74,
+      "duration": 2.0,
+      "text": "seamless web to applications"
+    },
+    {
+      "start": 5208.38,
+      "duration": 2.96,
+      "text": "Connected and using the pesky from the phone"
+    },
+    {
+      "start": 5212.54,
+      "duration": 1.52,
+      "text": "It's again"
+    },
+    {
+      "start": 5214.06,
+      "duration": 6.56,
+      "text": "a good enough invisible security for them and that app in case"
+    },
+    {
+      "start": 5221.58,
+      "duration": 2.0,
+      "text": "the user sends any kind of"
+    },
+    {
+      "start": 5225.1,
+      "duration": 2.0,
+      "text": "Assets"
+    },
+    {
+      "start": 5227.1,
+      "duration": 2.0,
+      "text": "It shows how much"
+    },
+    {
+      "start": 5229.5,
+      "duration": 3.76,
+      "text": "value are you sending over and then if the"
+    },
+    {
+      "start": 5233.9,
+      "duration": 5.04,
+      "text": "The user clicks to in a wrong link and then if he sees that no items"
+    },
+    {
+      "start": 5239.74,
+      "duration": 4.64,
+      "text": "This link wants me need to send 100 dollars over to somewhere"
+    },
+    {
+      "start": 5245.82,
+      "duration": 2.0,
+      "text": "I will probably not sign it"
+    },
+    {
+      "start": 5248.22,
+      "duration": 5.44,
+      "text": "and again with export all having the integrated hub with all the"
+    },
+    {
+      "start": 5255.34,
+      "duration": 2.0,
+      "text": "Secure apps"
+    },
+    {
+      "start": 5257.5,
+      "duration": 3.28,
+      "text": "Uh, it's again a good addition as we see"
+    },
+    {
+      "start": 5261.66,
+      "duration": 2.16,
+      "text": "on apple as well"
+    },
+    {
+      "start": 5263.82,
+      "duration": 3.68,
+      "text": "And this can be done in a permanent permissionless way as well"
+    },
+    {
+      "start": 5268.54,
+      "duration": 3.12,
+      "text": "It is not right now, but it can evolve"
+    },
+    {
+      "start": 5272.38,
+      "duration": 1.92,
+      "text": "Into the direction"
+    },
+    {
+      "start": 5274.3,
+      "duration": 2.0,
+      "text": "Those are some of the steps"
+    },
+    {
+      "start": 5276.46,
+      "duration": 3.6,
+      "text": "You have to go and I think one of the steps is like"
+    },
+    {
+      "start": 5281.5,
+      "duration": 4.72,
+      "text": "Approved functions are just wrong. Sorry. So when you have approved functions"
+    },
+    {
+      "start": 5287.18,
+      "duration": 0.96,
+      "text": "uh"
+    },
+    {
+      "start": 5288.14,
+      "duration": 1.28,
+      "text": "you"
+    },
+    {
+      "start": 5289.5,
+      "duration": 2.0,
+      "text": "Anything I am I"
+    },
+    {
+      "start": 5292.14,
+      "duration": 3.36,
+      "text": "I spoke like in the last two three minutes"
+    },
+    {
+      "start": 5296.62,
+      "duration": 0.88,
+      "text": "It"
+    },
+    {
+      "start": 5297.5,
+      "duration": 5.92,
+      "text": "It just doesn't save save the user because the user when he wants to interact with"
+    },
+    {
+      "start": 5304.14,
+      "duration": 1.2,
+      "text": "uh"
+    },
+    {
+      "start": 5305.34,
+      "duration": 2.16,
+      "text": "Normal apps like genie apps"
+    },
+    {
+      "start": 5308.06,
+      "duration": 2.64,
+      "text": "He will still have to sign an approved function"
+    },
+    {
+      "start": 5311.5,
+      "duration": 6.24,
+      "text": "And when he have to and when he clicks into a wrong link, he's still an approved function signs"
+    },
+    {
+      "start": 5318.06,
+      "duration": 2.0,
+      "text": "So there is no difference for the user"
+    },
+    {
+      "start": 5320.54,
+      "duration": 4.24,
+      "text": "So the user just sign and then funds are gone. So yeah"
+    },
+    {
+      "start": 5325.66,
+      "duration": 2.72,
+      "text": "Yeah completely sorry, but even in the erc"
+    },
+    {
+      "start": 5328.78,
+      "duration": 1.84,
+      "text": "Like like in the get"
+    },
+    {
+      "start": 5330.62,
+      "duration": 4.32,
+      "text": "GitHub of the erc 20 token when it was written in 2016"
+    },
+    {
+      "start": 5335.5,
+      "duration": 5.92,
+      "text": "It was written. This is not meant for smart contract smart contract interactions"
+    },
+    {
+      "start": 5342.3,
+      "duration": 1.52,
+      "text": "But yeah"
+    },
+    {
+      "start": 5343.82,
+      "duration": 1.2,
+      "text": "Exactly. Yeah, no"
+    },
+    {
+      "start": 5345.02,
+      "duration": 6.88,
+      "text": "Because you know in the you could even the original erc 20 you could simply transfer between users"
+    },
+    {
+      "start": 5353.1,
+      "duration": 4.08,
+      "text": "But for smart contracts, you needed the approved and transfer for yeah"
+    },
+    {
+      "start": 5358.94,
+      "duration": 2.0,
+      "text": "Yep, definitely agree"
+    },
+    {
+      "start": 5361.02,
+      "duration": 4.08,
+      "text": "With both of you for sure. I security needs to be seamless it needs to be easy"
+    },
+    {
+      "start": 5365.34,
+      "duration": 4.88,
+      "text": "And that's one of the reasons why we wanted to have this conversation today to bring the three of you guys together in the"
+    },
+    {
+      "start": 5370.22,
+      "duration": 5.04,
+      "text": "The projects protocols together because you do play such a high priority on security"
+    },
+    {
+      "start": 5375.58,
+      "duration": 4.16,
+      "text": "And that's how I truly believe the entire space is going to move forward as a whole"
+    },
+    {
+      "start": 5379.82,
+      "duration": 2.48,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5383.1,
+      "duration": 2.16,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5386.14,
+      "duration": 6.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5392.7,
+      "duration": 1.68,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5394.94,
+      "duration": 3.44,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5398.78,
+      "duration": 2.16,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5400.94,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5404.06,
+      "duration": 7.52,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5412.3,
+      "duration": 3.12,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5415.9,
+      "duration": 2.72,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5419.1,
+      "duration": 2.48,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5422.14,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5428.54,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5430.54,
+      "duration": 5.92,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5437.1,
+      "duration": 4.56,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5442.54,
+      "duration": 3.36,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5446.3,
+      "duration": 6.48,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5453.42,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5455.58,
+      "duration": 3.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 5464.14,
+      "duration": 2.64,
+      "text": "I can go I mean yeah with"
+    },
+    {
+      "start": 5468.22,
+      "duration": 3.36,
+      "text": "We're still so early here. I mean this gets said such a lot"
+    },
+    {
+      "start": 5472.14,
+      "duration": 5.28,
+      "text": "It's a cliche and there's even a damn meme token on radix now called early"
+    },
+    {
+      "start": 5477.98,
+      "duration": 4.88,
+      "text": "But we are still early is like I mean I mean I made a tweet a few a couple of days ago"
+    },
+    {
+      "start": 5483.34,
+      "duration": 4.24,
+      "text": "Where I compared crypto today to the the internet of the 70s"
+    },
+    {
+      "start": 5488.46,
+      "duration": 2.0,
+      "text": "And it's true. That's where we are"
+    },
+    {
+      "start": 5490.46,
+      "duration": 6.96,
+      "text": "The internet in the 70s and the 80s was you know 1% of the population of the planet was using it if that"
+    },
+    {
+      "start": 5497.9,
+      "duration": 8.32,
+      "text": "Um, and it wasn't really until the late 90s where we started to take off because you know the tools got bad the experience got better"
+    },
+    {
+      "start": 5506.62,
+      "duration": 1.52,
+      "text": "um"
+    },
+    {
+      "start": 5508.22,
+      "duration": 5.36,
+      "text": "And then you started to see you know large corporations and stuff stuff and then you allow us on advertising"
+    },
+    {
+      "start": 5514.22,
+      "duration": 2.0,
+      "text": "TV address and stuff like that"
+    },
+    {
+      "start": 5516.22,
+      "duration": 4.96,
+      "text": "Um, we're not really there yet if you if you think about the big corporations like"
+    },
+    {
+      "start": 5522.46,
+      "duration": 5.36,
+      "text": "Who's using blockchain who's using web 3 of you know the NASDAQ 500?"
+    },
+    {
+      "start": 5528.38,
+      "duration": 2.56,
+      "text": "Nobody really yeah, they're looking at it and I'm sure"
+    },
+    {
+      "start": 5531.5,
+      "duration": 3.2,
+      "text": "Back in the 70s plenty of companies were looking at the internet"
+    },
+    {
+      "start": 5534.7,
+      "duration": 5.6,
+      "text": "But they didn't do anything with it then because it was still too immature. There was still a lot of things to figure out"
+    },
+    {
+      "start": 5540.94,
+      "duration": 7.12,
+      "text": "Um, and so moving forward there's a lot of work to do but the world really is our oyster here"
+    },
+    {
+      "start": 5550.06,
+      "duration": 6.48,
+      "text": "The security decentralization scalability all these things will get there eventually"
+    },
+    {
+      "start": 5557.34,
+      "duration": 0.48,
+      "text": "um"
+    },
+    {
+      "start": 5557.82,
+      "duration": 2.0,
+      "text": "But we've got to look after"
+    },
+    {
+      "start": 5560.3,
+      "duration": 7.52,
+      "text": "The the pioneers the joiners at this stage, right? We're going to make sure that the experience for them is is is good"
+    },
+    {
+      "start": 5568.22,
+      "duration": 3.04,
+      "text": "um because if the experience is bad"
+    },
+    {
+      "start": 5572.7,
+      "duration": 3.92,
+      "text": "People are very quick to to vent about about experience"
+    },
+    {
+      "start": 5577.02,
+      "duration": 2.0,
+      "text": "um, whereas a good experience"
+    },
+    {
+      "start": 5579.58,
+      "duration": 2.8,
+      "text": "People don't tend to to vocalize that quite so much"
+    },
+    {
+      "start": 5582.54,
+      "duration": 4.32,
+      "text": "But if we can the more we can give a good experience the more people we're going to attract so"
+    },
+    {
+      "start": 5587.42,
+      "duration": 2.0,
+      "text": "you know, even if"
+    },
+    {
+      "start": 5589.42,
+      "duration": 2.24,
+      "text": "They only tell one or two of their friends. Yeah, you know"
+    },
+    {
+      "start": 5592.7,
+      "duration": 3.6,
+      "text": "Radix both of his ex cartana the experience is really good there"
+    },
+    {
+      "start": 5597.02,
+      "duration": 2.0,
+      "text": "There's no wallet dreams says"
+    },
+    {
+      "start": 5599.02,
+      "duration": 5.28,
+      "text": "The wallet is secure but it's nice to use it doesn't feel like an inconvenience all these things, right?"
+    },
+    {
+      "start": 5604.7,
+      "duration": 5.52,
+      "text": "Um, if we can start to give good experiences, then maybe crypto will start to lose"
+    },
+    {
+      "start": 5610.94,
+      "duration": 4.48,
+      "text": "And web 3 will start to lose this kind of tarred brush that it's got from the media and stuff"
+    },
+    {
+      "start": 5615.74,
+      "duration": 2.64,
+      "text": "you know if people aren't getting drained anymore then"
+    },
+    {
+      "start": 5619.26,
+      "duration": 2.72,
+      "text": "They lose something to write negatively about"
+    },
+    {
+      "start": 5622.3,
+      "duration": 0.96,
+      "text": "um"
+    },
+    {
+      "start": 5623.26,
+      "duration": 5.04,
+      "text": "And then we can start to attract more people than a mentor will grow and we can continue work is it"
+    },
+    {
+      "start": 5629.18,
+      "duration": 2.96,
+      "text": "It's there's so much to do put so much potential"
+    },
+    {
+      "start": 5633.42,
+      "duration": 3.04,
+      "text": "It's still a long road, but when we finally get there"
+    },
+    {
+      "start": 5637.5,
+      "duration": 2.0,
+      "text": "Willing me a paradise my goodness"
+    },
+    {
+      "start": 5641.1,
+      "duration": 5.6,
+      "text": "Yep, well well said and completely agree even though so many people hate to hear it, but yes, we are still very early"
+    },
+    {
+      "start": 5647.34,
+      "duration": 2.0,
+      "text": "Robert any closing thoughts from yourself"
+    },
+    {
+      "start": 5652.3,
+      "duration": 6.88,
+      "text": "Um, the internet was meant to be peer-to-peer shanzles she presents this centralized"
+    },
+    {
+      "start": 5661.1,
+      "duration": 3.36,
+      "text": "um autonomous let's say and"
+    },
+    {
+      "start": 5665.66,
+      "duration": 6.64,
+      "text": "Only blockchain can bring this back as we stand today and blockchain has"
+    },
+    {
+      "start": 5672.86,
+      "duration": 2.0,
+      "text": "has come up with"
+    },
+    {
+      "start": 5675.82,
+      "duration": 2.0,
+      "text": "so wonderful primitives"
+    },
+    {
+      "start": 5678.38,
+      "duration": 4.24,
+      "text": "That I think that it will become the foundation for the new internet"
+    },
+    {
+      "start": 5683.9,
+      "duration": 4.4,
+      "text": "And yeah, we are still early because we are not yet the foundation of the new internet"
+    },
+    {
+      "start": 5689.34,
+      "duration": 1.28,
+      "text": "but"
+    },
+    {
+      "start": 5690.62,
+      "duration": 4.48,
+      "text": "It's will come there is just so much value in what"
+    },
+    {
+      "start": 5696.06,
+      "duration": 5.84,
+      "text": "multitude of engineers academics researchers have put together and built"
+    },
+    {
+      "start": 5702.86,
+      "duration": 1.2,
+      "text": "that"
+    },
+    {
+      "start": 5704.06,
+      "duration": 4.32,
+      "text": "the actual value of it it cannot measure"
+    },
+    {
+      "start": 5708.94,
+      "duration": 2.0,
+      "text": "necessarily in dollars"
+    },
+    {
+      "start": 5710.94,
+      "duration": 2.96,
+      "text": "We measure the total market cap, but you know"
+    },
+    {
+      "start": 5714.78,
+      "duration": 2.0,
+      "text": "the actual"
+    },
+    {
+      "start": 5716.78,
+      "duration": 6.56,
+      "text": "engineering value or whatever these new primitives which brought into our"
+    },
+    {
+      "start": 5724.14,
+      "duration": 2.0,
+      "text": "much more power to them"
+    },
+    {
+      "start": 5726.94,
+      "duration": 5.36,
+      "text": "some numbers in dollars because you know the dollars have no intrinsic value as"
+    },
+    {
+      "start": 5732.94,
+      "duration": 6.4,
+      "text": "They can make your feet as much as they want you measure it in time. You know the value will be a real remain"
+    },
+    {
+      "start": 5743.5,
+      "duration": 4.24,
+      "text": "Somebody's okay to up and you know you get clearly right but you measure it in terms of"
+    },
+    {
+      "start": 5748.86,
+      "duration": 2.0,
+      "text": "potential impact potential"
+    },
+    {
+      "start": 5751.74,
+      "duration": 1.04,
+      "text": "um"
+    },
+    {
+      "start": 5752.78,
+      "duration": 0.72,
+      "text": "uh"
+    },
+    {
+      "start": 5753.5,
+      "duration": 4.6,
+      "text": "Disruptiveness to the status quo right you measure it in terms of potential"
+    },
+    {
+      "start": 5759.1,
+      "duration": 6.24,
+      "text": "Improvement for people of the planet people who are impoverished or people who are living under"
+    },
+    {
+      "start": 5766.46,
+      "duration": 4.48,
+      "text": "Dictators yet to you. That's how you measure it. There is no dollar value for that"
+    },
+    {
+      "start": 5770.94,
+      "duration": 7.76,
+      "text": "But you can conceptualize that right and when you really start to think about measuring this technology and and and those kind of concepts"
+    },
+    {
+      "start": 5779.66,
+      "duration": 6.24,
+      "text": "It really slaps you around the face hard and seems that yeah, I'm going to cause a lot of"
+    },
+    {
+      "start": 5786.7,
+      "duration": 5.36,
+      "text": "Improvement a lot of disruption a lot of better for everybody and we just need to keep pushing"
+    },
+    {
+      "start": 5796.54,
+      "duration": 2.0,
+      "text": "Awesome. Well, there you have it"
+    },
+    {
+      "start": 5799.26,
+      "duration": 3.2,
+      "text": "Now for everyone that's stayed through with us through the whole space"
+    },
+    {
+      "start": 5802.46,
+      "duration": 3.04,
+      "text": "Please make sure to go ahead and follow these two amazing individuals"
+    },
+    {
+      "start": 5805.82,
+      "duration": 2.56,
+      "text": "We've had them on before and I'm sure we'll have them on again"
+    },
+    {
+      "start": 5808.86,
+      "duration": 4.4,
+      "text": "And also if you could go ahead and follow the x-bases accounts because we will be doing this"
+    },
+    {
+      "start": 5813.26,
+      "duration": 8.8,
+      "text": "We do three spaces a week and we will be continuing out with this series bringing big guests on and founders and developers from all across the crypto space"
+    },
+    {
+      "start": 5822.14,
+      "duration": 1.04,
+      "text": "so"
+    },
+    {
+      "start": 5823.18,
+      "duration": 7.12,
+      "text": "Thank you everyone for joining us today. This was a fascinating chat with some big minds and some titans in the industry"
+    },
+    {
+      "start": 5830.86,
+      "duration": 4.72,
+      "text": "And I hope you enjoyed it as much as we did. Thanks again for coming Dan and roberts"
+    },
+    {
+      "start": 5836.22,
+      "duration": 4.08,
+      "text": "Everyone enjoy your weekend and we will talk to you later"
+    },
+    {
+      "start": 5841.9,
+      "duration": 4.4,
+      "text": "Thanks everyone speaks it thanks everyone bye bye"
+    },
+    {
+      "start": 5860.3,
+      "duration": 2.48,
+      "text": "Okay, so"
+    }
+  ]
+}

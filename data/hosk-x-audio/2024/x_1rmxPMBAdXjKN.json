@@ -1,0 +1,4443 @@
+{
+  "video_id": "x_1rmxPMBAdXjKN",
+  "title": "Web3 + Gaming. Charles & Paima talk Autonomous Worlds",
+  "date": "2024-01-18",
+  "url": "https://x.com/i/spaces/1rmxPMBAdXjKN",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.06,
+      "text": "you"
+    },
+    {
+      "start": 30.0,
+      "duration": 26.0,
+      "text": "Hey can everyone hear me"
+    },
+    {
+      "start": 60.0,
+      "duration": 7.66,
+      "text": "yeah I can hear you just fine thanks for everybody who's joining so far we are"
+    },
+    {
+      "start": 67.66,
+      "duration": 3.22,
+      "text": "gonna get started in just a second just giving some time for everybody to join"
+    },
+    {
+      "start": 70.88,
+      "duration": 6.52,
+      "text": "if you just join the space feel free to share the room retweet the space and"
+    },
+    {
+      "start": 77.4,
+      "duration": 3.16,
+      "text": "share with your friends it's gonna be an interesting discussion so we want to get"
+    },
+    {
+      "start": 80.56,
+      "duration": 3.92,
+      "text": "as many people in here as possible"
+    },
+    {
+      "start": 84.48,
+      "duration": 8.84,
+      "text": "all right well we're are waiting for people to come in I see a lot of your here"
+    },
+    {
+      "start": 93.32,
+      "duration": 4.4,
+      "text": "already let me just start with some intros so I'm speaking on my account here"
+    },
+    {
+      "start": 97.72,
+      "duration": 4.24,
+      "text": "Sebastian I'm one of the co-founders of Primus Studios Primus Studios is a"
+    },
+    {
+      "start": 101.96,
+      "duration": 4.44,
+      "text": "wet three engine we help try and make building wet your applications especially"
+    },
+    {
+      "start": 106.4,
+      "duration": 3.76,
+      "text": "related to gaming as easy and as simple as possible we've been around for a few"
+    },
+    {
+      "start": 110.16,
+      "duration": 5.16,
+      "text": "years now we support EVM as well as of course Cardano and we just released the"
+    },
+    {
+      "start": 115.32,
+      "duration": 5.46,
+      "text": "V2.2 of our platform which now has native support for Cardano NFTs so we're"
+    },
+    {
+      "start": 120.78,
+      "duration": 3.5,
+      "text": "doing a whole bunch of cool stuff and super happy to be here with Charles"
+    },
+    {
+      "start": 124.28,
+      "duration": 3.96,
+      "text": "Hoskinson who's one of the co-founders of Cardano so maybe you want to give a"
+    },
+    {
+      "start": 128.24,
+      "duration": 2.56,
+      "text": "quick introduction of yourself I'm sure a lot of you'll hear I'll already know"
+    },
+    {
+      "start": 130.8,
+      "duration": 4.72,
+      "text": "you but as we wait for a few more people to join in"
+    },
+    {
+      "start": 135.84,
+      "duration": 5.84,
+      "text": "Hi everyone I'm Charles Hoskinson I'm the CEO of input output and as Sebastian"
+    },
+    {
+      "start": 141.68,
+      "duration": 5.08,
+      "text": "alluded to I also helped create Cardano alongside a few other ecosystems in in"
+    },
+    {
+      "start": 146.76,
+      "duration": 3.32,
+      "text": "the space and lately what I've been doing is kind of doing the circles and"
+    },
+    {
+      "start": 150.08,
+      "duration": 3.8,
+      "text": "talking to all the different people building interesting things on and with"
+    },
+    {
+      "start": 153.88,
+      "duration": 5.84,
+      "text": "Cardano so yesterday I was in the fluid space and a little while ago I was in a"
+    },
+    {
+      "start": 159.72,
+      "duration": 4.52,
+      "text": "different depth and now I'm here with the Pima people and my goal here is to listen"
+    },
+    {
+      "start": 164.24,
+      "duration": 3.8,
+      "text": "and learn and see what people are doing and what's interesting and also what we're"
+    },
+    {
+      "start": 168.04,
+      "duration": 4.96,
+      "text": "doing is setting up intersect and I'm trying to get as many projects in Cardano"
+    },
+    {
+      "start": 173.0,
+      "duration": 3.04,
+      "text": "as possible to start collaborating coordinating through intersect and there's"
+    },
+    {
+      "start": 176.04,
+      "duration": 3.26,
+      "text": "so many different ways they can do that either by joining or serving on"
+    },
+    {
+      "start": 179.3,
+      "duration": 4.7,
+      "text": "committees or just participating in the open source project that is Cardano many"
+    },
+    {
+      "start": 184.0,
+      "duration": 4.2,
+      "text": "of you know that the GitHub repos for Cardano have all moved over from input"
+    },
+    {
+      "start": 188.2,
+      "duration": 4.16,
+      "text": "output and are actually now managed and operated by intersect and intersect not"
+    },
+    {
+      "start": 192.36,
+      "duration": 4.56,
+      "text": "controls the product backlog and get access and all kinds of things and so as"
+    },
+    {
+      "start": 196.92,
+      "duration": 2.84,
+      "text": "we kind of move to completely decentralized governance and complete"
+    },
+    {
+      "start": 199.76,
+      "duration": 4.28,
+      "text": "community control it's becoming increasingly important that the community"
+    },
+    {
+      "start": 204.04,
+      "duration": 4.8,
+      "text": "is aware of the different people building and doing things so they can make some"
+    },
+    {
+      "start": 208.84,
+      "duration": 3.84,
+      "text": "priorities in the vision the budget the roadmap about what features and"
+    },
+    {
+      "start": 212.68,
+      "duration": 4.52,
+      "text": "capabilities Cardano should have for example should we have account abstraction"
+    },
+    {
+      "start": 217.2,
+      "duration": 3.44,
+      "text": "and if so what does that mean or should we put a data availability primitives"
+    },
+    {
+      "start": 220.68,
+      "duration": 4.36,
+      "text": "inside the system so that we can extend blocks and have like a kind of a proof"
+    },
+    {
+      "start": 225.04,
+      "duration": 3.64,
+      "text": "chain that follows the ledger or you know what scalability solutions should we"
+    },
+    {
+      "start": 228.68,
+      "duration": 4.12,
+      "text": "provide you know we have some ideas on the IOS side but now the roadmap is"
+    },
+    {
+      "start": 232.8,
+      "duration": 4.08,
+      "text": "completely in the hands of the community so the community needs to see what"
+    },
+    {
+      "start": 236.88,
+      "duration": 3.44,
+      "text": "people are doing and then the hope is from that we can all come together and"
+    },
+    {
+      "start": 240.32,
+      "duration": 4.72,
+      "text": "make some decisions about what we ought to prioritize and fund year by year we kind"
+    },
+    {
+      "start": 245.04,
+      "duration": 3.72,
+      "text": "of do this with catalyst but now it's kind of be taken to the next level because"
+    },
+    {
+      "start": 248.76,
+      "duration": 4.32,
+      "text": "the whole treasury is unlocking and with it the capability of modifying the"
+    },
+    {
+      "start": 253.08,
+      "duration": 3.56,
+      "text": "system parameters hard forking the system and intersect is now there as"
+    },
+    {
+      "start": 256.64,
+      "duration": 4.12,
+      "text": "members based organization was over a thousand members and increasingly growing"
+    },
+    {
+      "start": 260.76,
+      "duration": 2.8,
+      "text": "in fact this morning we were just in the civics committee meeting and talked"
+    },
+    {
+      "start": 263.56,
+      "duration": 4.6,
+      "text": "about the interim constitution so it's it's really remarkable see all that come"
+    },
+    {
+      "start": 268.16,
+      "duration": 2.64,
+      "text": "together and I'm excited to be here to kind of see what you guys are doing"
+    },
+    {
+      "start": 270.8,
+      "duration": 3.64,
+      "text": "and if there's anything we can do on our side to help or coordinate and anything"
+    },
+    {
+      "start": 274.44,
+      "duration": 5.68,
+      "text": "that you need it be great dialogue I have all right thanks for that wonderful"
+    },
+    {
+      "start": 280.12,
+      "duration": 4.68,
+      "text": "introduction so just to give a format for the space everybody knows the format"
+    },
+    {
+      "start": 284.8,
+      "duration": 4.32,
+      "text": "we're following so first we're gonna do a few key points about gaming whip 3 they"
+    },
+    {
+      "start": 289.12,
+      "duration": 3.4,
+      "text": "were gonna talk briefly about time engine and then we're gonna be talking"
+    },
+    {
+      "start": 292.52,
+      "duration": 2.84,
+      "text": "about the prime engine and Cardano and some of the synergies in the road map"
+    },
+    {
+      "start": 295.36,
+      "duration": 5.56,
+      "text": "and the other projects would guard out of space so let's get started so with gaming"
+    },
+    {
+      "start": 300.92,
+      "duration": 2.28,
+      "text": "as probably a lot of people have realized right now this is one of the"
+    },
+    {
+      "start": 303.2,
+      "duration": 5.0,
+      "text": "hottest kind of trends of the moments if you look at the top coins by market cap"
+    },
+    {
+      "start": 308.2,
+      "duration": 4.6,
+      "text": "around seven percent of them in the top 100 are gaming really projects it's about"
+    },
+    {
+      "start": 312.8,
+      "duration": 4.08,
+      "text": "a $20 billion industry by market cap at this point and a lot of projects are"
+    },
+    {
+      "start": 316.88,
+      "duration": 4.76,
+      "text": "coming out and growing really fast in the game space gaming has been a really great"
+    },
+    {
+      "start": 321.64,
+      "duration": 3.4,
+      "text": "way to onboard new users it's a different market segment than DeFi and so"
+    },
+    {
+      "start": 325.04,
+      "duration": 4.12,
+      "text": "it's an easier way to get people on board it especially if you're at an event"
+    },
+    {
+      "start": 329.16,
+      "duration": 3.0,
+      "text": "for example and you pull out your phone and say like hey like take out Cardano"
+    },
+    {
+      "start": 332.16,
+      "duration": 4.28,
+      "text": "get a wallet set up try it out realistically at the event they're probably"
+    },
+    {
+      "start": 336.44,
+      "duration": 4.76,
+      "text": "not gonna go on a decks and start buying assets at the events and a game is an"
+    },
+    {
+      "start": 341.2,
+      "duration": 3.8,
+      "text": "easier way to get people to onboard and a more casual way this has been great"
+    },
+    {
+      "start": 345.0,
+      "duration": 4.04,
+      "text": "onboard users as well as a great way to onboard developers if you do a hack"
+    },
+    {
+      "start": 349.04,
+      "duration": 4.4,
+      "text": "athon for blockchain a lot of people have trouble committing to deploying any"
+    },
+    {
+      "start": 353.44,
+      "duration": 3.92,
+      "text": "DeFi application they built to mainnet why because if you deploy it to mainnet"
+    },
+    {
+      "start": 357.4,
+      "duration": 5.48,
+      "text": "you now carry any legal risk with that application you just deployed whereas if"
+    },
+    {
+      "start": 362.88,
+      "duration": 3.48,
+      "text": "for a hackathon you build a game for Cardano or another blockchain you can"
+    },
+    {
+      "start": 366.36,
+      "duration": 3.64,
+      "text": "deploy that game to mainnet and there's less financial risk involved and so it's"
+    },
+    {
+      "start": 370.0,
+      "duration": 4.24,
+      "text": "easier to get developers onboard through gaming so gaming has been really been"
+    },
+    {
+      "start": 374.24,
+      "duration": 3.96,
+      "text": "pushing the industry forward from user adoption from developer adoption and"
+    },
+    {
+      "start": 378.2,
+      "duration": 4.56,
+      "text": "projects like Pyma Studios where we're building are trying to help simplify that"
+    },
+    {
+      "start": 382.76,
+      "duration": 5.16,
+      "text": "and help push user adoption forward so that's kind of the core you know"
+    },
+    {
+      "start": 387.92,
+      "duration": 6.6,
+      "text": "basics of gaming web 3 are of course uses at Pyma itself is that games by nature"
+    },
+    {
+      "start": 394.52,
+      "duration": 4.12,
+      "text": "are fairly multi-modal what does that mean practice like if you look at games"
+    },
+    {
+      "start": 398.64,
+      "duration": 5.92,
+      "text": "right now like you need you know artists and music and you need an engine and you"
+    },
+    {
+      "start": 404.56,
+      "duration": 2.96,
+      "text": "need programmers you need all these kinds of things to come together to build"
+    },
+    {
+      "start": 407.52,
+      "duration": 5.28,
+      "text": "the game so fairly comprehensive and complex process and when you add web 3"
+    },
+    {
+      "start": 412.8,
+      "duration": 4.36,
+      "text": "into that realistically there's no single blockchain right now that provides"
+    },
+    {
+      "start": 417.16,
+      "duration": 3.2,
+      "text": "everything you need for games why because for games you need a lot of data a"
+    },
+    {
+      "start": 420.36,
+      "duration": 5.28,
+      "text": "zk for private information and the unique connections with NFT use unique"
+    },
+    {
+      "start": 425.64,
+      "duration": 4.36,
+      "text": "connections with DeFi you need all these different you know stacks that need to"
+    },
+    {
+      "start": 430.0,
+      "duration": 4.12,
+      "text": "come together to build out an experience and all you have all these stacks needs"
+    },
+    {
+      "start": 434.12,
+      "duration": 3.8,
+      "text": "to wrangle together you need to keep it simple enough that you're average"
+    },
+    {
+      "start": 437.92,
+      "duration": 3.68,
+      "text": "you know developer in high school or university that's passionate about games"
+    },
+    {
+      "start": 441.6,
+      "duration": 3.64,
+      "text": "can actually meaningfully put them together so the whole bunch of things"
+    },
+    {
+      "start": 445.24,
+      "duration": 4.0,
+      "text": "that need to come together to make gaming work and so Pyma engine comes in to"
+    },
+    {
+      "start": 449.24,
+      "duration": 4.28,
+      "text": "try and simplify that process we allow you to leverage all these different stacks"
+    },
+    {
+      "start": 453.52,
+      "duration": 3.76,
+      "text": "together in a single unified developer environment so you don't have to go"
+    },
+    {
+      "start": 457.28,
+      "duration": 4.32,
+      "text": "learn all these different tools come engine will manage all that for you so"
+    },
+    {
+      "start": 461.64,
+      "duration": 4.6,
+      "text": "that's kind of the background of key gaming points and Pyma engine what we're"
+    },
+    {
+      "start": 466.24,
+      "duration": 2.92,
+      "text": "trying to build and we're not just building infrastructure we're also a"
+    },
+    {
+      "start": 469.16,
+      "duration": 4.52,
+      "text": "game studio as well so you've actually published four games to mainnet already"
+    },
+    {
+      "start": 473.68,
+      "duration": 3.72,
+      "text": "and we have our fifth game Turochi the display on testnet that's coming out"
+    },
+    {
+      "start": 477.4,
+      "duration": 5.56,
+      "text": "Turochi is an on-chain RPG game so it's a full RPG you can play with towns and"
+    },
+    {
+      "start": 482.96,
+      "duration": 3.44,
+      "text": "monsters to cash and all this kind of stuff the game is played centralized there's"
+    },
+    {
+      "start": 486.4,
+      "duration": 4.2,
+      "text": "no centralized server required at all to play the game so anybody's interested"
+    },
+    {
+      "start": 490.6,
+      "duration": 4.92,
+      "text": "in contributing to Turochi can come in and contribute new game rules or new"
+    },
+    {
+      "start": 495.52,
+      "duration": 3.76,
+      "text": "things to the game or just join it as a player it's really exciting to build"
+    },
+    {
+      "start": 499.28,
+      "duration": 3.8,
+      "text": "you know fully decentralized games and pushing that market and see where it goes"
+    },
+    {
+      "start": 503.08,
+      "duration": 3.96,
+      "text": "and we're happy to have Cardano wallet supported for this experience as well as"
+    },
+    {
+      "start": 507.04,
+      "duration": 6.88,
+      "text": "Cardano NTS coming as well now let's get more into the Q&A session now that we"
+    },
+    {
+      "start": 513.92,
+      "duration": 4.32,
+      "text": "all have the background which is alright so for Pyma we have Cardano"
+    },
+    {
+      "start": 518.24,
+      "duration": 5.88,
+      "text": "wallet support we now have Cardano NTS support where do we go from here of"
+    },
+    {
+      "start": 524.12,
+      "duration": 2.76,
+      "text": "course there's some other stuff we're working in parallel like better"
+    },
+    {
+      "start": 526.88,
+      "duration": 5.76,
+      "text": "interfaces for detecting some of these delegate this physics take pools or easier"
+    },
+    {
+      "start": 532.64,
+      "duration": 2.92,
+      "text": "interfaces for detecting some of these minting or burning NFTs and we have a"
+    },
+    {
+      "start": 535.56,
+      "duration": 4.76,
+      "text": "whole bunch of stuff on our side but there's a few larger roadmap items within"
+    },
+    {
+      "start": 540.32,
+      "duration": 4.0,
+      "text": "the card nucleosin that we're super passionate about and we'd love to you"
+    },
+    {
+      "start": 544.4,
+      "duration": 4.56,
+      "text": "know here thoughts of Charles about how we can work together on this their first"
+    },
+    {
+      "start": 548.96,
+      "duration": 4.56,
+      "text": "one I think is the most top-of-the-dod moment is Midnight so Midnight as some of"
+    },
+    {
+      "start": 553.52,
+      "duration": 5.68,
+      "text": "you might know is ZK blockchain that's a partner chain to Cardano ZK has been"
+    },
+    {
+      "start": 559.2,
+      "duration": 4.36,
+      "text": "one of you know hottest areas in gaming because it helps a lot with scalability"
+    },
+    {
+      "start": 563.56,
+      "duration": 4.76,
+      "text": "you can have you know multiple players playing together and then have a single"
+    },
+    {
+      "start": 568.32,
+      "duration": 4.04,
+      "text": "proof of the result of the game as well as you can have private state in your"
+    },
+    {
+      "start": 572.36,
+      "duration": 3.76,
+      "text": "game as well through ZK so I love to hear and Charles your thoughts about"
+    },
+    {
+      "start": 576.12,
+      "duration": 3.48,
+      "text": "Midnight for gaming and to some of you folks are looking into and your thoughts"
+    },
+    {
+      "start": 579.6,
+      "duration": 5.64,
+      "text": "around use cases of ZK gaming together yeah you bring up a lot of good points"
+    },
+    {
+      "start": 585.24,
+      "duration": 5.48,
+      "text": "so first off with respect to the velocity of midnight currently where we're at is"
+    },
+    {
+      "start": 590.72,
+      "duration": 4.26,
+      "text": "we're in the devnet and it was an invitation only alpha we had about 2,000"
+    },
+    {
+      "start": 594.98,
+      "duration": 5.34,
+      "text": "people apply and about half of which were onboarded we got a huge amount of data"
+    },
+    {
+      "start": 600.36,
+      "duration": 4.4,
+      "text": "and information to kind of get the rough edges out of the documentation the faucet"
+    },
+    {
+      "start": 604.76,
+      "duration": 5.16,
+      "text": "the the infrastructure for hosting a node and also the programming language that"
+    },
+    {
+      "start": 609.92,
+      "duration": 3.72,
+      "text": "was built with Midnight it's called compact and it looks a lot from the"
+    },
+    {
+      "start": 613.64,
+      "duration": 4.72,
+      "text": "outside like kite script but then it has very special built-in specifically to do"
+    },
+    {
+      "start": 618.36,
+      "duration": 5.12,
+      "text": "zero-knowledge programming the next iteration of Midnight will be an open beta"
+    },
+    {
+      "start": 623.48,
+      "duration": 5.82,
+      "text": "and our hope is to get that on schedule for release this quarter and to roll a"
+    },
+    {
+      "start": 629.34,
+      "duration": 4.44,
+      "text": "lot of people from the alpha into that open beta and then start rolling hack"
+    },
+    {
+      "start": 633.78,
+      "duration": 3.28,
+      "text": "a thons and I would really love to try something a little differently than what"
+    },
+    {
+      "start": 637.06,
+      "duration": 5.16,
+      "text": "we did with Cardano where we lead with development and every two weeks to a"
+    },
+    {
+      "start": 642.22,
+      "duration": 4.68,
+      "text": "hackathon somewhere and try to bring a lot of people there now as you've alluded to"
+    },
+    {
+      "start": 646.9,
+      "duration": 3.84,
+      "text": "one of the benchmarks that is very important as the game-fi space in general"
+    },
+    {
+      "start": 650.74,
+      "duration": 4.24,
+      "text": "we we all reflect and they're building their own video games and they also work"
+    },
+    {
+      "start": 654.98,
+      "duration": 3.28,
+      "text": "with other large game studios like Gala Games and there's been a lot of"
+    },
+    {
+      "start": 658.26,
+      "duration": 3.84,
+      "text": "discussion about actually pulling together a group of like-minded game"
+    },
+    {
+      "start": 662.1,
+      "duration": 4.96,
+      "text": "studios to kind of create a game-fi consortium and align it with some assets"
+    },
+    {
+      "start": 667.06,
+      "duration": 5.68,
+      "text": "that we have but in particular zero-knowledge is interesting because it allows"
+    },
+    {
+      "start": 672.74,
+      "duration": 4.28,
+      "text": "you to have some primitives that make it really simple and easy to manage some"
+    },
+    {
+      "start": 677.02,
+      "duration": 4.52,
+      "text": "very complex patterns for example if you're playing a game poker you're playing"
+    },
+    {
+      "start": 681.54,
+      "duration": 4.44,
+      "text": "game blackjack you have a notion of a public thing and a private thing a"
+    },
+    {
+      "start": 685.98,
+      "duration": 3.68,
+      "text": "public thing are the cards that you've revealed and the private thing are the"
+    },
+    {
+      "start": 689.66,
+      "duration": 3.52,
+      "text": "cards that have yet to be revealed but their state has to be known somewhere"
+    },
+    {
+      "start": 693.18,
+      "duration": 3.84,
+      "text": "inside the system well generally speaking what you have in a lot of these"
+    },
+    {
+      "start": 697.02,
+      "duration": 5.08,
+      "text": "protocols is concept of a dealer or a trusted third party that can see the"
+    },
+    {
+      "start": 702.1,
+      "duration": 3.92,
+      "text": "state of those things and then unblind them when they're relevant to the game"
+    },
+    {
+      "start": 706.02,
+      "duration": 4.04,
+      "text": "flow it's the same with your banking functions of being able to deposit chips"
+    },
+    {
+      "start": 710.06,
+      "duration": 4.24,
+      "text": "and withdraw chips from the system well when you have something like"
+    },
+    {
+      "start": 714.3,
+      "duration": 3.56,
+      "text": "midnight it can act as the dealer it can act as the banker and you don't"
+    },
+    {
+      "start": 717.86,
+      "duration": 5.24,
+      "text": "actually need a trusted third party so anything that's a game of chance a game"
+    },
+    {
+      "start": 723.1,
+      "duration": 4.64,
+      "text": "of skill anything that has a private state in a public state it kind of falls"
+    },
+    {
+      "start": 727.74,
+      "duration": 4.56,
+      "text": "inside that domain and the good news is that when you have platforms like"
+    },
+    {
+      "start": 732.3,
+      "duration": 4.12,
+      "text": "midnight what that does for you is it makes it easy to manage that because you"
+    },
+    {
+      "start": 736.42,
+      "duration": 4.6,
+      "text": "don't have to be a cryptographer and an expert multi-party computation or you"
+    },
+    {
+      "start": 741.02,
+      "duration": 4.76,
+      "text": "know an expert in very weird things to be able to do that securely the system"
+    },
+    {
+      "start": 745.78,
+      "duration": 4.08,
+      "text": "just kind of does that and you write your smart contract like you would you"
+    },
+    {
+      "start": 749.86,
+      "duration": 5.04,
+      "text": "know a TypeScript application now another closely related concept is this concept"
+    },
+    {
+      "start": 754.9,
+      "duration": 3.56,
+      "text": "of a hybrid application and game-fi is a great example and it's kind of the"
+    },
+    {
+      "start": 758.46,
+      "duration": 4.72,
+      "text": "direction that you guys move and many others do where your application doesn't"
+    },
+    {
+      "start": 763.18,
+      "duration": 5.56,
+      "text": "ubiquitously live in just one location and if you think about applications today"
+    },
+    {
+      "start": 768.74,
+      "duration": 4.64,
+      "text": "the reality is they're an aggregation of many many different components of"
+    },
+    {
+      "start": 773.38,
+      "duration": 4.44,
+      "text": "which the developer only writes a subset of them so let's say you write a note"
+    },
+    {
+      "start": 777.82,
+      "duration": 3.88,
+      "text": "app and so you're gonna have something to interface through APIs to maybe"
+    },
+    {
+      "start": 781.7,
+      "duration": 5.16,
+      "text": "Twitter's back end and to Facebook's back end and maybe it interfaces with"
+    },
+    {
+      "start": 786.86,
+      "duration": 3.16,
+      "text": "Google and it does something with them and maybe you want some AI features"
+    },
+    {
+      "start": 790.02,
+      "duration": 4.8,
+      "text": "and so you're calling open AI's APIs so you are the aggregation of a"
+    },
+    {
+      "start": 794.82,
+      "duration": 3.84,
+      "text": "collection of services that bundle together so when you look at the blockchain"
+    },
+    {
+      "start": 798.66,
+      "duration": 3.92,
+      "text": "space as a whole what's going to happen is people are going to build on one layer"
+    },
+    {
+      "start": 802.58,
+      "duration": 4.2,
+      "text": "let's say they build on Ethereum or they build on Cardano but then they start"
+    },
+    {
+      "start": 806.78,
+      "duration": 4.44,
+      "text": "calling internal external services through well-defined interfaces that are"
+    },
+    {
+      "start": 811.22,
+      "duration": 4.64,
+      "text": "tokenized and they basically use those to upgrade and facilitate their app"
+    },
+    {
+      "start": 815.86,
+      "duration": 3.96,
+      "text": "whether that be an Oracle like a chain link or it be a hybrid app where it"
+    },
+    {
+      "start": 819.82,
+      "duration": 4.4,
+      "text": "lives on Ethereum in midnight or Cardano in midnight so for game development"
+    },
+    {
+      "start": 824.22,
+      "duration": 4.04,
+      "text": "that's kind of the direction and hope that we can see things materializing where"
+    },
+    {
+      "start": 828.26,
+      "duration": 4.2,
+      "text": "you have a collection of partner chains on Cardano and some are really good for"
+    },
+    {
+      "start": 832.46,
+      "duration": 5.24,
+      "text": "example with decentralized file storage and providing high availability available"
+    },
+    {
+      "start": 837.7,
+      "duration": 4.52,
+      "text": "data some would be really good for management of private state and accounts"
+    },
+    {
+      "start": 842.22,
+      "duration": 3.88,
+      "text": "and identity and that's exactly what we constructed midnight for that data"
+    },
+    {
+      "start": 846.1,
+      "duration": 4.0,
+      "text": "confidentiality concept and then some may be really good to add some artificial"
+    },
+    {
+      "start": 850.1,
+      "duration": 4.04,
+      "text": "intelligence capabilities to your to your video game and you call all of these"
+    },
+    {
+      "start": 854.14,
+      "duration": 4.44,
+      "text": "as services and maybe your main application loops on Cardano or actually"
+    },
+    {
+      "start": 858.58,
+      "duration": 3.96,
+      "text": "lives on a central server that you host yourself that's kind of how we see the"
+    },
+    {
+      "start": 862.54,
+      "duration": 4.28,
+      "text": "world moving and we're investing very heavily as an ecosystem and trying to"
+    },
+    {
+      "start": 866.82,
+      "duration": 5.44,
+      "text": "make sure that that actually is a rather straightforward process where it's as a"
+    },
+    {
+      "start": 872.26,
+      "duration": 4.4,
+      "text": "developer the infrastructure doesn't get in your way and part of that is asking"
+    },
+    {
+      "start": 876.66,
+      "duration": 4.76,
+      "text": "what goes in to borrow some Linux notions you know what's in the user space"
+    },
+    {
+      "start": 881.42,
+      "duration": 5.0,
+      "text": "versus the kernel space so you know part of that is asking well what platforms"
+    },
+    {
+      "start": 886.42,
+      "duration": 3.32,
+      "text": "can be built on top of Cardano that are maintained independently of it that are"
+    },
+    {
+      "start": 889.74,
+      "duration": 4.12,
+      "text": "cross-chain and don't require software hard for changes to the formal"
+    },
+    {
+      "start": 893.86,
+      "duration": 3.32,
+      "text": "specifications and what capabilities actually need to be dragged into the"
+    },
+    {
+      "start": 897.18,
+      "duration": 4.2,
+      "text": "guts of Cardano itself and require changes in the semantics of the system in"
+    },
+    {
+      "start": 901.38,
+      "duration": 3.92,
+      "text": "other words a hard fork or a soft fork in order to work appropriately and that's"
+    },
+    {
+      "start": 905.34,
+      "duration": 3.52,
+      "text": "why these types of conversations are so valuable because they can help steer the"
+    },
+    {
+      "start": 908.86,
+      "duration": 4.6,
+      "text": "roadmap so that if people want to do certain things they get better faster"
+    },
+    {
+      "start": 913.46,
+      "duration": 4.6,
+      "text": "and cheaper and their universal and ubiquitous but in general it's it's just"
+    },
+    {
+      "start": 918.06,
+      "duration": 4.72,
+      "text": "nice to have a platform that can provide privacy on demand and have a platform"
+    },
+    {
+      "start": 922.78,
+      "duration": 3.52,
+      "text": "that allows you to kind of reason about and think around what do you want to"
+    },
+    {
+      "start": 926.3,
+      "duration": 4.48,
+      "text": "keep secret and what do you need to be public and how do you do that in a"
+    },
+    {
+      "start": 930.78,
+      "duration": 4.28,
+      "text": "provably fair way and a trustless way and it's always helpful to have a use case in"
+    },
+    {
+      "start": 935.06,
+      "duration": 3.56,
+      "text": "the back of your mind like blackjack or poker or something like that because it"
+    },
+    {
+      "start": 938.62,
+      "duration": 3.84,
+      "text": "kind of primes the pump and it's obvious to people you have a shuffle deck but you"
+    },
+    {
+      "start": 942.46,
+      "duration": 4.04,
+      "text": "haven't dealt it yet so that's private state but it has an order and somebody has"
+    },
+    {
+      "start": 946.5,
+      "duration": 4.24,
+      "text": "to maintain that and deal it but then when you reveal it to the other players then"
+    },
+    {
+      "start": 950.74,
+      "duration": 3.44,
+      "text": "that becomes a public state which is used to make decisions about asset flow"
+    },
+    {
+      "start": 954.18,
+      "duration": 5.4,
+      "text": "and allocation you can use that as kind of a cognitive pump to look it to all the"
+    },
+    {
+      "start": 959.58,
+      "duration": 4.1,
+      "text": "other types of game experiences that people would produce that where where"
+    },
+    {
+      "start": 963.68,
+      "duration": 3.56,
+      "text": "something has to stay private but it still has to be somewhat deterministic in"
+    },
+    {
+      "start": 967.24,
+      "duration": 6.28,
+      "text": "its view. Awesome yeah and for us on time of suicide we're also super bullish on"
+    },
+    {
+      "start": 973.52,
+      "duration": 4.96,
+      "text": "RPGs and MMOs these kinds of more complex experiences as well and we're trying to"
+    },
+    {
+      "start": 978.48,
+      "duration": 3.32,
+      "text": "build these kinds of you know large complex worlds while maintaining full"
+    },
+    {
+      "start": 981.8,
+      "duration": 5.04,
+      "text": "decentralization of the system and this is of course a very you know complex problem"
+    },
+    {
+      "start": 986.84,
+      "duration": 5.72,
+      "text": "but thanks to platforms like Mina at midnight CCK platforms are coming out we"
+    },
+    {
+      "start": 992.56,
+      "duration": 4.84,
+      "text": "think this is going to be very possible with stuff like CK proofs so for example"
+    },
+    {
+      "start": 997.4,
+      "duration": 4.28,
+      "text": "you could have like for example if you play a web 2 MMO usually you don't have a"
+    },
+    {
+      "start": 1001.68,
+      "duration": 4.0,
+      "text": "million people all in the same lobby all playing together usually the game status"
+    },
+    {
+      "start": 1005.68,
+      "duration": 4.76,
+      "text": "for example charge into servers and each servers has like a thousand players and we"
+    },
+    {
+      "start": 1010.44,
+      "duration": 3.04,
+      "text": "can leverage some of these same ideas with a partner chain concept and at"
+    },
+    {
+      "start": 1013.48,
+      "duration": 3.76,
+      "text": "midnight to have different players playing in different partner chains or"
+    },
+    {
+      "start": 1017.24,
+      "duration": 5.6,
+      "text": "different instances of of midnight and having their the results aggregated into"
+    },
+    {
+      "start": 1022.84,
+      "duration": 5.44,
+      "text": "a single proof that is then posted down to Cardano or midnight the core chain and"
+    },
+    {
+      "start": 1028.28,
+      "duration": 5.56,
+      "text": "then through Pimangi you can even have the results of these matches update real"
+    },
+    {
+      "start": 1033.84,
+      "duration": 4.04,
+      "text": "time to Cardano and T's without necessarily having Oracle do this for you"
+    },
+    {
+      "start": 1037.88,
+      "duration": 5.24,
+      "text": "so you could be playing some MMO having all the proofs settle through midnight and"
+    },
+    {
+      "start": 1043.12,
+      "duration": 3.72,
+      "text": "having all your assets on JFX store for example updates as you're playing the"
+    },
+    {
+      "start": 1046.92,
+      "duration": 3.6,
+      "text": "game and facilitate training those directly on Cardano where you have the maximum"
+    },
+    {
+      "start": 1050.52,
+      "duration": 4.96,
+      "text": "liquidity and into marketplace volume so some of the ideas that we're definitely"
+    },
+    {
+      "start": 1055.48,
+      "duration": 5.2,
+      "text": "working towards at our company and so we're super interested in leveraging"
+    },
+    {
+      "start": 1060.68,
+      "duration": 5.2,
+      "text": "midnight to not only bring these functionalities to life but also probably"
+    },
+    {
+      "start": 1065.88,
+      "duration": 4.48,
+      "text": "be you know some of the first key applications to midnight like I think if"
+    },
+    {
+      "start": 1070.36,
+      "duration": 3.2,
+      "text": "you think about midnight right now like who's gonna build on midnight obviously"
+    },
+    {
+      "start": 1073.56,
+      "duration": 2.72,
+      "text": "there's some really cool applications that will come out I'm sure like private"
+    },
+    {
+      "start": 1076.28,
+      "duration": 5.28,
+      "text": "X is and so on that take events to private functionality but through gaming"
+    },
+    {
+      "start": 1081.56,
+      "duration": 3.2,
+      "text": "bootstrapping liquidity is much less of a problem because you can for example"
+    },
+    {
+      "start": 1084.76,
+      "duration": 5.24,
+      "text": "through Pima leverage Cardano assets directly through a game settling on"
+    },
+    {
+      "start": 1090.0,
+      "duration": 3.56,
+      "text": "midnight so you can leverage Cardano liquidity for your protocol which makes"
+    },
+    {
+      "start": 1093.56,
+      "duration": 5.04,
+      "text": "bootstrapping ecosystem much easier and much faster so super interested in"
+    },
+    {
+      "start": 1098.6,
+      "duration": 2.32,
+      "text": "the midnight integration ZK for Pimangi."
+    },
+    {
+      "start": 1102.44,
+      "duration": 2.8,
+      "text": "Yeah what's really cool about midnight is that there's there's some stuff"
+    },
+    {
+      "start": 1105.24,
+      "duration": 3.52,
+      "text": "that's quite conservative and there's some other stuff that's quite revolutionary"
+    },
+    {
+      "start": 1108.76,
+      "duration": 4.4,
+      "text": "like we're really investing heavily into taking Halo 2 where it needs to go"
+    },
+    {
+      "start": 1113.16,
+      "duration": 3.6,
+      "text": "integration a plonk which is some stuff that's been around for a while but then"
+    },
+    {
+      "start": 1116.76,
+      "duration": 3.76,
+      "text": "Pluto-Aris is a completely new curve structure and because we're cryptographers"
+    },
+    {
+      "start": 1120.52,
+      "duration": 3.76,
+      "text": "by training we actually have the skills internally and through our network"
+    },
+    {
+      "start": 1124.28,
+      "duration": 3.6,
+      "text": "to do a proper rigorous mathematical analysis of these new curves"
+    },
+    {
+      "start": 1127.88,
+      "duration": 4.0,
+      "text": "and get them implemented and used in the underlying products why because it's"
+    },
+    {
+      "start": 1131.96,
+      "duration": 4.4,
+      "text": "a lot easier to use them to convert to BLS or other proof structures and so you"
+    },
+    {
+      "start": 1136.36,
+      "duration": 3.28,
+      "text": "can build much better roll-ups with them and you can build much better recursive"
+    },
+    {
+      "start": 1139.64,
+      "duration": 4.96,
+      "text": "structures with them so there's a lot of real cool bets that have gone into the"
+    },
+    {
+      "start": 1144.6,
+      "duration": 5.2,
+      "text": "proof stack of midnight and how it handles your knowledge that are very different from"
+    },
+    {
+      "start": 1149.8,
+      "duration": 4.16,
+      "text": "other systems like ZK Sync which in some cases they just didn't have the in-house"
+    },
+    {
+      "start": 1153.96,
+      "duration": 2.8,
+      "text": "talent to be able to do some of the things that we're really good at"
+    },
+    {
+      "start": 1156.76,
+      "duration": 3.44,
+      "text": "you know the other thing is it's a product that has tied together some really"
+    },
+    {
+      "start": 1160.2,
+      "duration": 4.24,
+      "text": "interesting technology from the industry for example we we started from parity"
+    },
+    {
+      "start": 1164.44,
+      "duration": 4.0,
+      "text": "substrate as a as a basis and there were a lot of great design decisions that were"
+    },
+    {
+      "start": 1168.44,
+      "duration": 3.6,
+      "text": "made there that are accelerators that are very complementary in many"
+    },
+    {
+      "start": 1172.04,
+      "duration": 3.92,
+      "text": "respects with what we did in Cardano and other areas it makes sense to kind of"
+    },
+    {
+      "start": 1175.96,
+      "duration": 3.36,
+      "text": "upgrade Nogmat for example bring the Cardano network stack now that it's"
+    },
+    {
+      "start": 1179.32,
+      "duration": 3.28,
+      "text": "finished into the Rust world and make it a part of"
+    },
+    {
+      "start": 1182.6,
+      "duration": 3.84,
+      "text": "substrate that's a much better network stack than the"
+    },
+    {
+      "start": 1186.44,
+      "duration": 4.08,
+      "text": "traditional stacks we see in the Ethereum and Polkadot world and there's"
+    },
+    {
+      "start": 1190.52,
+      "duration": 3.52,
+      "text": "opportunities also to look at better consensus protocols that rely on the"
+    },
+    {
+      "start": 1194.04,
+      "duration": 2.56,
+      "text": "root of trust of Cardano but are much more efficient"
+    },
+    {
+      "start": 1196.6,
+      "duration": 3.28,
+      "text": "once you've gone through that that also guarantee fast finality"
+    },
+    {
+      "start": 1199.88,
+      "duration": 2.88,
+      "text": "you know at the same time which is a very different design than"
+    },
+    {
+      "start": 1202.76,
+      "duration": 5.6,
+      "text": "the Ouroborist and its current stansiation so there's a good mixture of old and new"
+    },
+    {
+      "start": 1208.36,
+      "duration": 3.2,
+      "text": "and there's a good pragmatism inside the system and there's a lot of great"
+    },
+    {
+      "start": 1211.56,
+      "duration": 3.12,
+      "text": "companies working on mid-night infrastructure already"
+    },
+    {
+      "start": 1214.68,
+      "duration": 4.48,
+      "text": "like for example Gaoa their military contractor and they do a lot of work with"
+    },
+    {
+      "start": 1219.16,
+      "duration": 4.72,
+      "text": "DARPA and litany of other organizations they've been working on"
+    },
+    {
+      "start": 1223.88,
+      "duration": 3.36,
+      "text": "mid-night now for the last six months helping in a lot of the cryptographic"
+    },
+    {
+      "start": 1227.24,
+      "duration": 2.88,
+      "text": "engineering they just have some of the best people of the world"
+    },
+    {
+      "start": 1230.12,
+      "duration": 4.8,
+      "text": "to do this very delicate very precise code and all those are working their"
+    },
+    {
+      "start": 1234.92,
+      "duration": 2.8,
+      "text": "way into the code stack and they're being integrated"
+    },
+    {
+      "start": 1237.72,
+      "duration": 4.24,
+      "text": "on schedule but games are definitely one of the best ways to"
+    },
+    {
+      "start": 1241.96,
+      "duration": 3.2,
+      "text": "kind of push the state of the art and they also allow you to do some of the"
+    },
+    {
+      "start": 1245.16,
+      "duration": 3.52,
+      "text": "most experimental and interesting use cases and frankly if you get your"
+    },
+    {
+      "start": 1248.68,
+      "duration": 2.56,
+      "text": "game side right then you can get mass adoption and"
+    },
+    {
+      "start": 1251.24,
+      "duration": 3.68,
+      "text": "and he's absolutely right when he says like rpgs and these things are"
+    },
+    {
+      "start": 1254.92,
+      "duration": 4.4,
+      "text": "just a huge drivers of innovation if you look at Baldur's Gate 3 is just a"
+    },
+    {
+      "start": 1259.32,
+      "duration": 4.8,
+      "text": "you know kind of a case study there's been millennia of human years"
+    },
+    {
+      "start": 1264.12,
+      "duration": 4.56,
+      "text": "spent playing that game collectively over the last six months it's pretty"
+    },
+    {
+      "start": 1268.68,
+      "duration": 3.76,
+      "text": "remarkable and they've sold I think around 40 million copies"
+    },
+    {
+      "start": 1272.44,
+      "duration": 3.68,
+      "text": "so it works out to be like 1.2 billion dollars in sales for this"
+    },
+    {
+      "start": 1276.12,
+      "duration": 5.12,
+      "text": "small game studio that's in Belgium for an awesome rpg that's single player"
+    },
+    {
+      "start": 1281.24,
+      "duration": 3.84,
+      "text": "at the end of the day mostly with limited multiplayer capabilities"
+    },
+    {
+      "start": 1285.08,
+      "duration": 3.84,
+      "text": "so it's really cool to you know to see how much scale"
+    },
+    {
+      "start": 1288.92,
+      "duration": 4.08,
+      "text": "and how much passion you can get and it does require this type of"
+    },
+    {
+      "start": 1293.0,
+      "duration": 3.2,
+      "text": "technology especially when you start trying to expand it into a"
+    },
+    {
+      "start": 1296.2,
+      "duration": 3.28,
+      "text": "multiplayer state and have it be provably fair"
+    },
+    {
+      "start": 1299.48,
+      "duration": 2.96,
+      "text": "you know a lot of people like player versus player you know big fan of"
+    },
+    {
+      "start": 1302.44,
+      "duration": 2.96,
+      "text": "League of Legends and a lot of the riot portfolio"
+    },
+    {
+      "start": 1305.4,
+      "duration": 4.72,
+      "text": "and there are five players play against five players and you again usually have"
+    },
+    {
+      "start": 1310.12,
+      "duration": 3.76,
+      "text": "to have a central server be the regulator of that because you want"
+    },
+    {
+      "start": 1313.88,
+      "duration": 4.24,
+      "text": "fair or provable rules otherwise people could change their local state and"
+    },
+    {
+      "start": 1318.12,
+      "duration": 4.32,
+      "text": "violate the game system and as a Byzantine actor cheat to win"
+    },
+    {
+      "start": 1322.44,
+      "duration": 3.52,
+      "text": "well your blockchain can actually be that regulator now especially if you have"
+    },
+    {
+      "start": 1326.04,
+      "duration": 3.36,
+      "text": "privacy capabilities that's what gives it the ability to do that"
+    },
+    {
+      "start": 1329.4,
+      "duration": 4.0,
+      "text": "without revealing the entire state of the system to everybody but you still get"
+    },
+    {
+      "start": 1333.4,
+      "duration": 4.32,
+      "text": "assurances that cheating is not possible so there's a very very natural"
+    },
+    {
+      "start": 1337.72,
+      "duration": 3.52,
+      "text": "marriage from the tokenization asset and transactional"
+    },
+    {
+      "start": 1341.24,
+      "duration": 4.72,
+      "text": "side of gaming to the safety security and cheat"
+    },
+    {
+      "start": 1345.96,
+      "duration": 4.24,
+      "text": "prevention hacking prevention aside to even things like proof of human"
+    },
+    {
+      "start": 1350.2,
+      "duration": 4.64,
+      "text": "and proof of freshness so there are protocols we wrote a paper years ago out"
+    },
+    {
+      "start": 1354.84,
+      "duration": 4.0,
+      "text": "of Virginia Commonwealth University called I think something like exactly"
+    },
+    {
+      "start": 1358.84,
+      "duration": 3.76,
+      "text": "a proof of human where you actually can prove with some degree of freshness"
+    },
+    {
+      "start": 1362.6,
+      "duration": 4.16,
+      "text": "for a period of time that the person at the keys is a human being"
+    },
+    {
+      "start": 1366.76,
+      "duration": 3.28,
+      "text": "well those types of protocols could be implemented on top of midnight and"
+    },
+    {
+      "start": 1370.04,
+      "duration": 2.56,
+      "text": "turned into a library and they could be things that could be put into a"
+    },
+    {
+      "start": 1372.6,
+      "duration": 3.28,
+      "text": "roadmap and then a game developer can actually put hooks in"
+    },
+    {
+      "start": 1375.88,
+      "duration": 2.96,
+      "text": "and every so often when you're playing against an opponent"
+    },
+    {
+      "start": 1378.84,
+      "duration": 3.92,
+      "text": "the game freezes and you have to perform a proof and then once you perform"
+    },
+    {
+      "start": 1382.76,
+      "duration": 3.2,
+      "text": "that proof then every player in knows that they're playing against an actual"
+    },
+    {
+      "start": 1385.96,
+      "duration": 3.68,
+      "text": "human and an age of large language models and bots and these types of"
+    },
+    {
+      "start": 1389.64,
+      "duration": 4.0,
+      "text": "things that's increasingly important especially if you can't physically see"
+    },
+    {
+      "start": 1393.64,
+      "duration": 4.88,
+      "text": "the person on the other side so this this technology is very unique to our"
+    },
+    {
+      "start": 1398.52,
+      "duration": 4.56,
+      "text": "industry and yet our industry has yet to fully realize it across the"
+    },
+    {
+      "start": 1403.08,
+      "duration": 3.2,
+      "text": "gaming industry and given the size and scale of it once it is"
+    },
+    {
+      "start": 1406.28,
+      "duration": 3.12,
+      "text": "I think it's going to be one of the biggest areas of adoption and growth"
+    },
+    {
+      "start": 1409.4,
+      "duration": 3.28,
+      "text": "for cryptocurrencies as a whole and Cardano and Midnight are our best"
+    },
+    {
+      "start": 1412.68,
+      "duration": 3.44,
+      "text": "position to do that because there's just so many great people in our ecosystem"
+    },
+    {
+      "start": 1416.12,
+      "duration": 5.44,
+      "text": "like DC Spark and building Pima that that's really changed things and grown"
+    },
+    {
+      "start": 1421.56,
+      "duration": 3.76,
+      "text": "things in just such a short period of time"
+    },
+    {
+      "start": 1425.4,
+      "duration": 3.28,
+      "text": "yeah thanks and also thanks to everybody who's sharing the space and"
+    },
+    {
+      "start": 1428.68,
+      "duration": 4.24,
+      "text": "retweeting appreciate that a lot also something I want to"
+    },
+    {
+      "start": 1432.92,
+      "duration": 4.16,
+      "text": "kind of dive deeper on that you mentioned is leveraging Cardano's route of trust"
+    },
+    {
+      "start": 1437.08,
+      "duration": 3.6,
+      "text": "so for people who don't know Midnight is a partner chain for Cardano which"
+    },
+    {
+      "start": 1440.68,
+      "duration": 3.68,
+      "text": "means that although it has its own stack it still leverages some of Cardano's"
+    },
+    {
+      "start": 1444.36,
+      "duration": 3.04,
+      "text": "route of trust and Cardano's state pools for its operations"
+    },
+    {
+      "start": 1447.4,
+      "duration": 3.2,
+      "text": "there is a framework called mithril which is written by"
+    },
+    {
+      "start": 1450.6,
+      "duration": 3.76,
+      "text": "iog child's company that allows to basically leverage Cardano's route"
+    },
+    {
+      "start": 1454.36,
+      "duration": 3.6,
+      "text": "through trust to build overlay networks so you could build this and say okay let's"
+    },
+    {
+      "start": 1457.96,
+      "duration": 3.28,
+      "text": "have as long as 20% of the state pools agree on the state of"
+    },
+    {
+      "start": 1461.24,
+      "duration": 3.44,
+      "text": "something you can get a compact certificate that proves that"
+    },
+    {
+      "start": 1464.68,
+      "duration": 2.8,
+      "text": "you know the status is true and you can leverage this for"
+    },
+    {
+      "start": 1467.48,
+      "duration": 2.72,
+      "text": "building partner chains you can leverage this for a lot of other"
+    },
+    {
+      "start": 1470.2,
+      "duration": 3.36,
+      "text": "infrastructure as well and i think gaming can be one of the"
+    },
+    {
+      "start": 1473.56,
+      "duration": 5.84,
+      "text": "key users of mithril so for example a lot of games want systems like"
+    },
+    {
+      "start": 1479.4,
+      "duration": 4.56,
+      "text": "time lock encryption this is say you want to be able to say okay i have"
+    },
+    {
+      "start": 1483.96,
+      "duration": 3.84,
+      "text": "a move i want to submit for my game and i want to submit it to some"
+    },
+    {
+      "start": 1487.8,
+      "duration": 4.08,
+      "text": "server but i don't want the results to be revealed until the 24 hour mark"
+    },
+    {
+      "start": 1491.88,
+      "duration": 3.6,
+      "text": "this is a very common like strategy games for example everybody has 10"
+    },
+    {
+      "start": 1495.48,
+      "duration": 3.2,
+      "text": "minutes to submit their move or everybody has an entire date to submit their"
+    },
+    {
+      "start": 1498.68,
+      "duration": 3.36,
+      "text": "move and at the end of the day everybody's moves get revealed at the same time"
+    },
+    {
+      "start": 1502.04,
+      "duration": 2.48,
+      "text": "so this is the concept of time lock encryption where you"
+    },
+    {
+      "start": 1504.52,
+      "duration": 4.08,
+      "text": "walk something uh decrypted after a certain amount of time is passed"
+    },
+    {
+      "start": 1508.6,
+      "duration": 3.2,
+      "text": "and probably that's a it's hard to have one game"
+    },
+    {
+      "start": 1511.8,
+      "duration": 3.04,
+      "text": "build like the time lock encryption system you'd rather have some kind of"
+    },
+    {
+      "start": 1514.84,
+      "duration": 3.36,
+      "text": "shared infrastructure that any game can kind of leverage"
+    },
+    {
+      "start": 1518.2,
+      "duration": 2.96,
+      "text": "and you could have these kinds of shared infrastructures run by cardeline"
+    },
+    {
+      "start": 1521.16,
+      "duration": 2.72,
+      "text": "stake pools so as you play the game your lock in"
+    },
+    {
+      "start": 1523.88,
+      "duration": 4.64,
+      "text": "your moves and submitting those to mempool posted by the cardeline"
+    },
+    {
+      "start": 1528.52,
+      "duration": 4.08,
+      "text": "stake pool operators and then these stake pools are the ones"
+    },
+    {
+      "start": 1532.6,
+      "duration": 4.32,
+      "text": "running this kind of time lock encryption committee to post the decryption keys at"
+    },
+    {
+      "start": 1536.92,
+      "duration": 2.72,
+      "text": "the right times so i think like these kinds of use cases"
+    },
+    {
+      "start": 1539.64,
+      "duration": 2.88,
+      "text": "can also really boost mithril adoption"
+    },
+    {
+      "start": 1542.52,
+      "duration": 2.48,
+      "text": "mithril for those don't know it's not like a"
+    },
+    {
+      "start": 1545.0,
+      "duration": 3.44,
+      "text": "in development technology per se it's already running on test nets"
+    },
+    {
+      "start": 1548.44,
+      "duration": 2.96,
+      "text": "at least some people are already running out on main nets as well so it's"
+    },
+    {
+      "start": 1551.4,
+      "duration": 3.6,
+      "text": "fairly return development and we're super interested to look into this for"
+    },
+    {
+      "start": 1555.0,
+      "duration": 4.16,
+      "text": "various gaming use cases but i'd also love to hear Charles your thoughts on some of"
+    },
+    {
+      "start": 1559.16,
+      "duration": 4.56,
+      "text": "the early use cases for mithril and how gaming can kind of fit into that as well"
+    },
+    {
+      "start": 1563.72,
+      "duration": 4.4,
+      "text": "yeah so mithril fits into a broader category uh kind of i like to call it the"
+    },
+    {
+      "start": 1568.12,
+      "duration": 3.36,
+      "text": "meta blockchain space and so blockchains"
+    },
+    {
+      "start": 1571.48,
+      "duration": 3.84,
+      "text": "they contain this link list of blocks and and basically order"
+    },
+    {
+      "start": 1575.32,
+      "duration": 3.92,
+      "text": "history and the problem is the more you do with them the fatter that they get"
+    },
+    {
+      "start": 1579.24,
+      "duration": 3.68,
+      "text": "and the more complex it gets to validate the entire state of the system and"
+    },
+    {
+      "start": 1582.92,
+      "duration": 4.08,
+      "text": "maintain the entire state of the system so uh blockchains"
+    },
+    {
+      "start": 1587.0,
+      "duration": 4.08,
+      "text": "are rely upon blockchains in order to preserve"
+    },
+    {
+      "start": 1591.08,
+      "duration": 4.96,
+      "text": "your personal inclusive accountability yet the very nature of the artifact"
+    },
+    {
+      "start": 1596.04,
+      "duration": 3.52,
+      "text": "actually chips away at it over time because fewer and fewer people maintain the"
+    },
+    {
+      "start": 1599.64,
+      "duration": 4.08,
+      "text": "entire state of the system so what's happening right now is a renaissance"
+    },
+    {
+      "start": 1603.72,
+      "duration": 4.72,
+      "text": "in the cryptocurrency space talking about proofs about the system"
+    },
+    {
+      "start": 1608.44,
+      "duration": 3.2,
+      "text": "so that when you see transactions or events occur"
+    },
+    {
+      "start": 1611.64,
+      "duration": 5.28,
+      "text": "they occur with a proof and that proof is as good as possession of the entire"
+    },
+    {
+      "start": 1616.92,
+      "duration": 3.84,
+      "text": "state of the system the DAP the off-chain data or the"
+    },
+    {
+      "start": 1620.76,
+      "duration": 5.2,
+      "text": "blockchain that you're dealing with so mithril is a very lightweight proof"
+    },
+    {
+      "start": 1625.96,
+      "duration": 3.36,
+      "text": "system that we developed and then built a second version of"
+    },
+    {
+      "start": 1629.32,
+      "duration": 3.52,
+      "text": "what called ALBA with some people from Algorand"
+    },
+    {
+      "start": 1632.84,
+      "duration": 3.84,
+      "text": "uh leo raisin was the the big guy there it was a great collaboration with him he"
+    },
+    {
+      "start": 1636.68,
+      "duration": 3.52,
+      "text": "came to scotland for six months and spent time with the team and we learned"
+    },
+    {
+      "start": 1640.2,
+      "duration": 3.84,
+      "text": "an enormous amount together um but anyway the longer the short is that"
+    },
+    {
+      "start": 1644.04,
+      "duration": 4.32,
+      "text": "those certificates can within reason prove certain things"
+    },
+    {
+      "start": 1648.36,
+      "duration": 3.52,
+      "text": "about the state of blotch of the cardinal blockchain in its totality"
+    },
+    {
+      "start": 1651.88,
+      "duration": 3.76,
+      "text": "and the first use cases are things like oh well we want to have a"
+    },
+    {
+      "start": 1655.64,
+      "duration": 4.4,
+      "text": "light client and still enjoy relatively full-note security"
+    },
+    {
+      "start": 1660.04,
+      "duration": 4.24,
+      "text": "or i want to have a full note but bootstrap all the epics in parallel as"
+    },
+    {
+      "start": 1664.28,
+      "duration": 2.8,
+      "text": "opposed to bootstrapping them sequentially so"
+    },
+    {
+      "start": 1667.08,
+      "duration": 4.0,
+      "text": "dataless that sinks in 30 minutes or something like that but has the same"
+    },
+    {
+      "start": 1671.08,
+      "duration": 4.4,
+      "text": "assurance as if you you had the full note now that's kind of generation one but"
+    },
+    {
+      "start": 1675.48,
+      "duration": 3.52,
+      "text": "then when you you take it a step further you kind of can go in two different"
+    },
+    {
+      "start": 1679.0,
+      "duration": 4.8,
+      "text": "directions one is increasing the statements that you can make"
+    },
+    {
+      "start": 1683.8,
+      "duration": 4.08,
+      "text": "meaningful proofs about so the robustness of your proof language"
+    },
+    {
+      "start": 1687.88,
+      "duration": 3.84,
+      "text": "and the other direction is going in the instead of making statements about the"
+    },
+    {
+      "start": 1691.72,
+      "duration": 3.36,
+      "text": "system as a whole proves specific things about"
+    },
+    {
+      "start": 1695.08,
+      "duration": 3.6,
+      "text": "daps or defi applications or cross-chain transactions"
+    },
+    {
+      "start": 1698.68,
+      "duration": 5.04,
+      "text": "and and prove some details about that well why is that important well let's say"
+    },
+    {
+      "start": 1703.72,
+      "duration": 3.12,
+      "text": "that you're writing an application and has to work cross-chain"
+    },
+    {
+      "start": 1706.84,
+      "duration": 3.12,
+      "text": "you don't want a situation that the only way that that secure is you're"
+    },
+    {
+      "start": 1709.96,
+      "duration": 4.72,
+      "text": "directly observing the state with a full node of each chain that's relevant"
+    },
+    {
+      "start": 1714.68,
+      "duration": 3.28,
+      "text": "especially if you have like 10 or 15 blockchains involved or something like"
+    },
+    {
+      "start": 1717.96,
+      "duration": 3.6,
+      "text": "that imagine the resource requirement of something like that"
+    },
+    {
+      "start": 1721.56,
+      "duration": 5.2,
+      "text": "so this is one of the research agendas of of growing beyond just mithril"
+    },
+    {
+      "start": 1726.76,
+      "duration": 3.36,
+      "text": "is asking ourselves what does the meta blockchain space look like and what's"
+    },
+    {
+      "start": 1730.12,
+      "duration": 4.08,
+      "text": "the set of all things that we can prove now this does require some discussion"
+    },
+    {
+      "start": 1734.2,
+      "duration": 4.48,
+      "text": "of extension of the cardano blockchain so al grant has concepts like al grant"
+    },
+    {
+      "start": 1738.68,
+      "duration": 4.16,
+      "text": "boxes for example and there are other ecosystems that that have created"
+    },
+    {
+      "start": 1742.84,
+      "duration": 2.88,
+      "text": "special provisions where instead of having rigid block"
+    },
+    {
+      "start": 1745.72,
+      "duration": 3.44,
+      "text": "structures you kind of have these hooks where you can plug external things into"
+    },
+    {
+      "start": 1749.16,
+      "duration": 2.88,
+      "text": "them and that that kind of follows that graph"
+    },
+    {
+      "start": 1752.04,
+      "duration": 4.08,
+      "text": "and as a result you can put your proofs inside those buckets"
+    },
+    {
+      "start": 1756.12,
+      "duration": 4.32,
+      "text": "so there's a big conversation going on right now of you know how do you continue to"
+    },
+    {
+      "start": 1760.44,
+      "duration": 3.68,
+      "text": "grow the people participate in mithril from the stake pool side"
+    },
+    {
+      "start": 1764.12,
+      "duration": 3.76,
+      "text": "to how do we actually start talking about block extensions"
+    },
+    {
+      "start": 1767.88,
+      "duration": 3.92,
+      "text": "and what other types of proofs do we want to see inside this system"
+    },
+    {
+      "start": 1771.8,
+      "duration": 3.44,
+      "text": "now why this is relevant to game development is that if you have a very"
+    },
+    {
+      "start": 1775.24,
+      "duration": 4.0,
+      "text": "sophisticated proving system that has a programming language on top of it"
+    },
+    {
+      "start": 1779.24,
+      "duration": 3.36,
+      "text": "then what you can do is you can use that programming language to call those"
+    },
+    {
+      "start": 1782.6,
+      "duration": 3.52,
+      "text": "proof systems kind of like a library and you can use them to prove the"
+    },
+    {
+      "start": 1786.12,
+      "duration": 4.0,
+      "text": "properties of your game and you get absolute certainty"
+    },
+    {
+      "start": 1790.12,
+      "duration": 5.12,
+      "text": "that people can't cheat or it's a fair game for example a lottery system people"
+    },
+    {
+      "start": 1795.24,
+      "duration": 2.88,
+      "text": "buy a bunch of tickets and then there's a revelation"
+    },
+    {
+      "start": 1798.12,
+      "duration": 3.76,
+      "text": "of which one is the winner well that's a commitment scheme so you purchase your"
+    },
+    {
+      "start": 1801.88,
+      "duration": 2.32,
+      "text": "ticket you commit and then there's an unblinding"
+    },
+    {
+      "start": 1804.2,
+      "duration": 3.36,
+      "text": "the problem is if you implement that naively as a game developer what if you"
+    },
+    {
+      "start": 1807.56,
+      "duration": 4.8,
+      "text": "have five or ten million people participate at the same time"
+    },
+    {
+      "start": 1812.36,
+      "duration": 3.36,
+      "text": "so are you going to create five or ten million transactions for your weekly"
+    },
+    {
+      "start": 1815.72,
+      "duration": 4.16,
+      "text": "lottery and so the system and and pay you know transaction fees on all those"
+    },
+    {
+      "start": 1819.88,
+      "duration": 4.8,
+      "text": "things for these 88 kilobyte blocks no so ideally you'd want to do that"
+    },
+    {
+      "start": 1824.68,
+      "duration": 4.48,
+      "text": "batching and aggregating and with a proof system where they have one"
+    },
+    {
+      "start": 1829.16,
+      "duration": 4.64,
+      "text": "aggregate of that entire totality of the lottery and everybody has enough"
+    },
+    {
+      "start": 1833.8,
+      "duration": 3.36,
+      "text": "material that they can verify the winners and losers and there's a single"
+    },
+    {
+      "start": 1837.16,
+      "duration": 3.2,
+      "text": "transaction so there's kind of like an instantiation transaction to set up the"
+    },
+    {
+      "start": 1840.36,
+      "duration": 3.6,
+      "text": "lottery and then a payout of the winners as they unblind"
+    },
+    {
+      "start": 1843.96,
+      "duration": 2.64,
+      "text": "but you don't actually have to store the entire state of the lottery and"
+    },
+    {
+      "start": 1846.6,
+      "duration": 3.6,
+      "text": "everybody's individual commitment of their lottery numbers on chain"
+    },
+    {
+      "start": 1850.2,
+      "duration": 2.64,
+      "text": "where else you get 10 million transactions every week"
+    },
+    {
+      "start": 1852.84,
+      "duration": 3.68,
+      "text": "just from that one use case so this is what we mean when we say we need to have"
+    },
+    {
+      "start": 1856.52,
+      "duration": 3.6,
+      "text": "like a strong meta-blot chain game and again the good news is that"
+    },
+    {
+      "start": 1860.12,
+      "duration": 3.68,
+      "text": "is deeply connected to a field of computer science that is"
+    },
+    {
+      "start": 1863.8,
+      "duration": 3.84,
+      "text": "quite accessible to our research groups in the in the Cardano area that's that"
+    },
+    {
+      "start": 1867.64,
+      "duration": 3.12,
+      "text": "that's verified computation and programming language theory"
+    },
+    {
+      "start": 1870.76,
+      "duration": 2.96,
+      "text": "something that's been thought about for a very long time and there's some"
+    },
+    {
+      "start": 1873.72,
+      "duration": 3.52,
+      "text": "wonderful scientists that are floating around in the in the ios circles in the"
+    },
+    {
+      "start": 1877.24,
+      "duration": 3.84,
+      "text": "extended family at places like University of Edinburgh and CMU and"
+    },
+    {
+      "start": 1881.08,
+      "duration": 4.32,
+      "text": "Stanford where this is all they've studied for decades and so it puts us in a very"
+    },
+    {
+      "start": 1885.4,
+      "duration": 3.76,
+      "text": "uniquely good position to kind of think around as an ecosystem"
+    },
+    {
+      "start": 1889.16,
+      "duration": 3.92,
+      "text": "what are the best bets that we need to take and which ones have already"
+    },
+    {
+      "start": 1893.08,
+      "duration": 3.44,
+      "text": "kind of solidified a little bit in the standards world that we now need to"
+    },
+    {
+      "start": 1896.52,
+      "duration": 4.8,
+      "text": "import and bring into Cardano and what's nice about midnight is that"
+    },
+    {
+      "start": 1901.32,
+      "duration": 4.08,
+      "text": "it's already forcing that conversation real time very quickly"
+    },
+    {
+      "start": 1905.4,
+      "duration": 4.8,
+      "text": "for example Plutus v3 is adding bls support to Cardano which is"
+    },
+    {
+      "start": 1910.2,
+      "duration": 3.28,
+      "text": "a wonderful primitive if you're actually going to translate a lot of these proofs"
+    },
+    {
+      "start": 1913.48,
+      "duration": 3.68,
+      "text": "and bring them into the Cardano ecosystem the a-kentine is already talking about"
+    },
+    {
+      "start": 1917.16,
+      "duration": 3.36,
+      "text": "how to connect such things to their language and make it easy for developers"
+    },
+    {
+      "start": 1920.52,
+      "duration": 3.04,
+      "text": "to use and midnight brings even significantly more"
+    },
+    {
+      "start": 1923.56,
+      "duration": 2.88,
+      "text": "sophisticated stack which is basically going to be"
+    },
+    {
+      "start": 1926.44,
+      "duration": 4.64,
+      "text": "callable on demand for developers and the language to access that is in"
+    },
+    {
+      "start": 1931.08,
+      "duration": 2.88,
+      "text": "TypeScript which then allows people like Pymo to"
+    },
+    {
+      "start": 1933.96,
+      "duration": 3.52,
+      "text": "build on top of that and make it even easier for game developers to use"
+    },
+    {
+      "start": 1937.48,
+      "duration": 3.44,
+      "text": "and more turnkey to use and that abstraction can be"
+    },
+    {
+      "start": 1940.92,
+      "duration": 3.36,
+      "text": "sold not just to the Cardano ecosystem but actually in a cross-block chain"
+    },
+    {
+      "start": 1944.28,
+      "duration": 3.84,
+      "text": "basis so potentially to Ethereum developers and Polkadot"
+    },
+    {
+      "start": 1948.12,
+      "duration": 4.08,
+      "text": "developers and Solana developers which means they're bringing volume"
+    },
+    {
+      "start": 1952.2,
+      "duration": 3.84,
+      "text": "through the entire system and so even though they stay in their own ecosystem"
+    },
+    {
+      "start": 1956.04,
+      "duration": 4.16,
+      "text": "that creates use case and utility for the Cardano ecosystem as a whole"
+    },
+    {
+      "start": 1960.2,
+      "duration": 4.56,
+      "text": "and it allows that platform not to have to take bets like who's going to be a"
+    },
+    {
+      "start": 1964.76,
+      "duration": 4.0,
+      "text": "winner or a loser so it's a very fertile area and it's very cool area and it's"
+    },
+    {
+      "start": 1968.76,
+      "duration": 4.88,
+      "text": "one that I enjoy more than any other because it's like magic where it works"
+    },
+    {
+      "start": 1973.64,
+      "duration": 3.68,
+      "text": "when you you have a proof about something quite large and the proof grows"
+    },
+    {
+      "start": 1977.32,
+      "duration": 3.36,
+      "text": "logarithmically or it's constant to that thing you could have a situation"
+    },
+    {
+      "start": 1980.68,
+      "duration": 4.08,
+      "text": "where something could be gargantuan like terabytes to petabytes in size with"
+    },
+    {
+      "start": 1984.76,
+      "duration": 3.6,
+      "text": "lots of stuff going on and you had this small thing that's"
+    },
+    {
+      "start": 1988.36,
+      "duration": 3.12,
+      "text": "kilobytes large and you just show it you're like oh yeah"
+    },
+    {
+      "start": 1991.48,
+      "duration": 4.48,
+      "text": "yeah that that's real and that happened it just doesn't seem like it should work"
+    },
+    {
+      "start": 1995.96,
+      "duration": 5.04,
+      "text": "it seems like it's a cheat code for reality but somehow magic moon math gets"
+    },
+    {
+      "start": 2001.0,
+      "duration": 3.44,
+      "text": "us there and we've been able as an ecosystem and the"
+    },
+    {
+      "start": 2004.44,
+      "duration": 3.76,
+      "text": "cryptocurrency ecosystem to figure out how to use these very remarkable mathematical"
+    },
+    {
+      "start": 2008.2,
+      "duration": 4.0,
+      "text": "primitives in this particular way and where and when they work they just"
+    },
+    {
+      "start": 2012.2,
+      "duration": 4.32,
+      "text": "simplify everything and they massively reduce your operating cost as a"
+    },
+    {
+      "start": 2016.52,
+      "duration": 4.56,
+      "text": "game developer so that you don't have to have a huge load"
+    },
+    {
+      "start": 2021.08,
+      "duration": 5.68,
+      "text": "and high transaction fees and other things to be able to service millions of users"
+    },
+    {
+      "start": 2026.76,
+      "duration": 2.88,
+      "text": "yeah we're definitely super interested in using mithrael we're definitely"
+    },
+    {
+      "start": 2029.64,
+      "duration": 2.72,
+      "text": "going to be looking into this but also as you alluded to like a lot of the"
+    },
+    {
+      "start": 2032.36,
+      "duration": 2.48,
+      "text": "gold prime engines to try and make all these"
+    },
+    {
+      "start": 2034.84,
+      "duration": 4.64,
+      "text": "applications as easy to use as possible and that's easy to develop as possible"
+    },
+    {
+      "start": 2039.48,
+      "duration": 2.8,
+      "text": "and so to accomplish this prime engine actually allows you to"
+    },
+    {
+      "start": 2042.28,
+      "duration": 2.32,
+      "text": "write your fully decentralized games all in"
+    },
+    {
+      "start": 2044.68,
+      "duration": 3.52,
+      "text": "TypeScript so you don't have to go write any slidier or write any"
+    },
+    {
+      "start": 2048.2,
+      "duration": 3.28,
+      "text": "eikon. The prime account comes with some eikon smart contracts and some"
+    },
+    {
+      "start": 2051.48,
+      "duration": 2.48,
+      "text": "slaysmart contracts built in that you can just leverage"
+    },
+    {
+      "start": 2053.96,
+      "duration": 3.2,
+      "text": "and we allow developers to just write a state machine we turn that state machine"
+    },
+    {
+      "start": 2057.16,
+      "duration": 3.44,
+      "text": "to an app specifically or two for their application and we already have stuff"
+    },
+    {
+      "start": 2060.6,
+      "duration": 3.12,
+      "text": "like account abstraction built in that supports cardano wallets and"
+    },
+    {
+      "start": 2063.72,
+      "duration": 3.52,
+      "text": "whole bunch of other stuff and so all these kinds of frameworks coming out to"
+    },
+    {
+      "start": 2067.24,
+      "duration": 4.72,
+      "text": "leverage mithrael and eikon and all these other platforms with TypeScript"
+    },
+    {
+      "start": 2071.96,
+      "duration": 4.32,
+      "text": "just keep making prime engine much easier to use and we have a lot of"
+    },
+    {
+      "start": 2076.28,
+      "duration": 3.52,
+      "text": "customization hooks so if there's a special eikon smart contract"
+    },
+    {
+      "start": 2079.8,
+      "duration": 3.6,
+      "text": "where special cardano made a data you want to get included inside your game"
+    },
+    {
+      "start": 2083.4,
+      "duration": 3.6,
+      "text": "prime engine has all the hooks required for you to come in and hook that in and"
+    },
+    {
+      "start": 2087.0,
+      "duration": 4.24,
+      "text": "build out your cool experience but another cool technology that i think will"
+    },
+    {
+      "start": 2091.24,
+      "duration": 4.16,
+      "text": "kind of hyper like but the hyperdrive is marlo so"
+    },
+    {
+      "start": 2095.4,
+      "duration": 2.48,
+      "text": "as i mentioned we have hooks for you to come in and"
+    },
+    {
+      "start": 2097.88,
+      "duration": 3.04,
+      "text": "adding your own slidier smart contract or your own eikon smart contract into"
+    },
+    {
+      "start": 2100.92,
+      "duration": 3.44,
+      "text": "your game but realistically a lot of game developers are not"
+    },
+    {
+      "start": 2104.36,
+      "duration": 3.92,
+      "text": "eikon developers and they're not um you know slitty developers and you ask them to"
+    },
+    {
+      "start": 2108.28,
+      "duration": 3.52,
+      "text": "write a contract most likely they're gonna get it wrong or it's gonna"
+    },
+    {
+      "start": 2111.8,
+      "duration": 4.0,
+      "text": "be outsourced and significantly increase the cost of their game development"
+    },
+    {
+      "start": 2115.8,
+      "duration": 3.68,
+      "text": "and one really cool tool to come in and solve this is marlo which is a way to"
+    },
+    {
+      "start": 2119.48,
+      "duration": 3.12,
+      "text": "write smart contracts that are compatible with cardano"
+    },
+    {
+      "start": 2122.6,
+      "duration": 2.56,
+      "text": "with a visual no-code editor so you can drag and drop"
+    },
+    {
+      "start": 2125.16,
+      "duration": 4.16,
+      "text": "box together and this makes doing stuff like betting protocols we can have like"
+    },
+    {
+      "start": 2129.4,
+      "duration": 3.44,
+      "text": "players putting money and then oracle comes in and pays the winner of the match"
+    },
+    {
+      "start": 2132.84,
+      "duration": 3.04,
+      "text": "makes building these kinds of use cases super super easy"
+    },
+    {
+      "start": 2135.88,
+      "duration": 2.96,
+      "text": "and with marlo when you write your application like this now you get a"
+    },
+    {
+      "start": 2138.84,
+      "duration": 2.4,
+      "text": "contract you also get a type script SDK for it"
+    },
+    {
+      "start": 2141.24,
+      "duration": 4.24,
+      "text": "generated for you which makes it super easy to compose the prime engine"
+    },
+    {
+      "start": 2145.48,
+      "duration": 2.96,
+      "text": "so we're currently in talks with the marlo team to see how we can integrate"
+    },
+    {
+      "start": 2148.44,
+      "duration": 3.12,
+      "text": "marlo for these kinds of gaming and web3 use cases"
+    },
+    {
+      "start": 2151.56,
+      "duration": 3.68,
+      "text": "with prime engine but we'd love to hear from charles about marlo and"
+    },
+    {
+      "start": 2155.24,
+      "duration": 3.04,
+      "text": "progress on that front"
+    },
+    {
+      "start": 2158.68,
+      "duration": 3.92,
+      "text": "marlo's at an inflection point and it's a great example of of what happens when"
+    },
+    {
+      "start": 2162.6,
+      "duration": 4.0,
+      "text": "you get to 1.0 and what does the community want to do with it"
+    },
+    {
+      "start": 2166.6,
+      "duration": 3.76,
+      "text": "so over this p.i. cycle what we're doing is we're getting everything tied it up"
+    },
+    {
+      "start": 2170.36,
+      "duration": 3.04,
+      "text": "cleaned up getting it ready to survive conway"
+    },
+    {
+      "start": 2173.4,
+      "duration": 2.88,
+      "text": "and then we're going to work with intersect in the community as a whole"
+    },
+    {
+      "start": 2176.28,
+      "duration": 3.28,
+      "text": "and they're going to kind of make a decision what that long-term road map is"
+    },
+    {
+      "start": 2179.56,
+      "duration": 3.52,
+      "text": "going to look like we built marlo for two reasons"
+    },
+    {
+      "start": 2183.16,
+      "duration": 4.24,
+      "text": "one we wanted to have a turn incomplete really turn key"
+    },
+    {
+      "start": 2187.4,
+      "duration": 4.0,
+      "text": "easy way to model financial transactions and flow"
+    },
+    {
+      "start": 2191.4,
+      "duration": 4.24,
+      "text": "because the that business logic is so critical to the vast majority of"
+    },
+    {
+      "start": 2195.64,
+      "duration": 3.44,
+      "text": "blockchain applications and it's oftentimes where you screw up"
+    },
+    {
+      "start": 2199.08,
+      "duration": 3.52,
+      "text": "and where the hacks happen where somebody who shouldn't be able to"
+    },
+    {
+      "start": 2202.6,
+      "duration": 3.12,
+      "text": "withdraw money or have an escalation privilege and spend money"
+    },
+    {
+      "start": 2205.72,
+      "duration": 4.08,
+      "text": "somehow does because of a re-entrancy bug or some flaw"
+    },
+    {
+      "start": 2209.8,
+      "duration": 4.48,
+      "text": "in the code and you can't discover it because these programs get too"
+    },
+    {
+      "start": 2214.28,
+      "duration": 3.6,
+      "text": "complicated by having it as a turning in complete language you can use a set"
+    },
+    {
+      "start": 2217.88,
+      "duration": 2.96,
+      "text": "solver and you're actually able to prove each"
+    },
+    {
+      "start": 2220.84,
+      "duration": 4.32,
+      "text": "execution thread is not going to create a problematic event"
+    },
+    {
+      "start": 2225.16,
+      "duration": 4.4,
+      "text": "so by paradoxically making it simpler you can actually build much more complex"
+    },
+    {
+      "start": 2229.56,
+      "duration": 4.08,
+      "text": "modular things and those things are very secure that was one dimension the"
+    },
+    {
+      "start": 2233.64,
+      "duration": 3.44,
+      "text": "other dimension is we wanted to show how to do a domain specific language on top"
+    },
+    {
+      "start": 2237.16,
+      "duration": 3.68,
+      "text": "of cardano because in practice what's going to happen"
+    },
+    {
+      "start": 2240.84,
+      "duration": 5.36,
+      "text": "is you're going to have lots of dsl's as things become more complicated"
+    },
+    {
+      "start": 2246.2,
+      "duration": 4.16,
+      "text": "so for example uh you know if you're doing a lot of database programming"
+    },
+    {
+      "start": 2250.36,
+      "duration": 2.72,
+      "text": "you could yes try to figure out gosh how do i"
+    },
+    {
+      "start": 2253.08,
+      "duration": 3.36,
+      "text": "fill every cell in this database or you can learn sequel"
+    },
+    {
+      "start": 2256.44,
+      "duration": 3.36,
+      "text": "and it basically has these built-in primitives to allow acid compliance to"
+    },
+    {
+      "start": 2259.8,
+      "duration": 3.76,
+      "text": "work and it's built from the ground up for relational databases and it's"
+    },
+    {
+      "start": 2263.56,
+      "duration": 3.2,
+      "text": "very simple to program a very complex thing regardless of"
+    },
+    {
+      "start": 2266.76,
+      "duration": 2.48,
+      "text": "what you're storing and how many tables you have"
+    },
+    {
+      "start": 2269.24,
+      "duration": 3.84,
+      "text": "or if you want to do presentation you have these presentation languages like"
+    },
+    {
+      "start": 2273.08,
+      "duration": 4.0,
+      "text": "css and html and yeah technically speaking in c++ you could"
+    },
+    {
+      "start": 2277.08,
+      "duration": 3.28,
+      "text": "kind of figure out how to hand code and write something for that"
+    },
+    {
+      "start": 2280.36,
+      "duration": 5.92,
+      "text": "but uh you need it's much much easier to use a domain specific language for"
+    },
+    {
+      "start": 2286.28,
+      "duration": 4.24,
+      "text": "that so what we wanted to do is build one domain specific language and use it"
+    },
+    {
+      "start": 2290.52,
+      "duration": 2.96,
+      "text": "as a case study for the cardano ecosystem as a"
+    },
+    {
+      "start": 2293.48,
+      "duration": 4.32,
+      "text": "whole for how people would uh would go about that"
+    },
+    {
+      "start": 2297.8,
+      "duration": 3.44,
+      "text": "uh so i think mission accomplished and it's going to be a lot of fun to see"
+    },
+    {
+      "start": 2301.24,
+      "duration": 4.88,
+      "text": "what intersect does with that uh that 1.0 and uh where they take it"
+    },
+    {
+      "start": 2306.12,
+      "duration": 4.64,
+      "text": "and uh also if there's going to be a goal to create more dsl's"
+    },
+    {
+      "start": 2310.76,
+      "duration": 4.16,
+      "text": "or is the goal to make the existing general purpose programming languages"
+    },
+    {
+      "start": 2314.92,
+      "duration": 2.96,
+      "text": "a little stronger you know from ios viewpoint"
+    },
+    {
+      "start": 2317.88,
+      "duration": 3.52,
+      "text": "you know in the in the coming months and years there's going to be a big focus"
+    },
+    {
+      "start": 2321.4,
+      "duration": 3.6,
+      "text": "on improving the efficiency of upc on type plutus core"
+    },
+    {
+      "start": 2325.0,
+      "duration": 5.68,
+      "text": "and there's going to be um a we lead and we follow type strategy"
+    },
+    {
+      "start": 2330.68,
+      "duration": 3.68,
+      "text": "so where we lead is on certification and plutus tx"
+    },
+    {
+      "start": 2334.36,
+      "duration": 3.52,
+      "text": "which is the surface language and the surface tooling for plutus"
+    },
+    {
+      "start": 2337.88,
+      "duration": 2.8,
+      "text": "um and making that a high assurance programming language"
+    },
+    {
+      "start": 2340.68,
+      "duration": 4.08,
+      "text": "so that you can write really really mission critical applications like"
+    },
+    {
+      "start": 2344.76,
+      "duration": 3.84,
+      "text": "bridges and other things where they traditionally get hacked all the time"
+    },
+    {
+      "start": 2348.6,
+      "duration": 3.68,
+      "text": "and create catastrophic harm to an ecosystem when they fail"
+    },
+    {
+      "start": 2352.28,
+      "duration": 4.08,
+      "text": "then there's two we'd like to follow in um one we'd like to actually"
+    },
+    {
+      "start": 2356.36,
+      "duration": 5.04,
+      "text": "commit full-time engineers to be part of the iCan open source project"
+    },
+    {
+      "start": 2361.4,
+      "duration": 3.76,
+      "text": "and basically just follow their lead so whatever their roadmap happens to be"
+    },
+    {
+      "start": 2365.16,
+      "duration": 3.36,
+      "text": "we're contributing development resources to take care of that"
+    },
+    {
+      "start": 2368.52,
+      "duration": 4.56,
+      "text": "and then on the other side we really need a web native web oriented language"
+    },
+    {
+      "start": 2373.08,
+      "duration": 4.4,
+      "text": "that uh most everyday developers are familiar with for that type of scripting"
+    },
+    {
+      "start": 2377.48,
+      "duration": 4.24,
+      "text": "so it'd be very nice to leverage what was one of cattle's purposers a plutus"
+    },
+    {
+      "start": 2381.72,
+      "duration": 3.92,
+      "text": "type script project but also compact was designed to look a lot like"
+    },
+    {
+      "start": 2385.64,
+      "duration": 3.28,
+      "text": "type script as well and kind of discuss around how we can"
+    },
+    {
+      "start": 2388.92,
+      "duration": 2.88,
+      "text": "support and put some full-time engineers there"
+    },
+    {
+      "start": 2391.8,
+      "duration": 3.52,
+      "text": "that's where i'd like to spend a big chunk of our time"
+    },
+    {
+      "start": 2395.32,
+      "duration": 3.12,
+      "text": "and then what i'd like to do is see an ecosystem of dsl's"
+    },
+    {
+      "start": 2398.44,
+      "duration": 4.32,
+      "text": "start materializing based upon whether they get adopted or not"
+    },
+    {
+      "start": 2402.76,
+      "duration": 4.64,
+      "text": "so marlow is kind of at that inflection point where the community has to decide"
+    },
+    {
+      "start": 2407.4,
+      "duration": 4.48,
+      "text": "what they want to do with it and um and whether to adopt it and if it gets"
+    },
+    {
+      "start": 2411.88,
+      "duration": 4.4,
+      "text": "pulled in it's very easy through intersect for marlow to continue growing in"
+    },
+    {
+      "start": 2416.28,
+      "duration": 3.28,
+      "text": "versions and doing things but already as a version one"
+    },
+    {
+      "start": 2419.56,
+      "duration": 3.6,
+      "text": "you know as we get to that it's already capable of doing the things that it was"
+    },
+    {
+      "start": 2423.16,
+      "duration": 3.84,
+      "text": "intended to do and it's going to be useful for quite some time"
+    },
+    {
+      "start": 2427.0,
+      "duration": 3.12,
+      "text": "for that use case but then there's a question of how much further you want"
+    },
+    {
+      "start": 2430.12,
+      "duration": 3.12,
+      "text": "to go for example there were some discussions about"
+    },
+    {
+      "start": 2433.24,
+      "duration": 4.56,
+      "text": "could marlow be ported to other ecosystems like the theorem for example"
+    },
+    {
+      "start": 2437.8,
+      "duration": 4.4,
+      "text": "and become kind of a lingua franca for financial transaction modeling"
+    },
+    {
+      "start": 2442.2,
+      "duration": 3.92,
+      "text": "inside the ecos are not only our ecosystem but multiple ecosystems"
+    },
+    {
+      "start": 2446.12,
+      "duration": 3.44,
+      "text": "another example of being proving the tooling around marlow"
+    },
+    {
+      "start": 2449.56,
+      "duration": 3.52,
+      "text": "and extending it so that ai has an easier time reasoning and building these"
+    },
+    {
+      "start": 2453.08,
+      "duration": 3.2,
+      "text": "because it's a turning complete language llms"
+    },
+    {
+      "start": 2456.28,
+      "duration": 4.16,
+      "text": "actually can really do some great work and could potentially be pull in some"
+    },
+    {
+      "start": 2460.44,
+      "duration": 4.16,
+      "text": "of these things like co-pilot in via visual studio or other"
+    },
+    {
+      "start": 2464.6,
+      "duration": 3.92,
+      "text": "frameworks into the marlow dev workflow and you kind of co-develop a marlow"
+    },
+    {
+      "start": 2468.52,
+      "duration": 3.52,
+      "text": "contract with ai so these are some of the discussions that will be in the"
+    },
+    {
+      "start": 2472.04,
+      "duration": 2.72,
+      "text": "budget in the road map committees that intersect"
+    },
+    {
+      "start": 2474.76,
+      "duration": 4.4,
+      "text": "and it's an example of a project where you know you kind of get it to a stopping"
+    },
+    {
+      "start": 2479.16,
+      "duration": 2.56,
+      "text": "point and you ask it's much the same with hydras hydras"
+    },
+    {
+      "start": 2481.72,
+      "duration": 3.76,
+      "text": "approaches version one you know there's probably another i'd say six to nine"
+    },
+    {
+      "start": 2485.48,
+      "duration": 3.28,
+      "text": "months of hardcore work for incremental commit and de-commit a lot of"
+    },
+    {
+      "start": 2488.76,
+      "duration": 3.92,
+      "text": "use cases and applications but there's a very fertile ecosystem that is formed"
+    },
+    {
+      "start": 2492.68,
+      "duration": 3.68,
+      "text": "around a hydras and even community implementations that are starting to"
+    },
+    {
+      "start": 2496.36,
+      "duration": 2.24,
+      "text": "form around it but then there's some open questions of"
+    },
+    {
+      "start": 2498.6,
+      "duration": 3.28,
+      "text": "well where do we go from there because the original paper has been implemented"
+    },
+    {
+      "start": 2501.88,
+      "duration": 4.16,
+      "text": "well you can do a head-to-head protocol you can do a head-to-tail"
+    },
+    {
+      "start": 2506.04,
+      "duration": 3.6,
+      "text": "you could do all kinds of optimizations to make it super efficient payment"
+    },
+    {
+      "start": 2509.64,
+      "duration": 3.76,
+      "text": "channels you can pull quantum computing artifacts in like with the one-shot"
+    },
+    {
+      "start": 2513.4,
+      "duration": 3.68,
+      "text": "signatures concept and you can do really amazing things there"
+    },
+    {
+      "start": 2517.08,
+      "duration": 4.0,
+      "text": "but the community really needs to discuss okay what are the priorities after we"
+    },
+    {
+      "start": 2521.08,
+      "duration": 6.0,
+      "text": "we get past 1.0 so i tend to look at it in in that dimension"
+    },
+    {
+      "start": 2527.08,
+      "duration": 3.36,
+      "text": "and then i say okay what is the main effort that we need to do as core"
+    },
+    {
+      "start": 2530.44,
+      "duration": 3.28,
+      "text": "infrastructure providers well there we have to make sure we have"
+    },
+    {
+      "start": 2533.72,
+      "duration": 3.84,
+      "text": "different paths for developers and so a general-purpose programming language"
+    },
+    {
+      "start": 2537.56,
+      "duration": 3.44,
+      "text": "like i can makes a lot of sense for your everyday developer who wants to"
+    },
+    {
+      "start": 2541.0,
+      "duration": 3.52,
+      "text": "write real applications and it looks a lot like Ross"
+    },
+    {
+      "start": 2544.52,
+      "duration": 3.36,
+      "text": "and then you have something for your native web developer who wants to"
+    },
+    {
+      "start": 2547.88,
+      "duration": 2.64,
+      "text": "embed these types of things in those types of experiences"
+    },
+    {
+      "start": 2550.52,
+      "duration": 3.84,
+      "text": "so that needs to look a lot like a type script and then you have something for"
+    },
+    {
+      "start": 2554.36,
+      "duration": 3.92,
+      "text": "a hardcore engineer somebody who's been doing this for a long time"
+    },
+    {
+      "start": 2558.28,
+      "duration": 4.32,
+      "text": "who's not tasked with adoption he's not trying to say god how how do i get this"
+    },
+    {
+      "start": 2562.6,
+      "duration": 3.68,
+      "text": "out in market as soon as possible he's more worried about risk"
+    },
+    {
+      "start": 2566.28,
+      "duration": 2.88,
+      "text": "you know if you're microsoft you're not really thinking about adoption you"
+    },
+    {
+      "start": 2569.16,
+      "duration": 3.28,
+      "text": "have three billion customers you just want to make sure your three billion"
+    },
+    {
+      "start": 2572.44,
+      "duration": 3.52,
+      "text": "customers aren't defrauded or hacked or they lose their data"
+    },
+    {
+      "start": 2575.96,
+      "duration": 5.36,
+      "text": "so your your key driver is not is not rapid prototyping and debt productivity"
+    },
+    {
+      "start": 2581.32,
+      "duration": 4.24,
+      "text": "your key driver is safety and assurance so to me it's very important we have"
+    },
+    {
+      "start": 2585.56,
+      "duration": 3.36,
+      "text": "those three pipelines and then we have the ability to extend those pipelines"
+    },
+    {
+      "start": 2588.92,
+      "duration": 4.8,
+      "text": "with dsl's and then the community can kind of decide"
+    },
+    {
+      "start": 2593.72,
+      "duration": 3.76,
+      "text": "which dsl's are useful they like and other dsl's"
+    },
+    {
+      "start": 2597.48,
+      "duration": 4.32,
+      "text": "kind of fade away over time another example of a dsl that's"
+    },
+    {
+      "start": 2601.8,
+      "duration": 4.96,
+      "text": "horizontal is the idea of a legal dsl the ethereum community has been"
+    },
+    {
+      "start": 2606.76,
+      "duration": 3.2,
+      "text": "exploring this very closely was a concept called open law"
+    },
+    {
+      "start": 2609.96,
+      "duration": 3.2,
+      "text": "where you actually can write in a domain specific language something"
+    },
+    {
+      "start": 2613.16,
+      "duration": 4.96,
+      "text": "that has a dual purpose it acts as a legal contract that could be enforceable"
+    },
+    {
+      "start": 2618.12,
+      "duration": 3.68,
+      "text": "in a court of law but then also it gives machine"
+    },
+    {
+      "start": 2621.8,
+      "duration": 3.92,
+      "text": "understandable so a smart contract can operate on that"
+    },
+    {
+      "start": 2625.72,
+      "duration": 3.12,
+      "text": "so you know if you're a game developer going back to that"
+    },
+    {
+      "start": 2628.84,
+      "duration": 2.56,
+      "text": "how do people sign your end user license agreement"
+    },
+    {
+      "start": 2631.4,
+      "duration": 3.76,
+      "text": "how do people agree to abide by the arbitration of the game"
+    },
+    {
+      "start": 2635.16,
+      "duration": 3.68,
+      "text": "especially if it's like a game of chance but value flows like gambling or these"
+    },
+    {
+      "start": 2638.84,
+      "duration": 3.28,
+      "text": "types of things how do you get legal contracts for the"
+    },
+    {
+      "start": 2642.12,
+      "duration": 4.32,
+      "text": "asset transfers like when you mince an nft how do you get make sure that people"
+    },
+    {
+      "start": 2646.44,
+      "duration": 3.76,
+      "text": "understand maybe they have a royalty free access to that nft but they don't want"
+    },
+    {
+      "start": 2650.2,
+      "duration": 4.16,
+      "text": "loan the underlying intellectual property you could write this by hand or"
+    },
+    {
+      "start": 2654.36,
+      "duration": 2.64,
+      "text": "you can even get a lawyer to do that you have a digital signature"
+    },
+    {
+      "start": 2657.0,
+      "duration": 3.68,
+      "text": "or maybe we have a legal dsl that's capable of doing these things"
+    },
+    {
+      "start": 2660.68,
+      "duration": 3.52,
+      "text": "so the point of marla was to open up that capability and show"
+    },
+    {
+      "start": 2664.2,
+      "duration": 2.64,
+      "text": "how we could do that in the cardano ecosystem"
+    },
+    {
+      "start": 2666.84,
+      "duration": 2.88,
+      "text": "in general and then the community is going to have to decide"
+    },
+    {
+      "start": 2669.72,
+      "duration": 4.72,
+      "text": "you know how aggressive it wants to be on the dsl side of things"
+    },
+    {
+      "start": 2674.44,
+      "duration": 3.92,
+      "text": "it's the same when you look at the graph it's the same when you look at"
+    },
+    {
+      "start": 2678.36,
+      "duration": 4.96,
+      "text": "you know any business domain you can always write a dsl to represent these"
+    },
+    {
+      "start": 2683.32,
+      "duration": 3.92,
+      "text": "things and marla was really a special project for five years to"
+    },
+    {
+      "start": 2687.24,
+      "duration": 4.72,
+      "text": "figure out how to do that in an optimal way in the finance world"
+    },
+    {
+      "start": 2693.08,
+      "duration": 2.32,
+      "text": "yeah and i've been looking at the marlo video"
+    },
+    {
+      "start": 2695.4,
+      "duration": 2.64,
+      "text": "folks have been putting on youtube and they're really good and i'm super"
+    },
+    {
+      "start": 2698.04,
+      "duration": 2.48,
+      "text": "excited about seeing how we can do it this to make"
+    },
+    {
+      "start": 2700.52,
+      "duration": 3.76,
+      "text": "developing some of these core contracts as easy as possible so that"
+    },
+    {
+      "start": 2704.28,
+      "duration": 4.32,
+      "text": "developers using pima can of course go down to i can this lydia they want to"
+    },
+    {
+      "start": 2708.6,
+      "duration": 3.04,
+      "text": "but if they want to just write something easy they have tools like marlo or"
+    },
+    {
+      "start": 2711.64,
+      "duration": 2.4,
+      "text": "some of these other dsl's you're talking about to just"
+    },
+    {
+      "start": 2714.04,
+      "duration": 3.76,
+      "text": "get something out the door as fast and as safe as possible"
+    },
+    {
+      "start": 2717.8,
+      "duration": 3.2,
+      "text": "um speaking of which if you are interested in this kind of work we're doing"
+    },
+    {
+      "start": 2721.0,
+      "duration": 2.88,
+      "text": "be sure to follow the pima studies account it's up here as one of the"
+    },
+    {
+      "start": 2723.88,
+      "duration": 3.52,
+      "text": "speakers and we'll be you know keeping the community up to date about all"
+    },
+    {
+      "start": 2727.4,
+      "duration": 2.08,
+      "text": "this work that we're doing to integrate all this kind of"
+    },
+    {
+      "start": 2729.48,
+      "duration": 2.72,
+      "text": "technology now one thing you mentioned as well"
+    },
+    {
+      "start": 2732.2,
+      "duration": 3.84,
+      "text": "charles is the concept of hydra and state tenolas and"
+    },
+    {
+      "start": 2736.04,
+      "duration": 3.52,
+      "text": "i know you folks are also working on a sateen tool kit"
+    },
+    {
+      "start": 2739.56,
+      "duration": 4.96,
+      "text": "it's like an sdk as well and you know from our our side of pima studios"
+    },
+    {
+      "start": 2744.52,
+      "duration": 4.32,
+      "text": "army focuses to try and leverage you know the car down a layer one and"
+    },
+    {
+      "start": 2748.84,
+      "duration": 3.36,
+      "text": "if you're in layer one and these kinds of well-known roots of trust as much as"
+    },
+    {
+      "start": 2752.2,
+      "duration": 2.72,
+      "text": "possible with our solution unless why we're"
+    },
+    {
+      "start": 2754.92,
+      "duration": 4.08,
+      "text": "investing so much time into you know things like zk and to things like"
+    },
+    {
+      "start": 2759.0,
+      "duration": 3.76,
+      "text": "car down neti support and you know all these other kinds of systems we're"
+    },
+    {
+      "start": 2762.76,
+      "duration": 2.72,
+      "text": "building but there are times when there is no"
+    },
+    {
+      "start": 2765.48,
+      "duration": 3.36,
+      "text": "other option but to go out and build a side chain or"
+    },
+    {
+      "start": 2768.84,
+      "duration": 3.12,
+      "text": "another kind of system for your application"
+    },
+    {
+      "start": 2771.96,
+      "duration": 4.4,
+      "text": "and so an example of that was the snex game that recently came out that this"
+    },
+    {
+      "start": 2776.36,
+      "duration": 3.68,
+      "text": "build using pimension leverages millimeter for that"
+    },
+    {
+      "start": 2780.04,
+      "duration": 2.88,
+      "text": "and you can still play with your cardano wallets you never"
+    },
+    {
+      "start": 2782.92,
+      "duration": 4.08,
+      "text": "have to download e-vam wallets and we build that through our rap smart contract"
+    },
+    {
+      "start": 2787.0,
+      "duration": 3.6,
+      "text": "support for millimeter that allows a calling even smart contracts directly"
+    },
+    {
+      "start": 2790.6,
+      "duration": 3.76,
+      "text": "from cardano wallets so from a cardano user perspective"
+    },
+    {
+      "start": 2794.36,
+      "duration": 2.96,
+      "text": "still feels like a native cardano experience you're using your non-mew wallet or"
+    },
+    {
+      "start": 2797.32,
+      "duration": 3.28,
+      "text": "lace or whatever it may be and you never have to"
+    },
+    {
+      "start": 2800.6,
+      "duration": 2.88,
+      "text": "leave that wall to still connect with e-vam daps"
+    },
+    {
+      "start": 2803.48,
+      "duration": 3.68,
+      "text": "and you know we've been spending a lot of time on the contractions to enable this"
+    },
+    {
+      "start": 2807.16,
+      "duration": 3.76,
+      "text": "not just on the millimeter side and e-vam side but also on pim engine side so"
+    },
+    {
+      "start": 2810.92,
+      "duration": 4.08,
+      "text": "pim engine also supports using you know these kinds of crossing games all"
+    },
+    {
+      "start": 2815.0,
+      "duration": 3.12,
+      "text": "with the same cardano wallet so i'd love to hear"
+    },
+    {
+      "start": 2818.12,
+      "duration": 4.32,
+      "text": "what you folks even working on the kind of side chain side as well as"
+    },
+    {
+      "start": 2822.44,
+      "duration": 3.52,
+      "text": "you know you mentioned hydro as well and you also mentioned that the next hard"
+    },
+    {
+      "start": 2825.96,
+      "duration": 3.84,
+      "text": "work for cardano there's the um gLS precompiles"
+    },
+    {
+      "start": 2829.8,
+      "duration": 3.6,
+      "text": "and some bitwise primitive precompiles that should be added that help"
+    },
+    {
+      "start": 2833.4,
+      "duration": 2.8,
+      "text": "you know making these kinds of other networks that connect with cardinals"
+    },
+    {
+      "start": 2836.2,
+      "duration": 3.12,
+      "text": "love to hear your thoughts around that as well"
+    },
+    {
+      "start": 2839.32,
+      "duration": 4.88,
+      "text": "that's a great question and the such a framework is is quite evolved because"
+    },
+    {
+      "start": 2844.2,
+      "duration": 3.12,
+      "text": "it's nice to start from somewhere and you know the polka dot community did"
+    },
+    {
+      "start": 2847.32,
+      "duration": 2.4,
+      "text": "such a great job with parity substrate and"
+    },
+    {
+      "start": 2849.72,
+      "duration": 3.6,
+      "text": "i don't think they get enough credit uh they're they're engineers at heart"
+    },
+    {
+      "start": 2853.32,
+      "duration": 3.04,
+      "text": "and they're very smart people and they've always been"
+    },
+    {
+      "start": 2856.36,
+      "duration": 4.48,
+      "text": "very easy to talk to and work with and uh you know we've had a frenemy style"
+    },
+    {
+      "start": 2860.84,
+      "duration": 4.8,
+      "text": "relationship where uh you know we're rivals from a perspective of ecosystems"
+    },
+    {
+      "start": 2865.64,
+      "duration": 4.0,
+      "text": "at times but we're friends in that they're real engineers and real engineers"
+    },
+    {
+      "start": 2869.64,
+      "duration": 3.28,
+      "text": "like real engineers it's very easy to talk to them in those circles"
+    },
+    {
+      "start": 2872.92,
+      "duration": 2.96,
+      "text": "so we started with substrate we started talking about what makes a really good"
+    },
+    {
+      "start": 2875.88,
+      "duration": 3.04,
+      "text": "framework and and we're learning as we go"
+    },
+    {
+      "start": 2878.92,
+      "duration": 4.8,
+      "text": "because we did mamba and uh we also were doing midnight and in the process of"
+    },
+    {
+      "start": 2883.72,
+      "duration": 2.8,
+      "text": "doing that we're learning an enormous amount of stuff about"
+    },
+    {
+      "start": 2886.52,
+      "duration": 5.04,
+      "text": "what in addition to what where where uh substrate started we need to add"
+    },
+    {
+      "start": 2891.56,
+      "duration": 2.64,
+      "text": "to have a good framework for a partner chain"
+    },
+    {
+      "start": 2894.2,
+      "duration": 3.76,
+      "text": "uh and so uh right now where the team is at is that they're they're"
+    },
+    {
+      "start": 2897.96,
+      "duration": 3.68,
+      "text": "adding layer after layer of new features and functionality"
+    },
+    {
+      "start": 2901.64,
+      "duration": 3.84,
+      "text": "and at the end of the day hundreds of thousands of new lines of code will be"
+    },
+    {
+      "start": 2905.48,
+      "duration": 4.0,
+      "text": "written so it would be unfair to say the partner chain framework is substrate"
+    },
+    {
+      "start": 2909.48,
+      "duration": 2.8,
+      "text": "it's inspired by it but it's a very different product"
+    },
+    {
+      "start": 2912.28,
+      "duration": 4.24,
+      "text": "it has different notion of consensus it has a different notion of a network"
+    },
+    {
+      "start": 2916.52,
+      "duration": 3.92,
+      "text": "stack it has slightly different interfaces although it does have a notion of"
+    },
+    {
+      "start": 2920.44,
+      "duration": 4.8,
+      "text": "palettes in these types of things um and uh one of the hallmarks is this"
+    },
+    {
+      "start": 2925.24,
+      "duration": 3.68,
+      "text": "concept of multi-resource consensus you know so people say are they"
+    },
+    {
+      "start": 2928.92,
+      "duration": 3.52,
+      "text": "layer two's or these side chains what are they well they're kind of both"
+    },
+    {
+      "start": 2932.44,
+      "duration": 4.16,
+      "text": "because you have a situation where you're using multiple consensus algorithms"
+    },
+    {
+      "start": 2936.6,
+      "duration": 3.28,
+      "text": "at the same time some that are exogenous to your partner chain"
+    },
+    {
+      "start": 2939.88,
+      "duration": 3.36,
+      "text": "meaning they come from a different system this case cardinals root trust"
+    },
+    {
+      "start": 2943.24,
+      "duration": 3.6,
+      "text": "for the spos but then you also have the ability to"
+    },
+    {
+      "start": 2946.84,
+      "duration": 5.36,
+      "text": "graft on your own consensus algorithms that are related to your business logic"
+    },
+    {
+      "start": 2952.2,
+      "duration": 3.2,
+      "text": "why would you do that well let's say you're aiagon or let's say you're some"
+    },
+    {
+      "start": 2955.4,
+      "duration": 4.08,
+      "text": "storage service wouldn't you like to have some proof of storage or proof of"
+    },
+    {
+      "start": 2959.48,
+      "duration": 4.48,
+      "text": "space or proof of availability and incentivize that at the consensus level"
+    },
+    {
+      "start": 2963.96,
+      "duration": 3.68,
+      "text": "so that you actually create a mechanism where people mind with hard drives"
+    },
+    {
+      "start": 2967.64,
+      "duration": 4.08,
+      "text": "so you by just by having consensus in your system you end up getting petabytes of"
+    },
+    {
+      "start": 2971.72,
+      "duration": 3.52,
+      "text": "available storage for your system kind of like what file coin is thinking"
+    },
+    {
+      "start": 2975.24,
+      "duration": 4.24,
+      "text": "about in that direction they've been going well that that's exactly right but"
+    },
+    {
+      "start": 2979.48,
+      "duration": 3.2,
+      "text": "wouldn't it be nice to hybridize that with or force"
+    },
+    {
+      "start": 2982.68,
+      "duration": 3.92,
+      "text": "or a BFT protocol or other such things maybe when you're launching a system the"
+    },
+    {
+      "start": 2986.6,
+      "duration": 3.68,
+      "text": "system has regulatory requirements behind it where you have to maintain some"
+    },
+    {
+      "start": 2990.28,
+      "duration": 3.36,
+      "text": "degree of control over that for example when you look at things like world"
+    },
+    {
+      "start": 2993.64,
+      "duration": 4.8,
+      "text": "mobile they have regulation and licenses for"
+    },
+    {
+      "start": 2998.44,
+      "duration": 4.96,
+      "text": "spectrum and unfortunately the ITU and governments do not recognize blockchain"
+    },
+    {
+      "start": 3003.4,
+      "duration": 3.52,
+      "text": "so you can't have a situation where a blockchain is able to license its own"
+    },
+    {
+      "start": 3006.92,
+      "duration": 4.56,
+      "text": "spectrum so there's until law evolves this idea of a hybrid"
+    },
+    {
+      "start": 3011.48,
+      "duration": 3.84,
+      "text": "where you have some decentralized components of the ecosystem but then you"
+    },
+    {
+      "start": 3015.32,
+      "duration": 3.2,
+      "text": "have some other components that do require some custodians"
+    },
+    {
+      "start": 3018.52,
+      "duration": 3.92,
+      "text": "so it's not quite web 3 it's kind of still living that web 2.5 well if that's"
+    },
+    {
+      "start": 3022.44,
+      "duration": 3.68,
+      "text": "the case maybe you want to layer a permission protocol with a permissionless"
+    },
+    {
+      "start": 3026.12,
+      "duration": 3.92,
+      "text": "protocol so they kind of keep each other in check but you still as the operator"
+    },
+    {
+      "start": 3030.04,
+      "duration": 4.16,
+      "text": "have you know some say over how the system evolves and then you"
+    },
+    {
+      "start": 3034.2,
+      "duration": 4.0,
+      "text": "have a path to federation by having multiple operators federated that level"
+    },
+    {
+      "start": 3038.2,
+      "duration": 2.8,
+      "text": "so you create a heterogeneous management structure"
+    },
+    {
+      "start": 3041.0,
+      "duration": 4.72,
+      "text": "so this is really kind of the notion of where we're going with partner chains"
+    },
+    {
+      "start": 3045.72,
+      "duration": 4.16,
+      "text": "is is creating a framework where you have this flexibility"
+    },
+    {
+      "start": 3049.88,
+      "duration": 3.44,
+      "text": "you have a lot of modularity so you can put your own network and transaction"
+    },
+    {
+      "start": 3053.32,
+      "duration": 4.88,
+      "text": "logic in and you then also can decide how much you want to borrow from cardano"
+    },
+    {
+      "start": 3058.2,
+      "duration": 4.16,
+      "text": "and how much you want to build to spoke you know the other side of it is the"
+    },
+    {
+      "start": 3062.36,
+      "duration": 2.64,
+      "text": "two token model this is something that we've been innovating with"
+    },
+    {
+      "start": 3065.0,
+      "duration": 5.2,
+      "text": "midnight where you have one token live on cardano is a cardano native asset"
+    },
+    {
+      "start": 3070.2,
+      "duration": 5.12,
+      "text": "another token live on the partner chain as the fuel of the partner chain"
+    },
+    {
+      "start": 3075.32,
+      "duration": 4.24,
+      "text": "now the reason you separate these two is that you separate governance and ownership"
+    },
+    {
+      "start": 3079.56,
+      "duration": 4.88,
+      "text": "and oversight from consumption which means you can have different"
+    },
+    {
+      "start": 3084.44,
+      "duration": 3.36,
+      "text": "monetary policies for your governance and oversight from your"
+    },
+    {
+      "start": 3087.8,
+      "duration": 2.88,
+      "text": "consumption and that means you can start working around"
+    },
+    {
+      "start": 3090.68,
+      "duration": 3.44,
+      "text": "trying to create predictable pricing because when you have a partner chain it's"
+    },
+    {
+      "start": 3094.12,
+      "duration": 3.04,
+      "text": "really a service layer you're offering something you're selling something"
+    },
+    {
+      "start": 3097.16,
+      "duration": 4.32,
+      "text": "whether it be privacy or storage or a decentralized social network or"
+    },
+    {
+      "start": 3101.48,
+      "duration": 4.24,
+      "text": "decentralized LLM or whatever that business domain happens to be"
+    },
+    {
+      "start": 3105.72,
+      "duration": 3.52,
+      "text": "well if you're selling something you don't want a situation where speculation"
+    },
+    {
+      "start": 3109.24,
+      "duration": 5.04,
+      "text": "rapidly changes the cost of the offering of that service that you're selling"
+    },
+    {
+      "start": 3114.28,
+      "duration": 3.92,
+      "text": "or otherwise how will you compete with traditional web 2 ventures"
+    },
+    {
+      "start": 3118.2,
+      "duration": 4.96,
+      "text": "so you need to have some mechanism where you can create predictability"
+    },
+    {
+      "start": 3123.16,
+      "duration": 4.8,
+      "text": "of the service offering for all parties involved and by having a by token model"
+    },
+    {
+      "start": 3127.96,
+      "duration": 4.32,
+      "text": "it allows you to do that and again having a framework that kind of makes that a"
+    },
+    {
+      "start": 3132.28,
+      "duration": 3.68,
+      "text": "little easier for you to do it really helps everybody along and it makes it"
+    },
+    {
+      "start": 3135.96,
+      "duration": 3.92,
+      "text": "pretty uniform and standard for people to experiment and launch these things so"
+    },
+    {
+      "start": 3139.88,
+      "duration": 3.12,
+      "text": "you know my definition of success is to have a great framework that's an open"
+    },
+    {
+      "start": 3143.0,
+      "duration": 3.52,
+      "text": "source project and it's got a lot of cool batteries included stuff"
+    },
+    {
+      "start": 3146.52,
+      "duration": 2.8,
+      "text": "and to see dozens of partner chains materialized"
+    },
+    {
+      "start": 3149.32,
+      "duration": 4.24,
+      "text": "and for then those partner chains to sell those services to Cardano applications"
+    },
+    {
+      "start": 3153.56,
+      "duration": 3.44,
+      "text": "and to the broader cryptocurrency ecosystem and sell them to Ethereum"
+    },
+    {
+      "start": 3157.0,
+      "duration": 4.0,
+      "text": "applications and Polkadot applications and our success is their success because"
+    },
+    {
+      "start": 3161.0,
+      "duration": 3.36,
+      "text": "ultimately it brings a lot of transaction volume and use and utility"
+    },
+    {
+      "start": 3164.36,
+      "duration": 4.48,
+      "text": "into the Cardano ecosystem as a whole"
+    },
+    {
+      "start": 3172.44,
+      "duration": 2.72,
+      "text": "yeah I got right down on many accounts so I'm speaking now on the"
+    },
+    {
+      "start": 3175.16,
+      "duration": 4.64,
+      "text": "panelist videos account so they have still me so special thanks for that yeah"
+    },
+    {
+      "start": 3179.8,
+      "duration": 5.68,
+      "text": "super excited about leveraging these kinds of frameworks as well and I think for us"
+    },
+    {
+      "start": 3185.48,
+      "duration": 5.04,
+      "text": "milk me that has been a great way to kind of build more kind of experiences"
+    },
+    {
+      "start": 3190.52,
+      "duration": 3.04,
+      "text": "that more flexible than what you get on the Cardano layer one while still"
+    },
+    {
+      "start": 3193.56,
+      "duration": 3.2,
+      "text": "retain the Cardano user base and still connecting everything together"
+    },
+    {
+      "start": 3196.76,
+      "duration": 3.28,
+      "text": "and super excited for the next generation that would do this site chain"
+    },
+    {
+      "start": 3200.04,
+      "duration": 3.92,
+      "text": "toolkit SDK that you folks are building to try and build cooler experiences"
+    },
+    {
+      "start": 3204.52,
+      "duration": 5.04,
+      "text": "now another key point to mention Pima engine is actually on GitHub it's fully"
+    },
+    {
+      "start": 3209.56,
+      "duration": 4.32,
+      "text": "available for anybody to use so as Charles mentions you know one of the key things that"
+    },
+    {
+      "start": 3213.88,
+      "duration": 3.36,
+      "text": "everybody here is trying to build is you know the systems that anybody can come in"
+    },
+    {
+      "start": 3217.24,
+      "duration": 4.0,
+      "text": "and contribute and build and talk to these systems and we're no different so if you look"
+    },
+    {
+      "start": 3221.24,
+      "duration": 4.72,
+      "text": "at a pin post right now you can see the Pima GitHub org if you're a developer"
+    },
+    {
+      "start": 3225.96,
+      "duration": 3.36,
+      "text": "and you've loved everything you heard in the space and want to contribute"
+    },
+    {
+      "start": 3229.4,
+      "duration": 4.64,
+      "text": "feel free to follow and start the GitHub account join our discord"
+    },
+    {
+      "start": 3234.04,
+      "duration": 2.88,
+      "text": "and all that kind of stuff to get involved in the development as well"
+    },
+    {
+      "start": 3237.96,
+      "duration": 4.8,
+      "text": "so lastly before we wrap up the space I do know that Charles of course you are working"
+    },
+    {
+      "start": 3242.76,
+      "duration": 3.92,
+      "text": "on a few different gaming endeavors including reflects and you've talked about"
+    },
+    {
+      "start": 3246.68,
+      "duration": 2.8,
+      "text": "legends of aller and these guys have other kinds of initiatives"
+    },
+    {
+      "start": 3249.48,
+      "duration": 3.6,
+      "text": "you have going on so maybe to wrap up the space you can talk about"
+    },
+    {
+      "start": 3253.08,
+      "duration": 2.8,
+      "text": "some of the work that you're doing in the space and then we can end on there"
+    },
+    {
+      "start": 3256.6,
+      "duration": 5.6,
+      "text": "yeah you know I love games and I love game development I kind of break my"
+    },
+    {
+      "start": 3262.2,
+      "duration": 6.8,
+      "text": "our game portfolio into three different buckets so one bucket is the bucket of"
+    },
+    {
+      "start": 3269.0,
+      "duration": 5.2,
+      "text": "modernizing and taking existing pieces of IP that and bringing them into the web"
+    },
+    {
+      "start": 3274.2,
+      "duration": 4.08,
+      "text": "or the three world and trying to find novel and new ways of doing that so for example"
+    },
+    {
+      "start": 3278.28,
+      "duration": 3.68,
+      "text": "reflect you look at their game portfolio they have things like Girl Fighter and I"
+    },
+    {
+      "start": 3282.04,
+      "duration": 5.44,
+      "text": "actually bought the IP for Descent which is an old interplay game and people really love that game"
+    },
+    {
+      "start": 3287.48,
+      "duration": 4.56,
+      "text": "I kind of grew up with it I know a lot of people did and so that's one dimension of the"
+    },
+    {
+      "start": 3292.04,
+      "duration": 4.8,
+      "text": "portfolio so you're not inventing completely new game mechanics you're taking nostalgic old ones and"
+    },
+    {
+      "start": 3296.84,
+      "duration": 3.68,
+      "text": "you're making them accessible now to a new generation of people"
+    },
+    {
+      "start": 3301.16,
+      "duration": 5.92,
+      "text": "the second thing I like is I'm a huge fan of computer RPGs and I think there's a huge space for"
+    },
+    {
+      "start": 3307.8,
+      "duration": 6.88,
+      "text": "your gods of war and your Baldars, Gates's and SkyRims and other things these big open world RPGs"
+    },
+    {
+      "start": 3315.56,
+      "duration": 5.36,
+      "text": "and there that's where Legends of Valor fits as a piece of IP but there are other ideas that we"
+    },
+    {
+      "start": 3320.92,
+      "duration": 4.88,
+      "text": "have as well and then the third thing I really love are experimental games where the point of"
+    },
+    {
+      "start": 3325.8,
+      "duration": 6.56,
+      "text": "the game is actually to talk around broad concepts that are not terribly accessible to everyday people"
+    },
+    {
+      "start": 3332.44,
+      "duration": 5.6,
+      "text": "so for example 5D chess is a super good example of that where you actually literally have a"
+    },
+    {
+      "start": 3338.04,
+      "duration": 4.64,
+      "text": "chess where you can send pieces back in time to earlier states of the game and then you can play"
+    },
+    {
+      "start": 3342.68,
+      "duration": 6.32,
+      "text": "multiple games at the same time in different time frames so it's just so trippy when you see it"
+    },
+    {
+      "start": 3349.0,
+      "duration": 5.68,
+      "text": "another example would be 4D minor where it's actually an enumeration of Minecraft in a four-dimensional"
+    },
+    {
+      "start": 3354.68,
+      "duration": 6.0,
+      "text": "world and you know like how does that work it's really crazy when you take a look at that"
+    },
+    {
+      "start": 3360.68,
+      "duration": 4.96,
+      "text": "mainstream examples of experimental games are things like Portal where you know people played"
+    },
+    {
+      "start": 3365.64,
+      "duration": 5.44,
+      "text": "that and suddenly you now have this additional dimension this Portal where it's not just a"
+    },
+    {
+      "start": 3371.08,
+      "duration": 4.8,
+      "text": "three-dimensional space you can kind of fold space with portals and you could create really"
+    },
+    {
+      "start": 3375.88,
+      "duration": 6.16,
+      "text": "unique and exciting puzzles there and and so our game portfolio kind of fits into one of those"
+    },
+    {
+      "start": 3382.04,
+      "duration": 7.68,
+      "text": "three buckets reflect focuses a lot on the first bucket the coalitions the partnerships the IP"
+    },
+    {
+      "start": 3389.72,
+      "duration": 5.84,
+      "text": "resurrection because that's a little safer and it's a little easier to reason around and also"
+    },
+    {
+      "start": 3395.56,
+      "duration": 5.68,
+      "text": "from a game developer viewpoint there's a lot of developers who grew up in the 90s and 2000s and"
+    },
+    {
+      "start": 3401.24,
+      "duration": 4.8,
+      "text": "they're really frustrated because they never got to fully realize the vision of the IP that they"
+    },
+    {
+      "start": 3406.04,
+      "duration": 5.04,
+      "text": "created at interplay or bio-wear or these other places so it's really easy to partner with those"
+    },
+    {
+      "start": 3411.08,
+      "duration": 4.88,
+      "text": "guys because you get to say hey would you like a do-over and they say yeah of course well I'd love"
+    },
+    {
+      "start": 3415.96,
+      "duration": 4.96,
+      "text": "to go pack and you know redo this thing that I did 20 years ago and make it a lot better and do"
+    },
+    {
+      "start": 3420.92,
+      "duration": 6.56,
+      "text": "and finish the unfinished business and then through partnerships and coalitions they then try to"
+    },
+    {
+      "start": 3427.48,
+      "duration": 5.76,
+      "text": "really focus on the business model of of web 3 gaming what I'm going to do is set up a bespoke"
+    },
+    {
+      "start": 3433.24,
+      "duration": 5.76,
+      "text": "entity to focus on the CRPG side and that's the entity that's going to create Legends of Valor"
+    },
+    {
+      "start": 3439.0,
+      "duration": 4.72,
+      "text": "I haven't done that yet because we got six companies we have right now that we're spinning out"
+    },
+    {
+      "start": 3443.72,
+      "duration": 5.04,
+      "text": "so we're way way too busy and Cardano obviously takes priority but you know somewhere in the"
+    },
+    {
+      "start": 3448.76,
+      "duration": 4.96,
+      "text": "horizon like three to five years I think we'll be able to get that started and then the experimental"
+    },
+    {
+      "start": 3453.72,
+      "duration": 5.28,
+      "text": "games what I try to do is I try to find some really cool ones and just reach out to them and say hey"
+    },
+    {
+      "start": 3459.0,
+      "duration": 5.68,
+      "text": "is there some way we can create a relationship and we can bring this IP into our broader ecosystem"
+    },
+    {
+      "start": 3464.68,
+      "duration": 4.8,
+      "text": "because you can actually look at the blockchain for example is additional spatial or temporal dimension"
+    },
+    {
+      "start": 3469.48,
+      "duration": 5.44,
+      "text": "you can look at the blockchain as an additional actor and it would be really cool to actually"
+    },
+    {
+      "start": 3474.92,
+      "duration": 6.48,
+      "text": "see where that can go and what you can do so that's mostly my interest and you know I grew up with"
+    },
+    {
+      "start": 3481.4,
+      "duration": 6.0,
+      "text": "computer games I grew up with old school Nintendo and Super Nintendo I never had an N64 I pivoted"
+    },
+    {
+      "start": 3487.4,
+      "duration": 5.68,
+      "text": "from the Super Nintendo and Sega Genesis to the computer games and never looked back but it's good"
+    },
+    {
+      "start": 3493.16,
+      "duration": 6.24,
+      "text": "to actually be able to produce some IP and my brother he's a doctor but he also for a long time"
+    },
+    {
+      "start": 3499.4,
+      "duration": 4.88,
+      "text": "actually ran a Nintendo repair company called Nintendo repair hut and he got so into it he"
+    },
+    {
+      "start": 3504.28,
+      "duration": 6.48,
+      "text": "actually was doing homebrew Nintendo games he custom fabricated with partners in China casings"
+    },
+    {
+      "start": 3510.76,
+      "duration": 3.92,
+      "text": "like remember the old Nintendo lid used to break all the time so he actually had injection"
+    },
+    {
+      "start": 3514.68,
+      "duration": 5.76,
+      "text": "molds created to replace and repair those or game cartridges these types of things so he's a"
+    },
+    {
+      "start": 3520.44,
+      "duration": 7.12,
+      "text": "huge fan of that retro homebrew game market which is still quite strong and we even started buying"
+    },
+    {
+      "start": 3527.56,
+      "duration": 5.28,
+      "text": "some of the old Nintendo games their IP like we own crystal miner for example which is a game"
+    },
+    {
+      "start": 3532.84,
+      "duration": 5.92,
+      "text": "we played as kids like every day it was such a fun game it would be a lot of fun to bring that"
+    },
+    {
+      "start": 3538.76,
+      "duration": 4.48,
+      "text": "in and I'd be I'll be honest with you the perfect place to bring that in would be in the browser"
+    },
+    {
+      "start": 3543.24,
+      "duration": 4.56,
+      "text": "and it would be a lot of fun to actually use Pima with that and have an NFT layer and"
+    },
+    {
+      "start": 3547.8,
+      "duration": 4.56,
+      "text": "other such things and distributed as a free game and have kind of a different model for that"
+    },
+    {
+      "start": 3552.36,
+      "duration": 5.28,
+      "text": "so we're definitely going to be consumers in some fashion of the of the things that you guys do and"
+    },
+    {
+      "start": 3557.64,
+      "duration": 4.48,
+      "text": "and then you're definitely consumers of some of the things that we do and I encourage everybody"
+    },
+    {
+      "start": 3562.12,
+      "duration": 5.04,
+      "text": "who's in the space to join intersect and to work with intersect where and when you can"
+    },
+    {
+      "start": 3568.04,
+      "duration": 4.48,
+      "text": "because it's where all those discussions are happening and how everybody's kind of"
+    },
+    {
+      "start": 3572.52,
+      "duration": 4.48,
+      "text": "pulling together and and we're together trying to figure out one roadmap to make"
+    },
+    {
+      "start": 3577.0,
+      "duration": 5.44,
+      "text": "the Cardano ecosystem the best ecosystem in the world to build on and the best ecosystem to do business"
+    },
+    {
+      "start": 3582.44,
+      "duration": 2.24,
+      "text": "then."
+    },
+    {
+      "start": 3586.28,
+      "duration": 3.76,
+      "text": "All right."
+    },
+    {
+      "start": 3597.24,
+      "duration": 1.76,
+      "text": "You guys still there or do we rug?"
+    },
+    {
+      "start": 3599.0,
+      "duration": 5.12,
+      "text": "Ah sorry my bad. Yeah thanks for that it's really awesome and so as a reminder for anybody who"
+    },
+    {
+      "start": 3604.12,
+      "duration": 3.92,
+      "text": "wants to follow along you can follow the Pima studio's Twitter account here you can find our"
+    },
+    {
+      "start": 3608.04,
+      "duration": 4.24,
+      "text": "GitHub above if you want to contribute to the code you can join the Discord if you want to be involved"
+    },
+    {
+      "start": 3612.28,
+      "duration": 5.68,
+      "text": "in the community. We also have our own RPG game called Turochi that we're hoping to get"
+    },
+    {
+      "start": 3617.96,
+      "duration": 5.2,
+      "text": "released on meanness on February 15th so if you like to try out these decentralized games see what"
+    },
+    {
+      "start": 3623.16,
+      "duration": 4.56,
+      "text": "the user experience is like potentially even contribute to the game yourself because it'll all be on a"
+    },
+    {
+      "start": 3627.72,
+      "duration": 5.12,
+      "text": "GitHub definitely join the community if this is a great time to be involved in Pima and decentralized"
+    },
+    {
+      "start": 3632.84,
+      "duration": 6.48,
+      "text": "gaming and on chain gaming as well so thanks every for coming up to our space and definitely stay in touch."
+    },
+    {
+      "start": 3642.28,
+      "duration": 4.64,
+      "text": "Thanks everybody."
+    }
+  ]
+}

@@ -1,0 +1,3738 @@
+{
+  "video_id": "x_1rmxPkvrDBLJN",
+  "title": "Book.io with Charles Hoskinson",
+  "date": "2023-09-28",
+  "url": "https://x.com/i/spaces/1rmxPkvrDBLJN",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 7.0,
+      "text": "It's working."
+    },
+    {
+      "start": 7.0,
+      "duration": 4.0,
+      "text": "Let's find some other music."
+    },
+    {
+      "start": 11.0,
+      "duration": 3.0,
+      "text": "There we go. Let's do it."
+    },
+    {
+      "start": 60.0,
+      "duration": 26.0,
+      "text": "Hey Charles, looks like Charles just showed up."
+    },
+    {
+      "start": 86.0,
+      "duration": 11.0,
+      "text": "Hi everybody. This is Charles Hoskinson from Warm City, Colorado."
+    },
+    {
+      "start": 97.0,
+      "duration": 3.0,
+      "text": "How's everybody doing this? Fine afternoon."
+    },
+    {
+      "start": 100.0,
+      "duration": 6.0,
+      "text": "Great man. I was actually kind of expecting you to say Las Vegas."
+    },
+    {
+      "start": 106.0,
+      "duration": 3.0,
+      "text": "I'm not Vegas yet. I'm flying out tomorrow morning."
+    },
+    {
+      "start": 109.0,
+      "duration": 4.0,
+      "text": "I heard there's a striker going on at Vegas. That's going to be interesting."
+    },
+    {
+      "start": 113.0,
+      "duration": 3.0,
+      "text": "I did not know about this."
+    },
+    {
+      "start": 116.0,
+      "duration": 2.0,
+      "text": "Yeah, interesting."
+    },
+    {
+      "start": 118.0,
+      "duration": 2.0,
+      "text": "Hot kind of hospitality strikes."
+    },
+    {
+      "start": 120.0,
+      "duration": 4.0,
+      "text": "So like all the hospitality strikes, like all the restaurants and hotels and"
+    },
+    {
+      "start": 124.0,
+      "duration": 4.0,
+      "text": "convention center, they might be understaffed. I don't know."
+    },
+    {
+      "start": 128.0,
+      "duration": 2.0,
+      "text": "And I'm here with Tim Harrison."
+    },
+    {
+      "start": 130.0,
+      "duration": 1.0,
+      "text": "Hey, nice, Sam."
+    },
+    {
+      "start": 131.0,
+      "duration": 5.0,
+      "text": "What's up, Tim? I'm so glad I'm drunk off."
+    },
+    {
+      "start": 136.0,
+      "duration": 6.0,
+      "text": "Couldn't hear you on that one."
+    },
+    {
+      "start": 142.0,
+      "duration": 3.0,
+      "text": "Just saying hello. I'm in the offices here in Colorado today."
+    },
+    {
+      "start": 145.0,
+      "duration": 2.0,
+      "text": "So I thought I'd come and join."
+    },
+    {
+      "start": 147.0,
+      "duration": 1.0,
+      "text": "Awesome."
+    },
+    {
+      "start": 148.0,
+      "duration": 1.0,
+      "text": "Very cool."
+    },
+    {
+      "start": 149.0,
+      "duration": 2.0,
+      "text": "Well, thank you for joining us, Charles."
+    },
+    {
+      "start": 151.0,
+      "duration": 4.0,
+      "text": "I know you're a super busy guy, so we'll jump right on into it."
+    },
+    {
+      "start": 155.0,
+      "duration": 5.0,
+      "text": "I think part of it too is just for all of our super huge book fans."
+    },
+    {
+      "start": 160.0,
+      "duration": 2.0,
+      "text": "We are not going to talk about the book tokens today."
+    },
+    {
+      "start": 162.0,
+      "duration": 4.0,
+      "text": "We're not going to dive down deep into any NFT type stuff."
+    },
+    {
+      "start": 166.0,
+      "duration": 5.0,
+      "text": "We actually want to fly a little bit high level and talk to Charles about not the zoomed in version,"
+    },
+    {
+      "start": 171.0,
+      "duration": 2.0,
+      "text": "but the zoomed out version."
+    },
+    {
+      "start": 173.0,
+      "duration": 4.0,
+      "text": "And just talk about how we bring the masses on to Cardano."
+    },
+    {
+      "start": 177.0,
+      "duration": 5.0,
+      "text": "So first of all, again, thanks, Charles and Tim for showing up."
+    },
+    {
+      "start": 182.0,
+      "duration": 4.0,
+      "text": "Quick question of what books are you reading?"
+    },
+    {
+      "start": 186.0,
+      "duration": 6.0,
+      "text": "Oh, well, I have over 100 books on my reading list right now."
+    },
+    {
+      "start": 192.0,
+      "duration": 3.0,
+      "text": "I just haven't had time to really dig into it."
+    },
+    {
+      "start": 195.0,
+      "duration": 3.0,
+      "text": "There's a book I'm reading right now on the architecture of the human mind."
+    },
+    {
+      "start": 199.0,
+      "duration": 10.0,
+      "text": "And it tries to roll up about 2,000 years of history and thought and everything from how consciousness comes about more philosophical things."
+    },
+    {
+      "start": 209.0,
+      "duration": 4.0,
+      "text": "Yeah, I'm reading a lot of technical manuals at the moment."
+    },
+    {
+      "start": 213.0,
+      "duration": 5.0,
+      "text": "Like I'm doing a lot of work in medicine, so I'm trying to catch up to date on stem cells and synthetic biology,"
+    },
+    {
+      "start": 218.0,
+      "duration": 3.0,
+      "text": "because many people know I have that glow in the dark plant company."
+    },
+    {
+      "start": 221.0,
+      "duration": 4.0,
+      "text": "It turns out like genetically engineering organisms is a fairly involved process."
+    },
+    {
+      "start": 225.0,
+      "duration": 6.0,
+      "text": "And it's a lot has been known since I took a genetics class in 2005."
+    },
+    {
+      "start": 231.0,
+      "duration": 3.0,
+      "text": "So I have to go and do that."
+    },
+    {
+      "start": 234.0,
+      "duration": 7.0,
+      "text": "And then, you know, I've also been trying to keep up with the cryptocurrency industry."
+    },
+    {
+      "start": 241.0,
+      "duration": 3.0,
+      "text": "So I'm trying to get to biology's book that works."
+    },
+    {
+      "start": 244.0,
+      "duration": 7.0,
+      "text": "You know, there's a lot of concepts in there that we've all talked about collectively as an industry from Nixable,"
+    },
+    {
+      "start": 251.0,
+      "duration": 6.0,
+      "text": "the cipher con movement to the pre-crypto stuff to things that we've kind of learned and done."
+    },
+    {
+      "start": 257.0,
+      "duration": 6.0,
+      "text": "And then Alex Tapscott interviewed me for web three, his latest book that he published."
+    },
+    {
+      "start": 263.0,
+      "duration": 8.0,
+      "text": "And I got to eventually read that book because I mean, so I should probably read the damn thing."
+    },
+    {
+      "start": 271.0,
+      "duration": 5.0,
+      "text": "But it's one of those situations where there's just, you know, there's more desire than there is time."
+    },
+    {
+      "start": 276.0,
+      "duration": 6.0,
+      "text": "And you start getting into that sleep trade off of like, how much do you want to cut into it?"
+    },
+    {
+      "start": 282.0,
+      "duration": 4.0,
+      "text": "I'm sure you're extremely busy person."
+    },
+    {
+      "start": 286.0,
+      "duration": 3.0,
+      "text": "I think it's super interesting when we talk about books and most likely the history of books."
+    },
+    {
+      "start": 289.0,
+      "duration": 8.0,
+      "text": "Obviously, like our first book was a Gutenberg Bible because we looked at it as like what a world changing moment in history of being a world to."
+    },
+    {
+      "start": 297.0,
+      "duration": 2.0,
+      "text": "Yeah, it was a world changing technology."
+    },
+    {
+      "start": 299.0,
+      "duration": 5.0,
+      "text": "And so we always looked at that as we did that in honor of Gutenberg."
+    },
+    {
+      "start": 304.0,
+      "duration": 3.0,
+      "text": "Obviously, it wasn't like a religious thing."
+    },
+    {
+      "start": 307.0,
+      "duration": 7.0,
+      "text": "And that brings us to like one of our core fundamental beliefs, which obviously you have been stating for a long time, which is cascading disruption."
+    },
+    {
+      "start": 314.0,
+      "duration": 8.0,
+      "text": "And so I guess the question is like, how do you feel like books and knowledge and putting all that knowledge on the blockchain?"
+    },
+    {
+      "start": 322.0,
+      "duration": 5.0,
+      "text": "How do you think that affects the world with cascading disruption?"
+    },
+    {
+      "start": 328.0,
+      "duration": 7.0,
+      "text": "So there's a really interesting historical arc and it's like the moon chasing the sun and the sun chasing the moon."
+    },
+    {
+      "start": 335.0,
+      "duration": 10.0,
+      "text": "So not everything that's old is new again, where you come up with a way of distributing information and then a power structure forms to control that flow of information."
+    },
+    {
+      "start": 345.0,
+      "duration": 3.0,
+      "text": "And they control it on two axes. One is axis."
+    },
+    {
+      "start": 348.0,
+      "duration": 4.0,
+      "text": "So who gets to have the information and who doesn't?"
+    },
+    {
+      "start": 352.0,
+      "duration": 5.0,
+      "text": "And then he others legitimacy. So what is proper information and what's improper information?"
+    },
+    {
+      "start": 357.0,
+      "duration": 5.0,
+      "text": "So you look at, for example, collapse of the Roman Empire and the rise of the ages."
+    },
+    {
+      "start": 362.0,
+      "duration": 8.0,
+      "text": "You have the Catholic Church and what they did is they said, okay, well, we have an elite class of people and we're going to linguistically segregate people."
+    },
+    {
+      "start": 370.0,
+      "duration": 7.0,
+      "text": "So all the information, not only do we control the production of it because the monasteries make the books, but also we're going to write them an ecclesiastic Latin."
+    },
+    {
+      "start": 377.0,
+      "duration": 6.0,
+      "text": "And very few people speak that. So it's like we get to decide what's important and no one else does."
+    },
+    {
+      "start": 383.0,
+      "duration": 6.0,
+      "text": "Then you have the invention printing press and you have this concept translating things into native tongues."
+    },
+    {
+      "start": 389.0,
+      "duration": 7.0,
+      "text": "And then suddenly you have wholesale access to information across all of Europe and then all of a sudden the enlightenment happens."
+    },
+    {
+      "start": 396.0,
+      "duration": 9.0,
+      "text": "You know, also the reformation starts happening. So usually whenever you open up or broader change the information dynamics of distribution,"
+    },
+    {
+      "start": 405.0,
+      "duration": 4.0,
+      "text": "then you have a massive societal change. So we got used to that."
+    },
+    {
+      "start": 409.0,
+      "duration": 5.0,
+      "text": "We started getting newspapers for daily news and we got these printing companies and publishers."
+    },
+    {
+      "start": 414.0,
+      "duration": 4.0,
+      "text": "And that worked for a while, but then the governments learned how to use that."
+    },
+    {
+      "start": 418.0,
+      "duration": 5.0,
+      "text": "So every single one of them created a ministry of propaganda or information or, you know, some sort of press agency."
+    },
+    {
+      "start": 423.0,
+      "duration": 4.0,
+      "text": "And they decided to start controlling what you could print."
+    },
+    {
+      "start": 427.0,
+      "duration": 6.0,
+      "text": "And then that system became very locked down. And then the internet came out and then the internet said,"
+    },
+    {
+      "start": 433.0,
+      "duration": 4.0,
+      "text": "Hey, we're going to make information available to everybody instantaneously and free."
+    },
+    {
+      "start": 437.0,
+      "duration": 3.0,
+      "text": "And the prior control structures completely fell apart."
+    },
+    {
+      "start": 440.0,
+      "duration": 6.0,
+      "text": "So now what's happening with de-platforming and censorship is we're now moving back towards the other side."
+    },
+    {
+      "start": 446.0,
+      "duration": 4.0,
+      "text": "The sun is chasing the moon again. And you start seeing situations where YouTube is saying,"
+    },
+    {
+      "start": 450.0,
+      "duration": 6.0,
+      "text": "Hey, you know what, the only legitimate source on keto diet is going to be Mayo Clinic says it's bad."
+    },
+    {
+      "start": 456.0,
+      "duration": 4.0,
+      "text": "And anybody who has a video to the contrary, even people who are PhD,"
+    },
+    {
+      "start": 460.0,
+      "duration": 6.0,
+      "text": "MD researchers at Stanford like Andrew Huberman, we're just going to deprioritize them."
+    },
+    {
+      "start": 466.0,
+      "duration": 4.0,
+      "text": "And it's the same situation with Kindle. If you look at Amazon, it's super convenient."
+    },
+    {
+      "start": 470.0,
+      "duration": 4.0,
+      "text": "It's very easy to do one-click purchase, but you don't actually own that book."
+    },
+    {
+      "start": 474.0,
+      "duration": 5.0,
+      "text": "You don't actually control that book. And so it's exceedingly easy for somebody on Amazon to say,"
+    },
+    {
+      "start": 479.0,
+      "duration": 6.0,
+      "text": "we've decided that this is a bad book. And what we're going to do is we're going to de-platform simply auto-array."
+    },
+    {
+      "start": 485.0,
+      "duration": 5.0,
+      "text": "We're going to be actively auto-erasing that book on every Kindle installation that people have."
+    },
+    {
+      "start": 490.0,
+      "duration": 9.0,
+      "text": "So what's happening is the cryptocurrency space, the Web 3 movement, is trying to restore that information architecture"
+    },
+    {
+      "start": 499.0,
+      "duration": 4.0,
+      "text": "and get it back to the configuration it was with the Internet."
+    },
+    {
+      "start": 503.0,
+      "duration": 5.0,
+      "text": "And we do that by decentralized social media and ventures like you guys and others."
+    },
+    {
+      "start": 508.0,
+      "duration": 5.0,
+      "text": "And in a way, what this does is it resets just like the printing press did or the Internet did."
+    },
+    {
+      "start": 513.0,
+      "duration": 4.0,
+      "text": "And of course, a new infrastructure will try to come in and control the flow of things."
+    },
+    {
+      "start": 517.0,
+      "duration": 5.0,
+      "text": "Because that's how people stay in power. That's how people decide legitimacy. That's how religions stay in power."
+    },
+    {
+      "start": 522.0,
+      "duration": 7.0,
+      "text": "It's a endless circle. And we're never going to get out of it as humans because it's always too tempting."
+    },
+    {
+      "start": 529.0,
+      "duration": 6.0,
+      "text": "But as we evolve tools, we always move in a positive direction usually, which is more people have access."
+    },
+    {
+      "start": 535.0,
+      "duration": 7.0,
+      "text": "There's more diversity of ideas and opinions. And then ultimately society is given the freedom to decide things."
+    },
+    {
+      "start": 542.0,
+      "duration": 6.0,
+      "text": "Now, there's a lot of big challenges like GRIB-I is an example of that where everybody says,"
+    },
+    {
+      "start": 548.0,
+      "duration": 4.0,
+      "text": "well, that means there's going to be a proliferation of misinformation. And that's absolutely true."
+    },
+    {
+      "start": 552.0,
+      "duration": 6.0,
+      "text": "But another thing about generative AIs, remember you actually have the ability to fact check the fact checkers."
+    },
+    {
+      "start": 558.0,
+      "duration": 7.0,
+      "text": "And you actually can get summaries of things and you can get a much more efficient way of dealing with the dearth of information."
+    },
+    {
+      "start": 565.0,
+      "duration": 6.0,
+      "text": "So all these things are neutral. And it's a exciting time to be alive because we have a chance to really do things"
+    },
+    {
+      "start": 571.0,
+      "duration": 3.0,
+      "text": "that prior generations could only dream of."
+    },
+    {
+      "start": 574.0,
+      "duration": 6.0,
+      "text": "I think you're spot on. I like restoring the balance. I think it's interesting."
+    },
+    {
+      "start": 580.0,
+      "duration": 8.0,
+      "text": "I think what we've seen, what you're sort of relating to some on the political side too, you had a tweet pretty recently you said."
+    },
+    {
+      "start": 588.0,
+      "duration": 8.0,
+      "text": "Something to the effect of if your politics is on the side of burning books, then you might be one of the baddies or something."
+    },
+    {
+      "start": 597.0,
+      "duration": 5.0,
+      "text": "How do you think it just continues to swing back and forth?"
+    },
+    {
+      "start": 602.0,
+      "duration": 10.0,
+      "text": "Or I guess the change of world in politics when a book and knowledge can't be stopped at a border, just like a cryptocurrency,"
+    },
+    {
+      "start": 612.0,
+      "duration": 5.0,
+      "text": "and it can transfer around the world in seconds, the change that's going to have."
+    },
+    {
+      "start": 617.0,
+      "duration": 8.0,
+      "text": "And I think maybe on top of that too, the digital identity side of knowing where that information come and verifying it."
+    },
+    {
+      "start": 626.0,
+      "duration": 2.0,
+      "text": "Yeah, you know, it's an endless war."
+    },
+    {
+      "start": 628.0,
+      "duration": 4.0,
+      "text": "And the reason being is because people get old and die."
+    },
+    {
+      "start": 632.0,
+      "duration": 6.0,
+      "text": "And so if you took a group of Nazi Germany and the country denazified, you go say,"
+    },
+    {
+      "start": 638.0,
+      "duration": 5.0,
+      "text": "Hey, let's go burn some books and embrace fascism. They're like, yeah, you know, actually that was not a good idea."
+    },
+    {
+      "start": 643.0,
+      "duration": 6.0,
+      "text": "Problem is those people got old and they're no longer around or they're nursing homes and nobody pays attention to them anymore."
+    },
+    {
+      "start": 650.0,
+      "duration": 5.0,
+      "text": "So 20 year olds might really start embracing fascism again. The same thing with the Soviet Union."
+    },
+    {
+      "start": 655.0,
+      "duration": 6.0,
+      "text": "You know, if you take a look at anyone who grew up in a Soviet country and you try to give them communist ideology,"
+    },
+    {
+      "start": 661.0,
+      "duration": 8.0,
+      "text": "there's a visceral and aggressive portion to it because every single one of them knows somebody who was murdered or gulag"
+    },
+    {
+      "start": 669.0,
+      "duration": 7.0,
+      "text": "because they had the audacity to demand freedom or they said the wrong thing."
+    },
+    {
+      "start": 677.0,
+      "duration": 3.0,
+      "text": "But then younger crowds, they don't know that pain. They don't see that pain."
+    },
+    {
+      "start": 680.0,
+      "duration": 8.0,
+      "text": "And so they go for the upside. They say, Oh, what the society is so much better if we go punch a Nazi or if we deplatform this person"
+    },
+    {
+      "start": 688.0,
+      "duration": 6.0,
+      "text": "and everything's hate speech that I disagree with. And then it ends up basically empowering those structures to take over."
+    },
+    {
+      "start": 694.0,
+      "duration": 8.0,
+      "text": "And then you learn the consequences retroactively and unfortunately it's there's usually a latency to the resolution or, you know,"
+    },
+    {
+      "start": 702.0,
+      "duration": 7.0,
+      "text": "long period of darkness and totalitarianism or war. So it behooves us to be wise."
+    },
+    {
+      "start": 709.0,
+      "duration": 5.0,
+      "text": "And this is the first time in human history where we don't forget things if we don't want to."
+    },
+    {
+      "start": 714.0,
+      "duration": 8.0,
+      "text": "You know, the Roman Empire had concrete that took us about 2000 years to figure out how to make again geopolymer concrete."
+    },
+    {
+      "start": 722.0,
+      "duration": 6.0,
+      "text": "And that's an example of that just because you've invented it doesn't mean it's going to stick around."
+    },
+    {
+      "start": 728.0,
+      "duration": 4.0,
+      "text": "Well, now we have just so much redundancy and capacity."
+    },
+    {
+      "start": 732.0,
+      "duration": 8.0,
+      "text": "We have the opposite problem of how do we prioritize and what do we know is useful and how do we extract wisdom from all of this raw data."
+    },
+    {
+      "start": 740.0,
+      "duration": 5.0,
+      "text": "So it's less about it doesn't exist or not that the Library of Alexandria burned down or not."
+    },
+    {
+      "start": 745.0,
+      "duration": 9.0,
+      "text": "It's more about where is it? How do I find it? How do I contextualize that and develop a syntopical understanding that's useful for me?"
+    },
+    {
+      "start": 754.0,
+      "duration": 4.0,
+      "text": "And then how do I relate that to a collective ethos that is meaningful?"
+    },
+    {
+      "start": 758.0,
+      "duration": 7.0,
+      "text": "You know, I've devoted my life in part to trying to preserve access and to give people the freedom to choose."
+    },
+    {
+      "start": 765.0,
+      "duration": 6.0,
+      "text": "I don't really sit and say, you know what, you should have this political ideology or you should believe this particular thing."
+    },
+    {
+      "start": 771.0,
+      "duration": 6.0,
+      "text": "I certainly have a politics, but I say, you know, something very fundamental is under attack."
+    },
+    {
+      "start": 777.0,
+      "duration": 6.0,
+      "text": "Right now there's a very strong movement in the United States in Europe to basically decide what is true"
+    },
+    {
+      "start": 783.0,
+      "duration": 9.0,
+      "text": "and what is not true and very small group of people I didn't elect, you didn't elect, no one has any control over or trying to get a perpetual,"
+    },
+    {
+      "start": 792.0,
+      "duration": 5.0,
+      "text": "infinite dominion on that, the web crowd."
+    },
+    {
+      "start": 797.0,
+      "duration": 12.0,
+      "text": "And it's exceedingly, exceedingly dangerous to society because they can just arbitrarily say something and say, take this medicine or do this to your children or whatever your monster of the week is."
+    },
+    {
+      "start": 809.0,
+      "duration": 9.0,
+      "text": "And you can't fight them because if you try to offer an argument to the contrary, not only is that denied, you are dehumanized."
+    },
+    {
+      "start": 818.0,
+      "duration": 8.0,
+      "text": "Your economic agency is turned off with social credit and CBDCs and your ability to communicate with people is turned off."
+    },
+    {
+      "start": 826.0,
+      "duration": 9.0,
+      "text": "And even your ability to persuade people, let's say you read a book and that book contains a rebuttal to the things that they're arguing for."
+    },
+    {
+      "start": 835.0,
+      "duration": 7.0,
+      "text": "Well, if Kendall controls all book distribution, they can just push a button and turn that book off, say it's fake news and propaganda."
+    },
+    {
+      "start": 842.0,
+      "duration": 7.0,
+      "text": "And now they're doubling down a whole bunch of prominent AI people came together, met with President Biden and also the European Union."
+    },
+    {
+      "start": 849.0,
+      "duration": 5.0,
+      "text": "And they're talking about letting the government be in control of RLA-CHF for these large language models."
+    },
+    {
+      "start": 854.0,
+      "duration": 7.0,
+      "text": "So that's the alignment of deciding what is fact and fiction and what when you ask chat GPT,"
+    },
+    {
+      "start": 861.0,
+      "duration": 8.0,
+      "text": "hey, what's real, what's not real, what's truth, what's not truth, a government ministry of information is basically going to decide how that alignment works."
+    },
+    {
+      "start": 869.0,
+      "duration": 6.0,
+      "text": "And again, we don't vote for these people, we don't control these people, we don't know what these people are."
+    },
+    {
+      "start": 875.0,
+      "duration": 2.0,
+      "text": "And that scares the hell out of me."
+    },
+    {
+      "start": 877.0,
+      "duration": 10.0,
+      "text": "So I've always fought for, well, fight powers power and so we need to decentralize and build tools that by design are not don't be evil but can't be evil."
+    },
+    {
+      "start": 887.0,
+      "duration": 3.0,
+      "text": "And I see these types of projects very pivotal in that direction."
+    },
+    {
+      "start": 890.0,
+      "duration": 6.0,
+      "text": "I totally agree because I'm, you know, I'll be 45 here and maybe a month or so."
+    },
+    {
+      "start": 896.0,
+      "duration": 13.0,
+      "text": "It's like I can't imagine, it's just wild to think about, you know, we're talking about what effectively comes down to some sort of ministry of truth that will be determining at a governmental level of what is and isn't acceptable."
+    },
+    {
+      "start": 909.0,
+      "duration": 5.0,
+      "text": "And I was just like, I never would have thought that that was possible or that that would be where we are."
+    },
+    {
+      "start": 914.0,
+      "duration": 18.0,
+      "text": "And I think it's kind of core to sort of our philosophy of just, I mean, if you don't want to input or, you know, intake some particular information, you don't have to, but silencing, you know, an effective, like freedom of speech from a centralized power standpoint seems like probably not the best way to go."
+    },
+    {
+      "start": 932.0,
+      "duration": 15.0,
+      "text": "But I think to your point too about, you know, saying, you know, because you invented something doesn't mean it's going to stick around. I think there's been, you know, in some of this bear market, I feel like it's been good and somewhat corrective because I feel like there's been"
+    },
+    {
+      "start": 948.0,
+      "duration": 13.0,
+      "text": "some arbitrary innovation that is taking place that, you know, was, hey, did it be cool if we could do this and be cool if we could do that and sort of moving away from kind of real world business cases. I'm curious like how you kind of see that"
+    },
+    {
+      "start": 962.0,
+      "duration": 14.0,
+      "text": "you know, moving into what I feel like is this, you know, next era and phase of blockchain and it being implemented in, you know, projects like ours, but other sort of real world projects where they're adopted where we're, you know, like you said in the past, like an Internet of"
+    },
+    {
+      "start": 976.0,
+      "duration": 17.0,
+      "text": "blockchain and that proliferating in a way that mass users maybe are even unaware that that infrastructure exists, but it's giving them, you know, agency over the digital things they truly that they own and they can do what they as they wish, you know."
+    },
+    {
+      "start": 994.0,
+      "duration": 13.0,
+      "text": "Yeah, you know, people only care about things when it starts impacting and affecting them, which is why the vast majority of people in the world tend not to care about this, but then they start like when COVID happened and lockdowns occurred, it went from a arbitrary political"
+    },
+    {
+      "start": 1007.0,
+      "duration": 8.0,
+      "text": "debates to you physically can't go to work. You're stuck in your home and if you're in New York City in a one bedroom and apartment, that's a pretty bad deal."
+    },
+    {
+      "start": 1016.0,
+      "duration": 15.0,
+      "text": "He's stuck in that for a whole year or longer. And then when you do, you know, like you can't touch people and your children are crying every day, you guys, maybe I should get more politically involved because something is really screwed up here and I don't understand why we're doing what we do."
+    },
+    {
+      "start": 1031.0,
+      "duration": 13.0,
+      "text": "And under the hood, you notice the largest wealth transfer in American history occurred from the port of the rich. So similarly, when you look at these various things like web three business models for it to be sustainable, you really need a few ingredients"
+    },
+    {
+      "start": 1044.0,
+      "duration": 17.0,
+      "text": "for that cake to taste good. One, you have to have something people care about and they have to care about it either because somebody is selling it, i.e. the government's created a need for a demand for them by their misconduct or problems, or because it's just making something about their life better, faster, cheaper, easier."
+    },
+    {
+      "start": 1061.0,
+      "duration": 12.0,
+      "text": "So you could never escape the basic product market fit business logic of startups. If you comment and say, well, my business is going to be successful because technology, okay, we'll go to that pilot technology over there that we never ended up using the product."
+    },
+    {
+      "start": 1074.0,
+      "duration": 11.0,
+      "text": "And you know, like how's that working out for the web? We're still running on TCPIP and that protocol was invented in the 60s and 70s. So it's not about, well, the latest new Fengal piece of technology."
+    },
+    {
+      "start": 1085.0,
+      "duration": 8.0,
+      "text": "It has to make someone's life easier or it has to resolve a core fear that is intimate to their daily experience."
+    },
+    {
+      "start": 1093.0,
+      "duration": 8.0,
+      "text": "The second thing you have to look for is like, how does that work legacy ecosystem and plug into things? This is why I said with Cardano, there's really three pillars to it."
+    },
+    {
+      "start": 1101.0,
+      "duration": 9.0,
+      "text": "Probably the most important long-term pillar for us to actually get to billions of users and become a global standard is interoperability."
+    },
+    {
+      "start": 1110.0,
+      "duration": 10.0,
+      "text": "Because there's an internet of blockchains, there's an internet of tokens, and right now we are in a very bad situation in the cryptocurrency space where tokenomics is incentivizing conflict."
+    },
+    {
+      "start": 1120.0,
+      "duration": 6.0,
+      "text": "You can never achieve interoperability when you have a financial incentive not to be interoperable."
+    },
+    {
+      "start": 1126.0,
+      "duration": 11.0,
+      "text": "I'll give you a great example. Every single one of you are intimately familiar with. Very recently, Apple announced that they're finally supporting the USB-C standard."
+    },
+    {
+      "start": 1137.0,
+      "duration": 12.0,
+      "text": "Now, every other product, the fucking MacBook, the iPad, these things as USB-C, but the phone did not buy because they make a lot of money by actually forcing you to buy another cable."
+    },
+    {
+      "start": 1149.0,
+      "duration": 9.0,
+      "text": "There was no reason, any dimension to be on lightning over USB-C, given the speed, the power performance, the availability of the cables, the quality of the cables."
+    },
+    {
+      "start": 1158.0,
+      "duration": 5.0,
+      "text": "They just did this to hurt consumers. They had a financial incentive to do so."
+    },
+    {
+      "start": 1163.0,
+      "duration": 5.0,
+      "text": "The European Union literally had to come and sue them in a Baron Knuckles brawl to win that."
+    },
+    {
+      "start": 1168.0,
+      "duration": 6.0,
+      "text": "That's a great example of when you have a financial incentive not to be interoperable, to not be interoperable."
+    },
+    {
+      "start": 1175.0,
+      "duration": 10.0,
+      "text": "And tokenomics takes that concept to the next level and adds like Manchester style soccer sports, level football hooliganry to it."
+    },
+    {
+      "start": 1185.0,
+      "duration": 4.0,
+      "text": "Where people actually want to kill each other. It's like they're very aggressive."
+    },
+    {
+      "start": 1189.0,
+      "duration": 4.0,
+      "text": "So we're going to make this a consumer friendly thing in the Web 3 space."
+    },
+    {
+      "start": 1193.0,
+      "duration": 5.0,
+      "text": "We have to get the economic incentives built in a way where people are non-avicero."
+    },
+    {
+      "start": 1198.0,
+      "duration": 5.08,
+      "text": "It should not be the case that people say, oh, it's polygon only and not card auto."
+    },
+    {
+      "start": 1203.08,
+      "duration": 4.04,
+      "text": "And oh my God, how dare you to those cardano people or vice versa."
+    },
+    {
+      "start": 1207.12,
+      "duration": 3.24,
+      "text": "It should be say, well, it's obvious I wanted to pull out many systems."
+    },
+    {
+      "start": 1210.36,
+      "duration": 5.44,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1215.8,
+      "duration": 1.52,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1217.32,
+      "duration": 1.28,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1218.6,
+      "duration": 3.8,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1222.4,
+      "duration": 2.12,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1224.52,
+      "duration": 4.8,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1229.32,
+      "duration": 4.32,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1233.64,
+      "duration": 5.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1238.72,
+      "duration": 4.14,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1242.86,
+      "duration": 1.74,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1244.6,
+      "duration": 4.6,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1249.2,
+      "duration": 1.8,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1251.0,
+      "duration": 4.32,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1255.32,
+      "duration": 1.16,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1256.48,
+      "duration": 2.76,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1259.24,
+      "duration": 3.12,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1262.36,
+      "duration": 4.64,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1267.0,
+      "duration": 4.16,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1271.16,
+      "duration": 3.72,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1274.88,
+      "duration": 4.92,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1279.8,
+      "duration": 2.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1281.84,
+      "duration": 3.2,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1285.04,
+      "duration": 1.68,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1286.72,
+      "duration": 5.44,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1292.16,
+      "duration": 1.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1293.16,
+      "duration": 5.64,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1298.8,
+      "duration": 2.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1300.84,
+      "duration": 4.2,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1305.04,
+      "duration": 7.88,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1312.92,
+      "duration": 1.24,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1314.16,
+      "duration": 4.28,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1318.44,
+      "duration": 1.96,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1320.4,
+      "duration": 2.64,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1323.04,
+      "duration": 2.28,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 1325.32,
+      "duration": 2.56,
+      "text": "They've been doing crypto for a long time."
+    },
+    {
+      "start": 1327.88,
+      "duration": 5.04,
+      "text": "So you'd think that this particular group of people of all people would be intimately"
+    },
+    {
+      "start": 1332.92,
+      "duration": 3.72,
+      "text": "interested in higher privacy and security and move to signal."
+    },
+    {
+      "start": 1336.64,
+      "duration": 3.56,
+      "text": "The vast majority of people stayed on WhatsApp for convenience."
+    },
+    {
+      "start": 1340.2,
+      "duration": 5.36,
+      "text": "So if you're most elite people who are supposed to care about this are not migrating to something"
+    },
+    {
+      "start": 1345.56,
+      "duration": 4.84,
+      "text": "that's more private, it's really telling you that user experience, comfort, convenience,"
+    },
+    {
+      "start": 1350.4,
+      "duration": 6.24,
+      "text": "and familiarity tend to really went out over those concerns, even if those concerns are"
+    },
+    {
+      "start": 1356.64,
+      "duration": 5.32,
+      "text": "very significant unless they're overwhelming and even so you lax up over time."
+    },
+    {
+      "start": 1361.96,
+      "duration": 3.84,
+      "text": "So the hidden truth of the matter is that if you want to mainstream this, you have to"
+    },
+    {
+      "start": 1365.8,
+      "duration": 3.88,
+      "text": "find a way to get it into the experiences that consumers are already comfortable with."
+    },
+    {
+      "start": 1369.68,
+      "duration": 2.88,
+      "text": "It has to get into the cell phone, into the browser."
+    },
+    {
+      "start": 1372.56,
+      "duration": 5.92,
+      "text": "And at that point you get mass retail distribution and you really get to that level."
+    },
+    {
+      "start": 1378.48,
+      "duration": 4.4,
+      "text": "Yeah, it feels like you're been sitting in some of our meetings as we have these discussions"
+    },
+    {
+      "start": 1382.88,
+      "duration": 6.8,
+      "text": "too where I think mostly, first of all, it's great to hear your take on kind of the tribalism"
+    },
+    {
+      "start": 1389.72,
+      "duration": 5.16,
+      "text": "that we see in the blockchain space, which we don't really feel because obviously we're"
+    },
+    {
+      "start": 1394.88,
+      "duration": 5.16,
+      "text": "also cross-chained, but we also believe in the internet of blockchains."
+    },
+    {
+      "start": 1400.04,
+      "duration": 6.92,
+      "text": "And really, when we talk about this, we always talk about like there's always this question"
+    },
+    {
+      "start": 1406.96,
+      "duration": 5.52,
+      "text": "of like web two convenience or web three ownership and we're saying like why not both?"
+    },
+    {
+      "start": 1412.48,
+      "duration": 6.72,
+      "text": "We can have the convenience and the ownership promised to us by web three and by blockchain."
+    },
+    {
+      "start": 1419.2,
+      "duration": 3.28,
+      "text": "Let's talk about a little bit of those incentives that you were talking about of like pushing"
+    },
+    {
+      "start": 1422.48,
+      "duration": 2.56,
+      "text": "people to places and mostly monetarily."
+    },
+    {
+      "start": 1425.04,
+      "duration": 4.68,
+      "text": "So one of your quotes in the past was kill the middlemen of necessity, push power to the"
+    },
+    {
+      "start": 1429.72,
+      "duration": 4.92,
+      "text": "edges and build systems that are equally fair for the least among us."
+    },
+    {
+      "start": 1434.64,
+      "duration": 5.68,
+      "text": "When we talk about that, we look, we think about authors and publishers and we talk about like"
+    },
+    {
+      "start": 1440.32,
+      "duration": 2.84,
+      "text": "people actually creating this art."
+    },
+    {
+      "start": 1443.16,
+      "duration": 5.6,
+      "text": "So whether it be books or music, the idea that there's now scarcity to these things."
+    },
+    {
+      "start": 1448.76,
+      "duration": 6.32,
+      "text": "How do you think that affects authors and creators in the long run both positively and"
+    },
+    {
+      "start": 1455.08,
+      "duration": 1.16,
+      "text": "negatively?"
+    },
+    {
+      "start": 1456.24,
+      "duration": 6.64,
+      "text": "I don't imagine there's a negative implication to it other than potentially you have more"
+    },
+    {
+      "start": 1462.88,
+      "duration": 1.0,
+      "text": "competition."
+    },
+    {
+      "start": 1463.88,
+      "duration": 5.84,
+      "text": "So whenever there's a negative implication to market access being improved, it means the"
+    },
+    {
+      "start": 1469.72,
+      "duration": 1.84,
+      "text": "incumbents are getting hurt."
+    },
+    {
+      "start": 1471.56,
+      "duration": 6.36,
+      "text": "So if you are someone who relies on a structural deficiency in the marketplace and now you're"
+    },
+    {
+      "start": 1477.92,
+      "duration": 3.88,
+      "text": "making less money, well, that, boo hoo, but suck a fucking lemon."
+    },
+    {
+      "start": 1481.8,
+      "duration": 5.24,
+      "text": "I don't really care whenever you're hurting consumers, you lose money."
+    },
+    {
+      "start": 1487.04,
+      "duration": 1.64,
+      "text": "That's your problem, not mine."
+    },
+    {
+      "start": 1488.68,
+      "duration": 4.72,
+      "text": "But I do, and this time I talk to a lot with content creators, whether they be music or"
+    },
+    {
+      "start": 1493.4,
+      "duration": 5.84,
+      "text": "video or influencers or authors themselves about this idea of resetting the relationship"
+    },
+    {
+      "start": 1499.24,
+      "duration": 7.52,
+      "text": "so that the IP creator has not only more power, but also they just don't get preyed upon."
+    },
+    {
+      "start": 1506.76,
+      "duration": 2.16,
+      "text": "It's a real tough gig to be an author."
+    },
+    {
+      "start": 1508.92,
+      "duration": 2.4,
+      "text": "I was once offered a book deal."
+    },
+    {
+      "start": 1511.32,
+      "duration": 2.24,
+      "text": "I think it was Random House or one of the big guys."
+    },
+    {
+      "start": 1513.56,
+      "duration": 3.96,
+      "text": "They came to say, this is a height of 2021 when everybody and their uncle was getting"
+    },
+    {
+      "start": 1517.52,
+      "duration": 1.0,
+      "text": "a book deal."
+    },
+    {
+      "start": 1518.52,
+      "duration": 4.68,
+      "text": "And they said, we would love for you to go and write a book and we'll help with the distribution"
+    },
+    {
+      "start": 1523.2,
+      "duration": 1.52,
+      "text": "and the editing and all these other things."
+    },
+    {
+      "start": 1524.72,
+      "duration": 1.2,
+      "text": "I said, well, I'm really busy."
+    },
+    {
+      "start": 1525.92,
+      "duration": 1.88,
+      "text": "I'd like to do it at some point."
+    },
+    {
+      "start": 1527.8,
+      "duration": 4.76,
+      "text": "But out of curiosity, what you're offering is, well, okay, we'll give you a $100,000 advance"
+    },
+    {
+      "start": 1532.56,
+      "duration": 5.52,
+      "text": "and we'll take 94% of all profits and you get 6% of the residuals."
+    },
+    {
+      "start": 1538.08,
+      "duration": 1.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 1539.08,
+      "duration": 1.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 1540.08,
+      "duration": 3.92,
+      "text": "That's like, you guys do understand that I'm not be ref to resources."
+    },
+    {
+      "start": 1544.0,
+      "duration": 4.52,
+      "text": "I have like a million Twitter followers, my own, but I can do to the distribution."
+    },
+    {
+      "start": 1548.52,
+      "duration": 2.68,
+      "text": "They're like, no, no, no, no, we will take care of all this."
+    },
+    {
+      "start": 1551.2,
+      "duration": 1.72,
+      "text": "This major publisher."
+    },
+    {
+      "start": 1552.92,
+      "duration": 4.88,
+      "text": "And if that's the deal they're offering to a guy who's got his own ecosystem, what the"
+    },
+    {
+      "start": 1557.8,
+      "duration": 2.6,
+      "text": "hell do they offer to the person who has nothing?"
+    },
+    {
+      "start": 1560.4,
+      "duration": 2.96,
+      "text": "And basically it's just above broken."
+    },
+    {
+      "start": 1563.36,
+      "duration": 1.0,
+      "text": "Take it."
+    },
+    {
+      "start": 1564.36,
+      "duration": 1.84,
+      "text": "You won't start, don't you?"
+    },
+    {
+      "start": 1566.2,
+      "duration": 1.96,
+      "text": "That whole arrangement."
+    },
+    {
+      "start": 1568.16,
+      "duration": 1.36,
+      "text": "It's very predatory."
+    },
+    {
+      "start": 1569.52,
+      "duration": 6.4,
+      "text": "So I love these distribution points where the author can iteratively and organically"
+    },
+    {
+      "start": 1575.92,
+      "duration": 4.92,
+      "text": "build an audience and use different business models like scarcity and limited editions,"
+    },
+    {
+      "start": 1580.84,
+      "duration": 2.4,
+      "text": "which we do with author signatures already."
+    },
+    {
+      "start": 1583.24,
+      "duration": 4.16,
+      "text": "But then also this idea that you can start entertaining things like a reseller market"
+    },
+    {
+      "start": 1587.4,
+      "duration": 4.6,
+      "text": "because back of the day when I was a kid before the internet, what we had is like,"
+    },
+    {
+      "start": 1592.0,
+      "duration": 3.0,
+      "text": "if you had a book, you'd lend it to somebody or sell it."
+    },
+    {
+      "start": 1595.0,
+      "duration": 1.0,
+      "text": "Okay."
+    },
+    {
+      "start": 1596.0,
+      "duration": 2.44,
+      "text": "Well, author never made any money in that transaction."
+    },
+    {
+      "start": 1598.44,
+      "duration": 4.32,
+      "text": "Now with this type of thing, you could do like a 10,000 release, never publish another"
+    },
+    {
+      "start": 1602.76,
+      "duration": 1.0,
+      "text": "copy."
+    },
+    {
+      "start": 1603.76,
+      "duration": 3.0,
+      "text": "And when people want to get it, the people who bought it sold it, there's still a perpetual"
+    },
+    {
+      "start": 1606.76,
+      "duration": 2.0,
+      "text": "royalty to the author."
+    },
+    {
+      "start": 1608.76,
+      "duration": 4.28,
+      "text": "You can create all these new types of business models and who knows if they're going to be"
+    },
+    {
+      "start": 1613.04,
+      "duration": 1.0,
+      "text": "successful or not."
+    },
+    {
+      "start": 1614.12,
+      "duration": 4.4,
+      "text": "But at the very least, there are now new tools in the back for you to have more agency control"
+    },
+    {
+      "start": 1618.52,
+      "duration": 1.6,
+      "text": "as a content creator."
+    },
+    {
+      "start": 1620.12,
+      "duration": 4.2,
+      "text": "It also allows you to do what Larry did with Baldur's Gate 3."
+    },
+    {
+      "start": 1624.32,
+      "duration": 3.64,
+      "text": "They did something you're not allowed to do in the gaming world."
+    },
+    {
+      "start": 1627.96,
+      "duration": 5.48,
+      "text": "You can't go off on a fantasy trip and spend six years building a video game and spend"
+    },
+    {
+      "start": 1633.44,
+      "duration": 5.24,
+      "text": "gargantuan piles of money and take humongous risks in that because no studio in the right"
+    },
+    {
+      "start": 1638.68,
+      "duration": 2.96,
+      "text": "mind is going to front you the cash to go and do that."
+    },
+    {
+      "start": 1641.64,
+      "duration": 4.8,
+      "text": "So how they paid for it is they did an early release and they gave a little taste."
+    },
+    {
+      "start": 1646.44,
+      "duration": 3.0,
+      "text": "They got people very excited about it and they built a large audience."
+    },
+    {
+      "start": 1649.44,
+      "duration": 4.6,
+      "text": "And before they even released the game, they'd already sold 2.5 million copies."
+    },
+    {
+      "start": 1654.04,
+      "duration": 3.04,
+      "text": "And they did this without a major publisher and they did it with a completely digital"
+    },
+    {
+      "start": 1657.08,
+      "duration": 3.08,
+      "text": "distribution and no shelf space."
+    },
+    {
+      "start": 1660.16,
+      "duration": 4.16,
+      "text": "That's an amazing accomplishment and that's allowed them to take the risk of a lifetime"
+    },
+    {
+      "start": 1664.32,
+      "duration": 1.32,
+      "text": "and it's paid off."
+    },
+    {
+      "start": 1665.64,
+      "duration": 5.96,
+      "text": "There's over 300,000 years of play time with that game, which is the highest of all time."
+    },
+    {
+      "start": 1671.68,
+      "duration": 5.44,
+      "text": "Contrast that was Diablo 4, which was considered to be a very safe bet."
+    },
+    {
+      "start": 1677.12,
+      "duration": 5.96,
+      "text": "And now there are less people probably paying Diablo 4 than listening to this Twitter space"
+    },
+    {
+      "start": 1683.08,
+      "duration": 5.8,
+      "text": "right now is one of the greatest case failures of all time, billion dollar failure."
+    },
+    {
+      "start": 1688.88,
+      "duration": 5.44,
+      "text": "So the early release model that build an audience model, have a direct relationship with the"
+    },
+    {
+      "start": 1694.32,
+      "duration": 3.88,
+      "text": "people who can sue your IP, co-develop the IP with your people."
+    },
+    {
+      "start": 1698.24,
+      "duration": 5.12,
+      "text": "I get them involved in that and have the publisher, the person who creates the IP,"
+    },
+    {
+      "start": 1703.36,
+      "duration": 5.36,
+      "text": "I should say own that and always own that and own the distribution."
+    },
+    {
+      "start": 1708.72,
+      "duration": 1.8,
+      "text": "That's a super powerful thing."
+    },
+    {
+      "start": 1710.52,
+      "duration": 2.84,
+      "text": "And I think that is where we need to push things."
+    },
+    {
+      "start": 1713.36,
+      "duration": 4.84,
+      "text": "Now, that's that competition has never been more fierce, especially for authors."
+    },
+    {
+      "start": 1718.2,
+      "duration": 4.68,
+      "text": "It was not the case 24 months ago that you'd worry that a robot is going to outright you."
+    },
+    {
+      "start": 1722.88,
+      "duration": 4.48,
+      "text": "But if you look at the evolution of GPT and Claude and these other technologies, generative"
+    },
+    {
+      "start": 1727.44,
+      "duration": 4.2,
+      "text": "AI within probably the next 24 months, it's going to be able to write your standard Stephen"
+    },
+    {
+      "start": 1731.64,
+      "duration": 5.2,
+      "text": "King novel or any of these romance novels, these types of things."
+    },
+    {
+      "start": 1736.84,
+      "duration": 3.0,
+      "text": "You can actually do some really remarkable compelling things."
+    },
+    {
+      "start": 1739.84,
+      "duration": 4.8,
+      "text": "The problem there is that it does help the incumbents because they already have an efficient"
+    },
+    {
+      "start": 1744.64,
+      "duration": 5.24,
+      "text": "advantage and it makes it harder and harder to be novel and interesting in that world until"
+    },
+    {
+      "start": 1749.88,
+      "duration": 1.32,
+      "text": "people attend."
+    },
+    {
+      "start": 1751.2,
+      "duration": 5.16,
+      "text": "So it's a tough field and I don't have the people that drive their living from it."
+    },
+    {
+      "start": 1757.08,
+      "duration": 3.12,
+      "text": "Yeah, it's actually really interesting because there's a couple of things you you'd said"
+    },
+    {
+      "start": 1760.2,
+      "duration": 0.84,
+      "text": "there."
+    },
+    {
+      "start": 1761.04,
+      "duration": 5.24,
+      "text": "First of all, the big authors that now are that that have publishers when they look at"
+    },
+    {
+      "start": 1766.28,
+      "duration": 4.8,
+      "text": "our model, they're interested, but like it's this idea of, well, the publisher already"
+    },
+    {
+      "start": 1771.08,
+      "duration": 1.64,
+      "text": "owns everything, right?"
+    },
+    {
+      "start": 1772.72,
+      "duration": 4.52,
+      "text": "So whether or not there's perpetual royalties, they're not getting that because the publisher"
+    },
+    {
+      "start": 1777.24,
+      "duration": 1.84,
+      "text": "would get that anyway."
+    },
+    {
+      "start": 1779.08,
+      "duration": 4.48,
+      "text": "The other part of that would be, you know, we have now we have massive authors coming"
+    },
+    {
+      "start": 1783.64,
+      "duration": 3.88,
+      "text": "to us asking us about this platform because they're like, you're telling me like guys like"
+    },
+    {
+      "start": 1787.52,
+      "duration": 6.16,
+      "text": "you, right, who could release a book, a hundred thousand units is probably pretty low, right?"
+    },
+    {
+      "start": 1793.68,
+      "duration": 4.12,
+      "text": "And you're going to take 70% and maybe you have, you know, this idea that you want some"
+    },
+    {
+      "start": 1797.8,
+      "duration": 4.96,
+      "text": "of the charity to go to some of the hospital work you're doing the perpetual royalties feed"
+    },
+    {
+      "start": 1802.76,
+      "duration": 1.0,
+      "text": "into a charity."
+    },
+    {
+      "start": 1803.76,
+      "duration": 1.4,
+      "text": "So we actually have social impact."
+    },
+    {
+      "start": 1805.16,
+      "duration": 1.96,
+      "text": "I think that's always really interesting."
+    },
+    {
+      "start": 1807.52,
+      "duration": 7.16,
+      "text": "I think the biggest thing that when you look at like the choke point capitalism type mindset"
+    },
+    {
+      "start": 1814.68,
+      "duration": 5.6,
+      "text": "is that we don't see authors have access to their communities, right?"
+    },
+    {
+      "start": 1820.28,
+      "duration": 4.84,
+      "text": "So on Kindle, like you get basically a sales report and you get a check, hopefully it's"
+    },
+    {
+      "start": 1825.12,
+      "duration": 3.84,
+      "text": "right because you would know otherwise there's no blockchain to verify anything."
+    },
+    {
+      "start": 1828.96,
+      "duration": 2.4,
+      "text": "So you have to go higher and auditor."
+    },
+    {
+      "start": 1832.36,
+      "duration": 7.6,
+      "text": "A hundred percent, you know, on the other side of it is that it gives you a good signal"
+    },
+    {
+      "start": 1839.96,
+      "duration": 4.76,
+      "text": "that gives you leverage to negotiate a much better deal with people."
+    },
+    {
+      "start": 1844.72,
+      "duration": 3.4,
+      "text": "You know, it's one thing to be an unproven author."
+    },
+    {
+      "start": 1848.12,
+      "duration": 5.12,
+      "text": "If you're JK Rowling and you go and you say, hey, I want to write another Harry Potter,"
+    },
+    {
+      "start": 1853.24,
+      "duration": 4.28,
+      "text": "you got a lot of negotiation leverage there because people understand what type of distribution"
+    },
+    {
+      "start": 1857.52,
+      "duration": 2.2,
+      "text": "and fan base that you have."
+    },
+    {
+      "start": 1859.72,
+      "duration": 3.0,
+      "text": "And so they're not going to be like, oh, yeah, you only get 5%."
+    },
+    {
+      "start": 1862.72,
+      "duration": 4.28,
+      "text": "Now she she mandates terms and they just accept whatever the hell she gives them because they"
+    },
+    {
+      "start": 1867.0,
+      "duration": 2.4,
+      "text": "understand the kind of money that they're going to get."
+    },
+    {
+      "start": 1869.4,
+      "duration": 4.16,
+      "text": "It's the same if you're James Cameron, you make movies, you know, literally when he made"
+    },
+    {
+      "start": 1873.56,
+      "duration": 4.44,
+      "text": "the pitch for aliens, he just walked into the room and wrote the word aliens on a board and"
+    },
+    {
+      "start": 1878.0,
+      "duration": 2.92,
+      "text": "put a dollar sign with the S and he says, who's in?"
+    },
+    {
+      "start": 1880.92,
+      "duration": 1.68,
+      "text": "They said, yeah, how much you need?"
+    },
+    {
+      "start": 1882.6,
+      "duration": 1.28,
+      "text": "Because he's fucking James Cameron."
+    },
+    {
+      "start": 1883.88,
+      "duration": 2.88,
+      "text": "I was like, this guy, this guy just prints gold."
+    },
+    {
+      "start": 1886.76,
+      "duration": 4.92,
+      "text": "So if you start with a platform like book IO and you build up a fan base of a few hundred"
+    },
+    {
+      "start": 1891.68,
+      "duration": 5.16,
+      "text": "thousand proven people and you have that revenue stream and you demonstrate you've maintained"
+    },
+    {
+      "start": 1896.84,
+      "duration": 6.96,
+      "text": "that, then if I am a publisher, I say, boy, this guy's got, or gal's got a really good"
+    },
+    {
+      "start": 1903.8,
+      "duration": 1.0,
+      "text": "starting point."
+    },
+    {
+      "start": 1904.8,
+      "duration": 2.4,
+      "text": "So it's a low risk negotiation."
+    },
+    {
+      "start": 1907.2,
+      "duration": 1.64,
+      "text": "So you get much more fair terms."
+    },
+    {
+      "start": 1908.84,
+      "duration": 2.12,
+      "text": "It's the same for Larry and with Ballers Gay Three."
+    },
+    {
+      "start": 1910.96,
+      "duration": 5.76,
+      "text": "Now that they've had this astronomical success and they have this super rabid fan base, that"
+    },
+    {
+      "start": 1916.72,
+      "duration": 3.96,
+      "text": "is going to feed them for the rest of time and it's going to make it very easy for them"
+    },
+    {
+      "start": 1920.68,
+      "duration": 6.6,
+      "text": "to do deals with Activision and deals with Bethesda and deals across the board because"
+    },
+    {
+      "start": 1927.28,
+      "duration": 3.88,
+      "text": "they understand that they're tapping into a known commodity."
+    },
+    {
+      "start": 1931.16,
+      "duration": 4.68,
+      "text": "The biggest problem though is always when you're creating something is the bootstrap."
+    },
+    {
+      "start": 1935.84,
+      "duration": 2.28,
+      "text": "How do you get started?"
+    },
+    {
+      "start": 1938.12,
+      "duration": 1.56,
+      "text": "It's like the Hollywood effect."
+    },
+    {
+      "start": 1939.68,
+      "duration": 3.64,
+      "text": "There's a thousand people wanting to be an actor or an actress."
+    },
+    {
+      "start": 1943.32,
+      "duration": 3.12,
+      "text": "There's only one angel, little ear, little ear, a pet."
+    },
+    {
+      "start": 1946.44,
+      "duration": 1.6,
+      "text": "So how do you get to that level?"
+    },
+    {
+      "start": 1948.04,
+      "duration": 2.48,
+      "text": "Well, how do you get discovered?"
+    },
+    {
+      "start": 1950.52,
+      "duration": 5.24,
+      "text": "If we make that process a little bit more fair and we remove the gate from that process,"
+    },
+    {
+      "start": 1955.76,
+      "duration": 4.92,
+      "text": "not only do you actually get more people, but you actually get better content overall because"
+    },
+    {
+      "start": 1960.68,
+      "duration": 3.82,
+      "text": "these are not breakthroughs that have been decided by the Disney engine and you have"
+    },
+    {
+      "start": 1964.5,
+      "duration": 2.46,
+      "text": "substitutable mouse cat ears."
+    },
+    {
+      "start": 1966.96,
+      "duration": 4.44,
+      "text": "These are things that people have independently decided this is the direction that they want"
+    },
+    {
+      "start": 1971.4,
+      "duration": 1.0,
+      "text": "to go."
+    },
+    {
+      "start": 1972.48,
+      "duration": 4.88,
+      "text": "This is something new and they took risks and they brought something new to the conversation"
+    },
+    {
+      "start": 1977.36,
+      "duration": 1.84,
+      "text": "that we haven't seen before."
+    },
+    {
+      "start": 1979.2,
+      "duration": 1.48,
+      "text": "Yeah."
+    },
+    {
+      "start": 1980.68,
+      "duration": 7.6,
+      "text": "One of the things I think that obviously you're always talking about is economic identity and"
+    },
+    {
+      "start": 1988.28,
+      "duration": 2.8,
+      "text": "the billions who lack it."
+    },
+    {
+      "start": 1991.08,
+      "duration": 5.0,
+      "text": "What kind of role do you think education and books play in both building that system up"
+    },
+    {
+      "start": 1996.08,
+      "duration": 3.12,
+      "text": "from an early time of teaching people?"
+    },
+    {
+      "start": 1999.2,
+      "duration": 3.12,
+      "text": "Why they actually need their economic identity?"
+    },
+    {
+      "start": 2002.32,
+      "duration": 5.64,
+      "text": "I guess any advice to guys like us who are trying to help with that mission?"
+    },
+    {
+      "start": 2007.96,
+      "duration": 4.4,
+      "text": "Yeah, it's a great question."
+    },
+    {
+      "start": 2012.36,
+      "duration": 6.84,
+      "text": "It's funny to get invited to all these things that are like DEI and ESG."
+    },
+    {
+      "start": 2019.2,
+      "duration": 4.44,
+      "text": "They're always like, how do we get more representation in industry XYZ or how do we get more people"
+    },
+    {
+      "start": 2023.64,
+      "duration": 3.0,
+      "text": "for this country in industry XYZ?"
+    },
+    {
+      "start": 2026.64,
+      "duration": 4.16,
+      "text": "I say, guys, it's not the case that people in the industry are sitting here and saying,"
+    },
+    {
+      "start": 2030.8,
+      "duration": 4.8,
+      "text": "well, that person's from Ethiopia, we should just not hire him or we should not publish"
+    },
+    {
+      "start": 2035.6,
+      "duration": 1.28,
+      "text": "that book."
+    },
+    {
+      "start": 2036.88,
+      "duration": 5.16,
+      "text": "It's never the case that there's probably a rumor to where people say that, but those"
+    },
+    {
+      "start": 2042.04,
+      "duration": 1.48,
+      "text": "are rare rooms these days."
+    },
+    {
+      "start": 2043.52,
+      "duration": 6.56,
+      "text": "It's more of a situation where the market dynamics, market access and the how those countries"
+    },
+    {
+      "start": 2050.08,
+      "duration": 3.92,
+      "text": "and groups interface, they're just not developed enough."
+    },
+    {
+      "start": 2054.0,
+      "duration": 6.52,
+      "text": "The concept of economic identity is resetting the whole thing and allowing people to self-serve."
+    },
+    {
+      "start": 2060.52,
+      "duration": 4.44,
+      "text": "Regardless of where you happen to be born, what language you speak, the gender you have,"
+    },
+    {
+      "start": 2064.96,
+      "duration": 4.48,
+      "text": "what you can do is you can create something and enter a global system and then you have"
+    },
+    {
+      "start": 2069.44,
+      "duration": 5.76,
+      "text": "equal access, market access, sharing access, these types of things to everybody else in"
+    },
+    {
+      "start": 2075.2,
+      "duration": 2.16,
+      "text": "the world that I do."
+    },
+    {
+      "start": 2077.36,
+      "duration": 2.96,
+      "text": "There's never been a time in human history where that's been the case."
+    },
+    {
+      "start": 2080.32,
+      "duration": 4.88,
+      "text": "If you're born the 19th century, you want it to be born in London because the British"
+    },
+    {
+      "start": 2085.2,
+      "duration": 4.52,
+      "text": "Empire was so powerful and it had so many built-in advantages."
+    },
+    {
+      "start": 2089.72,
+      "duration": 2.32,
+      "text": "You didn't want to be born in New Guinea."
+    },
+    {
+      "start": 2092.04,
+      "duration": 4.72,
+      "text": "If you wanted to go be an author or scientist or these types of things, your chances of being"
+    },
+    {
+      "start": 2096.76,
+      "duration": 4.56,
+      "text": "able to be fairly treated and actually even get into that system would be extraordinarily"
+    },
+    {
+      "start": 2101.32,
+      "duration": 1.0,
+      "text": "rare."
+    },
+    {
+      "start": 2102.32,
+      "duration": 4.84,
+      "text": "Even a large population country, we consider the Monashon GH Hardy story of your remarkable"
+    },
+    {
+      "start": 2107.16,
+      "duration": 6.28,
+      "text": "piece of history that an Indian mathematician was discovered by a prominent English mathematician."
+    },
+    {
+      "start": 2113.44,
+      "duration": 1.48,
+      "text": "Why would that be a remarkable thing?"
+    },
+    {
+      "start": 2114.92,
+      "duration": 6.04,
+      "text": "The country of a billion population shouldn't be thousands of remarkable mathematicians there."
+    },
+    {
+      "start": 2120.96,
+      "duration": 1.0,
+      "text": "Absolutely."
+    },
+    {
+      "start": 2121.96,
+      "duration": 5.28,
+      "text": "But it was so hard even in a country of that scale to be discovered that we had write books"
+    },
+    {
+      "start": 2127.24,
+      "duration": 2.6,
+      "text": "about, talk about it."
+    },
+    {
+      "start": 2129.84,
+      "duration": 5.32,
+      "text": "Today, with these types of tools, I'll give you a very clear example of my own love story."
+    },
+    {
+      "start": 2135.16,
+      "duration": 4.44,
+      "text": "There was a gal that lived in Nigeria and she didn't have any resource at all."
+    },
+    {
+      "start": 2139.6,
+      "duration": 5.2,
+      "text": "All she had was just ballpoint pens and so she became an ink artist with ballpoint pens."
+    },
+    {
+      "start": 2144.8,
+      "duration": 3.6,
+      "text": "She drew this lovely picture of me and tweeted it at me."
+    },
+    {
+      "start": 2148.4,
+      "duration": 4.14,
+      "text": "What I did is I sold the tweet, the height of the craziness of 2021, where people were getting"
+    },
+    {
+      "start": 2152.54,
+      "duration": 3.54,
+      "text": "crazy money for these things and I donated all the money to her."
+    },
+    {
+      "start": 2156.08,
+      "duration": 4.72,
+      "text": "She ended up using the proceeds to sit up an art studio and she actually pivoted her entire"
+    },
+    {
+      "start": 2160.8,
+      "duration": 1.72,
+      "text": "career and she's an artist now."
+    },
+    {
+      "start": 2162.52,
+      "duration": 4.32,
+      "text": "But just think about how many things had to happen for that event to occur."
+    },
+    {
+      "start": 2166.84,
+      "duration": 3.48,
+      "text": "First, she had to know who we were and receive our messages."
+    },
+    {
+      "start": 2170.32,
+      "duration": 4.32,
+      "text": "So she had to have the existence of YouTube and social media and these types of things."
+    },
+    {
+      "start": 2174.64,
+      "duration": 4.56,
+      "text": "Second, she learned online through YouTube videos how to draw with a ballpoint pen and"
+    },
+    {
+      "start": 2179.2,
+      "duration": 1.0,
+      "text": "make it look beautiful."
+    },
+    {
+      "start": 2180.2,
+      "duration": 2.12,
+      "text": "So she had to go and do that."
+    },
+    {
+      "start": 2182.32,
+      "duration": 4.44,
+      "text": "Then she had to have the desire to create that, then she had to reach me somehow so Twitter"
+    },
+    {
+      "start": 2186.76,
+      "duration": 2.24,
+      "text": "had to exist for that to occur."
+    },
+    {
+      "start": 2189.0,
+      "duration": 2.48,
+      "text": "Then I had to see that tweet and have a million followers."
+    },
+    {
+      "start": 2191.48,
+      "duration": 2.4,
+      "text": "I miss a lot of tweets these days."
+    },
+    {
+      "start": 2193.88,
+      "duration": 5.04,
+      "text": "Then after I saw it had to be a mechanism to turn that into an NFT and a marketplace to"
+    },
+    {
+      "start": 2198.92,
+      "duration": 2.0,
+      "text": "exist for me to sell that."
+    },
+    {
+      "start": 2200.92,
+      "duration": 4.6,
+      "text": "Then there had to be a mechanism for me to transfer value to her even though she was"
+    },
+    {
+      "start": 2205.52,
+      "duration": 1.36,
+      "text": "unbacked."
+    },
+    {
+      "start": 2206.88,
+      "duration": 5.68,
+      "text": "And all of those things happened to come together and now she's able to be an artist full time"
+    },
+    {
+      "start": 2212.56,
+      "duration": 2.72,
+      "text": "and has been quite successful in our community."
+    },
+    {
+      "start": 2215.28,
+      "duration": 6.12,
+      "text": "In fact, she even got interviewed by the guy who did the Cardano Hotel, Alfred, about"
+    },
+    {
+      "start": 2221.4,
+      "duration": 3.28,
+      "text": "a year ago or so and she told her entire life story."
+    },
+    {
+      "start": 2224.68,
+      "duration": 5.68,
+      "text": "So my advice to these three businesses is recognize that you no longer live in an American"
+    },
+    {
+      "start": 2230.36,
+      "duration": 1.52,
+      "text": "market or European market."
+    },
+    {
+      "start": 2231.88,
+      "duration": 5.44,
+      "text": "This truly is a global market and the better job you do at self-certification, self-serve"
+    },
+    {
+      "start": 2237.32,
+      "duration": 6.16,
+      "text": "where your customers can come to you, all that infrastructure we've built as an industry"
+    },
+    {
+      "start": 2243.48,
+      "duration": 4.68,
+      "text": "is what you need then to create the value, represent the value and transfer it."
+    },
+    {
+      "start": 2248.16,
+      "duration": 4.68,
+      "text": "And so I imagine with what you guys are constructing that same story is going to happen for a set"
+    },
+    {
+      "start": 2252.84,
+      "duration": 5.16,
+      "text": "of artists or for a Brazilian artist or from an artist from Seychelles or someplace that"
+    },
+    {
+      "start": 2258.0,
+      "duration": 4.56,
+      "text": "would have never had a chance to actually go to the New York Elite Circle or the California"
+    },
+    {
+      "start": 2262.56,
+      "duration": 3.68,
+      "text": "Elite Circle and write a book and talk to all their friends and about how smart they"
+    },
+    {
+      "start": 2266.24,
+      "duration": 3.36,
+      "text": "are at Harvard and Oxford."
+    },
+    {
+      "start": 2269.6,
+      "duration": 3.28,
+      "text": "And it's going to be a lot more interesting story that they write down too because we haven't"
+    },
+    {
+      "start": 2272.88,
+      "duration": 1.92,
+      "text": "seen that content before."
+    },
+    {
+      "start": 2274.8,
+      "duration": 1.0,
+      "text": "Absolutely."
+    },
+    {
+      "start": 2275.8,
+      "duration": 2.92,
+      "text": "You can ask a quick question in regard to that."
+    },
+    {
+      "start": 2278.72,
+      "duration": 2.88,
+      "text": "So you know, there's, like you said, there's a lot of competition."
+    },
+    {
+      "start": 2281.6,
+      "duration": 1.76,
+      "text": "I mean, there's millions and millions of authors."
+    },
+    {
+      "start": 2283.36,
+      "duration": 3.48,
+      "text": "There's something like over 20 million different books."
+    },
+    {
+      "start": 2286.84,
+      "duration": 4.84,
+      "text": "And so kind of our mission is, you know, how do we work with authors and publishers and get"
+    },
+    {
+      "start": 2291.68,
+      "duration": 4.12,
+      "text": "all of these, like all of these books, decentralized in a way."
+    },
+    {
+      "start": 2295.8,
+      "duration": 5.12,
+      "text": "So in a digital scarcity type model, then we're talking about like a particular number of"
+    },
+    {
+      "start": 2300.92,
+      "duration": 3.56,
+      "text": "units for each one of those, you know, 20 plus million titles."
+    },
+    {
+      "start": 2304.48,
+      "duration": 5.16,
+      "text": "So we're talking about billions and billions of, you know, digital assets."
+    },
+    {
+      "start": 2309.64,
+      "duration": 6.56,
+      "text": "How is Cardano planning for not just us, obviously, but just in general, just like the"
+    },
+    {
+      "start": 2316.2,
+      "duration": 5.8,
+      "text": "scalability of all these things is more and more of this moves towards mass adoption?"
+    },
+    {
+      "start": 2322.0,
+      "duration": 1.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 2323.0,
+      "duration": 4.12,
+      "text": "So there's a few housekeeping items that have to be done."
+    },
+    {
+      "start": 2327.12,
+      "duration": 4.56,
+      "text": "There's some organic things that are just going to happen by evolution with the directionality"
+    },
+    {
+      "start": 2331.68,
+      "duration": 1.0,
+      "text": "of projects."
+    },
+    {
+      "start": 2332.68,
+      "duration": 3.08,
+      "text": "And then there's a major protocol upgrade that has to happen."
+    },
+    {
+      "start": 2335.76,
+      "duration": 6.56,
+      "text": "So housekeeping items are things like the extended UTXOHD and improvements to Plutus"
+    },
+    {
+      "start": 2342.32,
+      "duration": 2.64,
+      "text": "and Marlow."
+    },
+    {
+      "start": 2344.96,
+      "duration": 4.52,
+      "text": "And then there has to be some conversation about evolution of the Cardano native asset standard"
+    },
+    {
+      "start": 2349.48,
+      "duration": 2.76,
+      "text": "and the introduction of some sort of pseudo accounting."
+    },
+    {
+      "start": 2352.24,
+      "duration": 5.0,
+      "text": "So we wrote a paper called Comeric Ledgers to kind of reconcile the Ethereum style account"
+    },
+    {
+      "start": 2357.24,
+      "duration": 3.68,
+      "text": "model with a UTXO model and showed how to translate between the two."
+    },
+    {
+      "start": 2360.92,
+      "duration": 3.04,
+      "text": "And when you're talking about large scale drops, account makes sense."
+    },
+    {
+      "start": 2363.96,
+      "duration": 4.04,
+      "text": "And then what you have is the withdrawal from the drop pays the transaction fee to"
+    },
+    {
+      "start": 2368.0,
+      "duration": 1.44,
+      "text": "create the UTXO."
+    },
+    {
+      "start": 2369.44,
+      "duration": 5.76,
+      "text": "So the issuer transfers that cost to the consumer and it's the minimus for the consumer, but it"
+    },
+    {
+      "start": 2375.2,
+      "duration": 5.04,
+      "text": "would be quite significant for the issuer because it could be 100,000 minutXO cost."
+    },
+    {
+      "start": 2380.24,
+      "duration": 4.6,
+      "text": "And that suddenly adds up to quite a bit, as you guys are aware."
+    },
+    {
+      "start": 2384.84,
+      "duration": 4.2,
+      "text": "Other technologies like Hydra, for example, are evolving at a really nice pace."
+    },
+    {
+      "start": 2389.04,
+      "duration": 4.36,
+      "text": "And I imagine that there's going to be a really cool intersection point where we can"
+    },
+    {
+      "start": 2393.4,
+      "duration": 5.24,
+      "text": "put some of these concepts and test them in layer two and then eventually memorialize"
+    },
+    {
+      "start": 2398.64,
+      "duration": 1.92,
+      "text": "them and upgrades the Cardano proper."
+    },
+    {
+      "start": 2400.56,
+      "duration": 4.08,
+      "text": "And actually we reached out to some of the guys in the book IOT in particular because some"
+    },
+    {
+      "start": 2404.64,
+      "duration": 4.84,
+      "text": "things we're going to do next year for projects we're working on, which would involve the creation"
+    },
+    {
+      "start": 2409.48,
+      "duration": 1.88,
+      "text": "of a lot of UTXOs."
+    },
+    {
+      "start": 2411.36,
+      "duration": 4.52,
+      "text": "And we would like to create a way to do that efficiently and cheaply for everybody involved."
+    },
+    {
+      "start": 2415.88,
+      "duration": 2.6,
+      "text": "We said, well, this is not just a problem for us."
+    },
+    {
+      "start": 2418.48,
+      "duration": 2.8,
+      "text": "This is a universal concern for everybody in the space."
+    },
+    {
+      "start": 2421.28,
+      "duration": 5.56,
+      "text": "So let's solve that through an open process with partners and bright sips and do that stuff."
+    },
+    {
+      "start": 2426.84,
+      "duration": 1.92,
+      "text": "The longer term is the protocol upgrade."
+    },
+    {
+      "start": 2428.76,
+      "duration": 5.2,
+      "text": "Right now that's input endorsers and we made phenomenal progress in 2022 about it."
+    },
+    {
+      "start": 2433.96,
+      "duration": 4.88,
+      "text": "And then we did is we started cooking on the academic side and we're getting really close"
+    },
+    {
+      "start": 2438.84,
+      "duration": 4.04,
+      "text": "to publishing or divorce layers, which is the roll up of input endorsers."
+    },
+    {
+      "start": 2442.88,
+      "duration": 5.28,
+      "text": "And that creates a nice clear vision of how in practice one would go about upgrading or"
+    },
+    {
+      "start": 2448.24,
+      "duration": 6.92,
+      "text": "or is to a paralyzable state where your constraining function is no longer the consensus layer,"
+    },
+    {
+      "start": 2455.64,
+      "duration": 1.64,
+      "text": "but actually the network layer."
+    },
+    {
+      "start": 2457.28,
+      "duration": 7.0,
+      "text": "What that translates to is your processing speed can be thousands of effective TPS of absolute"
+    },
+    {
+      "start": 2465.72,
+      "duration": 4.72,
+      "text": "TPS and then effective TPS because you can layer transactions per transaction within a"
+    },
+    {
+      "start": 2470.44,
+      "duration": 3.68,
+      "text": "UTXO system would allow it to basically do all the things that you want."
+    },
+    {
+      "start": 2474.12,
+      "duration": 3.32,
+      "text": "And then what you do is you just work in every dimension with improvements of Plutus"
+    },
+    {
+      "start": 2477.44,
+      "duration": 1.24,
+      "text": "you get more efficient."
+    },
+    {
+      "start": 2478.68,
+      "duration": 4.04,
+      "text": "As you saw the huge difference between Plutus one and two and what Aiken has been able to"
+    },
+    {
+      "start": 2482.72,
+      "duration": 1.0,
+      "text": "achieve."
+    },
+    {
+      "start": 2483.72,
+      "duration": 2.28,
+      "text": "And then with roll ups you can achieve even more."
+    },
+    {
+      "start": 2486.0,
+      "duration": 4.28,
+      "text": "And it's a hell of a lot easier actually to roll up a UTXO system than it is an account"
+    },
+    {
+      "start": 2490.28,
+      "duration": 2.88,
+      "text": "based system because it has a stateless model."
+    },
+    {
+      "start": 2493.16,
+      "duration": 6.0,
+      "text": "So that's a, I really feel very comfortable with our technological paths that we have"
+    },
+    {
+      "start": 2499.16,
+      "duration": 2.04,
+      "text": "in the short medium term."
+    },
+    {
+      "start": 2501.2,
+      "duration": 3.44,
+      "text": "It's just certain things have to start being built at."
+    },
+    {
+      "start": 2504.64,
+      "duration": 2.28,
+      "text": "The issue is more about prioritization."
+    },
+    {
+      "start": 2506.92,
+      "duration": 4.72,
+      "text": "So Intersect is so incredibly important to the community because this is an example of"
+    },
+    {
+      "start": 2511.64,
+      "duration": 4.48,
+      "text": "we need to start building a decentralized product backlog for the evolution of Cardano"
+    },
+    {
+      "start": 2516.12,
+      "duration": 1.0,
+      "text": "the protocol."
+    },
+    {
+      "start": 2517.12,
+      "duration": 5.28,
+      "text": "You know, there were the generations of Cardano and Byron and Shelley and Gogan and Basha and"
+    },
+    {
+      "start": 2522.4,
+      "duration": 2.52,
+      "text": "Voltaire and they made a lot of logical sense."
+    },
+    {
+      "start": 2524.92,
+      "duration": 4.0,
+      "text": "You know, bootstrap the ecosystem, decentralized and become dynamic."
+    },
+    {
+      "start": 2528.92,
+      "duration": 1.4,
+      "text": "We want programmability."
+    },
+    {
+      "start": 2530.32,
+      "duration": 1.0,
+      "text": "We want scalability."
+    },
+    {
+      "start": 2531.32,
+      "duration": 1.0,
+      "text": "We want governance."
+    },
+    {
+      "start": 2532.32,
+      "duration": 1.64,
+      "text": "Well that's great."
+    },
+    {
+      "start": 2533.96,
+      "duration": 1.32,
+      "text": "But where do we go from here?"
+    },
+    {
+      "start": 2535.28,
+      "duration": 4.04,
+      "text": "Well where we go from here should be based upon what are the needs of the people actually"
+    },
+    {
+      "start": 2539.32,
+      "duration": 2.28,
+      "text": "using the platform and system."
+    },
+    {
+      "start": 2541.6,
+      "duration": 4.52,
+      "text": "And those needs need to become a first class citizen of the product backlog and prioritize"
+    },
+    {
+      "start": 2546.12,
+      "duration": 1.0,
+      "text": "accordingly."
+    },
+    {
+      "start": 2547.12,
+      "duration": 3.28,
+      "text": "But you need a neutral place to do these types of things."
+    },
+    {
+      "start": 2550.4,
+      "duration": 4.0,
+      "text": "My original hope was for the Cardano foundation to take that role."
+    },
+    {
+      "start": 2554.4,
+      "duration": 3.68,
+      "text": "My structure and form, it never quite panned out that way."
+    },
+    {
+      "start": 2558.08,
+      "duration": 4.04,
+      "text": "So you know, what ended up happening is a members based organization was formed and as"
+    },
+    {
+      "start": 2562.16,
+      "duration": 5.4,
+      "text": "that grows up and evolves, what's good, that members based organization is going to be capable"
+    },
+    {
+      "start": 2567.56,
+      "duration": 2.32,
+      "text": "of taking that product function."
+    },
+    {
+      "start": 2569.88,
+      "duration": 3.6,
+      "text": "Then that can be reflected through the SIP process and that can be reflected through protocol"
+    },
+    {
+      "start": 2573.48,
+      "duration": 1.0,
+      "text": "upgrades."
+    },
+    {
+      "start": 2574.48,
+      "duration": 4.92,
+      "text": "And the decentralized army of core developers, some from IO and some from many other companies,"
+    },
+    {
+      "start": 2579.4,
+      "duration": 4.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2583.48,
+      "duration": 4.12,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2587.6,
+      "duration": 5.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2592.64,
+      "duration": 1.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2593.64,
+      "duration": 3.88,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2597.52,
+      "duration": 4.12,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2601.64,
+      "duration": 4.36,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2606.0,
+      "duration": 3.76,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2609.76,
+      "duration": 3.68,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2613.44,
+      "duration": 4.2,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2617.64,
+      "duration": 1.68,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2619.32,
+      "duration": 2.92,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2622.24,
+      "duration": 3.16,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2625.4,
+      "duration": 5.48,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2630.88,
+      "duration": 3.88,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2634.76,
+      "duration": 4.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2638.8,
+      "duration": 2.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2640.88,
+      "duration": 1.92,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2642.8,
+      "duration": 3.44,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2646.24,
+      "duration": 2.48,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2648.72,
+      "duration": 1.68,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2650.4,
+      "duration": 2.64,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2653.04,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2658.04,
+      "duration": 3.08,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2661.12,
+      "duration": 4.04,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 2665.16,
+      "duration": 2.92,
+      "text": "of those doers are competitors with each other."
+    },
+    {
+      "start": 2668.08,
+      "duration": 2.56,
+      "text": "There's more than one deck on Cardano."
+    },
+    {
+      "start": 2670.64,
+      "duration": 4.56,
+      "text": "And some people are min-swap people and some people are tall people."
+    },
+    {
+      "start": 2675.2,
+      "duration": 1.92,
+      "text": "Some people are wing writers people."
+    },
+    {
+      "start": 2677.12,
+      "duration": 3.52,
+      "text": "And similarly, if your business model is wildly successful, there's going to be a lot of"
+    },
+    {
+      "start": 2680.64,
+      "duration": 1.48,
+      "text": "Bucaillos out there."
+    },
+    {
+      "start": 2682.12,
+      "duration": 3.4,
+      "text": "And what you don't want to have happen is that you steer the direction so that only benefits"
+    },
+    {
+      "start": 2685.52,
+      "duration": 3.4,
+      "text": "a Sunday swap or a Bucaillos and it screws everybody else."
+    },
+    {
+      "start": 2688.92,
+      "duration": 4.44,
+      "text": "You have to have a neutral body for people to get a higher truth of a universal benefit."
+    },
+    {
+      "start": 2693.36,
+      "duration": 2.16,
+      "text": "And then that gets prioritized in the backlog."
+    },
+    {
+      "start": 2695.52,
+      "duration": 1.0,
+      "text": "So that's our big challenge."
+    },
+    {
+      "start": 2696.52,
+      "duration": 5.16,
+      "text": "And that's the age of Volterra is to enable the on-chain and off-chain components to facilitate"
+    },
+    {
+      "start": 2701.68,
+      "duration": 1.0,
+      "text": "that."
+    },
+    {
+      "start": 2702.68,
+      "duration": 4.24,
+      "text": "And then once those things are in place, I think we're a very good place as an ecosystem"
+    },
+    {
+      "start": 2706.92,
+      "duration": 5.76,
+      "text": "to not only just resolve the short-term scalability, but also make sure we keep up with everybody"
+    },
+    {
+      "start": 2712.68,
+      "duration": 2.92,
+      "text": "else and eventually surpass all of them."
+    },
+    {
+      "start": 2715.6,
+      "duration": 1.44,
+      "text": "And we stay best in class."
+    },
+    {
+      "start": 2717.04,
+      "duration": 2.8,
+      "text": "And by the way, we've never violated our principles."
+    },
+    {
+      "start": 2719.84,
+      "duration": 2.48,
+      "text": "We are still, in my view, one of the most secure blockchains."
+    },
+    {
+      "start": 2722.32,
+      "duration": 2.32,
+      "text": "We've never reversed a transaction."
+    },
+    {
+      "start": 2724.64,
+      "duration": 3.28,
+      "text": "Cardano has been up over 2,100 days."
+    },
+    {
+      "start": 2727.92,
+      "duration": 2.52,
+      "text": "We still have that formal methods viewpoint."
+    },
+    {
+      "start": 2730.44,
+      "duration": 1.28,
+      "text": "It still is in gold standard."
+    },
+    {
+      "start": 2731.72,
+      "duration": 3.2,
+      "text": "And we kind of worked reality to make it practical."
+    },
+    {
+      "start": 2734.92,
+      "duration": 1.0,
+      "text": "It was a lot of work."
+    },
+    {
+      "start": 2735.92,
+      "duration": 1.0,
+      "text": "It was very painful."
+    },
+    {
+      "start": 2736.92,
+      "duration": 4.4,
+      "text": "I've got old and fat throughout this process."
+    },
+    {
+      "start": 2741.32,
+      "duration": 4.52,
+      "text": "I wish I was still the youngest bright 25-year-old Charles that people see in that introduction"
+    },
+    {
+      "start": 2745.84,
+      "duration": 2.36,
+      "text": "to Ethereum video."
+    },
+    {
+      "start": 2748.2,
+      "duration": 4.84,
+      "text": "That would be great, but it's no longer the case because it was painful to go through"
+    },
+    {
+      "start": 2753.04,
+      "duration": 1.0,
+      "text": "all of that."
+    },
+    {
+      "start": 2754.04,
+      "duration": 5.44,
+      "text": "The community gets to stand on that good work, and they get to reap the benefits of it."
+    },
+    {
+      "start": 2759.48,
+      "duration": 2.96,
+      "text": "I think people are going to really understand that this is a marathon."
+    },
+    {
+      "start": 2762.44,
+      "duration": 1.8,
+      "text": "It's not a sprint."
+    },
+    {
+      "start": 2764.24,
+      "duration": 5.4,
+      "text": "Yeah, I think, first of all, I just wanted to take a moment to thank you for your work."
+    },
+    {
+      "start": 2769.64,
+      "duration": 4.04,
+      "text": "Everybody listening and give him the clap emoji for all the things that he's done."
+    },
+    {
+      "start": 2773.68,
+      "duration": 4.4,
+      "text": "I know a lot of us, first time we saw you, it was like a whiteboard video."
+    },
+    {
+      "start": 2778.08,
+      "duration": 3.68,
+      "text": "All of us have a different crypto journey."
+    },
+    {
+      "start": 2781.76,
+      "duration": 4.08,
+      "text": "And really just wanted to say thank you for all the hard work."
+    },
+    {
+      "start": 2785.84,
+      "duration": 5.36,
+      "text": "It's super nice to talk to you and also to hear how much thought that you put into all"
+    },
+    {
+      "start": 2791.2,
+      "duration": 1.0,
+      "text": "of this."
+    },
+    {
+      "start": 2792.2,
+      "duration": 1.68,
+      "text": "It's not like you're doing things willy-nilly over there."
+    },
+    {
+      "start": 2793.88,
+      "duration": 1.24,
+      "text": "So that's really nice."
+    },
+    {
+      "start": 2795.12,
+      "duration": 3.48,
+      "text": "I know you're a super busy guy, so we'll try to wrap this up."
+    },
+    {
+      "start": 2798.6,
+      "duration": 2.4,
+      "text": "I know it's been a super long crypto winter."
+    },
+    {
+      "start": 2801.0,
+      "duration": 4.32,
+      "text": "There's been a lot of people who have frozen to death in this winter."
+    },
+    {
+      "start": 2805.32,
+      "duration": 2.28,
+      "text": "We've been lucky because we've been growing throughout it, right?"
+    },
+    {
+      "start": 2807.6,
+      "duration": 3.32,
+      "text": "And I think that's because of the utility of what we bring with book."
+    },
+    {
+      "start": 2810.92,
+      "duration": 1.0,
+      "text": "I hope."
+    },
+    {
+      "start": 2811.92,
+      "duration": 5.48,
+      "text": "But for other Web3 builders out there, what kind of advice would you give them to stay"
+    },
+    {
+      "start": 2817.4,
+      "duration": 2.84,
+      "text": "warm throughout this winter?"
+    },
+    {
+      "start": 2820.24,
+      "duration": 3.0,
+      "text": "Yeah, it's a great question."
+    },
+    {
+      "start": 2823.24,
+      "duration": 7.0,
+      "text": "You know, the thing is that always you have the three eyes when you talk about entrepreneurship."
+    },
+    {
+      "start": 2830.24,
+      "duration": 3.36,
+      "text": "You have the innovators, the imitators, and the idiots."
+    },
+    {
+      "start": 2834.6,
+      "duration": 3.56,
+      "text": "The problem is sometimes really hard to know which eye you are."
+    },
+    {
+      "start": 2838.16,
+      "duration": 1.0,
+      "text": "You may be an idiot."
+    },
+    {
+      "start": 2839.16,
+      "duration": 2.0,
+      "text": "Well, well, thanks for your attention."
+    },
+    {
+      "start": 2841.16,
+      "duration": 1.56,
+      "text": "So, Posky's on here, so we know the idiot."
+    },
+    {
+      "start": 2842.72,
+      "duration": 2.92,
+      "text": "We've got that one taken care of."
+    },
+    {
+      "start": 2845.64,
+      "duration": 1.0,
+      "text": "No, no, no."
+    },
+    {
+      "start": 2846.64,
+      "duration": 2.12,
+      "text": "Posky is a great innovator, actually."
+    },
+    {
+      "start": 2848.76,
+      "duration": 2.76,
+      "text": "He's created the first zero value token."
+    },
+    {
+      "start": 2851.52,
+      "duration": 6.48,
+      "text": "I mean, we all try to create algorithmic coins and to keep something at zero as an ecoin"
+    },
+    {
+      "start": 2858.0,
+      "duration": 1.6,
+      "text": "is an extraordinary algorithm."
+    },
+    {
+      "start": 2859.6,
+      "duration": 3.36,
+      "text": "So you keep shit in the bed."
+    },
+    {
+      "start": 2863.96,
+      "duration": 2.48,
+      "text": "You have imitators, innovators, and idiots."
+    },
+    {
+      "start": 2866.44,
+      "duration": 5.32,
+      "text": "And so the problem with Web3 is that after, because I've lived through so many cycles,"
+    },
+    {
+      "start": 2871.76,
+      "duration": 6.68,
+      "text": "guys, I went through the original OG collapse of $30 Bitcoin down to $4 and everybody's trying"
+    },
+    {
+      "start": 2878.44,
+      "duration": 1.36,
+      "text": "to hang themselves."
+    },
+    {
+      "start": 2879.8,
+      "duration": 4.44,
+      "text": "And then I remember going from $4 to $2.50 down to $80 and then I went up to $80 to $12"
+    },
+    {
+      "start": 2884.24,
+      "duration": 6.04,
+      "text": "down to $250, $250 to $20,000, $20,000, $4,000, $4,000, $68,000."
+    },
+    {
+      "start": 2890.28,
+      "duration": 4.24,
+      "text": "I remember I each and every one of these collapses and I remember the consequence of"
+    },
+    {
+      "start": 2894.52,
+      "duration": 1.0,
+      "text": "the surge."
+    },
+    {
+      "start": 2895.52,
+      "duration": 2.56,
+      "text": "You had a wave of people coming in."
+    },
+    {
+      "start": 2898.08,
+      "duration": 3.36,
+      "text": "You might as well say, my business model is decentralized condoms."
+    },
+    {
+      "start": 2901.44,
+      "duration": 2.12,
+      "text": "It's like, what?"
+    },
+    {
+      "start": 2903.56,
+      "duration": 2.68,
+      "text": "And they'd make millions of dollars."
+    },
+    {
+      "start": 2906.24,
+      "duration": 4.4,
+      "text": "I remember the NT space where people were literally taking pictures of carrots that were"
+    },
+    {
+      "start": 2910.64,
+      "duration": 3.52,
+      "text": "pixelated and selling them for a million dollars."
+    },
+    {
+      "start": 2914.16,
+      "duration": 3.52,
+      "text": "Probably money monitoring, I would hope because at least then I would feel good about life"
+    },
+    {
+      "start": 2917.68,
+      "duration": 2.24,
+      "text": "in society and people purchasing things."
+    },
+    {
+      "start": 2919.92,
+      "duration": 3.08,
+      "text": "But fucking bored apes, come on man."
+    },
+    {
+      "start": 2923.0,
+      "duration": 4.4,
+      "text": "So there were some stuff that just made no sense at all to me."
+    },
+    {
+      "start": 2927.4,
+      "duration": 2.72,
+      "text": "The vast majority of this stuff is going to die."
+    },
+    {
+      "start": 2930.12,
+      "duration": 5.56,
+      "text": "And if you're going to survive year two, three, four beyond your initial funding and impulse,"
+    },
+    {
+      "start": 2935.68,
+      "duration": 2.36,
+      "text": "you have to have real use case and utility."
+    },
+    {
+      "start": 2938.04,
+      "duration": 4.76,
+      "text": "You have to be providing something that is very different, unique and exciting and you"
+    },
+    {
+      "start": 2942.8,
+      "duration": 1.0,
+      "text": "have to have community."
+    },
+    {
+      "start": 2943.8,
+      "duration": 5.64,
+      "text": "You have to have people that are willing to be with you through the hard times."
+    },
+    {
+      "start": 2949.44,
+      "duration": 6.52,
+      "text": "And the hallmark of a great ecosystem is you've gone through at least one or two hard times."
+    },
+    {
+      "start": 2955.96,
+      "duration": 4.96,
+      "text": "And so it cartons a real ecosystem because we've been through two hard times."
+    },
+    {
+      "start": 2960.92,
+      "duration": 5.16,
+      "text": "We went through 2017 together in the collapse of 2018 and now we've gone through the other"
+    },
+    {
+      "start": 2966.08,
+      "duration": 2.0,
+      "text": "hard time in 2022."
+    },
+    {
+      "start": 2968.08,
+      "duration": 3.8,
+      "text": "We're literally not only were competitors going out of business, they're going prison."
+    },
+    {
+      "start": 2972.52,
+      "duration": 1.92,
+      "text": "This is how crazy shit got."
+    },
+    {
+      "start": 2974.44,
+      "duration": 2.96,
+      "text": "The government's trying to put everybody under."
+    },
+    {
+      "start": 2977.4,
+      "duration": 4.4,
+      "text": "And so if you're going to be surviving the web three space, you have to plan for both"
+    },
+    {
+      "start": 2981.8,
+      "duration": 5.76,
+      "text": "sides and you have to say, what is our model when the token is no longer worth $12,000 in"
+    },
+    {
+      "start": 2987.56,
+      "duration": 1.8,
+      "text": "it and it's worth five cents?"
+    },
+    {
+      "start": 2989.36,
+      "duration": 3.76,
+      "text": "How do we maintain a community under those particular circumstances?"
+    },
+    {
+      "start": 2993.12,
+      "duration": 5.92,
+      "text": "Now the very unfair thing about crypto is there's certainly a group of mood boys who they"
+    },
+    {
+      "start": 2999.04,
+      "duration": 4.28,
+      "text": "basically see the only thing in the world that matters is the token price."
+    },
+    {
+      "start": 3003.32,
+      "duration": 5.6,
+      "text": "So if you look at card today in September of 2023 and compare it to it's all time high"
+    },
+    {
+      "start": 3008.92,
+      "duration": 7.24,
+      "text": "and I think it was September ironically of 2021, they'll say, well, it's an abject failure."
+    },
+    {
+      "start": 3016.16,
+      "duration": 3.28,
+      "text": "Everything you've done on the last two years means absolutely nothing."
+    },
+    {
+      "start": 3019.44,
+      "duration": 3.56,
+      "text": "Everybody's a scammer because the token went from $3 to 25 cents."
+    },
+    {
+      "start": 3023.0,
+      "duration": 4.24,
+      "text": "Meanwhile, we have SIP 6094 hydroplutus B2."
+    },
+    {
+      "start": 3027.24,
+      "duration": 3.56,
+      "text": "We have a huge DeFi ecosystem that's growing rapidly."
+    },
+    {
+      "start": 3030.8,
+      "duration": 4.64,
+      "text": "Our transactions, financial, marketable, wonderful players like Bob, I know that you guys, I think"
+    },
+    {
+      "start": 3035.44,
+      "duration": 3.44,
+      "text": "it's triggered a hundred and seventy five thousand NFTs on the platform, eight million"
+    },
+    {
+      "start": 3038.88,
+      "duration": 5.68,
+      "text": "native assets, all these amazing accomplishments that did not exist at that point."
+    },
+    {
+      "start": 3044.56,
+      "duration": 3.72,
+      "text": "They just got started and yet were a failure because the total price is low."
+    },
+    {
+      "start": 3048.28,
+      "duration": 4.72,
+      "text": "So that's the other side is you have to exit from toxic relationships and you have to exit"
+    },
+    {
+      "start": 3053.0,
+      "duration": 2.52,
+      "text": "from toxic expectations."
+    },
+    {
+      "start": 3055.52,
+      "duration": 6.2,
+      "text": "Don't attract a community and expectations where definition of success is a token price."
+    },
+    {
+      "start": 3061.72,
+      "duration": 5.08,
+      "text": "Otherwise, you live and die by the sword and you can bury anybody happy and eventually"
+    },
+    {
+      "start": 3066.8,
+      "duration": 2.16,
+      "text": "you will get burned and collapsed."
+    },
+    {
+      "start": 3068.96,
+      "duration": 5.84,
+      "text": "You have to always align the ecosystem along the lens of utility and adoption and growth"
+    },
+    {
+      "start": 3074.8,
+      "duration": 4.76,
+      "text": "and actually doing things that are very differentiated."
+    },
+    {
+      "start": 3079.56,
+      "duration": 5.64,
+      "text": "You'll notice something though that that's not necessarily 500,000 DAPs."
+    },
+    {
+      "start": 3085.2,
+      "duration": 4.28,
+      "text": "Right now that's probably maybe five or ten thousand DAPs across the industry that have"
+    },
+    {
+      "start": 3089.48,
+      "duration": 4.6,
+      "text": "real interesting business models because it takes time to learn how to build new business"
+    },
+    {
+      "start": 3094.08,
+      "duration": 2.68,
+      "text": "models in this new paradigm."
+    },
+    {
+      "start": 3096.76,
+      "duration": 5.84,
+      "text": "So it's quality over quantity and you have to be very picky and you're very direct."
+    },
+    {
+      "start": 3102.6,
+      "duration": 4.88,
+      "text": "And that's why I love what you guys do because I feel the problem and I know there's going"
+    },
+    {
+      "start": 3107.48,
+      "duration": 1.0,
+      "text": "to be a dare."
+    },
+    {
+      "start": 3108.48,
+      "duration": 3.32,
+      "text": "Wake up and I open up my Kindle and half my books are gone because they tripped over"
+    },
+    {
+      "start": 3111.8,
+      "duration": 5.2,
+      "text": "some Ministry of Information problem and Jeff Bezos is part of that club."
+    },
+    {
+      "start": 3117.0,
+      "duration": 1.4,
+      "text": "I really know that's going to happen."
+    },
+    {
+      "start": 3118.4,
+      "duration": 5.36,
+      "text": "I know if I buy an asset through you guys that that doesn't happen, I'm in charge of that."
+    },
+    {
+      "start": 3123.76,
+      "duration": 1.96,
+      "text": "The party's over one side itself."
+    },
+    {
+      "start": 3125.72,
+      "duration": 4.68,
+      "text": "So that alone makes me root for you want you to be around and say that there's real value"
+    },
+    {
+      "start": 3130.4,
+      "duration": 4.48,
+      "text": "and utility of what you do above and beyond the amazing things that the first time authors"
+    },
+    {
+      "start": 3134.88,
+      "duration": 3.8,
+      "text": "and people just trying to build an early release market are trying to do that."
+    },
+    {
+      "start": 3138.68,
+      "duration": 4.12,
+      "text": "And to that end, if I ever do write a book, which I probably will, I will first publish"
+    },
+    {
+      "start": 3142.8,
+      "duration": 3.12,
+      "text": "through book IO for going to Kindle or any other place."
+    },
+    {
+      "start": 3145.92,
+      "duration": 2.8,
+      "text": "That's a commitment I can make for you guys."
+    },
+    {
+      "start": 3148.72,
+      "duration": 4.36,
+      "text": "That's awesome because that was my next question is when Charles book."
+    },
+    {
+      "start": 3153.08,
+      "duration": 1.92,
+      "text": "But you've lived through so many cycles."
+    },
+    {
+      "start": 3155.0,
+      "duration": 2.92,
+      "text": "It's like I would love to hear all the stories."
+    },
+    {
+      "start": 3157.92,
+      "duration": 4.84,
+      "text": "I want to hear a better version of the story too because again, we hear so much bullshit"
+    },
+    {
+      "start": 3162.76,
+      "duration": 7.04,
+      "text": "and fud and crappy articles and things get on these blogs and stuff that are obviously"
+    },
+    {
+      "start": 3169.8,
+      "duration": 1.0,
+      "text": "not true."
+    },
+    {
+      "start": 3170.8,
+      "duration": 3.28,
+      "text": "It would just be nice to hear it straight from you."
+    },
+    {
+      "start": 3174.08,
+      "duration": 11.28,
+      "text": "Yeah, I'm just going to spend 800 pages talking about the life cycle of artworks."
+    },
+    {
+      "start": 3185.36,
+      "duration": 1.0,
+      "text": "Well I appreciate it man."
+    },
+    {
+      "start": 3186.36,
+      "duration": 3.84,
+      "text": "I know you're a busy to busy person."
+    },
+    {
+      "start": 3190.2,
+      "duration": 3.16,
+      "text": "Thank you so much for spending some time with us."
+    },
+    {
+      "start": 3193.36,
+      "duration": 3.08,
+      "text": "Thank you so much for everything you're doing for the ecosystem."
+    },
+    {
+      "start": 3196.44,
+      "duration": 2.84,
+      "text": "I hope you guys have a wonderful time in Las Vegas."
+    },
+    {
+      "start": 3199.28,
+      "duration": 1.0,
+      "text": "I'm sorry."
+    },
+    {
+      "start": 3200.28,
+      "duration": 1.0,
+      "text": "We have some people going."
+    },
+    {
+      "start": 3201.28,
+      "duration": 1.0,
+      "text": "We are not going."
+    },
+    {
+      "start": 3202.28,
+      "duration": 1.68,
+      "text": "Josh and I are not going to leave your hand."
+    },
+    {
+      "start": 3203.96,
+      "duration": 3.04,
+      "text": "Because we got another seven hours of publisher meetings right after this."
+    },
+    {
+      "start": 3207.0,
+      "duration": 2.4,
+      "text": "But I want to thank you so much for your time."
+    },
+    {
+      "start": 3209.4,
+      "duration": 5.0,
+      "text": "I hope you guys have a wonderful time at Las Vegas."
+    },
+    {
+      "start": 3214.4,
+      "duration": 5.64,
+      "text": "And again, thank you so much for the advice and just the words."
+    },
+    {
+      "start": 3220.04,
+      "duration": 2.56,
+      "text": "It's nice to hear how hard everybody is working."
+    },
+    {
+      "start": 3222.6,
+      "duration": 3.28,
+      "text": "I think we're going to go and shut this space down."
+    },
+    {
+      "start": 3225.88,
+      "duration": 1.0,
+      "text": "Go ahead."
+    },
+    {
+      "start": 3226.88,
+      "duration": 8.44,
+      "text": "I'll see everybody and if you excel V, I'll be walking around and try to kiss babies and"
+    },
+    {
+      "start": 3235.32,
+      "duration": 2.96,
+      "text": "shake hands and not get that backwards."
+    },
+    {
+      "start": 3238.28,
+      "duration": 3.48,
+      "text": "We'll certainly be there to talk to everybody."
+    },
+    {
+      "start": 3241.76,
+      "duration": 1.0,
+      "text": "Awesome man."
+    },
+    {
+      "start": 3242.76,
+      "duration": 1.44,
+      "text": "Well, behave yourself in Vegas."
+    },
+    {
+      "start": 3244.2,
+      "duration": 1.6,
+      "text": "I hope you guys have a wonderful time."
+    },
+    {
+      "start": 3245.8,
+      "duration": 1.28,
+      "text": "Yeah, thanks Charles."
+    },
+    {
+      "start": 3247.08,
+      "duration": 1.0,
+      "text": "Cheers."
+    },
+    {
+      "start": 3248.08,
+      "duration": 0.52,
+      "text": "See y'all."
+    }
+  ]
+}

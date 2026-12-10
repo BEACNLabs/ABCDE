@@ -1,0 +1,5608 @@
+{
+  "video_id": "x_1OwxWwXvaZqxQ",
+  "title": "Introducing SanchoNet",
+  "date": "2023-08-23",
+  "url": "https://x.com/i/spaces/1OwxWwXvaZqxQ",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 3.2,
+      "text": "[\"Pomp and Circumstance\"]"
+    },
+    {
+      "start": 30.0,
+      "duration": 2.0,
+      "text": "So"
+    },
+    {
+      "start": 60.0,
+      "duration": 2.0,
+      "text": "So"
+    },
+    {
+      "start": 90.0,
+      "duration": 2.0,
+      "text": "So"
+    },
+    {
+      "start": 120.0,
+      "duration": 2.0,
+      "text": "So"
+    },
+    {
+      "start": 150.0,
+      "duration": 2.0,
+      "text": "So"
+    },
+    {
+      "start": 180.0,
+      "duration": 2.0,
+      "text": "Hello"
+    },
+    {
+      "start": 182.0,
+      "duration": 24.0,
+      "text": "Hi everybody. Hi Charles. Good to see you Sam. Master of San"
+    },
+    {
+      "start": 206.0,
+      "duration": 15.0,
+      "text": "Chew Net. Good to see you too. I'm going to go ahead and tweet out this link and people are going to sneak their way in share buying a post."
+    },
+    {
+      "start": 221.0,
+      "duration": 5.0,
+      "text": "Yes, I'll retweet too."
+    },
+    {
+      "start": 236.0,
+      "duration": 16.0,
+      "text": "Okay, so something still recently happened. You want to tell everybody what recently came out and what's on the near horizon that they called action."
+    },
+    {
+      "start": 252.0,
+      "duration": 11.0,
+      "text": "Yes, so we're working on the 8 3 pre my house and sneak peek code that I've been working on that we're going to be demoing at a very vote here."
+    },
+    {
+      "start": 263.0,
+      "duration": 5.0,
+      "text": "And it adds DRAT functionality to San Chew Net, which is super exciting."
+    },
+    {
+      "start": 268.0,
+      "duration": 14.0,
+      "text": "One of the things I really liked about the ITN and the early Shelley test nets so we didn't get quite as much engagement with in future test nets was the non technical community actually being able to contribute to it."
+    },
+    {
+      "start": 282.0,
+      "duration": 14.0,
+      "text": "And I think we're going to see a lot of that as tools are started to build around the DRAP functionality that's been added because people have a voice they'll be able to make known their thoughts on things to."
+    },
+    {
+      "start": 296.0,
+      "duration": 11.0,
+      "text": "Rather than just technical people running nodes as an SPO and developers that are doing smart contracts and stuff like we had with the Lanzo."
+    },
+    {
+      "start": 307.0,
+      "duration": 10.0,
+      "text": "I ever said so let's talk a little bit about node 8.3 and where it's at the release train and what's what's in that with respect to that."
+    },
+    {
+      "start": 318.0,
+      "duration": 9.0,
+      "text": "Yes, so we got everything down from ledger consensus network released on API just released this morning."
+    },
+    {
+      "start": 327.0,
+      "duration": 3.0,
+      "text": "CLI and node are in progress."
+    },
+    {
+      "start": 330.0,
+      "duration": 7.0,
+      "text": "They probably won't get fully released until next week because a rear evo we got a lot of stuff going on here."
+    },
+    {
+      "start": 337.0,
+      "duration": 3.0,
+      "text": "But we're going to get that in your hands as soon as possible."
+    },
+    {
+      "start": 340.0,
+      "duration": 19.0,
+      "text": "So there's going to be a breaking change for Sontronet so we will be providing instructions on what you need to do to basically roll back your node to pre Conway for this is following the same disaster recovery process that we proposed a while ago and just putting"
+    },
+    {
+      "start": 359.0,
+      "duration": 7.0,
+      "text": "into action makes it really really simple for people to be able to get on to a new version of breaking changes."
+    },
+    {
+      "start": 366.0,
+      "duration": 3.0,
+      "text": "So it's super exciting that we'll be able to do that."
+    },
+    {
+      "start": 369.0,
+      "duration": 5.0,
+      "text": "I know a lot of community members are really excited about testing that process with us."
+    },
+    {
+      "start": 374.0,
+      "duration": 12.0,
+      "text": "Okay, and so for 8.3 when you say people can register as a D rep what exactly does that mean and what can the D rest do and what does that interface look like?"
+    },
+    {
+      "start": 386.0,
+      "duration": 2.0,
+      "text": "So now it's all on the CLI."
+    },
+    {
+      "start": 388.0,
+      "duration": 4.0,
+      "text": "You can basically submit a registration certificate to be a D rep."
+    },
+    {
+      "start": 392.0,
+      "duration": 14.0,
+      "text": "You can delegate from a stake address to a D rep to basically give that D rep your voting power basically so they can vote on your behalf."
+    },
+    {
+      "start": 406.0,
+      "duration": 6.0,
+      "text": "And then as a D rep you can use that key that you registered to vote on actions have been submitted."
+    },
+    {
+      "start": 412.0,
+      "duration": 7.0,
+      "text": "For example, the one action that we're supporting right now really is the Constitution."
+    },
+    {
+      "start": 419.0,
+      "duration": 3.0,
+      "text": "We will be adding more actions here shortly."
+    },
+    {
+      "start": 422.0,
+      "duration": 5.0,
+      "text": "A lot of them are starting to already show up in the ledger and be ready to use."
+    },
+    {
+      "start": 427.0,
+      "duration": 4.0,
+      "text": "They're just not quite functional in the CLI yet."
+    },
+    {
+      "start": 431.0,
+      "duration": 3.0,
+      "text": "So that's coming really, really shortly after 8.3."
+    },
+    {
+      "start": 435.0,
+      "duration": 3.0,
+      "text": "But yeah, you'll be able to actually vote on these actions."
+    },
+    {
+      "start": 438.0,
+      "duration": 9.0,
+      "text": "So someone that submits an action to change the Constitution hash, you'll then be able to say, yes, I agree with that or no, I don't or I really don't care and abstain."
+    },
+    {
+      "start": 447.0,
+      "duration": 6.0,
+      "text": "And it's going to follow all the 1694 rules that we've defined."
+    },
+    {
+      "start": 453.0,
+      "duration": 6.0,
+      "text": "We have some simplifications in because we don't have the CC stuff fully done yet."
+    },
+    {
+      "start": 459.0,
+      "duration": 6.0,
+      "text": "We basically take 51% of SPOs and 51% of D rep's basically for every vote right now."
+    },
+    {
+      "start": 465.0,
+      "duration": 13.0,
+      "text": "But those will change to the thresholds that are set in SIP 1694 once that functionality is available and they're able to be set as protocol parameters."
+    },
+    {
+      "start": 478.0,
+      "duration": 2.0,
+      "text": "And what are we anticipating to release cases?"
+    },
+    {
+      "start": 480.0,
+      "duration": 5.0,
+      "text": "So let's say we get out every next week for Sancho."
+    },
+    {
+      "start": 485.0,
+      "duration": 3.0,
+      "text": "Are we anticipating every four weeks, eight weeks, 12 weeks?"
+    },
+    {
+      "start": 488.0,
+      "duration": 6.0,
+      "text": "What's kind of the cadence that we've been maintaining with the note with respect to Sancho?"
+    },
+    {
+      "start": 494.0,
+      "duration": 2.0,
+      "text": "Yeah, we shoot for two weeks."
+    },
+    {
+      "start": 496.0,
+      "duration": 3.0,
+      "text": "It's in reality that's been closer to three to four."
+    },
+    {
+      "start": 499.0,
+      "duration": 10.0,
+      "text": "It's hard to basically get everything integrated in that two week process, but we try to aim for the two week cycle because we don't want to aim longer than that and then have that extend out further."
+    },
+    {
+      "start": 509.0,
+      "duration": 3.0,
+      "text": "So we keep trying to hit that two week cycle."
+    },
+    {
+      "start": 512.0,
+      "duration": 2.0,
+      "text": "It doesn't always get done in time."
+    },
+    {
+      "start": 514.0,
+      "duration": 2.0,
+      "text": "But we're happy with it."
+    },
+    {
+      "start": 516.0,
+      "duration": 3.0,
+      "text": "We're releasing a lot faster than we used to."
+    },
+    {
+      "start": 519.0,
+      "duration": 12.0,
+      "text": "Yeah, it's definitely true because going from three to four to two is not that hard, but going from 12 to 16 to three to four is a lot harder."
+    },
+    {
+      "start": 531.0,
+      "duration": 1.0,
+      "text": "Exactly."
+    },
+    {
+      "start": 533.0,
+      "duration": 9.0,
+      "text": "This is a big moment though, because this is the first time where people can actually who are interested in being a D-rep connection."
+    },
+    {
+      "start": 542.0,
+      "duration": 5.0,
+      "text": "Could you guys hear Mike?"
+    },
+    {
+      "start": 547.0,
+      "duration": 8.0,
+      "text": "This is the first time where they actually can register a D-rep and start the conversation about the D-rep experience."
+    },
+    {
+      "start": 556.0,
+      "duration": 13.0,
+      "text": "Where do those boundaries begin and end between what is being delivered on our side with 1694 and what's going to be built on the community side like dashboards and voting interfaces and these types of things?"
+    },
+    {
+      "start": 569.0,
+      "duration": 3.0,
+      "text": "Can you elaborate a little bit more on that?"
+    },
+    {
+      "start": 572.0,
+      "duration": 10.0,
+      "text": "Yeah, so a lot of these things are in the community hands and not the community necessarily, not necessarily just in the open source aspect, but all the companies are involved in Cardano."
+    },
+    {
+      "start": 582.0,
+      "duration": 2.0,
+      "text": "They are currently building tools."
+    },
+    {
+      "start": 584.0,
+      "duration": 6.0,
+      "text": "Some of them are more rudimentary just trying to get that data as quick as possible on Sanchanet."
+    },
+    {
+      "start": 590.0,
+      "duration": 11.0,
+      "text": "So like Einstein built a mini explorer that he's been playing with and he said he's going to share the code with us sometime soon, but he wants to polish it a little bit more."
+    },
+    {
+      "start": 601.0,
+      "duration": 4.0,
+      "text": "And that's probably not going to be something that goes to Mainnet."
+    },
+    {
+      "start": 605.0,
+      "duration": 7.0,
+      "text": "That's just something that he's playing with to be able to get access to this data earlier before the other tools are done."
+    },
+    {
+      "start": 612.0,
+      "duration": 4.0,
+      "text": "DB Sync is going to be a huge thing for developing these tools."
+    },
+    {
+      "start": 616.0,
+      "duration": 7.0,
+      "text": "And DB Sync is in lockstep with us basically as we release stuff, they're starting to integrate it downstream."
+    },
+    {
+      "start": 623.0,
+      "duration": 11.0,
+      "text": "There's a Sancho 0000 release tag for DB Sync that basically can work in the Conway era but doesn't have a whole lot of the voting stuff yet, but we're going to start seeing that."
+    },
+    {
+      "start": 634.0,
+      "duration": 6.0,
+      "text": "We're going to start seeing a lot more of that stuff coming through DB Sync here shortly."
+    },
+    {
+      "start": 640.0,
+      "duration": 15.0,
+      "text": "And then there's the voting center that was demoed at Edinburgh that the Voltaire team is working on with buyer networks, I believe, is the company they're working with that on."
+    },
+    {
+      "start": 655.0,
+      "duration": 12.0,
+      "text": "And then that's going to provide some APIs that can tie into wallets and provide basically a general voting center where you can set up as a D-RAP."
+    },
+    {
+      "start": 667.0,
+      "duration": 5.0,
+      "text": "You can basically start voting on proposals through it and then integrates with your wallet."
+    },
+    {
+      "start": 672.0,
+      "duration": 6.0,
+      "text": "They're working on a number of different wallets, including LACE for integration with."
+    },
+    {
+      "start": 679.0,
+      "duration": 6.0,
+      "text": "Yeah, and so there's really good calls to action with respect to the lifespan of Sancho net."
+    },
+    {
+      "start": 685.0,
+      "duration": 11.0,
+      "text": "One is for people who are interested in participating as a D-RAP or in Cardano governance via 1694 to begin to learn how to actually do that."
+    },
+    {
+      "start": 696.0,
+      "duration": 5.0,
+      "text": "So how to become a D-RAP, how to register it, how to actually get votes."
+    },
+    {
+      "start": 702.0,
+      "duration": 10.0,
+      "text": "And for them to be an active participant in the conversation of the second call to action, which is governance tooling to make the process of hedging 1694 easier."
+    },
+    {
+      "start": 712.0,
+      "duration": 11.0,
+      "text": "So one way of thinking about it is that you have Cardano the protocol and then you have eternal wallet, LACE and CEDALIS and Yuroy and Flint and these wallets."
+    },
+    {
+      "start": 724.0,
+      "duration": 11.0,
+      "text": "And the wallets is really your front-end your experience with that for storing and sending and receiving funds, as well as interfacing with smart contracts via the DEP connector."
+    },
+    {
+      "start": 735.0,
+      "duration": 17.0,
+      "text": "Okay, well, it's the same situation where there's the protocol concerns of Sancho net, which is the actual accounts of upgrading Cardano to be able to recognize the existence of D-RAP and tally votes and delegate to them."
+    },
+    {
+      "start": 752.0,
+      "duration": 19.0,
+      "text": "But then there's the actual experience of delegating to them, seeing who's to delegate to, as well as the other side of it being a D-RAP, actually seeing what pending votes are around and your ability to communicate with the people who have delegated to you and inform them why you did certain things that you did."
+    },
+    {
+      "start": 771.0,
+      "duration": 11.0,
+      "text": "So part of this is built on the Sancho net level. Part of this Sancho net is here for people who are building to test and demo these types of things."
+    },
+    {
+      "start": 782.0,
+      "duration": 18.0,
+      "text": "And actually there is an RFP program for that that's going to get rolled out with the Sancho net, which we'll talk a lot more about, if not at rare EVO, then at NFT XLV, where if people are interested in actually building tooling for Sancho net that can be used on maintenance,"
+    },
+    {
+      "start": 800.0,
+      "duration": 10.0,
+      "text": "when and if a C-94 is ratified, that can get some subsidies for that partial or full to actually cover the entire development of the tooling."
+    },
+    {
+      "start": 810.0,
+      "duration": 11.0,
+      "text": "But the first step in the process is to get a broad community of people who are interested in being a D-RAP and having them talk amongst each other, kind of like how the hydro team does with third party projects that are interested in building on hydro,"
+    },
+    {
+      "start": 821.0,
+      "duration": 15.0,
+      "text": "about what they would like to see and what are the highest priorities. But Sam has been leading is kind of a relentless march where every few weeks we upgrade the node, and every time that happens, war of 1694 wakes up."
+    },
+    {
+      "start": 836.0,
+      "duration": 10.0,
+      "text": "So some of the most complicated opponents are waking up with node 8.3, but then what will happen is as each node upgrade occurs to be marched to the rest of this year,"
+    },
+    {
+      "start": 846.0,
+      "duration": 8.0,
+      "text": "eventually you'll see something that is feature complete, meaning that it actually has all the functionality described in 1694."
+    },
+    {
+      "start": 854.0,
+      "duration": 15.0,
+      "text": "This doesn't mean it's secure, it's optimal, this doesn't necessarily mean it's production code. What it does mean is it's a high fidelity representation of what was discussed in all the workshops across the world that were done for 1694."
+    },
+    {
+      "start": 869.0,
+      "duration": 13.0,
+      "text": "But at that point, the discussion is less about testing every new feature, and now it's more about the actual practice of running these things, just like with the incentivized test net, the goal was to get to a feature completeness."
+    },
+    {
+      "start": 882.0,
+      "duration": 11.0,
+      "text": "So people understood how to run fake tools, people understood what that software looked like, and they got used to configuring it, and also what happens when you misconfigured it, etc."
+    },
+    {
+      "start": 894.0,
+      "duration": 19.0,
+      "text": "So we created a website, it's called Satcho.Network, and it was actually modeled after the hydrodot family website, and this website is going to be the one stop shop for all documentation, for all news about Satcho.NET, and also contains all the links for the community aggregation points."
+    },
+    {
+      "start": 913.0,
+      "duration": 4.0,
+      "text": "So do you want to talk a little bit Sam about Satcho.Network as well as the Discord?"
+    },
+    {
+      "start": 918.0,
+      "duration": 19.0,
+      "text": "Yes, that was super fun to set up. We had a really good time when Charles suggested that we set up a website for this. We started playing with DocuSaurus, and we started documenting everything in there, everything from the commands, embedding the faucet into it, just had a huge fun time setting it up."
+    },
+    {
+      "start": 937.0,
+      "duration": 5.0,
+      "text": "Our marketing team got involved and made it look really nice."
+    },
+    {
+      "start": 942.0,
+      "duration": 16.0,
+      "text": "We've had three contributions from community members already fixing some typos that we missed in our review, as well as, like I mentioned, IceDine's Explorer."
+    },
+    {
+      "start": 959.0,
+      "duration": 17.0,
+      "text": "We got a video basically community guide that he provided that's on the website already as well. So there's so much exciting stuff going on there. It's open source. We want everyone to contribute to it."
+    },
+    {
+      "start": 977.0,
+      "duration": 18.0,
+      "text": "And I also have exciting news that Rick McCracken and Adam Dean have both agreed to basically help moderate the community post basically coming through. So that basically things that the community is doing as pull requests on there get merged quicker."
+    },
+    {
+      "start": 995.0,
+      "duration": 10.0,
+      "text": "So that's probably going to start next week. But yeah, the Satcho Network site is awesome. On the Discord community, we started with the SPOs back in,"
+    },
+    {
+      "start": 1006.0,
+      "duration": 21.0,
+      "text": "early July, I think we set up with the SPOs. And everyone's like normal, got involved really quick, getting pools registered, playing with things. And then we decided this week leading up to Rarivo that we're going to open up a whole bunch more channels so it's not just the SPOs and we can have more targeted discussions on the different things."
+    },
+    {
+      "start": 1027.0,
+      "duration": 15.0,
+      "text": "So we have a Builders channel now, a D-RAPs channel. There's the SPO channel still. There's a general and there's an announcements. So yeah, please do get involved in the Discord. Come say hi. Oh, and a wall, it's true. That was the other one we added the other day."
+    },
+    {
+      "start": 1042.0,
+      "duration": 11.0,
+      "text": "So yeah, come say hi in there. Come meet your fellow friends on Cardano. They're helping build governance with Sancho net. And yeah, we want everyone to get involved."
+    },
+    {
+      "start": 1053.0,
+      "duration": 7.0,
+      "text": "We're really, really excited about having people. We have over 20 SPOs registered on it already and it's growing."
+    },
+    {
+      "start": 1060.0,
+      "duration": 9.0,
+      "text": "Yeah, you get a hockey stick very quickly. So you get an initial interest and then you get a big spike after it gets to a certain level."
+    },
+    {
+      "start": 1069.0,
+      "duration": 8.0,
+      "text": "And we were betting that 8.3 was going to probably release that created a really high density of community interest."
+    },
+    {
+      "start": 1078.0,
+      "duration": 12.0,
+      "text": "So it's really exciting that we'll be able to do a Sancho net demo and master class at rare EVO literally at just a few days. I think it's Friday or Saturday. I can't remember which day that class is."
+    },
+    {
+      "start": 1090.0,
+      "duration": 13.0,
+      "text": "But this week that's coming out and our belief is that over September there's going to be a lot of activity that starts spiking and then we have NFT XLV for probably the next release."
+    },
+    {
+      "start": 1103.0,
+      "duration": 13.0,
+      "text": "So 8.4 or a demo of at least those capabilities of it. And then right on the back of NFT XLV, the month after is November with the Cardano Foundation Summit."
+    },
+    {
+      "start": 1116.0,
+      "duration": 5.0,
+      "text": "And that's another opportunity to kind of show and then hopefully we'll be able to do another demo in December."
+    },
+    {
+      "start": 1121.0,
+      "duration": 6.0,
+      "text": "And every time we do it, we're kind of walking down that snake that was seen at the SIP 1694 workshop in Edinburgh."
+    },
+    {
+      "start": 1128.0,
+      "duration": 6.0,
+      "text": "And then we kind of get to a point where there's a nice completeness about it. And then an ecosystem can kind of go around Sancho net."
+    },
+    {
+      "start": 1134.0,
+      "duration": 6.0,
+      "text": "And we can really have some deep and detailed conversations about things that can make things a lot easier for people who are building."
+    },
+    {
+      "start": 1140.0,
+      "duration": 12.0,
+      "text": "This is pretty exciting because it's the first time that we've really opened up the entire Cardano development process and had this two-way relationship where as things are being written as APIs and interfaces,"
+    },
+    {
+      "start": 1153.0,
+      "duration": 7.0,
+      "text": "these things are being thought about. The builders are also talking directly and everything is very fluid."
+    },
+    {
+      "start": 1160.0,
+      "duration": 10.0,
+      "text": "And the release cycles are much, much shorter. Normally people are used to like several major releases a year, but they don't have this idea of a release cycle of between two to four weeks."
+    },
+    {
+      "start": 1170.0,
+      "duration": 9.0,
+      "text": "That's not exactly normal in Cardano land for obvious reasons. You know, we have 2,100 days of stability plus and it's been up for 24 hours a day, seven days a week."
+    },
+    {
+      "start": 1180.0,
+      "duration": 7.0,
+      "text": "It's remarkable to see the level of stability of the Cardano network. But that stability usually has a trade-off of a slightly slower release cadence."
+    },
+    {
+      "start": 1187.0,
+      "duration": 6.0,
+      "text": "Well, what's exciting about this is because Sancho net is Cardano that's been living in its own little box."
+    },
+    {
+      "start": 1193.0,
+      "duration": 5.0,
+      "text": "That island can evolve very rapidly and a lot of things can change very quickly."
+    },
+    {
+      "start": 1198.0,
+      "duration": 6.0,
+      "text": "And that can really help foster a great community that forms around it."
+    },
+    {
+      "start": 1204.0,
+      "duration": 10.0,
+      "text": "It also helps wallet builders really talk about CIP 95 and gives them a nice target for governance actions to get integrated very seamlessly into the wallet."
+    },
+    {
+      "start": 1214.0,
+      "duration": 10.0,
+      "text": "This is very important that we get the user experience side of this well where the visualization of DREPs and the delegation to them is done in a very seamless way."
+    },
+    {
+      "start": 1224.0,
+      "duration": 8.0,
+      "text": "And then it would also be nice to see some extensions to that protocol that enable some form of a pub subactivity that when you delegate to a DREP,"
+    },
+    {
+      "start": 1232.0,
+      "duration": 3.0,
+      "text": "you also have a communication channel with that DREP."
+    },
+    {
+      "start": 1235.0,
+      "duration": 6.0,
+      "text": "Because the DREP may want to do things, for example, like whole people who have delegated what is your opinion about this?"
+    },
+    {
+      "start": 1241.0,
+      "duration": 9.0,
+      "text": "Or when they vote on something controversial, for example, they want to be able to push to all the people who have delegated to them why they make decisions that they make."
+    },
+    {
+      "start": 1250.0,
+      "duration": 10.0,
+      "text": "Or perhaps channels to announce things like an AMA or Fence or other things or community town halls, just like any normal politician would have with their constituents."
+    },
+    {
+      "start": 1260.0,
+      "duration": 7.0,
+      "text": "So these are examples of that the community can think about and actually deploy and build and there can be a lot of diversity with it."
+    },
+    {
+      "start": 1267.0,
+      "duration": 8.0,
+      "text": "So it's not, hey, IO is going to go off to the mount top and we're going to go figure this out over six to 12 months and come back with a standard thing."
+    },
+    {
+      "start": 1275.0,
+      "duration": 14.0,
+      "text": "This is more a lot of people are going to come up with a lot of really cool ideas and there's going to be competing interests and they basically could be built in parallel and the community can start picking and choosing which ones are better suited for how they run things."
+    },
+    {
+      "start": 1289.0,
+      "duration": 11.0,
+      "text": "Another thing is that if we met will be on a person that the certificate could be controlled by a group of actors very similar to this conclave notion of state collaborators."
+    },
+    {
+      "start": 1300.0,
+      "duration": 13.0,
+      "text": "So there's going to actually eventually be decentralized parties where people delegate not to one individual, but they actually delegate to groups of people or multiple DREPs at the same time."
+    },
+    {
+      "start": 1313.0,
+      "duration": 7.0,
+      "text": "Just like multi delegation is coming, you know, it's there's already wallets and support it and LASIS supporting it with the next release."
+    },
+    {
+      "start": 1320.0,
+      "duration": 4.0,
+      "text": "So it's really exciting to see that kind of political diversity that's going to flow through it."
+    },
+    {
+      "start": 1324.0,
+      "duration": 7.0,
+      "text": "I'm really intrigued about what the card on a community is going to do with that capability and how far they're going to take it."
+    },
+    {
+      "start": 1332.0,
+      "duration": 7.0,
+      "text": "Yeah, I am too. I'm very, very excited with what's going on in that space."
+    },
+    {
+      "start": 1339.0,
+      "duration": 5.0,
+      "text": "And yeah, I think we have a very exciting time ahead of us right now."
+    },
+    {
+      "start": 1344.0,
+      "duration": 5.0,
+      "text": "All right. Well, that's that's the pre-fint reduction of such an effort."
+    },
+    {
+      "start": 1349.0,
+      "duration": 7.0,
+      "text": "I'd love for you guys. If anybody has any questions or comments, let's get some speakers up here because that makes the process pick up a lot more fun."
+    },
+    {
+      "start": 1357.0,
+      "duration": 8.0,
+      "text": "And if we can get the anybody to submit a request to speak, we'll be more and more willing to have you come up and talk."
+    },
+    {
+      "start": 1369.0,
+      "duration": 4.0,
+      "text": "Ah, okay, we're starting to get some gears up here. Go ahead, Jerry."
+    },
+    {
+      "start": 1376.0,
+      "duration": 2.0,
+      "text": "You're muted, Jerry."
+    },
+    {
+      "start": 1382.0,
+      "duration": 2.0,
+      "text": "You could land the plane, Jerry."
+    },
+    {
+      "start": 1384.0,
+      "duration": 3.0,
+      "text": "Sorry. Yeah, I'm mute. Okay."
+    },
+    {
+      "start": 1388.0,
+      "duration": 7.0,
+      "text": "I was wondering about AI bots, decentralized AI bots."
+    },
+    {
+      "start": 1395.0,
+      "duration": 5.0,
+      "text": "You talked a lot about rag posts and scams and stuff."
+    },
+    {
+      "start": 1401.0,
+      "duration": 11.0,
+      "text": "And I was thinking about if he was implementing some experiment with decentralized AI bots on Cardano."
+    },
+    {
+      "start": 1415.0,
+      "duration": 5.0,
+      "text": "With respect to governance. And so what we're trying to do is go up this conversation to the SatchoNet itself."
+    },
+    {
+      "start": 1420.0,
+      "duration": 7.0,
+      "text": "And so there really isn't probably a big bot concern with D reps or Cusstasial Committee members because they have a function."
+    },
+    {
+      "start": 1427.0,
+      "duration": 8.0,
+      "text": "They have to do work and in that case, they win that role and they get influence and power because of the relationships that they have on the trust that they have."
+    },
+    {
+      "start": 1435.0,
+      "duration": 9.0,
+      "text": "If a bot was able to build that kind of relationship with people that would probably start looking like artificial general intelligence rather than an automated setup."
+    },
+    {
+      "start": 1444.0,
+      "duration": 5.0,
+      "text": "So there's not a lot that we've thought about in that circumstance."
+    },
+    {
+      "start": 1449.0,
+      "duration": 6.0,
+      "text": "But obviously the point of a test net is to see what people do with it and how registration works."
+    },
+    {
+      "start": 1456.0,
+      "duration": 8.0,
+      "text": "And once you have some data of a few months of operation, then you can see if there is a problem with bots and in what context that problem occurs."
+    },
+    {
+      "start": 1464.0,
+      "duration": 4.0,
+      "text": "And obviously you can then add modifications to the protocol to mitigate them."
+    },
+    {
+      "start": 1468.0,
+      "duration": 5.0,
+      "text": "Okay. So is it something you are experiencing with on Cardano?"
+    },
+    {
+      "start": 1475.0,
+      "duration": 7.0,
+      "text": "No. The closest we've come to it is we've wrote a proof of useful work paper just hot off the press with Tokyo Tech."
+    },
+    {
+      "start": 1483.0,
+      "duration": 6.0,
+      "text": "And that uses proof of work to do training for large language models."
+    },
+    {
+      "start": 1490.0,
+      "duration": 11.0,
+      "text": "So it's a very powerful primitive, but it's not something directly Cardano related, but it could be getting to the side chain strategy because side chains will have a minotaur and they could do multi resource consensus."
+    },
+    {
+      "start": 1501.0,
+      "duration": 8.0,
+      "text": "Okay. Interesting. So I have one last question. You talked about in other life shots."
+    },
+    {
+      "start": 1509.0,
+      "duration": 4.0,
+      "text": "You said something about encrypted keyword codes."
+    },
+    {
+      "start": 1513.0,
+      "duration": 3.0,
+      "text": "You can encrypt some keyword."
+    },
+    {
+      "start": 1516.0,
+      "duration": 5.0,
+      "text": "Again, we're trying real hard to keep this to Sacho net. So let's move on to Rick McCracken."
+    },
+    {
+      "start": 1521.0,
+      "duration": 3.0,
+      "text": "Okay. Thank you."
+    },
+    {
+      "start": 1524.0,
+      "duration": 2.0,
+      "text": "Hey, Rick."
+    },
+    {
+      "start": 1526.0,
+      "duration": 1.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 1529.0,
+      "duration": 4.0,
+      "text": "I guess we got to accept Rick here. Yeah, he's accepted."
+    },
+    {
+      "start": 1534.0,
+      "duration": 2.0,
+      "text": "Okay. Go ahead, Rick."
+    },
+    {
+      "start": 1538.0,
+      "duration": 4.0,
+      "text": "Hi, John. Say just making sure you can hear me. Okay. There's a lot of noise around me right now."
+    },
+    {
+      "start": 1542.0,
+      "duration": 8.0,
+      "text": "I was just going to address like with Jerry's question. We can look at that on the governance security so he can just hit me up and let me know and then keep it in the scope of Sacho net."
+    },
+    {
+      "start": 1550.0,
+      "duration": 14.0,
+      "text": "I currently don't have any Sacho net questions, but I am eager to see a lot of D-Rex get on there and learn the more, how do you say detailed parts of how will this actually work."
+    },
+    {
+      "start": 1564.0,
+      "duration": 7.0,
+      "text": "So, yeah, looking forward to that part. Thank you, Sam, for all your hard work. Is my audio working okay?"
+    },
+    {
+      "start": 1571.0,
+      "duration": 14.0,
+      "text": "Yeah, absolutely, Rick. This is the only way to learn things. I mean, we had a lot of concepts about how staking ought to be done and then stateful operators were a thing and then they reminded us that those concepts were not exactly the best concepts and they needed to be changed."
+    },
+    {
+      "start": 1585.0,
+      "duration": 5.0,
+      "text": "And it's the same situation here. It's one thing to write and talk about in workshop 1694."
+    },
+    {
+      "start": 1590.0,
+      "duration": 9.0,
+      "text": "And I think there's been a lot of really good work that's been done there and a lot of balancing, but this is where the rover hits the road when people register as a D rep and they start playing around with it."
+    },
+    {
+      "start": 1599.0,
+      "duration": 8.0,
+      "text": "Where you discover if the system has any late issues that were unanticipated. And also you talk a lot about how do we improve usability."
+    },
+    {
+      "start": 1607.0,
+      "duration": 21.0,
+      "text": "You know, like the hydro program has been phenomenal. We just released a point one to I was in the meeting earlier today with it. And there's a large group of people who kind of haggling over what should be prioritized in the roadmap and whether we should do like, for example, incremental deposits and withdrawals as a feature for one point or roadmap."
+    },
+    {
+      "start": 1628.0,
+      "duration": 6.0,
+      "text": "And that's a dynamic process, a completely transparent open community roadmap process."
+    },
+    {
+      "start": 1634.0,
+      "duration": 11.0,
+      "text": "And so a lot of the things in such a net that aren't even specified 1694 but are required for it to work in practice, that's probably the horse trading that's going to happen now next to a few months."
+    },
+    {
+      "start": 1645.0,
+      "duration": 6.0,
+      "text": "And it's going to be exciting and fun to see that. And I'm really excited to see a big pool of D reps around it."
+    },
+    {
+      "start": 1651.0,
+      "duration": 13.0,
+      "text": "And what's crazy is that they actually have to run for office. So it's going to be cool to see all the Twitter posts and spaces and things people do. And a lot of the people who are, even the complainers in the credit on ecosystem, now you have an outlet."
+    },
+    {
+      "start": 1664.0,
+      "duration": 8.0,
+      "text": "You know, you can complain about something, but now the balls in your court, if you don't like it, go become a D rep gets delegation and they changed it, you know, because you're charged out."
+    },
+    {
+      "start": 1672.0,
+      "duration": 13.0,
+      "text": "So, so it almost reminds me of that South Park episode where was a Cartman that became like the Glenn Beck of the school and he was going against Amy and that decided to make a press."
+    },
+    {
+      "start": 1685.0,
+      "duration": 5.0,
+      "text": "So it's going to be fun to see what happens with that."
+    },
+    {
+      "start": 1690.0,
+      "duration": 2.0,
+      "text": "Absolutely."
+    },
+    {
+      "start": 1692.0,
+      "duration": 6.0,
+      "text": "Yeah, I think one of the interesting challenges is going to be how do you collect the user feedback from multiple people who want to do D rep."
+    },
+    {
+      "start": 1698.0,
+      "duration": 17.0,
+      "text": "Because I ran some polls several months ago and I found that among about 1500 people who responded to the polls, about 288 people want to be D reps, which is very heartwarming because I think that's a, that's a good number to look at."
+    },
+    {
+      "start": 1715.0,
+      "duration": 18.0,
+      "text": "And so I encourage those folks who responded yes to get on that Sancho dot network URL, fire up some keys so that you can play around on stage on network, get some stake delegations using that automated feature that's been put in there, which works pretty"
+    },
+    {
+      "start": 1733.0,
+      "duration": 2.0,
+      "text": "cool. And yeah, this will be great."
+    },
+    {
+      "start": 1735.0,
+      "duration": 6.0,
+      "text": "Getting that user feedback is going to be paramount and interesting challenge."
+    },
+    {
+      "start": 1741.0,
+      "duration": 7.0,
+      "text": "Yeah, and as the network gets cured, we get close to feature completeness and we start seeing some good community tooling develop."
+    },
+    {
+      "start": 1748.0,
+      "duration": 17.0,
+      "text": "Then the next step would be to actually create some training courses like one or two week training course similar to what Lars did with the Haskell course but perhaps a little bit sleeker and then get on YouTube and other channels as basically a turn key way for people to learn and"
+    },
+    {
+      "start": 1765.0,
+      "duration": 4.0,
+      "text": "how to become a D rep and how to use all the different tooling and where to go."
+    },
+    {
+      "start": 1769.0,
+      "duration": 10.0,
+      "text": "And so then what we can do at events like the Cardano Foundation Summit and later events is actually have sign ups and training and part of the masterclass can do that."
+    },
+    {
+      "start": 1779.0,
+      "duration": 8.0,
+      "text": "That's how you kind of build those numbers quickly and you go from a few dozen people that are curious to thousands of people and the goal is to make it competitive."
+    },
+    {
+      "start": 1787.0,
+      "duration": 14.0,
+      "text": "You know, you want to get to a point where there's far more D reps than the network really needs and then that they kind of duke it out and that's where you get high quality candidates who are willing to actually commit but time into it and properly represent people."
+    },
+    {
+      "start": 1805.0,
+      "duration": 5.0,
+      "text": "Thanks Charles. Thanks, Sam. I'm going to step down now. Appreciate. I appreciate all your work."
+    },
+    {
+      "start": 1810.0,
+      "duration": 2.0,
+      "text": "Thanks for all the CRX."
+    },
+    {
+      "start": 1812.0,
+      "duration": 2.0,
+      "text": "All right, star."
+    },
+    {
+      "start": 1818.0,
+      "duration": 2.0,
+      "text": "You're on mute star."
+    },
+    {
+      "start": 1822.0,
+      "duration": 2.0,
+      "text": "All right, we're waiting for star. We'll go to Luis."
+    },
+    {
+      "start": 1831.0,
+      "duration": 5.0,
+      "text": "People have a trail today with mute button. All right, we'll accept Pyro and see what he's got."
+    },
+    {
+      "start": 1848.0,
+      "duration": 2.0,
+      "text": "Go ahead, Pyro."
+    },
+    {
+      "start": 1850.0,
+      "duration": 2.0,
+      "text": "Oh, hey."
+    },
+    {
+      "start": 1852.0,
+      "duration": 3.0,
+      "text": "So I was Samuel."
+    },
+    {
+      "start": 1855.0,
+      "duration": 4.0,
+      "text": "I want to be a D rep. Not sure if I'm cut out to be a D rep."
+    },
+    {
+      "start": 1859.0,
+      "duration": 14.0,
+      "text": "But what is the experience and time needed to become a good read D rep in your opinion and for Sancho net, particularly, what is kind of the sandbox."
+    },
+    {
+      "start": 1874.0,
+      "duration": 10.0,
+      "text": "Voting that will be happening on Sancho net within the next few weeks, two months or whatever is the roadmap."
+    },
+    {
+      "start": 1887.0,
+      "duration": 4.0,
+      "text": "So like I said, right now we basically only have the Constitution you can vote on."
+    },
+    {
+      "start": 1892.0,
+      "duration": 13.0,
+      "text": "However, we should be getting the info action here pretty soon, which will allow people to do polls on it, as well as possibly like the treasury withdrawal action coming shortly after that."
+    },
+    {
+      "start": 1905.0,
+      "duration": 4.0,
+      "text": "I know that one excites people because that means they can start spending money."
+    },
+    {
+      "start": 1910.0,
+      "duration": 13.0,
+      "text": "But yeah, so the use case, the use pattern basically is going to be you're going to have a list of actions that come in and those actions are going to be associated with some URL."
+    },
+    {
+      "start": 1923.0,
+      "duration": 5.0,
+      "text": "Ideally, there'll be some voting center that basically ties all this together."
+    },
+    {
+      "start": 1928.0,
+      "duration": 10.0,
+      "text": "But on Sancho net in particular right now, you're basically going to get a list of those actions from the CLI, which isn't easy to do yet either."
+    },
+    {
+      "start": 1938.0,
+      "duration": 2.0,
+      "text": "That we're working on."
+    },
+    {
+      "start": 1940.0,
+      "duration": 9.0,
+      "text": "And then go look at the URL, review the proposal, make sure the proposal actually matches what the action is says it's going to do."
+    },
+    {
+      "start": 1949.0,
+      "duration": 14.0,
+      "text": "So like for example, if a proposal talks about a new Constitution for Sancho net, and then you look at the action and it's actually like a withdrawal for $10 million to a user."
+    },
+    {
+      "start": 1963.0,
+      "duration": 2.0,
+      "text": "You probably want to vote no on that."
+    },
+    {
+      "start": 1966.0,
+      "duration": 15.0,
+      "text": "But yeah, so make sure it does what it says it's going to do and then make a value judgment on whether you think that's a good thing for the community or not based on your values and people will delegate to you when they start to see your values and what things you value."
+    },
+    {
+      "start": 1981.0,
+      "duration": 4.0,
+      "text": "And that's how you become a successful D wrap in my opinion."
+    },
+    {
+      "start": 1985.0,
+      "duration": 2.0,
+      "text": "Charles, you have anything you want to add to that?"
+    },
+    {
+      "start": 1988.0,
+      "duration": 3.0,
+      "text": "Yeah, it's this is exactly right."
+    },
+    {
+      "start": 1991.0,
+      "duration": 6.0,
+      "text": "And what's cool about what we're doing with Sancho net is we're actually kind of discovering the best practices as we build."
+    },
+    {
+      "start": 1997.0,
+      "duration": 9.0,
+      "text": "And then they basically get enshrined and then if 1694, it becomes the governance layer of Cardano, you roll over that understanding and that experience."
+    },
+    {
+      "start": 2006.0,
+      "duration": 3.0,
+      "text": "And so we're kind of getting a try before you buy."
+    },
+    {
+      "start": 2010.0,
+      "duration": 19.0,
+      "text": "So one thing that's important understand that are differentiators between how the US House of Representatives work like a legislative branch and this system works is that in the United States, whether you're a congressman from Hawaii or Wyoming, or a congressman from California or New York, you have the same boat in the house."
+    },
+    {
+      "start": 2029.0,
+      "duration": 9.0,
+      "text": "Now, what they've done is internally in the house, they create committees and committees are kind of the power brokers and the lubricators that actually get things done."
+    },
+    {
+      "start": 2038.0,
+      "duration": 3.0,
+      "text": "But at the end of the day, everybody's votes the same."
+    },
+    {
+      "start": 2041.0,
+      "duration": 5.0,
+      "text": "So Nancy Pelosi's vote is the same as George Santos, which is a bizarre thing."
+    },
+    {
+      "start": 2046.0,
+      "duration": 2.0,
+      "text": "But that's how that works."
+    },
+    {
+      "start": 2048.0,
+      "duration": 6.0,
+      "text": "Now in a delegated feedback world, what happens is your vote is proportional to the amount of stake that's delegated to you."
+    },
+    {
+      "start": 2054.0,
+      "duration": 8.0,
+      "text": "Okay, so you have a larger voice if you have a lot more delegation and you have a softer voice if you don't."
+    },
+    {
+      "start": 2062.0,
+      "duration": 23.0,
+      "text": "So what this means is that you'll have a collection of big powerhouses and a lot of smaller scale voices that will probably end up being single issue D reps where they don't participate necessarily in the full process, but they participate in things that are in their wheelhouse or that they're very representative on and then coalitions basically form."
+    },
+    {
+      "start": 2085.0,
+      "duration": 5.0,
+      "text": "Now the other difference is you can't share a congressional seat with the United States."
+    },
+    {
+      "start": 2090.0,
+      "duration": 8.0,
+      "text": "So it's not like the Wyoming seat can go on to seven people and they form a committee and then majority rules for how that seat's going to vote."
+    },
+    {
+      "start": 2098.0,
+      "duration": 7.0,
+      "text": "I wish we could because it created a lot more political diversity, but unfortunately we can't, but we can in Cardano."
+    },
+    {
+      "start": 2105.0,
+      "duration": 7.0,
+      "text": "So over time what will happen is that certain D rep groups, so you'll have kind of like two layers of pooling."
+    },
+    {
+      "start": 2112.0,
+      "duration": 7.0,
+      "text": "One will be at the actual certificate itself and the stake behind it could be controlled by a collection of key holders."
+    },
+    {
+      "start": 2119.0,
+      "duration": 8.0,
+      "text": "And then the other is that coalitions of D reps will start forming cardinal political parties or guilds around certain special interests."
+    },
+    {
+      "start": 2128.0,
+      "duration": 2.0,
+      "text": "For example, we're going to NFT XLV."
+    },
+    {
+      "start": 2130.0,
+      "duration": 11.0,
+      "text": "I imagine there's actually going to be several prominent D reps that come out of the NFT community to represent the needs there and then probably the DFI community will do the same and the infrastructure builders will do the same."
+    },
+    {
+      "start": 2141.0,
+      "duration": 3.0,
+      "text": "So that's the other thing that's going to start forming."
+    },
+    {
+      "start": 2144.0,
+      "duration": 4.0,
+      "text": "Now what that does is that changes the political experience."
+    },
+    {
+      "start": 2148.0,
+      "duration": 8.0,
+      "text": "So, you know, instead of just pulling whatever the proposal of the week is from the command line or eventually from a dashboard,"
+    },
+    {
+      "start": 2156.0,
+      "duration": 8.0,
+      "text": "you actually have dedicated meetings where you kind of discuss strategy and vision and there's agendas and there's official party positions and these types of things."
+    },
+    {
+      "start": 2164.0,
+      "duration": 4.0,
+      "text": "That's what always happens in practice with a governance system."
+    },
+    {
+      "start": 2168.0,
+      "duration": 6.0,
+      "text": "Now you'll notice something that the US Constitution has absolutely nothing to say about any of these types of concepts,"
+    },
+    {
+      "start": 2174.0,
+      "duration": 5.0,
+      "text": "even though a lot of them have formed in the US government because these are things that you build on top of."
+    },
+    {
+      "start": 2180.0,
+      "duration": 11.0,
+      "text": "So, similarly, 1694 doesn't have a lot to say about these concepts outside of creating regulating functions that balance power and prevent agency failures in the system,"
+    },
+    {
+      "start": 2191.0,
+      "duration": 7.0,
+      "text": "but then the community is completely free to decide what parties they want to form, how they want to share D rep responsibilities."
+    },
+    {
+      "start": 2198.0,
+      "duration": 5.0,
+      "text": "If they want to be part-time D reps and that's okay, full-time D reps and that's okay."
+    },
+    {
+      "start": 2203.0,
+      "duration": 7.0,
+      "text": "By the way, the early days of the American democracy, it was not considered to be a full-time job being a senator or congressman."
+    },
+    {
+      "start": 2210.0,
+      "duration": 2.0,
+      "text": "It wasn't a vocation."
+    },
+    {
+      "start": 2212.0,
+      "duration": 8.0,
+      "text": "A lot of people served in US federal government who were private citizens and they were legislators part-time and they would go as part of their civic responsibility and vote,"
+    },
+    {
+      "start": 2220.0,
+      "duration": 5.0,
+      "text": "but then they actually went back and ran their business and they didn't take too much about being a senator or congressman."
+    },
+    {
+      "start": 2226.0,
+      "duration": 9.0,
+      "text": "It's only recently, the last 100 years or so, has it converged to a point where being a legislator is like your thing and it's a full-time position?"
+    },
+    {
+      "start": 2235.0,
+      "duration": 8.0,
+      "text": "So, it doesn't have to be that way with respect to D reps. D reps could end up being part-time people who only participate here and there,"
+    },
+    {
+      "start": 2243.0,
+      "duration": 5.0,
+      "text": "and we need a consensus form around whether that makes sense, that's a good idea."
+    },
+    {
+      "start": 2248.0,
+      "duration": 6.0,
+      "text": "And eventually, further editions of 1694 can introduce this idea of alternates of proxies."
+    },
+    {
+      "start": 2254.0,
+      "duration": 9.0,
+      "text": "Like, for example, D rep can delegate their vote to the party or other things when they're going on vacation so that there's still live-ness inside the system."
+    },
+    {
+      "start": 2263.0,
+      "duration": 7.0,
+      "text": "So, this is the idea of minimum viable governments of being able to, once we've seen the government run for six months to 12 months,"
+    },
+    {
+      "start": 2270.0,
+      "duration": 8.0,
+      "text": "that eventually you discover there's a lot of quality of life things that need to be put in to make it a more practical system to run."
+    },
+    {
+      "start": 2278.0,
+      "duration": 8.0,
+      "text": "Then there are big things that are cardano related. Like, one of the biggest debates we're going to have next year, which is really good, really healthy,"
+    },
+    {
+      "start": 2286.0,
+      "duration": 5.0,
+      "text": "and it'll be great for the ecosystem, is the budget of cardano."
+    },
+    {
+      "start": 2291.0,
+      "duration": 12.0,
+      "text": "So, let's say 1694 gets approved and forked in the first half of 2024, so, you know, likely to be a vote that will take a quarter following that vote to do the hard for."
+    },
+    {
+      "start": 2303.0,
+      "duration": 7.0,
+      "text": "Okay, well, once that government's in place, the first question they ask is, well, how much do we want to spend on various things?"
+    },
+    {
+      "start": 2310.0,
+      "duration": 6.0,
+      "text": "So, you think of a pie chart and you make distributions, you say, okay, just like the US government has a budget,"
+    },
+    {
+      "start": 2316.0,
+      "duration": 3.0,
+      "text": "okay, how much do we want to spend on defense and education and healthcare?"
+    },
+    {
+      "start": 2319.0,
+      "duration": 4.0,
+      "text": "Equivalently, how much do we want to spend on regulatory outreach and lobbying?"
+    },
+    {
+      "start": 2323.0,
+      "duration": 5.0,
+      "text": "How much do we want to spend on development? How much do we want to spend on marketing growth and adoption?"
+    },
+    {
+      "start": 2328.0,
+      "duration": 4.0,
+      "text": "You know, how much do we want to spend on incentives programs, these types of things?"
+    },
+    {
+      "start": 2332.0,
+      "duration": 7.0,
+      "text": "So, actually, the government of cardano is going to build a budget and they'll debate the whole thing and then ratify it."
+    },
+    {
+      "start": 2339.0,
+      "duration": 5.0,
+      "text": "And once it's approved, not only can they approve it, they have the power of the purse strain, they can actually do a treasury withdrawal"
+    },
+    {
+      "start": 2344.0,
+      "duration": 6.0,
+      "text": "and allocate the money according to that budget. So, it's almost like a super catalyst proposal or something like that."
+    },
+    {
+      "start": 2350.0,
+      "duration": 7.0,
+      "text": "So, that's an example of something that if you were a D-wrap, you'd actually be directly involved in that process of proposing, adding, changing."
+    },
+    {
+      "start": 2357.0,
+      "duration": 9.0,
+      "text": "But then there'll be organs and institutions, this is why InterSec was created, that kind of helped sort that out and they filter out thousands to hundreds to dozens"
+    },
+    {
+      "start": 2366.0,
+      "duration": 7.0,
+      "text": "and they allow highly specialized people to kind of really do some heavy lifting to get to a point where something is in a vote ready state."
+    },
+    {
+      "start": 2373.0,
+      "duration": 9.0,
+      "text": "And so, how involved people want to be is basically dependent upon their skill set, their time, and obviously their lifestyle considerations, like where are they at life?"
+    },
+    {
+      "start": 2382.0,
+      "duration": 9.0,
+      "text": "Are they able to do all those things? But it's super exciting because it means that you're now completely hands-on on the vision, the roadmap of cardano, the direction of it,"
+    },
+    {
+      "start": 2391.0,
+      "duration": 5.0,
+      "text": "and it's not just that having an opinion, it's the opinion with money and execution that's behind it."
+    },
+    {
+      "start": 2396.0,
+      "duration": 8.0,
+      "text": "So, it's like participating in a very real government at the congressional level, which is a pretty crazy concept if you think about it."
+    },
+    {
+      "start": 2407.0,
+      "duration": 7.0,
+      "text": "Yeah, thank you. I have a thousand other questions, but I'm going to let someone else get there, and appreciate the time."
+    },
+    {
+      "start": 2414.0,
+      "duration": 4.0,
+      "text": "Awesome. Okay."
+    },
+    {
+      "start": 2418.0,
+      "duration": 5.0,
+      "text": "Luis or Zygomeb?"
+    },
+    {
+      "start": 2424.0,
+      "duration": 7.0,
+      "text": "I can go now. I'm not sure if Luis as fixed as Mike or figure out how to do it himself."
+    },
+    {
+      "start": 2431.0,
+      "duration": 5.0,
+      "text": "So, hi, I have a straight forward question."
+    },
+    {
+      "start": 2436.0,
+      "duration": 13.0,
+      "text": "What's your take on DAPs being involved in the governance process, and specifically DAPs as implicit D-RAPs in a way that, for example, in current catalyst proposal,"
+    },
+    {
+      "start": 2449.0,
+      "duration": 4.0,
+      "text": "we as Optum have acquired a significant number of ADA votes."
+    },
+    {
+      "start": 2453.0,
+      "duration": 9.0,
+      "text": "How men swap and all their DEXs have acquired a significant amount of TVL ADA, which is now being used as votes,"
+    },
+    {
+      "start": 2462.0,
+      "duration": 8.0,
+      "text": "and the future of those vote acquisition things and how they will play in cardano's governments."
+    },
+    {
+      "start": 2471.0,
+      "duration": 10.0,
+      "text": "I don't necessarily have a problem with it as long as in the end user license agreement, the terms that people understand that that voting power is now going to be explicitly used,"
+    },
+    {
+      "start": 2481.0,
+      "duration": 7.0,
+      "text": "or at least the option to use it is in the hands of the maintainers of the DAP. It's the same problem with exchanges."
+    },
+    {
+      "start": 2488.0,
+      "duration": 10.0,
+      "text": "So, as long as there's consent, I mean, what's the difference between that and delegating your vote twice, you know, going to Bob and then Bob delegates to Alice?"
+    },
+    {
+      "start": 2498.0,
+      "duration": 8.0,
+      "text": "It really doesn't. It's not a logical difference. Where it gets problematic is when people don't understand that's what's happening under the HUD."
+    },
+    {
+      "start": 2506.0,
+      "duration": 6.0,
+      "text": "So, as long as the user is informed, I don't necessarily think it's going to be a big issue, but this is why you have things like the Constitutional Committee"
+    },
+    {
+      "start": 2512.0,
+      "duration": 4.0,
+      "text": "and State Pull Operators, because what you want are checks and balances in the government."
+    },
+    {
+      "start": 2516.0,
+      "duration": 11.0,
+      "text": "And if you find that on the liquid side of the system, so the TVL, the stake side, this type of side, that there's an over representation amongst a small handful of actors that happen to be developers,"
+    },
+    {
+      "start": 2527.0,
+      "duration": 6.0,
+      "text": "and that they're biasing the system in a particular direction, there's still enough robustness in that government to force compromise,"
+    },
+    {
+      "start": 2533.0,
+      "duration": 7.0,
+      "text": "or in some cases, changes to the design of the system to ensure that that over representation is not problematic."
+    },
+    {
+      "start": 2540.0,
+      "duration": 4.0,
+      "text": "But, you know, in every governance system, there's checks and balances, and there's problems with it."
+    },
+    {
+      "start": 2544.0,
+      "duration": 6.0,
+      "text": "Too many checks and balances creates an efficiency bureaucracy and an inability to converge to a decision."
+    },
+    {
+      "start": 2550.0,
+      "duration": 8.0,
+      "text": "Too little checks and balances create centralization around a small group of actors who end up usually being the power brokers of the system."
+    },
+    {
+      "start": 2558.0,
+      "duration": 7.0,
+      "text": "So, you have to kind of find that sweet spot, and it's important that users of DeFi applications have a voice."
+    },
+    {
+      "start": 2565.0,
+      "duration": 8.0,
+      "text": "And if they have stuff locked and they can't vote with that stuff locked, well, maybe another party can, and they're okay with that party having that."
+    },
+    {
+      "start": 2573.0,
+      "duration": 8.0,
+      "text": "But then further segregation of the system will eventually allow more nuanced decisions like you can lock but still retain voting rights or these types of things."
+    },
+    {
+      "start": 2581.0,
+      "duration": 7.0,
+      "text": "And that's why we call this minimum viable governance, because very quickly there's going to be some things that people discover across the board,"
+    },
+    {
+      "start": 2588.0,
+      "duration": 4.0,
+      "text": "and you say, okay, well, we need to actually upgrade the system to correct that."
+    },
+    {
+      "start": 2592.0,
+      "duration": 9.0,
+      "text": "I mean, look at how dramatic of a change it was with Plutus V1 versus Plutus V2 in terms of, and look at where the development experience is on Cardano today,"
+    },
+    {
+      "start": 2601.0,
+      "duration": 3.0,
+      "text": "versus the development experience of Cardano right when Alonso came out."
+    },
+    {
+      "start": 2604.0,
+      "duration": 4.0,
+      "text": "That was not that long ago. It was actually in recent memories."
+    },
+    {
+      "start": 2608.0,
+      "duration": 6.0,
+      "text": "So you can see how quickly things can change and grow, and you gain a lot of superpowers in that process."
+    },
+    {
+      "start": 2614.0,
+      "duration": 10.0,
+      "text": "And one thing I'd add to that is because the DRAP experience basically is tied to your stake credential,"
+    },
+    {
+      "start": 2625.0,
+      "duration": 3.0,
+      "text": "there's lots of varieties in how these DAPs can do things."
+    },
+    {
+      "start": 2628.0,
+      "duration": 3.0,
+      "text": "So we see this with staking already."
+    },
+    {
+      "start": 2631.0,
+      "duration": 8.0,
+      "text": "There are some DAPs out there that allow you to retain your staking credential until that payment is paid to something and goes to someone else."
+    },
+    {
+      "start": 2639.0,
+      "duration": 5.0,
+      "text": "There are other ones that say, no, you basically have to use our staking credential,"
+    },
+    {
+      "start": 2644.0,
+      "duration": 4.0,
+      "text": "and we're going to manage that stake and earn those rewards on it."
+    },
+    {
+      "start": 2649.0,
+      "duration": 9.0,
+      "text": "And with the DRAPs, it goes a step further because now you can also say that, you know, we're going to do this,"
+    },
+    {
+      "start": 2658.0,
+      "duration": 6.0,
+      "text": "but we're just going to delegate to the abstain because we don't want to not participate in the governance and sway the government in any way."
+    },
+    {
+      "start": 2664.0,
+      "duration": 9.0,
+      "text": "But we're still going to take the staking rewards, for example, or could delegate it to another smart contract,"
+    },
+    {
+      "start": 2673.0,
+      "duration": 4.0,
+      "text": "even DRAP that basically behaves in a certain way."
+    },
+    {
+      "start": 2679.0,
+      "duration": 3.0,
+      "text": "Smart contract DRAP, could you elaborate on that?"
+    },
+    {
+      "start": 2682.0,
+      "duration": 6.0,
+      "text": "Yeah, so DRAP can be a script hash, which means a Plutus contract can be a DRAP,"
+    },
+    {
+      "start": 2688.0,
+      "duration": 5.0,
+      "text": "and that Plutus contract can have rules on basically how that DRAP is allowed to vote."
+    },
+    {
+      "start": 2693.0,
+      "duration": 8.0,
+      "text": "So for example, one basic rule would be like a segregation of keys rule that basically,"
+    },
+    {
+      "start": 2701.0,
+      "duration": 7.0,
+      "text": "I create a smart contract where I'm going to vote on the technical parameters,"
+    },
+    {
+      "start": 2708.0,
+      "duration": 4.0,
+      "text": "Charles is going to vote on the economic parameters,"
+    },
+    {
+      "start": 2712.0,
+      "duration": 5.0,
+      "text": "and I'm going to delegate you to be able to vote on withdrawals."
+    },
+    {
+      "start": 2717.0,
+      "duration": 8.0,
+      "text": "So then basically any of us can submit to that contract for the different sections that we need."
+    },
+    {
+      "start": 2725.0,
+      "duration": 2.0,
+      "text": "That would be one way you could do it."
+    },
+    {
+      "start": 2727.0,
+      "duration": 5.0,
+      "text": "But yeah, once you throw smart contracts, once you throw scripts at it, the sky's the limit."
+    },
+    {
+      "start": 2732.0,
+      "duration": 6.0,
+      "text": "I mean, someone can make a smart contract that always votes yes, and anyone can submit to it."
+    },
+    {
+      "start": 2738.0,
+      "duration": 3.0,
+      "text": "And what's so cool about this concept?"
+    },
+    {
+      "start": 2741.0,
+      "duration": 5.0,
+      "text": "What's so cool about this is what the community can do is actually write a smart contract template"
+    },
+    {
+      "start": 2746.0,
+      "duration": 2.0,
+      "text": "where basically a group of people come together."
+    },
+    {
+      "start": 2748.0,
+      "duration": 5.0,
+      "text": "It's almost like LegalZoo, or you have all those templates to start a corporation or an LLC."
+    },
+    {
+      "start": 2753.0,
+      "duration": 5.0,
+      "text": "You could create a smart contract template for a group of people to come together as DRAPs,"
+    },
+    {
+      "start": 2758.0,
+      "duration": 5.0,
+      "text": "and basically parameterize the internal governance structure of how they're going to share that power."
+    },
+    {
+      "start": 2763.0,
+      "duration": 5.0,
+      "text": "And that could be a turn key where the Marlow Biller auto-generates the code,"
+    },
+    {
+      "start": 2768.0,
+      "duration": 4.0,
+      "text": "and then you submit that as the script hash for the smart contract."
+    },
+    {
+      "start": 2772.0,
+      "duration": 2.0,
+      "text": "Does that make sense?"
+    },
+    {
+      "start": 2774.0,
+      "duration": 2.0,
+      "text": "It does make sense, it does."
+    },
+    {
+      "start": 2776.0,
+      "duration": 6.0,
+      "text": "But to state the obvious, there is a possibility that while the soul is allowed,"
+    },
+    {
+      "start": 2782.0,
+      "duration": 4.0,
+      "text": "a marketplace for directly vote buying for special interests,"
+    },
+    {
+      "start": 2786.0,
+      "duration": 5.0,
+      "text": "with, for example, the one who submits the most ADA, pays payment to the DAO"
+    },
+    {
+      "start": 2791.0,
+      "duration": 4.0,
+      "text": "with that controls this much voting power, say, large decks,"
+    },
+    {
+      "start": 2795.0,
+      "duration": 4.0,
+      "text": "gets this specific proposal voted on."
+    },
+    {
+      "start": 2799.0,
+      "duration": 1.0,
+      "text": "Just straight out."
+    },
+    {
+      "start": 2800.0,
+      "duration": 4.0,
+      "text": "That's true, but that's why you have constitutional committee and stake pull operators"
+    },
+    {
+      "start": 2804.0,
+      "duration": 2.0,
+      "text": "and others as checks and balances in the system."
+    },
+    {
+      "start": 2806.0,
+      "duration": 6.0,
+      "text": "So the danger of that attack vector would be that you kind of create a DDoS attack"
+    },
+    {
+      "start": 2812.0,
+      "duration": 3.0,
+      "text": "on trying to push something through, but it doesn't necessarily mean"
+    },
+    {
+      "start": 2815.0,
+      "duration": 2.0,
+      "text": "that those proposals will pass."
+    },
+    {
+      "start": 2817.0,
+      "duration": 3.0,
+      "text": "In fact, oftentimes they won't."
+    },
+    {
+      "start": 2820.0,
+      "duration": 5.0,
+      "text": "So this is the issue with a stake-based voting system is that you have to accept"
+    },
+    {
+      "start": 2825.0,
+      "duration": 4.0,
+      "text": "that he who has the stake ultimately is going to have a lot of influence in the system."
+    },
+    {
+      "start": 2829.0,
+      "duration": 6.0,
+      "text": "And what you could do is put in structures to mitigate that where it's not necessarily"
+    },
+    {
+      "start": 2835.0,
+      "duration": 1.0,
+      "text": "connected to the stake."
+    },
+    {
+      "start": 2836.0,
+      "duration": 3.0,
+      "text": "And so delegated representatives are example of a structure where you remove the"
+    },
+    {
+      "start": 2839.0,
+      "duration": 6.0,
+      "text": "plutocratic elements because you personally may have very little stake in ADA but have a great"
+    },
+    {
+      "start": 2845.0,
+      "duration": 6.0,
+      "text": "degree of influence and end up getting millions of dollars worth of ADA delegated to you"
+    },
+    {
+      "start": 2851.0,
+      "duration": 2.0,
+      "text": "for the purposes of governance."
+    },
+    {
+      "start": 2853.0,
+      "duration": 4.0,
+      "text": "So you've been basically elevated to a role that you would not be able to acquire"
+    },
+    {
+      "start": 2857.0,
+      "duration": 2.0,
+      "text": "through market actions."
+    },
+    {
+      "start": 2859.0,
+      "duration": 4.0,
+      "text": "But, you know, it's very important in this to understand that the enemy of good is better"
+    },
+    {
+      "start": 2863.0,
+      "duration": 5.0,
+      "text": "and you cannot build a perfect governance system no matter how hard you try."
+    },
+    {
+      "start": 2868.0,
+      "duration": 4.0,
+      "text": "So what you always have to do is say is the system effective."
+    },
+    {
+      "start": 2872.0,
+      "duration": 5.0,
+      "text": "And what you do is you define effective as system can converge and make a decision"
+    },
+    {
+      "start": 2877.0,
+      "duration": 3.0,
+      "text": "even amongst controversial decisions."
+    },
+    {
+      "start": 2880.0,
+      "duration": 5.0,
+      "text": "And overall, those decisions actually seem to benefit the system according to some"
+    },
+    {
+      "start": 2885.0,
+      "duration": 2.0,
+      "text": "North stars."
+    },
+    {
+      "start": 2887.0,
+      "duration": 4.0,
+      "text": "So in the case of the United States government, for example, you could look at metrics"
+    },
+    {
+      "start": 2891.0,
+      "duration": 7.0,
+      "text": "like GDP and HDI, you could look at things like the overall financial health of the nation,"
+    },
+    {
+      "start": 2898.0,
+      "duration": 3.0,
+      "text": "the safety of the nation, these types of things."
+    },
+    {
+      "start": 2901.0,
+      "duration": 4.0,
+      "text": "In the case of Cardano, you could look at metrics like are we growing?"
+    },
+    {
+      "start": 2905.0,
+      "duration": 1.0,
+      "text": "Are we gaining adoption?"
+    },
+    {
+      "start": 2906.0,
+      "duration": 3.0,
+      "text": "Are we preserving our level of decentralization that we have?"
+    },
+    {
+      "start": 2909.0,
+      "duration": 2.0,
+      "text": "Is our transaction volume going up?"
+    },
+    {
+      "start": 2911.0,
+      "duration": 1.0,
+      "text": "Is our TVL going up?"
+    },
+    {
+      "start": 2912.0,
+      "duration": 5.0,
+      "text": "Is ADA maintaining the level of liquidity that it currently enjoys or is increasing these"
+    },
+    {
+      "start": 2917.0,
+      "duration": 1.0,
+      "text": "types of metrics?"
+    },
+    {
+      "start": 2918.0,
+      "duration": 2.0,
+      "text": "So you can look at those particular types of metrics."
+    },
+    {
+      "start": 2920.0,
+      "duration": 5.0,
+      "text": "And that's where the budgeting process is so important because you don't just spend money"
+    },
+    {
+      "start": 2925.0,
+      "duration": 2.0,
+      "text": "for the sake of spending money."
+    },
+    {
+      "start": 2927.0,
+      "duration": 3.0,
+      "text": "You start with a philosophy and a collection of North stars."
+    },
+    {
+      "start": 2930.0,
+      "duration": 6.0,
+      "text": "And then what you do is you use those as a guide post to help you basically make decisions"
+    },
+    {
+      "start": 2936.0,
+      "duration": 2.0,
+      "text": "of where you want to allocate capital."
+    },
+    {
+      "start": 2938.0,
+      "duration": 2.0,
+      "text": "Then you measure the outcome."
+    },
+    {
+      "start": 2940.0,
+      "duration": 3.0,
+      "text": "And then if the outcome is bad, you have an ineffective government."
+    },
+    {
+      "start": 2943.0,
+      "duration": 3.0,
+      "text": "If the outcome is good, you have an effective government."
+    },
+    {
+      "start": 2947.0,
+      "duration": 5.0,
+      "text": "And everybody, this is where philosophy and values comes in so importantly because China"
+    },
+    {
+      "start": 2952.0,
+      "duration": 4.0,
+      "text": "is an example of a very effective government and a certain respect."
+    },
+    {
+      "start": 2956.0,
+      "duration": 1.0,
+      "text": "They're really good at building things."
+    },
+    {
+      "start": 2957.0,
+      "duration": 2.0,
+      "text": "They're really good at long-term planning."
+    },
+    {
+      "start": 2959.0,
+      "duration": 2.0,
+      "text": "They're really good at geopolitics."
+    },
+    {
+      "start": 2961.0,
+      "duration": 4.0,
+      "text": "And that's because of the one-party system and how the political bureau runs things."
+    },
+    {
+      "start": 2965.0,
+      "duration": 2.0,
+      "text": "They're not so good at inclusivity."
+    },
+    {
+      "start": 2967.0,
+      "duration": 6.0,
+      "text": "They're not so good at democracy and freedom of the individual."
+    },
+    {
+      "start": 2973.0,
+      "duration": 2.0,
+      "text": "They're not so good on human rights."
+    },
+    {
+      "start": 2975.0,
+      "duration": 4.0,
+      "text": "So if you don't value those particular types of things, you'd say China is a very effective"
+    },
+    {
+      "start": 2979.0,
+      "duration": 1.0,
+      "text": "government."
+    },
+    {
+      "start": 2980.0,
+      "duration": 4.0,
+      "text": "If you value those things, you'd say it's a very ineffective government because the political"
+    },
+    {
+      "start": 2984.0,
+      "duration": 1.0,
+      "text": "system excludes that."
+    },
+    {
+      "start": 2985.0,
+      "duration": 4.0,
+      "text": "We will not necessarily always agree on values."
+    },
+    {
+      "start": 2989.0,
+      "duration": 5.0,
+      "text": "And ultimately the holders of ADA, because they own the system, they have the right to"
+    },
+    {
+      "start": 2994.0,
+      "duration": 3.0,
+      "text": "decide what the values of the system are."
+    },
+    {
+      "start": 2997.0,
+      "duration": 4.0,
+      "text": "Now on the constitutional side, we can write down some universal things."
+    },
+    {
+      "start": 3001.0,
+      "duration": 6.0,
+      "text": "And those can be enshrined through a super majority process and get deep into the guts."
+    },
+    {
+      "start": 3007.0,
+      "duration": 1.0,
+      "text": "So it's hard to change that."
+    },
+    {
+      "start": 3008.0,
+      "duration": 5.0,
+      "text": "But ultimately when you're delegating to a D-rep, you're delegating to a person to represent"
+    },
+    {
+      "start": 3013.0,
+      "duration": 3.0,
+      "text": "your beliefs and values and philosophy."
+    },
+    {
+      "start": 3016.0,
+      "duration": 3.0,
+      "text": "And if the system is not able to do that, it's an ineffective system."
+    },
+    {
+      "start": 3019.0,
+      "duration": 2.0,
+      "text": "The system is able to do that."
+    },
+    {
+      "start": 3021.0,
+      "duration": 1.0,
+      "text": "It's an effective system."
+    },
+    {
+      "start": 3022.0,
+      "duration": 6.0,
+      "text": "And if the system is able to still have hard forks and evolve and pay for its expenses and"
+    },
+    {
+      "start": 3028.0,
+      "duration": 5.0,
+      "text": "ratify sips and have a roadmap, then I would consider it to be an overwhelming success."
+    },
+    {
+      "start": 3033.0,
+      "duration": 5.0,
+      "text": "And then later versions of the system can improve trade-offs like get more inclusivity, for"
+    },
+    {
+      "start": 3038.0,
+      "duration": 6.0,
+      "text": "example, or create more metrics in counterbalances or create governance classes that have human"
+    },
+    {
+      "start": 3044.0,
+      "duration": 6.0,
+      "text": "identities or these types of things that counterbalance the anonymous side of the system that's connected"
+    },
+    {
+      "start": 3050.0,
+      "duration": 3.0,
+      "text": "to ADA, the sadonymous side that's connected to ADA."
+    },
+    {
+      "start": 3053.0,
+      "duration": 4.0,
+      "text": "So it's just always important to frame the conversation in that respect because you could always"
+    },
+    {
+      "start": 3057.0,
+      "duration": 5.0,
+      "text": "find something to latch onto and make that the only issue and say, because this doesn't solve"
+    },
+    {
+      "start": 3062.0,
+      "duration": 3.0,
+      "text": "this one particular problem, the whole system is wrong."
+    },
+    {
+      "start": 3065.0,
+      "duration": 4.0,
+      "text": "You can't actually make progress in governance if that's the mentality and attitude."
+    },
+    {
+      "start": 3069.0,
+      "duration": 5.0,
+      "text": "You have to always start with efficacy and say, what is the initial set of North Stars we think"
+    },
+    {
+      "start": 3074.0,
+      "duration": 2.0,
+      "text": "are very important for the system."
+    },
+    {
+      "start": 3076.0,
+      "duration": 3.0,
+      "text": "And then we have to measure if the system is able to actually achieve those and if we're"
+    },
+    {
+      "start": 3079.0,
+      "duration": 7.0,
+      "text": "comfortable with the level of progress."
+    },
+    {
+      "start": 3086.0,
+      "duration": 4.0,
+      "text": "Okay, Louise, have you finished your mic?"
+    },
+    {
+      "start": 3090.0,
+      "duration": 4.0,
+      "text": "If not, we'll have to kick them down because other people want to be speakers."
+    },
+    {
+      "start": 3094.0,
+      "duration": 3.0,
+      "text": "Okay, well, EP, can you speak?"
+    },
+    {
+      "start": 3097.0,
+      "duration": 1.0,
+      "text": "I hope so."
+    },
+    {
+      "start": 3098.0,
+      "duration": 1.0,
+      "text": "Can you hear me?"
+    },
+    {
+      "start": 3099.0,
+      "duration": 1.0,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3100.0,
+      "duration": 2.0,
+      "text": "Oh, great."
+    },
+    {
+      "start": 3102.0,
+      "duration": 1.0,
+      "text": "All right."
+    },
+    {
+      "start": 3103.0,
+      "duration": 3.0,
+      "text": "So we know that D-Rips, they can be anonymous."
+    },
+    {
+      "start": 3106.0,
+      "duration": 5.0,
+      "text": "And, you know, we want to keep it low barrier to entry so anybody could participate."
+    },
+    {
+      "start": 3111.0,
+      "duration": 7.0,
+      "text": "And also, we know that KYC gets incredibly hairy, very, very fast."
+    },
+    {
+      "start": 3118.0,
+      "duration": 6.0,
+      "text": "And, you know, to get a billion people to use Cardano and to trust Cardano, there's a big"
+    },
+    {
+      "start": 3124.0,
+      "duration": 7.0,
+      "text": "difference between, you know, doing no evil versus can't be evil, right?"
+    },
+    {
+      "start": 3131.0,
+      "duration": 6.0,
+      "text": "So, you know, the ability to take away evil things as an option is very important."
+    },
+    {
+      "start": 3137.0,
+      "duration": 9.0,
+      "text": "So, for Sancho Net, is there any feature built in that might be able to flag somebody that's"
+    },
+    {
+      "start": 3146.0,
+      "duration": 2.0,
+      "text": "like trying to game the system?"
+    },
+    {
+      "start": 3148.0,
+      "duration": 4.0,
+      "text": "Maybe they want to be like 5D reps and be anonymous?"
+    },
+    {
+      "start": 3152.0,
+      "duration": 7.0,
+      "text": "Or is there any data that can be collected to kind of like weed out some of these bad actors?"
+    },
+    {
+      "start": 3159.0,
+      "duration": 1.0,
+      "text": "So that's what you can do."
+    },
+    {
+      "start": 3160.0,
+      "duration": 5.0,
+      "text": "It's kind of like insider threat detection or anomaly detection systems that they use"
+    },
+    {
+      "start": 3165.0,
+      "duration": 1.0,
+      "text": "in the security."
+    },
+    {
+      "start": 3166.0,
+      "duration": 5.0,
+      "text": "You can parameterize these types of systems to look for anomalous behavior with D-Rips patterns"
+    },
+    {
+      "start": 3171.0,
+      "duration": 5.0,
+      "text": "to indicate that, for example, the collection of people that appear to be distinct and unique"
+    },
+    {
+      "start": 3176.0,
+      "duration": 4.0,
+      "text": "are actually the same person, the same issue with multi-pools in the system."
+    },
+    {
+      "start": 3180.0,
+      "duration": 6.0,
+      "text": "But, in general, it's a social process that we'd see some sort of an algorithmic process"
+    },
+    {
+      "start": 3186.0,
+      "duration": 2.0,
+      "text": "that tends to weed these things out."
+    },
+    {
+      "start": 3188.0,
+      "duration": 2.0,
+      "text": "And there's kind of two sides to that."
+    },
+    {
+      "start": 3190.0,
+      "duration": 4.0,
+      "text": "There is the, I've just given up on the job or I'm doing a pretty crummy job by objective"
+    },
+    {
+      "start": 3194.0,
+      "duration": 2.0,
+      "text": "meeting like I'm just not showing up."
+    },
+    {
+      "start": 3196.0,
+      "duration": 5.0,
+      "text": "Like, could you imagine electing a congressperson where they decided to never actually vote?"
+    },
+    {
+      "start": 3201.0,
+      "duration": 4.0,
+      "text": "So they work for congress, they're your representative, but they don't go to DC, they don't participate"
+    },
+    {
+      "start": 3205.0,
+      "duration": 2.0,
+      "text": "in votes, they're like 0% voting."
+    },
+    {
+      "start": 3207.0,
+      "duration": 5.0,
+      "text": "I don't care what your politics are objectively speaking, that's not right."
+    },
+    {
+      "start": 3212.0,
+      "duration": 5.0,
+      "text": "You elect this person to participate in the political process and if they don't do anything,"
+    },
+    {
+      "start": 3217.0,
+      "duration": 2.0,
+      "text": "they're obviously not doing the job."
+    },
+    {
+      "start": 3219.0,
+      "duration": 4.0,
+      "text": "So you can objectively look at those metrics and this is where community tooling can really"
+    },
+    {
+      "start": 3223.0,
+      "duration": 6.0,
+      "text": "be invaluable because what they can do is create a report card for all of these different"
+    },
+    {
+      "start": 3229.0,
+      "duration": 6.0,
+      "text": "D-Raps and show how they voted, where they voted, you know, the level of participation that they've had,"
+    },
+    {
+      "start": 3235.0,
+      "duration": 1.0,
+      "text": "etc., etc."
+    },
+    {
+      "start": 3236.0,
+      "duration": 2.0,
+      "text": "You can go down that list."
+    },
+    {
+      "start": 3238.0,
+      "duration": 1.0,
+      "text": "But what should go in that report card?"
+    },
+    {
+      "start": 3239.0,
+      "duration": 2.0,
+      "text": "Well, that's a question for the community."
+    },
+    {
+      "start": 3241.0,
+      "duration": 7.0,
+      "text": "And as the system and the system grows and we learn more about it, this is something that will get better"
+    },
+    {
+      "start": 3248.0,
+      "duration": 1.0,
+      "text": "over time."
+    },
+    {
+      "start": 3249.0,
+      "duration": 3.0,
+      "text": "And what's cool is it can be done transparently in the open, best practices can form."
+    },
+    {
+      "start": 3252.0,
+      "duration": 5.0,
+      "text": "And we all kind of start converging to some behaviors that are strong expectations."
+    },
+    {
+      "start": 3257.0,
+      "duration": 6.0,
+      "text": "Now, if there's duplicitous behavior, so there's malicious behavior where D-Raps are actually the same"
+    },
+    {
+      "start": 3263.0,
+      "duration": 7.0,
+      "text": "person, well, the system really does have to make a decision whether that you want to delegate"
+    },
+    {
+      "start": 3270.0,
+      "duration": 3.0,
+      "text": "to a human identity or not for a D-Rap."
+    },
+    {
+      "start": 3273.0,
+      "duration": 7.0,
+      "text": "Because with a script hash, you can do a KYC component, you can publish a D-Rap, you can have that"
+    },
+    {
+      "start": 3280.0,
+      "duration": 4.0,
+      "text": "did be verified and they can sign and authenticate that they are that person."
+    },
+    {
+      "start": 3284.0,
+      "duration": 6.0,
+      "text": "So you absolutely could add a D-Rap, optionally, with the system that's designed."
+    },
+    {
+      "start": 3290.0,
+      "duration": 5.0,
+      "text": "We just didn't put it into the base level because that would then super centralize the system"
+    },
+    {
+      "start": 3295.0,
+      "duration": 3.0,
+      "text": "around one or two KYC agents that are participating."
+    },
+    {
+      "start": 3298.0,
+      "duration": 6.0,
+      "text": "But if you are a person delegating, you have to make a decision, do I feel comfortable delegating"
+    },
+    {
+      "start": 3304.0,
+      "duration": 5.0,
+      "text": "to a person who is unwilling to share who they are, the network, and have that public"
+    },
+    {
+      "start": 3309.0,
+      "duration": 2.0,
+      "text": "accountability and responsibility."
+    },
+    {
+      "start": 3311.0,
+      "duration": 3.0,
+      "text": "And as an alias, maybe you are, maybe you're not."
+    },
+    {
+      "start": 3314.0,
+      "duration": 5.0,
+      "text": "There are aliases that are very trusted, like if Satoshi Nakamoto appeared tomorrow, a lot of"
+    },
+    {
+      "start": 3319.0,
+      "duration": 5.0,
+      "text": "people in Bitcoin would listen to Satoshi Nakamoto just by the legacy, even though we have no"
+    },
+    {
+      "start": 3324.0,
+      "duration": 2.0,
+      "text": "idea who the person is."
+    },
+    {
+      "start": 3326.0,
+      "duration": 5.0,
+      "text": "But there are other aliases that are obviously, they're staying private because they have a"
+    },
+    {
+      "start": 3331.0,
+      "duration": 2.0,
+      "text": "rope full in mind or, you know, something else."
+    },
+    {
+      "start": 3333.0,
+      "duration": 3.0,
+      "text": "And that's the risk you take when you embrace anonymity."
+    },
+    {
+      "start": 3337.0,
+      "duration": 4.0,
+      "text": "Some people that don't want to be anonymous, but because they live in a jurisdiction where"
+    },
+    {
+      "start": 3341.0,
+      "duration": 6.0,
+      "text": "it would be problematic to publicly participate or have a career where it would be problematic"
+    },
+    {
+      "start": 3347.0,
+      "duration": 4.0,
+      "text": "to publicly participate, they choose to stay anonymous, but philosophically they're aligned"
+    },
+    {
+      "start": 3351.0,
+      "duration": 2.0,
+      "text": "with the ecosystem and the community."
+    },
+    {
+      "start": 3353.0,
+      "duration": 2.0,
+      "text": "So you have to give the freedom for that to be there."
+    },
+    {
+      "start": 3355.0,
+      "duration": 2.0,
+      "text": "And I believe that people will make good decisions."
+    },
+    {
+      "start": 3357.0,
+      "duration": 3.0,
+      "text": "And one part is personal philosophy."
+    },
+    {
+      "start": 3360.0,
+      "duration": 5.0,
+      "text": "And then the other part is portfolio management, where you don't delegate all your voice"
+    },
+    {
+      "start": 3365.0,
+      "duration": 4.0,
+      "text": "to single actor, but you do multi-delegation to multi-dereps."
+    },
+    {
+      "start": 3369.0,
+      "duration": 4.0,
+      "text": "And so you have a collection of voices that you enable and empower."
+    },
+    {
+      "start": 3373.0,
+      "duration": 2.0,
+      "text": "By the way, that's another thing that would be amazing in America."
+    },
+    {
+      "start": 3375.0,
+      "duration": 3.0,
+      "text": "What if you could vote for multiple people instead of just one person?"
+    },
+    {
+      "start": 3378.0,
+      "duration": 4.0,
+      "text": "Like we have this election coming up in 2024 and it's probably going to be Trump and"
+    },
+    {
+      "start": 3382.0,
+      "duration": 1.0,
+      "text": "Biden again."
+    },
+    {
+      "start": 3383.0,
+      "duration": 4.0,
+      "text": "And it would be really nice to be able to like say, well, I'm going to vote for the top"
+    },
+    {
+      "start": 3387.0,
+      "duration": 6.0,
+      "text": "five people and you don't have to throw your vote away by choosing the lesser of the two evils"
+    },
+    {
+      "start": 3393.0,
+      "duration": 1.0,
+      "text": "for that system."
+    },
+    {
+      "start": 3394.0,
+      "duration": 4.0,
+      "text": "Well, similarly with D-Raps, you don't have to go all or nothing or you don't pick one."
+    },
+    {
+      "start": 3398.0,
+      "duration": 5.0,
+      "text": "You know, there's going to be the ability to pick many just because it's very equivalent"
+    },
+    {
+      "start": 3403.0,
+      "duration": 1.0,
+      "text": "to multi-delegation."
+    },
+    {
+      "start": 3404.0,
+      "duration": 6.0,
+      "text": "And so what's nice about that is that diversity is the key to resilience inside a system."
+    },
+    {
+      "start": 3410.0,
+      "duration": 5.0,
+      "text": "And then finally, the community tooling to create report cards and these other things is very"
+    },
+    {
+      "start": 3415.0,
+      "duration": 1.0,
+      "text": "important."
+    },
+    {
+      "start": 3416.0,
+      "duration": 5.0,
+      "text": "And also once communication channels get built, are your D-Raps regularly talking to you?"
+    },
+    {
+      "start": 3421.0,
+      "duration": 4.0,
+      "text": "You know, my Congressman doesn't talk to me, doesn't send me anything."
+    },
+    {
+      "start": 3425.0,
+      "duration": 1.0,
+      "text": "I don't get a report card from him."
+    },
+    {
+      "start": 3426.0,
+      "duration": 4.0,
+      "text": "He doesn't show up and he's not like, oh, yeah, here's why I voted on this."
+    },
+    {
+      "start": 3430.0,
+      "duration": 1.0,
+      "text": "And I understand that."
+    },
+    {
+      "start": 3431.0,
+      "duration": 3.0,
+      "text": "No, no, it's just like I'm in Boulder County."
+    },
+    {
+      "start": 3434.0,
+      "duration": 5.0,
+      "text": "Guys, an ideologue, a creature of Washington, D.C. in the Democrat Party."
+    },
+    {
+      "start": 3439.0,
+      "duration": 4.0,
+      "text": "And basically the only name of the game in town is whatever Biden tells me to do and the party"
+    },
+    {
+      "start": 3443.0,
+      "duration": 3.0,
+      "text": "tells me to do, I vote yes 100% of the time."
+    },
+    {
+      "start": 3446.0,
+      "duration": 5.0,
+      "text": "So I don't even care who the Congressman is because they're a proxy for a different philosophy."
+    },
+    {
+      "start": 3451.0,
+      "duration": 5.0,
+      "text": "It would be nice to have a system where every time a vote comes up, I get an explanation."
+    },
+    {
+      "start": 3456.0,
+      "duration": 3.0,
+      "text": "There's town halls, there's debates, there's discussions, these types of things."
+    },
+    {
+      "start": 3459.0,
+      "duration": 5.0,
+      "text": "And that's the life experience of a D-Rep is there's going to be a lot of stuff that is"
+    },
+    {
+      "start": 3464.0,
+      "duration": 2.0,
+      "text": "low level who cares about it."
+    },
+    {
+      "start": 3466.0,
+      "duration": 4.0,
+      "text": "But then there's going to be a few things that are very controversial and incredibly involved."
+    },
+    {
+      "start": 3470.0,
+      "duration": 4.0,
+      "text": "Like the budgeting process, for example, of Cardano, of how much to spend, what was"
+    },
+    {
+      "start": 3474.0,
+      "duration": 2.0,
+      "text": "better than all these types of things."
+    },
+    {
+      "start": 3476.0,
+      "duration": 5.0,
+      "text": "And the D-Ruffs owe it to the community to have a relationship with people who have delegated to them."
+    },
+    {
+      "start": 3481.0,
+      "duration": 5.0,
+      "text": "Well, if you have a relationship with the people delegated to you, it's really hard to have that relationship"
+    },
+    {
+      "start": 3486.0,
+      "duration": 1.0,
+      "text": "if you're anonymous."
+    },
+    {
+      "start": 3487.0,
+      "duration": 5.0,
+      "text": "Because right now you know who I am, I'm here on Twitter space, you're talking to me, I'm engaging with you."
+    },
+    {
+      "start": 3492.0,
+      "duration": 6.0,
+      "text": "Now, if you're delegating to a D-Rep and you have two choices, you'd celebrate to Alice who's actually"
+    },
+    {
+      "start": 3498.0,
+      "duration": 5.0,
+      "text": "going to talk to you and engage with you and communicate with you on a regular basis."
+    },
+    {
+      "start": 3503.0,
+      "duration": 1.0,
+      "text": "And you get answers back."
+    },
+    {
+      "start": 3504.0,
+      "duration": 4.0,
+      "text": "Or Bob, who's totally anonymous, you've never met him, you don't know where he's at, you know it's an alias,"
+    },
+    {
+      "start": 3508.0,
+      "duration": 2.0,
+      "text": "and never talks to you."
+    },
+    {
+      "start": 3510.0,
+      "duration": 2.0,
+      "text": "Like, which one do you go with?"
+    },
+    {
+      "start": 3512.0,
+      "duration": 3.0,
+      "text": "You're probably going to go with the person who has the relationship."
+    },
+    {
+      "start": 3515.0,
+      "duration": 2.0,
+      "text": "And you trust, you know, it's a public figure."
+    },
+    {
+      "start": 3517.0,
+      "duration": 2.0,
+      "text": "And you can engage with."
+    },
+    {
+      "start": 3519.0,
+      "duration": 8.0,
+      "text": "So these are the social physics of 1694 that aren't really enshrined in software but are connected to the social"
+    },
+    {
+      "start": 3527.0,
+      "duration": 1.0,
+      "text": "processes."
+    },
+    {
+      "start": 3528.0,
+      "duration": 4.0,
+      "text": "And what's fascinating is you can look at that over a period of time and you can see if it works out the way"
+    },
+    {
+      "start": 3532.0,
+      "duration": 5.0,
+      "text": "we think it will, or if it doesn't, and if it doesn't, you know, we can always change it as an ecosystem."
+    },
+    {
+      "start": 3537.0,
+      "duration": 2.0,
+      "text": "That's why it's a minimum viable governance."
+    },
+    {
+      "start": 3539.0,
+      "duration": 3.0,
+      "text": "And you can always go, there's always going to be a version too."
+    },
+    {
+      "start": 3542.0,
+      "duration": 4.0,
+      "text": "Unless you're America, which case they keep it at version one because version one makes a very small"
+    },
+    {
+      "start": 3546.0,
+      "duration": 4.0,
+      "text": "group of people fabulously wealthy and powerful and they like keeping it that way."
+    },
+    {
+      "start": 3550.0,
+      "duration": 9.0,
+      "text": "So they use the system to prevent the system from upgrading to a new system."
+    },
+    {
+      "start": 3559.0,
+      "duration": 1.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 3560.0,
+      "duration": 1.0,
+      "text": "I appreciate it."
+    },
+    {
+      "start": 3562.0,
+      "duration": 1.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 3563.0,
+      "duration": 1.0,
+      "text": "Fracked."
+    },
+    {
+      "start": 3564.0,
+      "duration": 3.0,
+      "text": "Thank you for having me."
+    },
+    {
+      "start": 3567.0,
+      "duration": 8.0,
+      "text": "So yeah, I just wanted to, I was wondering, is the DRAP program going to be active for fun 10 of catalyst,"
+    },
+    {
+      "start": 3575.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3577.0,
+      "duration": 5.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3582.0,
+      "duration": 3.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3585.0,
+      "duration": 3.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3588.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3590.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3594.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3598.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3600.0,
+      "duration": 6.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3606.0,
+      "duration": 12.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3618.0,
+      "duration": 11.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3629.0,
+      "duration": 8.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3637.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3642.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3644.0,
+      "duration": 4.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3648.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3650.0,
+      "duration": 2.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3652.0,
+      "duration": 11.0,
+      "text": "[Passage omitted from the public transcript.]"
+    },
+    {
+      "start": 3663.0,
+      "duration": 3.0,
+      "text": "So it's pretty exciting, honestly."
+    },
+    {
+      "start": 3667.0,
+      "duration": 4.0,
+      "text": "What's nice about it is that it's the kind of thing that can actually create diversity."
+    },
+    {
+      "start": 3671.0,
+      "duration": 5.0,
+      "text": "Like if you think catalyst is great, but there needs to be a different kind of catalyst for a different kind of growth."
+    },
+    {
+      "start": 3676.0,
+      "duration": 5.0,
+      "text": "Like let's say we want to start breaking catalysts up in 2025 and making it regional."
+    },
+    {
+      "start": 3681.0,
+      "duration": 6.0,
+      "text": "So there's now an Asia catalyst, there's now a South America catalyst, an Africa catalyst, and you kind of break it down that way."
+    },
+    {
+      "start": 3687.0,
+      "duration": 3.0,
+      "text": "That could be something the government of Cardano decides to do."
+    },
+    {
+      "start": 3691.0,
+      "duration": 5.0,
+      "text": "They take the budget and they just separate the funds and they create regional players."
+    },
+    {
+      "start": 3696.0,
+      "duration": 15.0,
+      "text": "Or maybe they want to put money into an alternative members based organization which doesn't deal with software development but deals with strictly growth and adoption of Cardano along a certain vertical like supply chain or NFT or these types of things."
+    },
+    {
+      "start": 3711.0,
+      "duration": 2.0,
+      "text": "And has very specific KPI."
+    },
+    {
+      "start": 3714.0,
+      "duration": 5.0,
+      "text": "This government, Sanjunet, is what would conceive of that and authorize it and provide funding."
+    },
+    {
+      "start": 3719.0,
+      "duration": 3.0,
+      "text": "And then that funding would obviously go to an execution vehicle."
+    },
+    {
+      "start": 3722.0,
+      "duration": 7.0,
+      "text": "So in the case of catalyst, it's kind of a growth hacking innovation fund and a scientific bootstrap and an infrastructure bootstrap."
+    },
+    {
+      "start": 3729.0,
+      "duration": 4.0,
+      "text": "But it's not meant to be a long-term funding agency for perpetual projects."
+    },
+    {
+      "start": 3733.0,
+      "duration": 5.0,
+      "text": "It's meant to kind of get them started and be a discussion point about these technologies."
+    },
+    {
+      "start": 3739.0,
+      "duration": 2.0,
+      "text": "And so maybe we want to have a long-term funding stream."
+    },
+    {
+      "start": 3741.0,
+      "duration": 2.0,
+      "text": "Well then a different bucket would need to do that."
+    },
+    {
+      "start": 3743.0,
+      "duration": 6.0,
+      "text": "So the government of 1694, what they would do is make a dual allocation, some to catalyst and some to that other bucket."
+    },
+    {
+      "start": 3749.0,
+      "duration": 10.0,
+      "text": "So now you actually finally have that freedom to do these things and you guys have a debate over strategy of how much should go in each of those buckets because no longer a one-stop-stop-shop."
+    },
+    {
+      "start": 3760.0,
+      "duration": 9.0,
+      "text": "But I'd like to bring it up because that's actually a question a lot of people have."
+    },
+    {
+      "start": 3769.0,
+      "duration": 7.0,
+      "text": "It's sometimes hard for them to distinguish between catalyst and all these other things because it's all kind of mixed together and they have to kind of be pulled apart."
+    },
+    {
+      "start": 3776.0,
+      "duration": 8.0,
+      "text": "Charles, going through some of the comments here, I realized we skipped over something."
+    },
+    {
+      "start": 3785.0,
+      "duration": 2.0,
+      "text": "So why is it called Sancho Net?"
+    },
+    {
+      "start": 3787.0,
+      "duration": 10.0,
+      "text": "And I just want to remind people what I've said in the past and what the website talks about and you can get more information there, but it's based off of the book Don Quixote."
+    },
+    {
+      "start": 3797.0,
+      "duration": 7.0,
+      "text": "And Sancho Ponza is his squire and he governs an island later in the book."
+    },
+    {
+      "start": 3804.0,
+      "duration": 3.0,
+      "text": "It's actually a village but they call it an island."
+    },
+    {
+      "start": 3808.0,
+      "duration": 10.0,
+      "text": "He was promised an island by Don Quixote and this Don basically later, not Don Quixote, but this other Don they run into basically as a prank."
+    },
+    {
+      "start": 3818.0,
+      "duration": 2.0,
+      "text": "Give him this village to govern."
+    },
+    {
+      "start": 3820.0,
+      "duration": 14.0,
+      "text": "But he governs it with such wisdom and prowess that basically everyone, you see it that basically, even though it's fake, that he's putting so much real effort into it."
+    },
+    {
+      "start": 3834.0,
+      "duration": 5.0,
+      "text": "And that's why we want you guys to come to Sancho Net, the attitude we want you to come to Sancho Net with."
+    },
+    {
+      "start": 3839.0,
+      "duration": 17.0,
+      "text": "That it's like I'm coming to Barataria to govern my own island and I'm going to take it very, very seriously and have fun with it at the same time."
+    },
+    {
+      "start": 3856.0,
+      "duration": 4.0,
+      "text": "So going on next, it looks like we have Lego."
+    },
+    {
+      "start": 3860.0,
+      "duration": 5.0,
+      "text": "Hey, how's it going? Thanks for having me up. Hope everybody's having a great afternoon."
+    },
+    {
+      "start": 3865.0,
+      "duration": 8.0,
+      "text": "And I just want to, you got me thinking here, Charles, you're talking about some concepts and I really love listening to you and I think we align on a lot of different thoughts and ideas."
+    },
+    {
+      "start": 3873.0,
+      "duration": 11.0,
+      "text": "And maybe you'll think this is a completely ridiculous question, but like I say, you got my brain churning and you're speaking about things like government, governance, budgets, things like that."
+    },
+    {
+      "start": 3884.0,
+      "duration": 15.0,
+      "text": "So I just wanted to ask you, do you think that somewhere in a far off distant future that this kind of governance model or even Cardano itself, like if Cardano were to able to integrate itself into the financial rails of the world economy,"
+    },
+    {
+      "start": 3899.0,
+      "duration": 14.0,
+      "text": "with the people of Cardano, the people that use the system, be able to come together and have like a US government like influence on the world, you know, like how the US government tends to influence the world with its purse strings."
+    },
+    {
+      "start": 3913.0,
+      "duration": 26.0,
+      "text": "Do you see that possible for this network or do you think it's not even the purpose of this network or do you think that another system like this could come to where each individual in this room, each individual that participates in this ecosystem actually has a voice on more than just, you know, protocol, but, you know, actually like world events and whatnot."
+    },
+    {
+      "start": 3939.0,
+      "duration": 5.0,
+      "text": "It's a great question. And this is kind of the whole digital nation concept that Tam loves to push."
+    },
+    {
+      "start": 3944.0,
+      "duration": 13.0,
+      "text": "And I'm very aligned with her on a lot of her thoughts that she has. But, you know, the point of Cardano is really to be this financial operating system that protects basic human rights around economic agency."
+    },
+    {
+      "start": 3957.0,
+      "duration": 3.0,
+      "text": "And that's kind of the first step in getting your universal freedoms back."
+    },
+    {
+      "start": 3961.0,
+      "duration": 10.0,
+      "text": "Because, you know, what happens is that even if they can't control you directly with religion and money and other things, religion and speech and other things, you do have to eat."
+    },
+    {
+      "start": 3971.0,
+      "duration": 7.0,
+      "text": "And if you live in a capitalist society, you have to work and make money and they control the money, then they can shut it off arbitrarily."
+    },
+    {
+      "start": 3978.0,
+      "duration": 5.0,
+      "text": "You know, that's basically the lever upon which your entire life is going to be lived."
+    },
+    {
+      "start": 3983.0,
+      "duration": 8.0,
+      "text": "There's no greater example of that than being like a YouTube influencer. Google has 100% control over your opinions."
+    },
+    {
+      "start": 3991.0,
+      "duration": 4.0,
+      "text": "Why? Because at any arbitrary moment, they can demonetize you."
+    },
+    {
+      "start": 3995.0,
+      "duration": 15.0,
+      "text": "So if your entire career and livelihood is based upon your freedom to use a platform and that platform can be taken away arbitrarily with no explanation based upon your opinions and what you say, then effectively you have no freedom of speech."
+    },
+    {
+      "start": 4010.0,
+      "duration": 9.0,
+      "text": "You're controlled speech. And so that example of how dangerous it can be when people control the money, banks are the exact same way."
+    },
+    {
+      "start": 4019.0,
+      "duration": 13.0,
+      "text": "If they can shut your bank accounts down arbitrarily for no reason, because they just decide that your industry or whatever you're doing is problematic for them or maybe even competitive with them, then you lose financial agency."
+    },
+    {
+      "start": 4032.0,
+      "duration": 7.0,
+      "text": "You no longer can pay people. You can no longer make your car payment. Can't receive payment from people. It's pretty horrific to be on bank."
+    },
+    {
+      "start": 4039.0,
+      "duration": 7.0,
+      "text": "So Cardano is basically this giant engine that's preserving financial agency and economic identity and integrity."
+    },
+    {
+      "start": 4046.0,
+      "duration": 7.0,
+      "text": "But once you have that, you start saying, hey, maybe we should also use it for a player where truth can materialize."
+    },
+    {
+      "start": 4053.0,
+      "duration": 8.0,
+      "text": "For example, it's a place where the best random number of generators and time comes from and it's a trusted bulletin board for messaging and these types of things."
+    },
+    {
+      "start": 4061.0,
+      "duration": 3.0,
+      "text": "Okay, well then, then suddenly it's a speech protection engine."
+    },
+    {
+      "start": 4064.0,
+      "duration": 11.0,
+      "text": "And then maybe Cardano, because it has so much value inside the network, that the network is going to start spending some money to influence policy in a way that promotes more freedom."
+    },
+    {
+      "start": 4075.0,
+      "duration": 10.0,
+      "text": "Well, it's very easy to take some of the ADA and get it into a structure where it can be converted into other currencies and then have that group be accountable and responsible for doing something."
+    },
+    {
+      "start": 4085.0,
+      "duration": 9.0,
+      "text": "That's literally what's happening with catalysts right now. People take a grant. They usually convert the radar that they've received into dollars and pay salaries with it."
+    },
+    {
+      "start": 4094.0,
+      "duration": 5.0,
+      "text": "So effectively Cardano is paying for development. Well, Cardano could pay for lobbying and these types of things."
+    },
+    {
+      "start": 4099.0,
+      "duration": 14.0,
+      "text": "So when you become a D-rep, you have a vision and you're either very small and single issue like, I'm an NFT guy and I just want to make sure NFTs are taken care of because I don't think we're getting fair representation or it could be very broad and philosophical."
+    },
+    {
+      "start": 4113.0,
+      "duration": 8.0,
+      "text": "Like, I want to replace every nation in the world in the next 30 years with a cryptotopia and I want all of my rights to be blockchain based."
+    },
+    {
+      "start": 4121.0,
+      "duration": 3.0,
+      "text": "I don't trust any government. All the institutions have to be rebuilt."
+    },
+    {
+      "start": 4124.0,
+      "duration": 6.0,
+      "text": "There's a wide spectrum between those two anchor points of a single issue versus a broad philosophical issue."
+    },
+    {
+      "start": 4130.0,
+      "duration": 12.0,
+      "text": "And that is ultimately what people are delegating to you for is that there's going to be some group of people who feel that that viewpoint is valid and they're going to give you some some some some points."
+    },
+    {
+      "start": 4142.0,
+      "duration": 12.0,
+      "text": "And then you're going to be able to then use that voice to represent your interest and then you kind of through a collaborative process converged by the budget and other tools to have Cardano start moving in that particular direction."
+    },
+    {
+      "start": 4154.0,
+      "duration": 4.0,
+      "text": "The technological roadmap also has a lot to say about this."
+    },
+    {
+      "start": 4158.0,
+      "duration": 13.0,
+      "text": "We could put a lot of time effort and money into optimizing the system for maximal throughput and trying to preserve the decentralization we have, which would make us far more competitive against the salanas of the world and the others that profess to be."
+    },
+    {
+      "start": 4171.0,
+      "duration": 13.0,
+      "text": "Awesome in that domain. We also could put a lot of time effort and money into making this work on the lowest powered devices possible and even make it work in a way where you don't even know it's installed on those devices."
+    },
+    {
+      "start": 4184.0,
+      "duration": 9.0,
+      "text": "So this would maximize the resilience of the system and allow it to be used in context is where the nation state that those people live in is illegal."
+    },
+    {
+      "start": 4193.0,
+      "duration": 4.0,
+      "text": "Like for example, as China bans it and this will allow that to happen."
+    },
+    {
+      "start": 4197.0,
+      "duration": 19.0,
+      "text": "Okay, so that's a defilisophical choice. Some are related to I want to improve the scale of ADA and the utility of it to get more users and transactions and others are saying I want to use the ADA as a platform for human rights and getting the freedoms of the system to other people."
+    },
+    {
+      "start": 4217.0,
+      "duration": 7.0,
+      "text": "The budget will probably be some hybrid of these types of concepts. How much is dependent on how much influence the D reps have."
+    },
+    {
+      "start": 4224.0,
+      "duration": 9.0,
+      "text": "So if you're deeply philosophical person become a D rep, if you're single issue person become a D rep and then the Cardano communities ultimately get a sigh how ambitious they want to be."
+    },
+    {
+      "start": 4233.0,
+      "duration": 11.0,
+      "text": "It's not anybody's decision. It's completely decentralized at this point. We all have our opinions and eventually we have to converge and to be effective means that we can converge and whatever we have converged upon."
+    },
+    {
+      "start": 4244.0,
+      "duration": 5.0,
+      "text": "We actually do a pretty good job with it. That's the intelligence of the system."
+    },
+    {
+      "start": 4249.0,
+      "duration": 10.0,
+      "text": "Okay, so I'll take that as a yes possibly and I love it. Thank you. That's why I love you and keep up the great work. Everybody take care."
+    },
+    {
+      "start": 4259.0,
+      "duration": 8.0,
+      "text": "Okay, I don't have anything in particular to add to that."
+    },
+    {
+      "start": 4268.0,
+      "duration": 5.0,
+      "text": "Salt pool though. I see salt pool is here."
+    },
+    {
+      "start": 4273.0,
+      "duration": 4.0,
+      "text": "Hey, what's up Sam? What's up Charles?"
+    },
+    {
+      "start": 4277.0,
+      "duration": 4.0,
+      "text": "Look forward to seeing you in a couple days."
+    },
+    {
+      "start": 4281.0,
+      "duration": 4.0,
+      "text": "You know, Lego pretty much asked my question. You guys pretty much answered it."
+    },
+    {
+      "start": 4285.0,
+      "duration": 8.0,
+      "text": "But how about this? What is your five to ten year vision for Sancho net?"
+    },
+    {
+      "start": 4294.0,
+      "duration": 5.0,
+      "text": "Well, don't you mention that or sips. Sorry. Yeah, go ahead. Sam."
+    },
+    {
+      "start": 4299.0,
+      "duration": 6.0,
+      "text": "For Sancho net or for SIP 1694, the actual governance."
+    },
+    {
+      "start": 4305.0,
+      "duration": 11.0,
+      "text": "Well, I guess like how Sancho net might be like applied like in the future. I mean, I guess, I guess including the superprolable too."
+    },
+    {
+      "start": 4317.0,
+      "duration": 10.0,
+      "text": "Yeah, so development environments. I like having the bleeding edge basically coming at it real quick, being able to get people in jump on it."
+    },
+    {
+      "start": 4327.0,
+      "duration": 4.0,
+      "text": "I like that model. So I think we're going to see a lot more of that."
+    },
+    {
+      "start": 4331.0,
+      "duration": 6.0,
+      "text": "I don't know what the next big thing is going to be yet that we're going to be doing from the next era."
+    },
+    {
+      "start": 4337.0,
+      "duration": 3.0,
+      "text": "The communities are really going to have a lot of say in that."
+    },
+    {
+      "start": 4341.0,
+      "duration": 18.0,
+      "text": "But absolutely as we start planning some of these bigger things in the roadmap, like input endorsers and other things, I definitely want to have early networks where we're testing them as soon as we have the most rudimentary features to be able to test."
+    },
+    {
+      "start": 4360.0,
+      "duration": 10.0,
+      "text": "So I like it when people can come in and it's raw and they can see it get polished over time rather than here's a full blown product. It's ready to go. What do you think of it?"
+    },
+    {
+      "start": 4370.0,
+      "duration": 7.0,
+      "text": "Absolutely. And in essence, I mean, that's Cardona, right? And that's why we're here. We love that."
+    },
+    {
+      "start": 4377.0,
+      "duration": 8.0,
+      "text": "Yeah, and just a more horizons question, which is like, where do we go with 1694 or over five or 10 years?"
+    },
+    {
+      "start": 4386.0,
+      "duration": 9.0,
+      "text": "We need to get into an idea that the government has to be recursive and improve itself. The U.S. government seems to be stuck in this idea that the institutions of it are perfect."
+    },
+    {
+      "start": 4395.0,
+      "duration": 7.0,
+      "text": "And so we're going to close any of them down. We never need to cut any budgets. We just keep adding. And we just assume that the core is fine."
+    },
+    {
+      "start": 4402.0,
+      "duration": 7.0,
+      "text": "And the reality is the core is we're typically we have 16 intelligence agencies. Why? Because we could never shut them down or consolidate them."
+    },
+    {
+      "start": 4409.0,
+      "duration": 11.0,
+      "text": "So we just keep them going and keep adding to them. And, you know, it would be if I was the president, I come in and say, we're just going to do across the board 5% cut the entire federal budget each year until we balance it."
+    },
+    {
+      "start": 4420.0,
+      "duration": 7.0,
+      "text": "Well, that's what you do as a CEO is you slow down spending across the board and force every administrative group to cut their budget."
+    },
+    {
+      "start": 4427.0,
+      "duration": 8.0,
+      "text": "Instead, they can't do that. It's just not politically possible because the system is not built in a way to permit that capability."
+    },
+    {
+      "start": 4435.0,
+      "duration": 16.0,
+      "text": "So if 1694 is to be effective, then every year or so we have to be honest about what the backlog is and continue to add more voting systems, continue to add more ways of getting feedback and representation to see where we had governance failures"
+    },
+    {
+      "start": 4451.0,
+      "duration": 13.0,
+      "text": "and study them and basically modify the protocol. So you recursively keep adding the capabilities up. The secondary effect efficacy is that it can become the backbone of governance for the side chain ecosystem and the DAP ecosystem."
+    },
+    {
+      "start": 4464.0,
+      "duration": 10.0,
+      "text": "You know, it's really a shitty is a DAP developer that you have to basically not only create a cryptocurrency protocol, but then you also have to implicitly usually build a Dow and a governance system and all these other things."
+    },
+    {
+      "start": 4474.0,
+      "duration": 7.0,
+      "text": "It's a lot of work, man. It's it's a lot of lift. And it's usually a small team like five people and you're supposed to be an expert on everything."
+    },
+    {
+      "start": 4481.0,
+      "duration": 9.0,
+      "text": "Would it be nice if you just had a turnkey decentralized governance system and you just just outsource your governance to that and you make it worth their time and suddenly it works pretty well."
+    },
+    {
+      "start": 4490.0,
+      "duration": 12.0,
+      "text": "That's the secondary concern is how do we go from eight as the native asset to all card on native assets, potentially adding a governance layer to that system to massively simplify and I really think that's going to help with DAP migration adoption,"
+    },
+    {
+      "start": 4502.0,
+      "duration": 7.0,
+      "text": "especially as DAPs become regulated. They want to get decentralized so that they can get a better regulatory reality."
+    },
+    {
+      "start": 4510.0,
+      "duration": 10.0,
+      "text": "Third, I would really love to see the system remain effective at scale. So as you gain more users, you tend to lose efficacy and decision making."
+    },
+    {
+      "start": 4520.0,
+      "duration": 7.0,
+      "text": "So Bitcoin is a great example of that where it's now at a point where it is physically impossible to innovate Bitcoin."
+    },
+    {
+      "start": 4527.0,
+      "duration": 8.0,
+      "text": "You can do small scale stuff. You can write some code here and there, but everything you do is not on the main chain and you can't change or touch anything on the main chain."
+    },
+    {
+      "start": 4535.0,
+      "duration": 7.0,
+      "text": "So if I come in and say, hey, we have this new useful proof of work algorithm release, which not a Moto proof of work to this new thing."
+    },
+    {
+      "start": 4542.0,
+      "duration": 8.0,
+      "text": "And then suddenly going has the largest supercomputer in the world for higher, but not a lot of utility and it preserves what you care about, which is proof of work consensus."
+    },
+    {
+      "start": 4550.0,
+      "duration": 5.0,
+      "text": "And you add a lot more resilience to the system. And maybe we've been balanced with Minotaur."
+    },
+    {
+      "start": 4555.0,
+      "duration": 5.0,
+      "text": "You do two proof of work algorithms where you balance Nakamoto proof of work with useful proof of work."
+    },
+    {
+      "start": 4560.0,
+      "duration": 8.0,
+      "text": "So you actually preserve and protect the ASIC miters, but then you also add another dimension for the participate and you can bring a bunch of users in."
+    },
+    {
+      "start": 4568.0,
+      "duration": 8.0,
+      "text": "This was written in a sufficiently good way. I think it would be a massive win for Bitcoin, especially with logspace mining and Nipapau to come into play."
+    },
+    {
+      "start": 4576.0,
+      "duration": 6.0,
+      "text": "But it's not possible. You don't even have the combination because it's not possible to make a decision."
+    },
+    {
+      "start": 4582.0,
+      "duration": 5.0,
+      "text": "It will stay as it is forever. And they just assume everything else is wrong."
+    },
+    {
+      "start": 4587.0,
+      "duration": 7.0,
+      "text": "Okay. Well, that's a very ineffective governance system. There was a time in Bitcoin's history where you could make changes quite easily."
+    },
+    {
+      "start": 4594.0,
+      "duration": 7.0,
+      "text": "They fucked up Bitcoin's script design and it turned out there was inflation bug. They fixed it 12 hours. It was dumb."
+    },
+    {
+      "start": 4601.0,
+      "duration": 5.0,
+      "text": "Why? Because it was small. It was very easy to make decisions way, way back in the day. There was nothing at stake."
+    },
+    {
+      "start": 4606.0,
+      "duration": 5.0,
+      "text": "So a definition of success for me is if you look five ten years into the future,"
+    },
+    {
+      "start": 4611.0,
+      "duration": 6.0,
+      "text": "Cardano has to have the good to preserve the two-part fork. It has a yearly budget."
+    },
+    {
+      "start": 4617.0,
+      "duration": 7.0,
+      "text": "There's an expectation of things that come out on a regular basis and we're still able to do that even though we have a billion people."
+    },
+    {
+      "start": 4624.0,
+      "duration": 13.0,
+      "text": "That is pretty crazy if you think about it. Can you think of any governance system that's not in dictatorship or balagarchy that runs reasonably well-efficient with the billion people living in the country?"
+    },
+    {
+      "start": 4637.0,
+      "duration": 7.0,
+      "text": "But we have a chance to do that if we keep working on first principles of our governance system and we maintain this ethos."
+    },
+    {
+      "start": 4644.0,
+      "duration": 7.0,
+      "text": "And the last thing I'd like to see is the emergence of very strong institutions that have hot trust in the Cardano ecosystem."
+    },
+    {
+      "start": 4651.0,
+      "duration": 5.0,
+      "text": "In Iowa as an institution, the foundation is an institution, an institution."
+    },
+    {
+      "start": 4656.0,
+      "duration": 7.0,
+      "text": "And institutions are there to help you deal with complexity. That's ultimately what an institution does. Think of a hospital."
+    },
+    {
+      "start": 4663.0,
+      "duration": 8.0,
+      "text": "You have doctors in hospitals. Okay, so your family doctor, there's a lot they can do for you, but they're probably not going to be able to operate on you."
+    },
+    {
+      "start": 4671.0,
+      "duration": 5.0,
+      "text": "If they know surgery, they can't do that there in that office. That's a very complex procedure."
+    },
+    {
+      "start": 4676.0,
+      "duration": 9.0,
+      "text": "Okay, any hospital or surgery center. They have an anesthesia on specialized equipment processes and procedures to prevent you from getting infected."
+    },
+    {
+      "start": 4685.0,
+      "duration": 4.0,
+      "text": "They got to sterilize everything and all this thing. Very complicated high risk."
+    },
+    {
+      "start": 4689.0,
+      "duration": 4.0,
+      "text": "So you go to an institution because you trust that institution to do that competently."
+    },
+    {
+      "start": 4693.0,
+      "duration": 8.0,
+      "text": "Now, what if the hospital has a thousand ratings on Google and they're all one star and they say, basically, this is like a silent hill episode."
+    },
+    {
+      "start": 4701.0,
+      "duration": 5.0,
+      "text": "You know, don't go to this hospital. It's crazy. It's like you wouldn't go there because it's a low trust institution."
+    },
+    {
+      "start": 4706.0,
+      "duration": 8.0,
+      "text": "The number one problem we have in America right now, I said the fact that our government not fit for this, is that we have lost wholesale trust in the state."
+    },
+    {
+      "start": 4714.0,
+      "duration": 6.0,
+      "text": "We have lost wholesale trust in most institutions in the United States. We've lost trust in the FBI. We've lost trust in the CIA."
+    },
+    {
+      "start": 4720.0,
+      "duration": 5.0,
+      "text": "We've lost trust in the health departments. We've lost trust in all these different things."
+    },
+    {
+      "start": 4725.0,
+      "duration": 6.0,
+      "text": "And when they say things, we just don't believe them. And we don't think they're competent and we don't think they're aligned with our interests."
+    },
+    {
+      "start": 4731.0,
+      "duration": 6.0,
+      "text": "And we think these are ultimately corrupted institutions, but we can't change and replace them because the political process doesn't let us do that."
+    },
+    {
+      "start": 4738.0,
+      "duration": 20.0,
+      "text": "So the other thing is we have to have good institutions form in Cardano because they will allow us to do the surgeries like build a budget, come up with a vision and a roadmap product backlog for Cardano consistent releases for Cardano targeted marketing to give 4,500 companies to adopt Cardano and new jurisdictions like what is our"
+    },
+    {
+      "start": 4759.0,
+      "duration": 6.0,
+      "text": "MBA strategy or Argentina strategy or things like that that really unlock and open that market and make people that market love us."
+    },
+    {
+      "start": 4765.0,
+      "duration": 7.0,
+      "text": "Okay, great. That's what gets you there. But those institutions have to be trusted and accountable."
+    },
+    {
+      "start": 4772.0,
+      "duration": 13.0,
+      "text": "If we are successful in 1694, it's a governance system that will be capable in 5 or 10 years of holding those institutions accountable and replacing them in the event that they don't do what they're supposed to do for us."
+    },
+    {
+      "start": 4785.0,
+      "duration": 6.0,
+      "text": "So the next 5, 10 years are going to be the biggest area of growth in the history of the project and it's the make or break period."
+    },
+    {
+      "start": 4791.0,
+      "duration": 9.0,
+      "text": "And if we pull it off, we will organic will grow to hundreds of millions of users and be that financial protocol and backbone of the entire world's economic agency."
+    },
+    {
+      "start": 4800.0,
+      "duration": 3.0,
+      "text": "I really do believe that. But the only way you get there is governance."
+    },
+    {
+      "start": 4803.0,
+      "duration": 7.0,
+      "text": "And by the way, the two biggest players in the space have decided not to do it, which means we actually are the first mover."
+    },
+    {
+      "start": 4811.0,
+      "duration": 6.0,
+      "text": "And it's our saloons. Bitcoin and Ethereum don't want to do on chain governance."
+    },
+    {
+      "start": 4817.0,
+      "duration": 5.0,
+      "text": "So it's just us and Tezos and Polkadot recently has the open governor."
+    },
+    {
+      "start": 4822.0,
+      "duration": 9.0,
+      "text": "So we're in the running with third gems. But the second first gems have completely recused themselves of this, which means if we pull it off, we will completely absorb them."
+    },
+    {
+      "start": 4832.0,
+      "duration": 13.0,
+      "text": "They can't survive. Why would anybody use a system that can't upgrade itself and update itself? No matter how well intended that system was, it will get so badly obsolete that there's no reason to be there."
+    },
+    {
+      "start": 4845.0,
+      "duration": 5.0,
+      "text": "It's like the floppy disk."
+    },
+    {
+      "start": 4850.0,
+      "duration": 10.0,
+      "text": "Yeah. And I think one thing that's really cool to point out here is things that we've done in our past that were like cutting edge."
+    },
+    {
+      "start": 4860.0,
+      "duration": 9.0,
+      "text": "And then we've done crazy complex things like the hard fork combinator really made this upgrade process possible."
+    },
+    {
+      "start": 4869.0,
+      "duration": 11.0,
+      "text": "When we created this, we had in mind an idea of governance. Granite, we started with a centralized system because that's the easiest way to get you guys staking."
+    },
+    {
+      "start": 4880.0,
+      "duration": 19.0,
+      "text": "It was built in a way that we could take all those lessons that we have learned over the years and throw them into this new governance system called SIP 1694 and be able to execute hard forks that are upgradeable, which is something no one else is doing."
+    },
+    {
+      "start": 4899.0,
+      "duration": 5.0,
+      "text": "No one else has a hard fork combinator like we do."
+    },
+    {
+      "start": 4904.0,
+      "duration": 13.0,
+      "text": "And that's one of just several thousand design decisions. Right now, there are regulators looking at the differences between the Ethereum and the Cardano staking model and some of the regulators are starting to be able to differentiate the two."
+    },
+    {
+      "start": 4917.0,
+      "duration": 8.0,
+      "text": "And they're saying, hey, on the Ethereum side, this actually might be a bank for the people who participate. We got to apply Basel III regulation to them."
+    },
+    {
+      "start": 4925.0,
+      "duration": 9.0,
+      "text": "And on Cardano side, it's not because it's liquid non to custodial. This is a real conversation. It's actually happening with at least one nation state that I know of at the moment that she'll remain nameless."
+    },
+    {
+      "start": 4934.0,
+      "duration": 10.0,
+      "text": "But it's pretty remarkable that people are starting to actually read the protocols and look and realize that there are very real differences in the philosophy behind these things."
+    },
+    {
+      "start": 4945.0,
+      "duration": 15.0,
+      "text": "And with Cardano, we always took the approach of we want to maximize the power to the edges. You are in control. It's your wallet. You have your voice and you could delegate that, but you don't have to give it to them in order to have that effect."
+    },
+    {
+      "start": 4960.0,
+      "duration": 12.0,
+      "text": "And 1694 is a great example where you're giving your authority to somebody or yourself, but you can always pull it back. You don't have to trust them to give it back."
+    },
+    {
+      "start": 4972.0,
+      "duration": 8.0,
+      "text": "That's one of our biggest issues with governance right now across the world is we give power to people and they don't give that power back to us."
+    },
+    {
+      "start": 4980.0,
+      "duration": 7.0,
+      "text": "And they keep it. And that game became them keeping that power. So I just really love how things are converging."
+    },
+    {
+      "start": 4987.0,
+      "duration": 6.0,
+      "text": "And it was a little slow at the gate because it's so hard basically from scratch with no help from anybody, by the way."
+    },
+    {
+      "start": 4994.0,
+      "duration": 8.0,
+      "text": "We were kind of an island onto ourselves. That's another reason why we liked Sancho. We had our own island here. No VCs, no love."
+    },
+    {
+      "start": 5002.0,
+      "duration": 7.0,
+      "text": "Coin desk certainly didn't like us. Coin telegrapted like us. It was tough there. You guys remember those days."
+    },
+    {
+      "start": 5009.0,
+      "duration": 7.0,
+      "text": "But we basically built from the ground up a completely different way of doing things that I really do believe is going to stand the test of time."
+    },
+    {
+      "start": 5016.0,
+      "duration": 4.0,
+      "text": "And the governance is the most important component in preserving that."
+    },
+    {
+      "start": 5023.0,
+      "duration": 5.0,
+      "text": "All right, dog."
+    },
+    {
+      "start": 5028.0,
+      "duration": 7.0,
+      "text": "Hello. Can you hear me?"
+    },
+    {
+      "start": 5035.0,
+      "duration": 3.0,
+      "text": "That's too many can."
+    },
+    {
+      "start": 5038.0,
+      "duration": 10.0,
+      "text": "Yes, yes. Okay. I think I completely agree with you along certain respects from the fact that things actually get bigger."
+    },
+    {
+      "start": 5048.0,
+      "duration": 5.0,
+      "text": "They just become a juggernaut and they from all along and they can't be stopped."
+    },
+    {
+      "start": 5053.0,
+      "duration": 5.0,
+      "text": "And if you try to start and generally it'll take them 20 miles before it does start."
+    },
+    {
+      "start": 5058.0,
+      "duration": 11.0,
+      "text": "In the same way, pretty much every form of governments there is, no matter what political system or philosophies you use, they always end up as oligarchies."
+    },
+    {
+      "start": 5069.0,
+      "duration": 8.0,
+      "text": "Every single one. So in certain aspects you're talking about here, I think there's a bit of a, a bit of a,"
+    },
+    {
+      "start": 5077.0,
+      "duration": 4.0,
+      "text": "a bit of a idealism behind that."
+    },
+    {
+      "start": 5081.0,
+      "duration": 3.0,
+      "text": "Mainly because I think it will end up as oligarchy."
+    },
+    {
+      "start": 5084.0,
+      "duration": 14.0,
+      "text": "Did we lose you?"
+    },
+    {
+      "start": 5098.0,
+      "duration": 5.0,
+      "text": "I think, can you guys hear me?"
+    },
+    {
+      "start": 5104.0,
+      "duration": 3.0,
+      "text": "Yeah, hear you."
+    },
+    {
+      "start": 5107.0,
+      "duration": 6.0,
+      "text": "I think the question was converging to, it's just going to end up as an oligarchy. So why bother?"
+    },
+    {
+      "start": 5113.0,
+      "duration": 4.0,
+      "text": "If I understood it and if it comes back, I'd love to hear it."
+    },
+    {
+      "start": 5117.0,
+      "duration": 2.0,
+      "text": "You know, this is the problem with cynicism."
+    },
+    {
+      "start": 5119.0,
+      "duration": 4.0,
+      "text": "As I said in the very beginning, there's only one major choice you make in life."
+    },
+    {
+      "start": 5123.0,
+      "duration": 5.0,
+      "text": "Either you believe in the best of people or believe in the worst. And if you believe in the worst, there's no reason to really do anything at all."
+    },
+    {
+      "start": 5128.0,
+      "duration": 8.0,
+      "text": "You're just a very transactional person and your goal in life is to get as much money or resources as you can for yourself"
+    },
+    {
+      "start": 5136.0,
+      "duration": 5.0,
+      "text": "and then basically build a little enclave to protect you against the evils that the people are out to."
+    },
+    {
+      "start": 5141.0,
+      "duration": 5.0,
+      "text": "If you believe in the best in people, then you believe you can actually work with people, trust people, cooperate with them."
+    },
+    {
+      "start": 5146.0,
+      "duration": 7.0,
+      "text": "Within reason, you know, you put up guardrails and protections and then by doing that, that cooperation allows you to get ahead in life."
+    },
+    {
+      "start": 5153.0,
+      "duration": 7.0,
+      "text": "Governance systems by definition are the latter. They believe that people can work together and we can make decisions."
+    },
+    {
+      "start": 5160.0,
+      "duration": 10.0,
+      "text": "And just because the current governance systems we have today are not doing the job for us, you have to step back and ask yourself philosophically, why aren't they doing the job for us?"
+    },
+    {
+      "start": 5170.0,
+      "duration": 6.0,
+      "text": "Well, because they were not built for today. They were built for the 18th and 19th century."
+    },
+    {
+      "start": 5176.0,
+      "duration": 5.0,
+      "text": "They were built for a world where you had war-famine and disease on a regular basis."
+    },
+    {
+      "start": 5181.0,
+      "duration": 5.0,
+      "text": "They were built for a world where information traveled at the latency of months to years."
+    },
+    {
+      "start": 5186.0,
+      "duration": 6.0,
+      "text": "Like if you died in India and you were part of the British Empire, the Queen would know about it for about six months."
+    },
+    {
+      "start": 5192.0,
+      "duration": 6.0,
+      "text": "Okay, so think about that. That was what governance systems of today were basically built for."
+    },
+    {
+      "start": 5198.0,
+      "duration": 3.0,
+      "text": "We have the Electoral College, for example, in the United States."
+    },
+    {
+      "start": 5201.0,
+      "duration": 9.0,
+      "text": "There's no real function or purpose, but it had a really good function and purpose when you couldn't pick up a telephone and call somebody and you didn't have mass media."
+    },
+    {
+      "start": 5210.0,
+      "duration": 7.0,
+      "text": "So when you look at the Internet, globalization, open source project management and poll open source and creative commons movement,"
+    },
+    {
+      "start": 5217.0,
+      "duration": 5.0,
+      "text": "you take a look at a rise of artificial intelligence. You take a look at all these things."
+    },
+    {
+      "start": 5222.0,
+      "duration": 7.0,
+      "text": "Basically what's happening real time is the technology has gotten to a point that it has made the current government systems we have utterly relevant."
+    },
+    {
+      "start": 5229.0,
+      "duration": 5.0,
+      "text": "The other thing is that people are building super intelligent organisms. Those are corporations."
+    },
+    {
+      "start": 5234.0,
+      "duration": 7.0,
+      "text": "A corporation is a super intelligence. It's an aggregation of all the members of the corporation and they're very effective."
+    },
+    {
+      "start": 5241.0,
+      "duration": 5.0,
+      "text": "We can't say that humans cooperating with each other are not effective when there's Microsoft, Google and Apple."
+    },
+    {
+      "start": 5246.0,
+      "duration": 6.0,
+      "text": "My God, look at the stuff those companies do and the complexity at which those companies operate and how they're able to,"
+    },
+    {
+      "start": 5252.0,
+      "duration": 4.0,
+      "text": "despite that, reliably do high quality things."
+    },
+    {
+      "start": 5256.0,
+      "duration": 8.0,
+      "text": "So what you have to do is you have to take a step back and say, okay, how do we build a fundamentally better governance evolution process?"
+    },
+    {
+      "start": 5264.0,
+      "duration": 12.0,
+      "text": "It's not about building a perfect government. It's about getting everybody committed to the goal of evolving something generation by generation and having a small generation time,"
+    },
+    {
+      "start": 5276.0,
+      "duration": 6.0,
+      "text": "like every six months to a year, where that thing builds its way up to a very good government that's timely,"
+    },
+    {
+      "start": 5282.0,
+      "duration": 5.0,
+      "text": "meaning that it can account for the fact that we can talk to each other anywhere in the world instantly."
+    },
+    {
+      "start": 5287.0,
+      "duration": 5.0,
+      "text": "It can account for the fact that we can know anything instantly. By the way, it was better in the AI."
+    },
+    {
+      "start": 5292.0,
+      "duration": 11.0,
+      "text": "We also can be experts on everything at any given time period. Like, for example, I was talking to somebody at our company and they lamented that they didn't have time to read all the research papers because there's so many of them now."
+    },
+    {
+      "start": 5304.0,
+      "duration": 6.0,
+      "text": "They're at 180. I said, you know, you just use Google Bart for that. They're like, what do you mean? And just load it into Google Bart."
+    },
+    {
+      "start": 5310.0,
+      "duration": 5.0,
+      "text": "And then you just start asking questions and basically Google Bart becomes the subject matter expert."
+    },
+    {
+      "start": 5315.0,
+      "duration": 6.0,
+      "text": "And you know what, with 12 to 24 months, that's capabilities going up by a factor of five to 10."
+    },
+    {
+      "start": 5321.0,
+      "duration": 8.0,
+      "text": "What does that translate to? It translates to you're sitting with Agalos now, and he's explaining how his paperwork and layman's terms to you."
+    },
+    {
+      "start": 5329.0,
+      "duration": 5.0,
+      "text": "Okay, so that's the world we're converging to. It's a world of radical transparency and accountability."
+    },
+    {
+      "start": 5334.0,
+      "duration": 5.0,
+      "text": "And it's the world of tools that we could have only dreamed of 10 years ago or 20 years ago."
+    },
+    {
+      "start": 5339.0,
+      "duration": 4.0,
+      "text": "So it is incumbent upon us to build a governance system for that."
+    },
+    {
+      "start": 5343.0,
+      "duration": 4.0,
+      "text": "And the reward is if we do it, Cardano is the largest super intelligence in the world."
+    },
+    {
+      "start": 5347.0,
+      "duration": 8.0,
+      "text": "And thus it can do things that no other organization can't. But also I do believe it will affect the governments of the world because people will start asking,"
+    },
+    {
+      "start": 5355.0,
+      "duration": 5.0,
+      "text": "why the fuck is the thing that holds my NFTs have a better voting system than the US government?"
+    },
+    {
+      "start": 5360.0,
+      "duration": 7.0,
+      "text": "This makes no sense. We got to change that shit. And so then people start demanding that we change things."
+    },
+    {
+      "start": 5367.0,
+      "duration": 3.0,
+      "text": "And you don't want to, if you can't change it, that's where revolutions come."
+    },
+    {
+      "start": 5370.0,
+      "duration": 5.0,
+      "text": "Because if oligarchy just wants to hold the power, people are just going to take it forever."
+    },
+    {
+      "start": 5375.0,
+      "duration": 4.0,
+      "text": "The Soviet Union collapsed. You know, empires have collapsed all the time."
+    },
+    {
+      "start": 5380.0,
+      "duration": 3.0,
+      "text": "So don't tell me that everything is immutable and fixed. I'm sorry."
+    },
+    {
+      "start": 5383.0,
+      "duration": 5.0,
+      "text": "The current system is bankrupt, morally bankrupt, economically bankrupt."
+    },
+    {
+      "start": 5388.0,
+      "duration": 8.0,
+      "text": "And it's getting to end stage empire where it's basically having death throes and doing everything and it's a power to try to prevent competition."
+    },
+    {
+      "start": 5396.0,
+      "duration": 4.0,
+      "text": "Which is why you see the SEC coming out and saying everything's a security."
+    },
+    {
+      "start": 5400.0,
+      "duration": 4.0,
+      "text": "And it's why you see the Operation Choke Point 2.0."
+    },
+    {
+      "start": 5404.0,
+      "duration": 4.0,
+      "text": "And Jim Lowry just wrote a wonderful thing out of MIT called software."
+    },
+    {
+      "start": 5408.0,
+      "duration": 6.0,
+      "text": "And the NSA is trying to take it down and deplatform it, saying it's got classified stuff on it, but it's a 400 page thesis."
+    },
+    {
+      "start": 5414.0,
+      "duration": 6.0,
+      "text": "But the long, long, short is just they don't want competition because they understand the competition will be done doing."
+    },
+    {
+      "start": 5420.0,
+      "duration": 4.0,
+      "text": "But you can't stop the competition. Because at the end of the rainbow, it's us."
+    },
+    {
+      "start": 5424.0,
+      "duration": 5.0,
+      "text": "It's people. It's our voice. It's our freedoms. It's our money."
+    },
+    {
+      "start": 5429.0,
+      "duration": 4.0,
+      "text": "It's our personal authority and power as a species."
+    },
+    {
+      "start": 5433.0,
+      "duration": 6.0,
+      "text": "And we should not live in a system built by people centuries ago that we've never met."
+    },
+    {
+      "start": 5439.0,
+      "duration": 11.0,
+      "text": "We have no relationship with who built it in a time when people died at 40 years old, had kids and half died before they were 18 of dysentery and child related to ailments."
+    },
+    {
+      "start": 5450.0,
+      "duration": 4.0,
+      "text": "And women didn't have the right to vote. And slavery was still a thing."
+    },
+    {
+      "start": 5454.0,
+      "duration": 4.0,
+      "text": "I'm sorry. The human race is so far beyond that now."
+    },
+    {
+      "start": 5458.0,
+      "duration": 6.0,
+      "text": "We need governance systems that have the ability to survive and thrive today."
+    },
+    {
+      "start": 5464.0,
+      "duration": 6.0,
+      "text": "And that's literally what we're trying to do here. And we always beat the drum of efficacy."
+    },
+    {
+      "start": 5470.0,
+      "duration": 7.0,
+      "text": "Are we able to make decisions, converge to an outcome? Is that outcome measurable? Is that outcome productive?"
+    },
+    {
+      "start": 5477.0,
+      "duration": 6.0,
+      "text": "And are we always improving that process? And if we're not effective, can we change the system to an effective form?"
+    },
+    {
+      "start": 5483.0,
+      "duration": 7.0,
+      "text": "As long as we have that in the will to do that's there, we will get this done as an ecosystem."
+    },
+    {
+      "start": 5494.0,
+      "duration": 6.0,
+      "text": "Yeah, I don't have anything to add to that. I mean, that's 100% my view as well."
+    },
+    {
+      "start": 5500.0,
+      "duration": 5.0,
+      "text": "Esco? Hello. Hello. Thanks for having me up."
+    },
+    {
+      "start": 5505.0,
+      "duration": 5.0,
+      "text": "Shout out to Don Quixote and San Tropansa. I've known about them since I was a little kid."
+    },
+    {
+      "start": 5510.0,
+      "duration": 7.0,
+      "text": "I just wanted to come up and, you know, just kind of first off, you know, thanks for having me up, Charles."
+    },
+    {
+      "start": 5517.0,
+      "duration": 10.0,
+      "text": "It's a privilege to come up and talk to the founder of the blockchain that I spend so much time in, you know, in Twitter spaces and everything else."
+    },
+    {
+      "start": 5527.0,
+      "duration": 18.0,
+      "text": "I came into the space about two years ago, and when I came into the space, it was all about decentralization and anonymity, which those two concepts, you know, together, they foster what we're now suffering from, which is the lack of accountability, bad actors,"
+    },
+    {
+      "start": 5545.0,
+      "duration": 4.0,
+      "text": "and people, whatever you want to bundle that stuff up together."
+    },
+    {
+      "start": 5549.0,
+      "duration": 15.0,
+      "text": "After six months of being in the space, you know, doing the NFT trading agent thing, and, you know, it was COVID times and all that stuff, you know, I noticed that, you know, Rogue Pools were something that everybody had in common, or I guess let's categorize it on the undesirable assets"
+    },
+    {
+      "start": 5564.0,
+      "duration": 6.0,
+      "text": "after whatever negative outcome or devaluation, single-time use, or whatever you want to call it, you know."
+    },
+    {
+      "start": 5570.0,
+      "duration": 11.0,
+      "text": "And from that moment on, you know, as an entrepreneur and whatnot, I started focusing on the concept of creating value for these other wild, desirable assets."
+    },
+    {
+      "start": 5581.0,
+      "duration": 10.0,
+      "text": "The reason why I'm just giving you this kind of like low introduction to my focus and this little kind of intro thing is because I think it was yesterday, the day before and the play after dark space,"
+    },
+    {
+      "start": 5592.0,
+      "duration": 14.0,
+      "text": "I came in a little bit late because one of my friends, I was somewhere else and one of my friends reached out to me and he's like, hey, you know, Charles is talking about accountability and the potential of setting up infrastructure to hold digital asset issuance,"
+    },
+    {
+      "start": 5606.0,
+      "duration": 3.0,
+      "text": "you know, more accountable than currently is and all this other stuff."
+    },
+    {
+      "start": 5609.0,
+      "duration": 6.0,
+      "text": "And I just wanted to say that, like, I've been working on, you know, the rug insurance thing that you were talking about."
+    },
+    {
+      "start": 5615.0,
+      "duration": 8.0,
+      "text": "I've been working on, you know, rug insurance concept, mint subsidies and other things that I'm not going to give my, I'm not in the business of creating competitors,"
+    },
+    {
+      "start": 5623.0,
+      "duration": 2.0,
+      "text": "and I'm not going to discuss all these other things."
+    },
+    {
+      "start": 5625.0,
+      "duration": 12.0,
+      "text": "But what I came up here to say was, you know, you taking notice of these things kind of put some wins in my sales and my associated friends that we share this common interest, right?"
+    },
+    {
+      "start": 5638.0,
+      "duration": 11.0,
+      "text": "You know, I spend dozens of hours a week just in the Twitter spaces with L, I know that L worked for you and reflect now over there, L's a good friend of mine."
+    },
+    {
+      "start": 5649.0,
+      "duration": 10.0,
+      "text": "And all we do is just highlighting all this, the current things that are going on in the space that, you know, through their pattern reach always go to negative outcomes."
+    },
+    {
+      "start": 5660.0,
+      "duration": 10.0,
+      "text": "So you taking notice of how important it is to implement systems to, you know, to increase accountability, you know, like I was working on some stuff."
+    },
+    {
+      "start": 5670.0,
+      "duration": 18.0,
+      "text": "Adam Dean is working on some stuff, you know, Zerbera's over there with, you know, with their on chain analysis, working on some stuff and just a heightened focus and highlighting how important accountability is, not only for adoption and retention, you know,"
+    },
+    {
+      "start": 5688.0,
+      "duration": 3.0,
+      "text": "but also for the last few years to prevent the losses, right?"
+    },
+    {
+      "start": 5691.0,
+      "duration": 6.0,
+      "text": "Even at the level of catalyst, we're suffering and bleeding from, you know, the losses."
+    },
+    {
+      "start": 5697.0,
+      "duration": 9.0,
+      "text": "I call that part, you know, loss prevention, you know, what we're all working on, on just, you know, injecting accountability into everywhere that we can."
+    },
+    {
+      "start": 5706.0,
+      "duration": 3.0,
+      "text": "So we cannot only just adopt people, but retain them."
+    },
+    {
+      "start": 5709.0,
+      "duration": 4.0,
+      "text": "You know, everybody always talks about adoption, adoption, adoption, adoption."
+    },
+    {
+      "start": 5713.0,
+      "duration": 8.0,
+      "text": "You bring somebody to the, through the front door of your house, you know, but how their experience inside of your house is what's going to keep them in the ecosystem."
+    },
+    {
+      "start": 5721.0,
+      "duration": 10.0,
+      "text": "And, you know, a good outcome is what's going to, you know, incentivize them to whatever, you know, participate even further than just on the surface, right?"
+    },
+    {
+      "start": 5731.0,
+      "duration": 8.0,
+      "text": "So I just want to say personally that after a year and a half of putting my own money, I haven't done a mint, I haven't anything."
+    },
+    {
+      "start": 5739.0,
+      "duration": 15.0,
+      "text": "I've been working diligently on just, and learning through the bear market and learning from, you know, from my peers, you know, people in high places that I've become friends with, you know, that, you know, this is a very important part of the ecosystem that has been lacking for such a long time."
+    },
+    {
+      "start": 5754.0,
+      "duration": 14.0,
+      "text": "And when you highlighted it, it like made this past year and a half and all the money that I've put in out of my own pocket without drawing from the community or anything gave it some validity, you know, because when the people in the highest place, you know,"
+    },
+    {
+      "start": 5768.0,
+      "duration": 2.0,
+      "text": "like I am extremely grateful for that."
+    },
+    {
+      "start": 5770.0,
+      "duration": 8.0,
+      "text": "And it just really just adds wins to my sales on continuing to what I'm doing and the people that I'm also doing it with."
+    },
+    {
+      "start": 5778.0,
+      "duration": 2.0,
+      "text": "So that it was just a thank you."
+    },
+    {
+      "start": 5780.0,
+      "duration": 2.0,
+      "text": "And I hope that other people in this space as well."
+    },
+    {
+      "start": 5782.0,
+      "duration": 15.0,
+      "text": "They see how important and it's just it's not nagging about how important accountability it is, you know, on a simple basic, you know, on a simple level of like being a project mentor or a protocol or whatever it is accountable without accountability."
+    },
+    {
+      "start": 5797.0,
+      "duration": 7.0,
+      "text": "Without accountability, we're fostering, you know, scams and grifting and whatever in the space."
+    },
+    {
+      "start": 5804.0,
+      "duration": 1.0,
+      "text": "So thanks for that."
+    },
+    {
+      "start": 5805.0,
+      "duration": 4.0,
+      "text": "And I hope that other people see it the way that we're seeing it."
+    },
+    {
+      "start": 5809.0,
+      "duration": 4.0,
+      "text": "Yeah. So first off, I highly encourage you to study the open core business model."
+    },
+    {
+      "start": 5813.0,
+      "duration": 12.0,
+      "text": "And so that's where you can segregate a universal concern that the whole industry should worry about versus your particular business model, because you should always be in a position where you, you're at least sharing something."
+    },
+    {
+      "start": 5826.0,
+      "duration": 3.0,
+      "text": "Because if you can pull it off, you end up actually making more money."
+    },
+    {
+      "start": 5829.0,
+      "duration": 12.0,
+      "text": "And also you get better ideas because what you share stuff gets shared back and anti rug is an example of open core, where there's a universal set of principles and activities that need to be done."
+    },
+    {
+      "start": 5841.0,
+      "duration": 4.0,
+      "text": "But how those get executed and implemented is usually a for profit component."
+    },
+    {
+      "start": 5845.0,
+      "duration": 9.0,
+      "text": "And that's that's going to be a private company, you know, facilitating or executing that or that's the product differentiator of how you apply that standard for your NFT project or."
+    },
+    {
+      "start": 5854.0,
+      "duration": 2.0,
+      "text": "Versus someone else's NFT project."
+    },
+    {
+      "start": 5856.0,
+      "duration": 5.0,
+      "text": "But what you're describing more generally is a governance failure that we keep seeing."
+    },
+    {
+      "start": 5861.0,
+      "duration": 1.0,
+      "text": "And you're absolutely right."
+    },
+    {
+      "start": 5862.0,
+      "duration": 3.0,
+      "text": "People are conflating anonymity with accountability."
+    },
+    {
+      "start": 5865.0,
+      "duration": 7.0,
+      "text": "Just because you have a pseudonym does not mean that you've recused yourself of good conduct and accountability."
+    },
+    {
+      "start": 5872.0,
+      "duration": 11.0,
+      "text": "And the thing is that because we no longer have the ability to sue you or find you unless we can dock St. Elias, then governance structures need to be put into place to account for the fact that we don't have that."
+    },
+    {
+      "start": 5883.0,
+      "duration": 7.0,
+      "text": "And people have to know up front that those structures are either absent or what their limitations are."
+    },
+    {
+      "start": 5890.0,
+      "duration": 3.0,
+      "text": "And so it's it's really fortuitous that we're starting to see this."
+    },
+    {
+      "start": 5893.0,
+      "duration": 6.0,
+      "text": "And by the way, this is one of the reasons why we're attending NFT XLV and going there talking to the NFT community about governance."
+    },
+    {
+      "start": 5899.0,
+      "duration": 4.0,
+      "text": "Because the NFT community is actually a faster paced."
+    },
+    {
+      "start": 5903.0,
+      "duration": 5.0,
+      "text": "Application stack than Cardano is."
+    },
+    {
+      "start": 5908.0,
+      "duration": 5.0,
+      "text": "And so they've already gone through several generations of governance failures in many different projects."
+    },
+    {
+      "start": 5913.0,
+      "duration": 9.0,
+      "text": "And so those are great case studies to look into and learn from when one is actually designing a government to basically create some insulation for that."
+    },
+    {
+      "start": 5922.0,
+      "duration": 7.0,
+      "text": "You see, so this is an example of the power of communicating with people and including people and doing this."
+    },
+    {
+      "start": 5929.0,
+      "duration": 2.0,
+      "text": "But overall, I think we will get there."
+    },
+    {
+      "start": 5931.0,
+      "duration": 4.0,
+      "text": "And I'd love to stay in chat, but unfortunately I had a hard stop at 1 p.m."
+    },
+    {
+      "start": 5935.0,
+      "duration": 4.0,
+      "text": "But I think Sam, you could stay on for a little bit longer with the space."
+    },
+    {
+      "start": 5939.0,
+      "duration": 2.0,
+      "text": "Yeah, I can stay on a little bit longer here."
+    },
+    {
+      "start": 5941.0,
+      "duration": 1.0,
+      "text": "Absolutely."
+    },
+    {
+      "start": 5942.0,
+      "duration": 6.0,
+      "text": "And you know what we're going to do is join the Discord, go to Sancho.network."
+    },
+    {
+      "start": 5948.0,
+      "duration": 6.0,
+      "text": "And we're going to try to have regular meetings maybe every two weeks or four weeks where Sam and I and others come."
+    },
+    {
+      "start": 5954.0,
+      "duration": 2.0,
+      "text": "And I know Tam really wants to be in these as well."
+    },
+    {
+      "start": 5956.0,
+      "duration": 5.0,
+      "text": "And we can just kind of shoot the shit and talk about this stuff and hopefully build up a larger and larger group."
+    },
+    {
+      "start": 5962.0,
+      "duration": 2.0,
+      "text": "And it's just so much fun engaging with everybody."
+    },
+    {
+      "start": 5964.0,
+      "duration": 2.0,
+      "text": "You know, I could talk about this for hours."
+    },
+    {
+      "start": 5966.0,
+      "duration": 4.0,
+      "text": "In fact, I only had budgeted 30 minutes and I skipped my entire lunch to be here."
+    },
+    {
+      "start": 5970.0,
+      "duration": 3.0,
+      "text": "So I think I've been here for about an hour and a half now."
+    },
+    {
+      "start": 5973.0,
+      "duration": 2.0,
+      "text": "And at the time just completely flew."
+    },
+    {
+      "start": 5975.0,
+      "duration": 1.0,
+      "text": "We're just getting started."
+    },
+    {
+      "start": 5976.0,
+      "duration": 2.0,
+      "text": "So thank you all so much."
+    },
+    {
+      "start": 5978.0,
+      "duration": 2.0,
+      "text": "I really do appreciate that."
+    },
+    {
+      "start": 5980.0,
+      "duration": 1.0,
+      "text": "And I'll see you guys very soon."
+    },
+    {
+      "start": 5981.0,
+      "duration": 5.0,
+      "text": "And I'll see everybody at Rarivo and NFTV and the Cardano Summit as well."
+    },
+    {
+      "start": 5986.0,
+      "duration": 1.0,
+      "text": "Cheers."
+    },
+    {
+      "start": 5987.0,
+      "duration": 1.0,
+      "text": "Thank you, Charles."
+    },
+    {
+      "start": 5988.0,
+      "duration": 2.0,
+      "text": "See you at Rarivo."
+    },
+    {
+      "start": 5991.0,
+      "duration": 1.0,
+      "text": "Thanks."
+    },
+    {
+      "start": 5992.0,
+      "duration": 5.0,
+      "text": "Blackstar, I see you're on the stage here."
+    },
+    {
+      "start": 6003.0,
+      "duration": 1.0,
+      "text": "Blackstar?"
+    },
+    {
+      "start": 6006.0,
+      "duration": 2.0,
+      "text": "Yeah, I got caught doing the middle of something."
+    },
+    {
+      "start": 6008.0,
+      "duration": 2.0,
+      "text": "You just gave me for now."
+    },
+    {
+      "start": 6010.0,
+      "duration": 1.0,
+      "text": "Sorry."
+    },
+    {
+      "start": 6011.0,
+      "duration": 1.0,
+      "text": "Okay."
+    },
+    {
+      "start": 6012.0,
+      "duration": 1.0,
+      "text": "Iagon."
+    },
+    {
+      "start": 6014.0,
+      "duration": 1.0,
+      "text": "Iagon."
+    },
+    {
+      "start": 6015.0,
+      "duration": 2.0,
+      "text": "Won't we bring Iagon up?"
+    },
+    {
+      "start": 6020.0,
+      "duration": 1.0,
+      "text": "Oh, we got the gold."
+    },
+    {
+      "start": 6021.0,
+      "duration": 2.0,
+      "text": "The gold, you're on."
+    },
+    {
+      "start": 6031.0,
+      "duration": 1.0,
+      "text": "Hey, sorry about that."
+    },
+    {
+      "start": 6032.0,
+      "duration": 1.0,
+      "text": "I had to get to my phone."
+    },
+    {
+      "start": 6033.0,
+      "duration": 1.0,
+      "text": "So I'm curious."
+    },
+    {
+      "start": 6034.0,
+      "duration": 1.0,
+      "text": "Oh, no problem."
+    },
+    {
+      "start": 6035.0,
+      "duration": 5.0,
+      "text": "In regards to the Sancho net, will it remain live after minimum viable governance goes live?"
+    },
+    {
+      "start": 6041.0,
+      "duration": 4.0,
+      "text": "And also what type of participation do you want from the general aid holders?"
+    },
+    {
+      "start": 6045.0,
+      "duration": 4.0,
+      "text": "You know, just the Stoners Club type people that are out here."
+    },
+    {
+      "start": 6049.0,
+      "duration": 3.0,
+      "text": "You know, we're out here and we want to participate."
+    },
+    {
+      "start": 6052.0,
+      "duration": 2.0,
+      "text": "And like, what do you need from the community?"
+    },
+    {
+      "start": 6054.0,
+      "duration": 6.0,
+      "text": "Is this mainly a, you know, is this mainly a developer and a stakeholder type of a thing?"
+    },
+    {
+      "start": 6060.0,
+      "duration": 5.0,
+      "text": "Or so what can we do as the good citizens of Cardano?"
+    },
+    {
+      "start": 6066.0,
+      "duration": 5.0,
+      "text": "And so as I mentioned earlier, you're kind of limited to CLI commands now."
+    },
+    {
+      "start": 6071.0,
+      "duration": 2.0,
+      "text": "So you're running your own node."
+    },
+    {
+      "start": 6073.0,
+      "duration": 5.0,
+      "text": "You're using CLI that will change and that will change fairly rapidly, I think."
+    },
+    {
+      "start": 6078.0,
+      "duration": 5.0,
+      "text": "Probably sometime in October, you're going to start seeing a lot of community tooling"
+    },
+    {
+      "start": 6083.0,
+      "duration": 1.0,
+      "text": "and stuff."
+    },
+    {
+      "start": 6084.0,
+      "duration": 5.0,
+      "text": "Other people are building catching up to the point where you don't have to do everything"
+    },
+    {
+      "start": 6089.0,
+      "duration": 4.0,
+      "text": "on the CLI and there's some better interfaces for doing it."
+    },
+    {
+      "start": 6094.0,
+      "duration": 7.0,
+      "text": "As a regular user, you can either become a de-rep yourself or you can basically jump on it"
+    },
+    {
+      "start": 6101.0,
+      "duration": 6.0,
+      "text": "and give stake to someone to act on your behalf."
+    },
+    {
+      "start": 6107.0,
+      "duration": 3.0,
+      "text": "You can play with these tools."
+    },
+    {
+      "start": 6110.0,
+      "duration": 4.0,
+      "text": "You can start looking at like what proposals look like through these tools,"
+    },
+    {
+      "start": 6114.0,
+      "duration": 3.0,
+      "text": "improve the tools, give feedback to them."
+    },
+    {
+      "start": 6118.0,
+      "duration": 7.0,
+      "text": "On the Sancho Network website itself, if you see any incorrect information or if you want to add something"
+    },
+    {
+      "start": 6125.0,
+      "duration": 7.0,
+      "text": "interesting, whether it's interesting, fun, I mean, it doesn't have to necessarily be all serious"
+    },
+    {
+      "start": 6132.0,
+      "duration": 1.0,
+      "text": "and everything on that site."
+    },
+    {
+      "start": 6133.0,
+      "duration": 6.0,
+      "text": "If you just want to add some fun history from Don Quixote related to it,"
+    },
+    {
+      "start": 6139.0,
+      "duration": 5.0,
+      "text": "then you want to just put a page up by all means, submit something."
+    },
+    {
+      "start": 6144.0,
+      "duration": 6.0,
+      "text": "As for how long it's going to run, we haven't really decided a shutdown date."
+    },
+    {
+      "start": 6150.0,
+      "duration": 5.0,
+      "text": "It'll definitely run until the hard fork happens and in my opinion,"
+    },
+    {
+      "start": 6155.0,
+      "duration": 6.0,
+      "text": "it probably should stay up for the rest of that year too."
+    },
+    {
+      "start": 6161.0,
+      "duration": 6.0,
+      "text": "It depends on a lot on what policies we decide for on preview and pre-prod"
+    },
+    {
+      "start": 6167.0,
+      "duration": 4.0,
+      "text": "and how we switch to 1694 in the different environments."
+    },
+    {
+      "start": 6171.0,
+      "duration": 8.0,
+      "text": "If all the functionality is in one of those environments where you can continue to use it normally"
+    },
+    {
+      "start": 6179.0,
+      "duration": 4.0,
+      "text": "and develop your tools, then we probably don't need it."
+    },
+    {
+      "start": 6183.0,
+      "duration": 6.0,
+      "text": "But I'm guessing preview and pre-prod are probably going to stay pretty close to main that functionality"
+    },
+    {
+      "start": 6189.0,
+      "duration": 2.0,
+      "text": "most of the time."
+    },
+    {
+      "start": 6191.0,
+      "duration": 3.0,
+      "text": "So as we're going through the bootstrap phase and stuff,"
+    },
+    {
+      "start": 6194.0,
+      "duration": 6.0,
+      "text": "it's probably good to keep Sancho net up so people can see what it's like outside of the bootstrap"
+    },
+    {
+      "start": 6200.0,
+      "duration": 12.0,
+      "text": "phase and develop for the future, not just the in-term period as we start to make the transition to 1694."
+    },
+    {
+      "start": 6212.0,
+      "duration": 2.0,
+      "text": "All right. Thank you very much."
+    },
+    {
+      "start": 6214.0,
+      "duration": 2.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 6216.0,
+      "duration": 3.0,
+      "text": "Iagon, we got you on the stage now."
+    },
+    {
+      "start": 6219.0,
+      "duration": 3.0,
+      "text": "I think Blackstar was first if he's a..."
+    },
+    {
+      "start": 6222.0,
+      "duration": 5.0,
+      "text": "Oh, is Blackstar ready?"
+    },
+    {
+      "start": 6227.0,
+      "duration": 3.0,
+      "text": "Yeah, I mean, I had some other questions, but Charles, when you left,"
+    },
+    {
+      "start": 6230.0,
+      "duration": 1.0,
+      "text": "but I didn't exam."
+    },
+    {
+      "start": 6231.0,
+      "duration": 1.0,
+      "text": "Okay."
+    },
+    {
+      "start": 6232.0,
+      "duration": 5.0,
+      "text": "If you cannot add my views on some things when it comes to this form of governance, however,"
+    },
+    {
+      "start": 6237.0,
+      "duration": 6.0,
+      "text": "what efforts would you guys make to get the community more involved in"
+    },
+    {
+      "start": 6243.0,
+      "duration": 7.0,
+      "text": "notifying of these proposals, votes, or what have you that's going to be governed through 1694?"
+    },
+    {
+      "start": 6250.0,
+      "duration": 6.0,
+      "text": "Is there any steps to make more notice to the community besides social media?"
+    },
+    {
+      "start": 6256.0,
+      "duration": 6.0,
+      "text": "Yeah, I think we need to have some more dedicated voting centers for this."
+    },
+    {
+      "start": 6262.0,
+      "duration": 4.0,
+      "text": "I think we need to definitely have some tooling where it's really easy to go and see,"
+    },
+    {
+      "start": 6266.0,
+      "duration": 8.0,
+      "text": "here's a list of all the proposals are live right now, and then how you get that information out to people."
+    },
+    {
+      "start": 6274.0,
+      "duration": 3.0,
+      "text": "There's lots of questions about that."
+    },
+    {
+      "start": 6277.0,
+      "duration": 8.0,
+      "text": "And we're looking at things we can do on chain, off chain to be able to give some of that communication"
+    },
+    {
+      "start": 6285.0,
+      "duration": 4.0,
+      "text": "channels, not just through social media."
+    },
+    {
+      "start": 6289.0,
+      "duration": 7.0,
+      "text": "But yeah, I mean, I think we need a lot of community tooling for people to be able to find the information they need"
+    },
+    {
+      "start": 6296.0,
+      "duration": 2.0,
+      "text": "for this to be a success."
+    },
+    {
+      "start": 6298.0,
+      "duration": 3.0,
+      "text": "And that's a call out to all you guys."
+    },
+    {
+      "start": 6301.0,
+      "duration": 2.0,
+      "text": "I mean, come develop for us."
+    },
+    {
+      "start": 6303.0,
+      "duration": 1.0,
+      "text": "Come."
+    },
+    {
+      "start": 6304.0,
+      "duration": 2.0,
+      "text": "And like Charles said, there's the grant program."
+    },
+    {
+      "start": 6306.0,
+      "duration": 5.0,
+      "text": "They're going to be starting soon where you can get some funds to do some of that development."
+    },
+    {
+      "start": 6311.0,
+      "duration": 5.0,
+      "text": "But yeah, this is a call to action of the community to start working on this stuff."
+    },
+    {
+      "start": 6316.0,
+      "duration": 5.0,
+      "text": "And I know a lot of you are waiting for DB Sync because DB Sync makes things a lot easier than trying to do it"
+    },
+    {
+      "start": 6321.0,
+      "duration": 4.0,
+      "text": "directly through the note in ledger state."
+    },
+    {
+      "start": 6325.0,
+      "duration": 10.0,
+      "text": "Yeah, I mean, like if I was grandpa or very young and not savvy at all with blockchain and someone convinced me to buy a couple"
+    },
+    {
+      "start": 6335.0,
+      "duration": 3.0,
+      "text": "dollars of Cardano or I tomato."
+    },
+    {
+      "start": 6338.0,
+      "duration": 2.0,
+      "text": "I mean, I knew nothing about it."
+    },
+    {
+      "start": 6340.0,
+      "duration": 7.0,
+      "text": "How would I, how would someone like that get notification of an improvement proposal to Cardano that may affect me"
+    },
+    {
+      "start": 6347.0,
+      "duration": 3.0,
+      "text": "and I might might agree with, might not agree with."
+    },
+    {
+      "start": 6350.0,
+      "duration": 6.0,
+      "text": "You know, those are the things that you guys need to look at because there's some people that are definitely not even"
+    },
+    {
+      "start": 6356.0,
+      "duration": 6.0,
+      "text": "voting because they think their vote won't even matter or they don't even know that the votes are opposed to even"
+    },
+    {
+      "start": 6362.0,
+      "duration": 1.0,
+      "text": "happening."
+    },
+    {
+      "start": 6363.0,
+      "duration": 4.0,
+      "text": "So those are very key, I mean, key factors to look at, especially with the last vote, we don't"
+    },
+    {
+      "start": 6367.0,
+      "duration": 8.0,
+      "text": "only 18% of the SPOs actually voting on a proposal, then some people think and ask this a successful outcome"
+    },
+    {
+      "start": 6375.0,
+      "duration": 6.0,
+      "text": "when it can't be 18% of the population is voting for what SPOs are going to endure."
+    },
+    {
+      "start": 6381.0,
+      "duration": 6.0,
+      "text": "We don't know what the rest of them are thinking or even do they do even know that their votes matter, right?"
+    },
+    {
+      "start": 6387.0,
+      "duration": 7.0,
+      "text": "They, they, they, while they even really thinking that their votes would even count based off the way that"
+    },
+    {
+      "start": 6394.0,
+      "duration": 3.0,
+      "text": "they're not taking the vote works right now."
+    },
+    {
+      "start": 6397.0,
+      "duration": 7.0,
+      "text": "And I, and I'd like to weigh Charles had, had said some things that could be some implementations that way the, the state to vote"
+    },
+    {
+      "start": 6404.0,
+      "duration": 4.0,
+      "text": "we can be curved to a degree so that way they aren't any bad actors."
+    },
+    {
+      "start": 6408.0,
+      "duration": 7.0,
+      "text": "But those are things that are very important with governance, especially to be successful, to make sure that people feel,"
+    },
+    {
+      "start": 6415.0,
+      "duration": 3.0,
+      "text": "at least feel that their, their voices being heard."
+    },
+    {
+      "start": 6418.0,
+      "duration": 2.0,
+      "text": "That's a lot of."
+    },
+    {
+      "start": 6420.0,
+      "duration": 5.0,
+      "text": "Yeah, I, I agree. We need to make sure people's voices are heard."
+    },
+    {
+      "start": 6425.0,
+      "duration": 11.0,
+      "text": "With the SPO vote thing, I mean, I have split opinions on that because yes, it would be nice if we had more participation."
+    },
+    {
+      "start": 6436.0,
+      "duration": 9.0,
+      "text": "However, I know there were a number of actors that didn't participate in it on purpose."
+    },
+    {
+      "start": 6445.0,
+      "duration": 6.0,
+      "text": "They, they didn't want to put any noise into the community on what way it should go."
+    },
+    {
+      "start": 6451.0,
+      "duration": 8.0,
+      "text": "And also I think if you're an SPO, you should be paying attention to these communication channels."
+    },
+    {
+      "start": 6459.0,
+      "duration": 7.0,
+      "text": "If you missed an announcement about the polling feature and you missed the release notes talking about it in the release,"
+    },
+    {
+      "start": 6466.0,
+      "duration": 3.0,
+      "text": "that's on the SPOs, in my opinion."
+    },
+    {
+      "start": 6469.0,
+      "duration": 6.0,
+      "text": "That being said, you're talking about Grandpa, how he knows how to select a DRAP."
+    },
+    {
+      "start": 6475.0,
+      "duration": 7.0,
+      "text": "We got to build tooling and has to be integrated into the wallets so people are really easy to find it."
+    },
+    {
+      "start": 6482.0,
+      "duration": 4.0,
+      "text": "So it's like, hey, you haven't selected a DRAP yet."
+    },
+    {
+      "start": 6486.0,
+      "duration": 7.0,
+      "text": "Maybe someone makes a tool that like, what are your values and it automatically tells you what the best DRAP is for that"
+    },
+    {
+      "start": 6493.0,
+      "duration": 4.0,
+      "text": "based on their previous voting history or something like that."
+    },
+    {
+      "start": 6497.0,
+      "duration": 6.0,
+      "text": "But a lot of that is off chain and there's, it's not something that we can really solve on chain."
+    },
+    {
+      "start": 6503.0,
+      "duration": 6.0,
+      "text": "But I do agree that we need to look into these things and we need to have discussions about them"
+    },
+    {
+      "start": 6509.0,
+      "duration": 8.0,
+      "text": "and get feedback from the community as we start rolling this stuff out and make sure we're going in the right direction together."
+    },
+    {
+      "start": 6517.0,
+      "duration": 3.0,
+      "text": "Thank you for coming on the next time."
+    },
+    {
+      "start": 6520.0,
+      "duration": 3.0,
+      "text": "Okay, thanks, Sam."
+    },
+    {
+      "start": 6523.0,
+      "duration": 2.0,
+      "text": "Okay, I got."
+    },
+    {
+      "start": 6526.0,
+      "duration": 3.0,
+      "text": "Hey, it's Navjit, founder of Igon."
+    },
+    {
+      "start": 6529.0,
+      "duration": 3.0,
+      "text": "I had a few questions actually for last week for Charles."
+    },
+    {
+      "start": 6532.0,
+      "duration": 3.0,
+      "text": "I joined a bit late for the spaces last time."
+    },
+    {
+      "start": 6535.0,
+      "duration": 3.0,
+      "text": "I guess this time too, I just missed Charles."
+    },
+    {
+      "start": 6538.0,
+      "duration": 3.0,
+      "text": "But I had a few questions, maybe you can answer them."
+    },
+    {
+      "start": 6541.0,
+      "duration": 4.0,
+      "text": "It's mainly due to what was mentioned a few weeks ago,"
+    },
+    {
+      "start": 6545.0,
+      "duration": 5.0,
+      "text": "in terms of the governance, who decides the Constitution Committee,"
+    },
+    {
+      "start": 6550.0,
+      "duration": 5.0,
+      "text": "how many people are in that Constitution Committee and how are they decided."
+    },
+    {
+      "start": 6555.0,
+      "duration": 5.0,
+      "text": "Because I mentioned, I know Charles mentioned there's going to be a Constitution Committee as well."
+    },
+    {
+      "start": 6560.0,
+      "duration": 6.0,
+      "text": "And as far as I understand, like, contingent staking is a topic of having constitutions,"
+    },
+    {
+      "start": 6566.0,
+      "duration": 5.0,
+      "text": "it isn't based off because of the stringent regulations in the US,"
+    },
+    {
+      "start": 6571.0,
+      "duration": 7.0,
+      "text": "because different regulations around the countries and around the world are somewhat lenient"
+    },
+    {
+      "start": 6578.0,
+      "duration": 4.0,
+      "text": "towards crypto companies or blockchain based companies."
+    },
+    {
+      "start": 6582.0,
+      "duration": 9.0,
+      "text": "So is it because the founding entity is based in the US that we're going this route,"
+    },
+    {
+      "start": 6591.0,
+      "duration": 3.0,
+      "text": "or Cardano is going this route?"
+    },
+    {
+      "start": 6594.0,
+      "duration": 5.0,
+      "text": "And then if you could answer that question, I have a follow up question first."
+    },
+    {
+      "start": 6599.0,
+      "duration": 8.0,
+      "text": "Yeah, I wouldn't necessarily say it's necessarily a US based thing to have a democracy."
+    },
+    {
+      "start": 6607.0,
+      "duration": 3.0,
+      "text": "The US definitely doesn't have a liquid democracy."
+    },
+    {
+      "start": 6610.0,
+      "duration": 4.0,
+      "text": "That's something that we've changed from the way things are."
+    },
+    {
+      "start": 6614.0,
+      "duration": 12.0,
+      "text": "Now I know a lot of the wording, Constitution, Convention, all these type words are very, very familiar with US people,"
+    },
+    {
+      "start": 6626.0,
+      "duration": 2.0,
+      "text": "representatives and stuff."
+    },
+    {
+      "start": 6628.0,
+      "duration": 4.0,
+      "text": "So I mean, there might be a little bit of a US tent into the naming of things,"
+    },
+    {
+      "start": 6632.0,
+      "duration": 10.0,
+      "text": "but I don't think necessarily it's the complete ethos of what everyone's in the world."
+    },
+    {
+      "start": 6642.0,
+      "duration": 4.0,
+      "text": "I guess what I'm trying to say is I don't think it's US centric."
+    },
+    {
+      "start": 6646.0,
+      "duration": 7.0,
+      "text": "As for on the Constitution Committee, how it's created and stuff from a technical perspective,"
+    },
+    {
+      "start": 6653.0,
+      "duration": 5.0,
+      "text": "that's all defined in SIP 1694."
+    },
+    {
+      "start": 6658.0,
+      "duration": 6.0,
+      "text": "You basically have the D reps that are going to choose that Constitution Committee."
+    },
+    {
+      "start": 6664.0,
+      "duration": 6.0,
+      "text": "Now, like SIP 1694 also mentions, there's a bootstrap phase."
+    },
+    {
+      "start": 6670.0,
+      "duration": 2.0,
+      "text": "So we can't just turn it on right away."
+    },
+    {
+      "start": 6672.0,
+      "duration": 7.0,
+      "text": "There has to be some time we have to get the things that are off chain,"
+    },
+    {
+      "start": 6679.0,
+      "duration": 5.0,
+      "text": "like for example, writing the Constitution, things like that have to happen."
+    },
+    {
+      "start": 6684.0,
+      "duration": 4.0,
+      "text": "Before you can go full blown SIP 1694 functionality."
+    },
+    {
+      "start": 6688.0,
+      "duration": 5.0,
+      "text": "And that's what I was talking about earlier about, it might make more sense to keep Sanchanette around a little longer."
+    },
+    {
+      "start": 6693.0,
+      "duration": 6.0,
+      "text": "So people can still test out those features of how it's going to work in the long term,"
+    },
+    {
+      "start": 6699.0,
+      "duration": 3.0,
+      "text": "rather than the way it's working today when we first hard work."
+    },
+    {
+      "start": 6702.0,
+      "duration": 3.0,
+      "text": "Yeah, answer some of your questions, sir."
+    },
+    {
+      "start": 6705.0,
+      "duration": 3.0,
+      "text": "Yeah, it leads me into my second question actually."
+    },
+    {
+      "start": 6709.0,
+      "duration": 8.0,
+      "text": "In terms of how that Constitution be structured, Charles did mention that there's going to be some experts"
+    },
+    {
+      "start": 6717.0,
+      "duration": 4.0,
+      "text": "flown in to help the Constitution Committee write these laws."
+    },
+    {
+      "start": 6721.0,
+      "duration": 10.0,
+      "text": "So again, it's more from a perspective of a worldwide community because a good example is Intersect."
+    },
+    {
+      "start": 6732.0,
+      "duration": 8.0,
+      "text": "On the Intersect website, the privacy policy mentions a lot of data protection laws and in terms of GDPR,"
+    },
+    {
+      "start": 6740.0,
+      "duration": 5.0,
+      "text": "but the policy and the legal framework is heavily US based."
+    },
+    {
+      "start": 6745.0,
+      "duration": 8.0,
+      "text": "So it kind of creates a disconnect from users in other regions who can kind of have different policy rights"
+    },
+    {
+      "start": 6753.0,
+      "duration": 2.0,
+      "text": "and expectations under their local laws."
+    },
+    {
+      "start": 6756.0,
+      "duration": 3.0,
+      "text": "So I think it's important that it's highlighted."
+    },
+    {
+      "start": 6759.0,
+      "duration": 7.0,
+      "text": "So who are these people that helping write the Constitution or helping guide these Constitution Committee"
+    },
+    {
+      "start": 6766.0,
+      "duration": 3.0,
+      "text": "to write these laws?"
+    },
+    {
+      "start": 6769.0,
+      "duration": 4.0,
+      "text": "Yeah, I can't really answer that one."
+    },
+    {
+      "start": 6773.0,
+      "duration": 6.0,
+      "text": "I don't really have all the answers to that because that's not really my niche."
+    },
+    {
+      "start": 6779.0,
+      "duration": 5.0,
+      "text": "But yeah, we can definitely get some of those answers to you."
+    },
+    {
+      "start": 6785.0,
+      "duration": 6.0,
+      "text": "I guess, Tim Harrison, is that on here?"
+    },
+    {
+      "start": 6791.0,
+      "duration": 4.0,
+      "text": "Maybe, or Addie might be able to come up and talk about some of that?"
+    },
+    {
+      "start": 6797.0,
+      "duration": 1.0,
+      "text": "No worries, it's no stress."
+    },
+    {
+      "start": 6798.0,
+      "duration": 5.0,
+      "text": "I mean, I think that maybe Charles can highlight that or focus on that."
+    },
+    {
+      "start": 6803.0,
+      "duration": 4.0,
+      "text": "That's kind of important for us as a world community."
+    },
+    {
+      "start": 6807.0,
+      "duration": 6.0,
+      "text": "I think that it's important that these laws or Constitution are really"
+    },
+    {
+      "start": 6813.0,
+      "duration": 8.0,
+      "text": "so heavily US based because I think that we don't worry that it turns into kind of these regulations"
+    },
+    {
+      "start": 6821.0,
+      "duration": 7.0,
+      "text": "and these things are based off of what constraints are in the US for the companies,"
+    },
+    {
+      "start": 6828.0,
+      "duration": 5.0,
+      "text": "specifically the founding companies of Cardano, right?"
+    },
+    {
+      "start": 6833.0,
+      "duration": 9.0,
+      "text": "Yeah, so there's one founding company in the US, well, has a presence in the US, I should say."
+    },
+    {
+      "start": 6842.0,
+      "duration": 3.0,
+      "text": "IOG is basically global."
+    },
+    {
+      "start": 6845.0,
+      "duration": 7.0,
+      "text": "It started in Hong Kong, which is why it was named IOHK."
+    },
+    {
+      "start": 6852.0,
+      "duration": 6.0,
+      "text": "But a Mergo is very Japanese and the CF is Switzerland."
+    },
+    {
+      "start": 6858.0,
+      "duration": 6.0,
+      "text": "So not all the founding entities are from the US."
+    },
+    {
+      "start": 6864.0,
+      "duration": 5.0,
+      "text": "So I think just to add a point on that one and hi everybody,"
+    },
+    {
+      "start": 6869.0,
+      "duration": 3.0,
+      "text": "obviously it's been fantastic to have Sam talk more about the technical elements."
+    },
+    {
+      "start": 6872.0,
+      "duration": 4.0,
+      "text": "There's obviously still a lot of communication that will be happening over the months ahead"
+    },
+    {
+      "start": 6876.0,
+      "duration": 4.0,
+      "text": "around things like the detail of the constitutional committee and how that will work,"
+    },
+    {
+      "start": 6880.0,
+      "duration": 2.0,
+      "text": "how the ratification process will go."
+    },
+    {
+      "start": 6882.0,
+      "duration": 4.0,
+      "text": "We'll be publishing a roadmap very, very soon, or rather the Intersect team"
+    },
+    {
+      "start": 6886.0,
+      "duration": 4.0,
+      "text": "are going to be publishing that which will help outline a little bit more about some of the other work"
+    },
+    {
+      "start": 6890.0,
+      "duration": 4.0,
+      "text": "that needs to go on really before the journey is at least over for the first stage."
+    },
+    {
+      "start": 6894.0,
+      "duration": 3.0,
+      "text": "There'll be some more information coming out also at Rare Evo."
+    },
+    {
+      "start": 6897.0,
+      "duration": 4.0,
+      "text": "So I think a lot of these questions are probably going to be best answered in those sort of forums"
+    },
+    {
+      "start": 6901.0,
+      "duration": 3.0,
+      "text": "rather than this which is more really of a technical technique."
+    },
+    {
+      "start": 6904.0,
+      "duration": 6.0,
+      "text": "They're all very, very good questions and they will be addressed by either the Intersect team"
+    },
+    {
+      "start": 6910.0,
+      "duration": 3.0,
+      "text": "or by various members of the community."
+    },
+    {
+      "start": 6913.0,
+      "duration": 6.0,
+      "text": "Awesome, thanks for listening."
+    },
+    {
+      "start": 6919.0,
+      "duration": 3.0,
+      "text": "Okay, I think it's probably about time to wrap up here."
+    },
+    {
+      "start": 6922.0,
+      "duration": 2.0,
+      "text": "We've been going for a while now."
+    },
+    {
+      "start": 6925.0,
+      "duration": 3.0,
+      "text": "Thanks everyone for coming. I really appreciate it."
+    },
+    {
+      "start": 6928.0,
+      "duration": 3.0,
+      "text": "I look forward to seeing some of you at Rare Evo."
+    },
+    {
+      "start": 6931.0,
+      "duration": 7.0,
+      "text": "If you are coming to my talk in Masterclass on Sanchanet, please do bring your laptops."
+    },
+    {
+      "start": 6938.0,
+      "duration": 6.0,
+      "text": "I will be doing a presentation showing some demo stuff, but I'm also happy to help people get set up,"
+    },
+    {
+      "start": 6944.0,
+      "duration": 5.0,
+      "text": "especially if they've never jumped on with a Cardano node before and explain how they can get that set up"
+    },
+    {
+      "start": 6949.0,
+      "duration": 4.0,
+      "text": "and start integrating with it and work with them on a one-to-one basis."
+    },
+    {
+      "start": 6954.0,
+      "duration": 2.0,
+      "text": "Yeah, absolutely. And State with Pride, thanks for the tweet earlier."
+    },
+    {
+      "start": 6956.0,
+      "duration": 4.0,
+      "text": "I saw you, I think you tagged 30 SPOs that were already building on Sanchanet."
+    },
+    {
+      "start": 6960.0,
+      "duration": 3.0,
+      "text": "So, you know, ultimately this is about getting all your SPOs."
+    },
+    {
+      "start": 6963.0,
+      "duration": 3.0,
+      "text": "At least at this stage as Sam says, it will start to open up over the months ahead"
+    },
+    {
+      "start": 6966.0,
+      "duration": 4.0,
+      "text": "so that kind of more and more types of developers and users can get involved."
+    },
+    {
+      "start": 6970.0,
+      "duration": 5.0,
+      "text": "But this stage, let's just get as many SPOs on as we possibly can."
+    },
+    {
+      "start": 6975.0,
+      "duration": 4.0,
+      "text": "And yeah, if you are in Colorado this week, like I am, come along to watch Sam in action"
+    },
+    {
+      "start": 6979.0,
+      "duration": 3.0,
+      "text": "and learn more about Sanchanet and we'll have lots more content coming out on that."
+    },
+    {
+      "start": 6982.0,
+      "duration": 4.0,
+      "text": "Again, over the next few weeks months. Thanks everybody."
+    },
+    {
+      "start": 6987.0,
+      "duration": 1.0,
+      "text": "Thank you."
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Hoskinson AMA × ABCDE On-Chain Payment Cross-Reference Report
 
+The [December 10 spending investigation](2026-12-10/findings.md) adds X Spaces, replies, documented budget actions and exact transaction outputs. This earlier report retains its original 663-video index and 2021 comparison windows.
+
 Generated from `hosk.db` (663 indexed videos, 16,676 chunks; 144/145 from 2021) × `ABCDE/data/small/` + BEACN Koios.
 
 ## BEACN Koios Trace of Peak 2021 Genesis Tranches

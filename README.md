@@ -42,6 +42,12 @@ No node. No relay. No db-sync. No API key. Just `git clone` and ask.
 
 ---
 
+## December 2026 Hoskinson spending review
+
+The [ranked report](reports/hosk-crossref/2026-12-10/findings.md) checks 158 statements against dated Cardano mainnet records, including 42 engineering payments, two Catalyst refunds and the first distribution of NIGHT. The [claim register](reports/hosk-crossref/2026-12-10/claims.csv) identifies the speaker, source and time. The [receipt tables](reports/hosk-crossref/2026-12-10/receipts/) reproduce the financial totals. The [source coverage](reports/hosk-crossref/2026-12-10/coverage.md) distinguishes the research cutoff from the [later X transcript additions](reports/hosk-crossref/2026-12-10/ingest-update.md).
+
+Public sources include the [YouTube transcripts](data/hosk-transcripts/), [X Spaces and clips](data/hosk-x-audio/), and [X posts, replies and references](data/hosk-x-posts/).
+
 ## Why this exists
 
 Cardano's genesis allocations and transaction history are public, but joining

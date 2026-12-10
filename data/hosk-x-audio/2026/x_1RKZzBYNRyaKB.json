@@ -1,0 +1,5133 @@
+{
+  "video_id": "x_1RKZzBYNRyaKB",
+  "title": "Inside the Daedalus Roadmap w/ Charles Hoskinson & SE7EN Labs",
+  "date": "2026-10-27",
+  "url": "https://x.com/i/spaces/1RKZzBYNRyaKB",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 30.0,
+      "duration": 7.0,
+      "text": "Hello."
+    },
+    {
+      "start": 37.0,
+      "duration": 4.0,
+      "text": "Hey, Sam."
+    },
+    {
+      "start": 41.0,
+      "duration": 6.0,
+      "text": "Hey, Andrew. How are you doing? Great."
+    },
+    {
+      "start": 47.0,
+      "duration": 5.0,
+      "text": "We'll give people a little bit of time here to filter in."
+    },
+    {
+      "start": 52.0,
+      "duration": 4.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 57.0,
+      "duration": 3.0,
+      "text": "I'm so glad X works in the browser now."
+    },
+    {
+      "start": 60.0,
+      "duration": 4.0,
+      "text": "That was painful. I wanted to do that from the phone crashing all the time."
+    },
+    {
+      "start": 64.0,
+      "duration": 7.0,
+      "text": "Yeah, that was, that was brutal back in the day."
+    },
+    {
+      "start": 71.0,
+      "duration": 8.0,
+      "text": "Yeah, I found a way to plug my, my big mic into my phone USB way back in the day."
+    },
+    {
+      "start": 79.0,
+      "duration": 22.0,
+      "text": "So I'd at least get some kind of decent quality sound out of it."
+    },
+    {
+      "start": 101.0,
+      "duration": 3.0,
+      "text": "Hey guys, sorry it's been a while since I've done a space."
+    },
+    {
+      "start": 104.0,
+      "duration": 9.0,
+      "text": "It took me a little while to figure out how to send co-host invites and all that good stuff."
+    },
+    {
+      "start": 113.0,
+      "duration": 8.0,
+      "text": "Oh, good man."
+    },
+    {
+      "start": 121.0,
+      "duration": 8.0,
+      "text": "Sam, I sent you a co-host invite too, if you want to check that out."
+    },
+    {
+      "start": 129.0,
+      "duration": 15.0,
+      "text": "Okie dokie. I've never co-hosted before. Let's see how this goes."
+    },
+    {
+      "start": 159.0,
+      "duration": 11.0,
+      "text": "We need that music back again. How do we do that?"
+    },
+    {
+      "start": 170.0,
+      "duration": 2.0,
+      "text": "Ah, good question."
+    },
+    {
+      "start": 172.0,
+      "duration": 5.0,
+      "text": "Or you could sing, Sam. Or we could, we could just start chatting here too."
+    },
+    {
+      "start": 177.0,
+      "duration": 4.0,
+      "text": "Yeah, there you go."
+    },
+    {
+      "start": 181.0,
+      "duration": 6.0,
+      "text": "Yeah, if anybody's already in here, go ahead and please share the space."
+    },
+    {
+      "start": 187.0,
+      "duration": 9.0,
+      "text": "Yeah, feel free to request to come up on stage if you want to chat."
+    },
+    {
+      "start": 196.0,
+      "duration": 20.0,
+      "text": "We're still waiting for Charles here. I just contacted Candice right now."
+    },
+    {
+      "start": 216.0,
+      "duration": 14.0,
+      "text": "Okay."
+    },
+    {
+      "start": 230.0,
+      "duration": 13.0,
+      "text": "Okay."
+    },
+    {
+      "start": 243.0,
+      "duration": 7.0,
+      "text": "There he is."
+    },
+    {
+      "start": 250.0,
+      "duration": 5.0,
+      "text": "We hear you. Sorry about that. I had a software update and managed to get it through."
+    },
+    {
+      "start": 255.0,
+      "duration": 4.0,
+      "text": "And that sounds like everything's working. Nice."
+    },
+    {
+      "start": 259.0,
+      "duration": 8.0,
+      "text": "Charles, good to hear from you again. We're glad you could join us to talk about the Daedalus roadmap."
+    },
+    {
+      "start": 267.0,
+      "duration": 5.0,
+      "text": "We got Andrew here. That's one of the developers as well."
+    },
+    {
+      "start": 272.0,
+      "duration": 4.0,
+      "text": "And we have Chris. He's the one hosting on the seven labs account."
+    },
+    {
+      "start": 276.0,
+      "duration": 6.0,
+      "text": "He does a lot of our support and manual testing for releases."
+    },
+    {
+      "start": 283.0,
+      "duration": 7.0,
+      "text": "And yeah, so built our new support tool. Don't forget that. Yes, absolutely. The Ariadne support tool."
+    },
+    {
+      "start": 290.0,
+      "duration": 3.0,
+      "text": "It's like then desk, but better. Much, much better."
+    },
+    {
+      "start": 293.0,
+      "duration": 6.0,
+      "text": "It doesn't make me cry every time I have to look at a ticket."
+    },
+    {
+      "start": 299.0,
+      "duration": 2.0,
+      "text": "So huge thanks to Chris for that."
+    },
+    {
+      "start": 301.0,
+      "duration": 10.0,
+      "text": "Do we want to start talking about that a little bit? Chris, you want to hop on and talk about like how support has been going and like what kind of issues we've had coming in."
+    },
+    {
+      "start": 312.0,
+      "duration": 2.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 314.0,
+      "duration": 4.0,
+      "text": "So I guess we built our own support tool out of necessity."
+    },
+    {
+      "start": 318.0,
+      "duration": 4.0,
+      "text": "Something that was clean and fit the bill for what we're trying to achieve."
+    },
+    {
+      "start": 322.0,
+      "duration": 5.0,
+      "text": "Which is timely support. You know, all that kind of stuff. Keep everybody happy."
+    },
+    {
+      "start": 327.0,
+      "duration": 5.0,
+      "text": "Everybody has good visibility into what's going on. That sort of thing."
+    },
+    {
+      "start": 333.0,
+      "duration": 5.0,
+      "text": "And I guess really a number one issues I'm seeing is."
+    },
+    {
+      "start": 338.0,
+      "duration": 3.0,
+      "text": "Are generally related to."
+    },
+    {
+      "start": 342.0,
+      "duration": 2.0,
+      "text": "Connectivity."
+    },
+    {
+      "start": 344.0,
+      "duration": 6.0,
+      "text": "Whether it's, you know, some personal setup on someone's machine or."
+    },
+    {
+      "start": 350.0,
+      "duration": 2.0,
+      "text": "There's a lot of that."
+    },
+    {
+      "start": 352.0,
+      "duration": 4.0,
+      "text": "So yeah, a lot of broken IPV six that breaks Haskell."
+    },
+    {
+      "start": 356.0,
+      "duration": 1.0,
+      "text": "Yep."
+    },
+    {
+      "start": 357.0,
+      "duration": 1.0,
+      "text": "Yep."
+    },
+    {
+      "start": 359.0,
+      "duration": 5.0,
+      "text": "Andrew, won't you introduce yourself explain how you got involved in Daedalus and."
+    },
+    {
+      "start": 364.0,
+      "duration": 4.0,
+      "text": "What you do in the project and."
+    },
+    {
+      "start": 368.0,
+      "duration": 4.0,
+      "text": "Yeah, so I, I kind of got involved."
+    },
+    {
+      "start": 372.0,
+      "duration": 6.0,
+      "text": "The project was originally going to land at a drip drops, but we had."
+    },
+    {
+      "start": 378.0,
+      "duration": 7.0,
+      "text": "Some people at drip drops that didn't want to be involved with it or were no longer with drip drops."
+    },
+    {
+      "start": 385.0,
+      "duration": 5.0,
+      "text": "They were just like shareholders and stuff. And then we had others that wanted to come in."
+    },
+    {
+      "start": 390.0,
+      "duration": 5.0,
+      "text": "And help out with it like Sam. And so that's where seven labs came from."
+    },
+    {
+      "start": 395.0,
+      "duration": 3.0,
+      "text": "This kind of a coalition of the willing."
+    },
+    {
+      "start": 398.0,
+      "duration": 2.0,
+      "text": "So."
+    },
+    {
+      "start": 400.0,
+      "duration": 3.0,
+      "text": "You know, I'm, I'm not."
+    },
+    {
+      "start": 403.0,
+      "duration": 5.0,
+      "text": "Kind of in a leadership role there. I'm, I'm just a developer."
+    },
+    {
+      "start": 408.0,
+      "duration": 4.0,
+      "text": "And I work part time on on Daedalus stuff."
+    },
+    {
+      "start": 412.0,
+      "duration": 5.0,
+      "text": "Where I focused on first were some of the early."
+    },
+    {
+      "start": 417.0,
+      "duration": 7.0,
+      "text": "Well, usually they hand me the tough stuff. So I was handed the, the Mithril integration."
+    },
+    {
+      "start": 424.0,
+      "duration": 2.0,
+      "text": "So fast sync."
+    },
+    {
+      "start": 426.0,
+      "duration": 3.0,
+      "text": "And then most recently I've been handed the."
+    },
+    {
+      "start": 429.0,
+      "duration": 7.0,
+      "text": "DAP integration. So making Daedalus talk to our DAPs on Cardano."
+    },
+    {
+      "start": 436.0,
+      "duration": 4.0,
+      "text": "That's kind of what I've been working on lately."
+    },
+    {
+      "start": 440.0,
+      "duration": 2.0,
+      "text": "So it's a nice."
+    },
+    {
+      "start": 442.0,
+      "duration": 6.0,
+      "text": "So we actually haven't released it yet, but the code is merged for that DAP feature. Isn't it?"
+    },
+    {
+      "start": 448.0,
+      "duration": 3.0,
+      "text": "It's, it is merged. It's not."
+    },
+    {
+      "start": 451.0,
+      "duration": 3.0,
+      "text": "I would say it's not a hundred percent there. So."
+    },
+    {
+      "start": 454.0,
+      "duration": 5.0,
+      "text": "Like it does work. You could talk to DAPs, but there's some."
+    },
+    {
+      "start": 459.0,
+      "duration": 3.0,
+      "text": "Some rough edges and corners on it. So things like."
+    },
+    {
+      "start": 462.0,
+      "duration": 4.0,
+      "text": "We're making up a lot of ground from."
+    },
+    {
+      "start": 467.0,
+      "duration": 10.0,
+      "text": "You know, when, when Daedalus just wasn't keeping up with the DAP ecosystem. So we kind of missed the whole NFT craze. We missed the whole token craze."
+    },
+    {
+      "start": 477.0,
+      "duration": 8.0,
+      "text": "And Daedalus, you know, tokens are just a text description in Daedalus. There's, there's nothing like that there today. So."
+    },
+    {
+      "start": 485.0,
+      "duration": 8.0,
+      "text": "Some other members of our team, Adam Dean's going to be picking up making tokens great again and Daedalus."
+    },
+    {
+      "start": 493.0,
+      "duration": 9.0,
+      "text": "So yeah, what, what I've done is kind of the, the core low level guts of making sure that communicating and working with DAPs is secure."
+    },
+    {
+      "start": 502.0,
+      "duration": 5.0,
+      "text": "And then Adam is going to kind of come in and make things pretty."
+    },
+    {
+      "start": 507.0,
+      "duration": 5.0,
+      "text": "So that's, that's kind of where we're at on that."
+    },
+    {
+      "start": 512.0,
+      "duration": 5.0,
+      "text": "Very cool. So yeah, we're seven labs."
+    },
+    {
+      "start": 517.0,
+      "duration": 3.0,
+      "text": "All of us wear multiple hats."
+    },
+    {
+      "start": 520.0,
+      "duration": 4.0,
+      "text": "You probably know Andrew from Manetta."
+    },
+    {
+      "start": 524.0,
+      "duration": 7.0,
+      "text": "Adam Dean works on Eclasia Kyle is working on a project called River Arc."
+    },
+    {
+      "start": 531.0,
+      "duration": 4.0,
+      "text": "There's lots of cool stuff coming out of seven labs."
+    },
+    {
+      "start": 535.0,
+      "duration": 4.0,
+      "text": "So that's who seven labs is."
+    },
+    {
+      "start": 539.0,
+      "duration": 3.0,
+      "text": "And I guess Charles."
+    },
+    {
+      "start": 542.0,
+      "duration": 15.0,
+      "text": "So we started off here. Daedalus hadn't been maintained a whole lot for a while. And then these guys through drip drops, basically started maintaining it. So how do you think how that's been going?"
+    },
+    {
+      "start": 557.0,
+      "duration": 10.0,
+      "text": "Well, you know, it was always interesting because I was in Japan not too long ago and a Japanese person pulled me aside said, you know, you can't let Daedalus die."
+    },
+    {
+      "start": 567.0,
+      "duration": 8.0,
+      "text": "And I said, why is that? I will never trust another wallet other than Daedalus. Daedalus is the only wallet I've ever used for Cardano. I never want to leave."
+    },
+    {
+      "start": 575.0,
+      "duration": 12.0,
+      "text": "So this is just like the brand that will never die and people forget that Daedalus at one point had 100% of the Cardano users because it was the first and it was the largest wallet."
+    },
+    {
+      "start": 587.0,
+      "duration": 15.0,
+      "text": "And Daedalus kind of has a lot of problems in it that you guys are systematically resolving. The biggest is that it has become way too expensive in terms of time and effort to run a full node."
+    },
+    {
+      "start": 602.0,
+      "duration": 7.0,
+      "text": "You know, when you would install the old Daedalus, it would take several days. And that was just a really bad user experience."
+    },
+    {
+      "start": 609.0,
+      "duration": 12.0,
+      "text": "And so this was really also built as a pre Shelley pre Gogan asset. It was the first wallet. So it was never really built for a great staking experience. And it was never really built for a good DAP experience."
+    },
+    {
+      "start": 621.0,
+      "duration": 14.0,
+      "text": "So you have those three demons, the sleigh, the speed and performance demon modernization in terms of the staking experience and modernization in terms of the experience of using DAPs inside the system."
+    },
+    {
+      "start": 635.0,
+      "duration": 10.0,
+      "text": "So we got out of the wallet game as a reference wallet because the other problem, this was us as IO, we were the reference builders."
+    },
+    {
+      "start": 645.0,
+      "duration": 8.0,
+      "text": "And so we were allowed to build reference infrastructure like a reference node or a reference wallet, but we weren't really allowed to monetize that."
+    },
+    {
+      "start": 653.0,
+      "duration": 9.0,
+      "text": "You know, the community would be pretty upset if, you know, suddenly ads were in Daedalus or, you know, we were charging a transaction fee or subscription or something like that."
+    },
+    {
+      "start": 662.0,
+      "duration": 12.0,
+      "text": "Well, we're also building open source public goods. It's okay for a company like seven labs or Anastasia or Sunday to take infrastructure and commercialize it because they're offering a product."
+    },
+    {
+      "start": 674.0,
+      "duration": 9.0,
+      "text": "Whereas input output is the protocol builder. And it's really supposed to build the reference software and reference software supposed to be not commercialized."
+    },
+    {
+      "start": 683.0,
+      "duration": 4.0,
+      "text": "So this was another reason why Daedalus kind of went into a state of disrepair."
+    },
+    {
+      "start": 688.0,
+      "duration": 7.0,
+      "text": "We had a lot of ideas of what to do with it. But then we said, well, the minute we start implementing those ideas, you have to have some opinions."
+    },
+    {
+      "start": 695.0,
+      "duration": 13.0,
+      "text": "Like that staking experience is a great example. There's all kinds of partnerships and other things and your company has ideas about who's a good D rep and who's a good stake pool operator and who's not."
+    },
+    {
+      "start": 708.0,
+      "duration": 9.0,
+      "text": "So obviously your products will express those ideas and people who agree with you would like to be part of that. People disagree with you will choose different products and services."
+    },
+    {
+      "start": 717.0,
+      "duration": 13.0,
+      "text": "And that's a free market. If you're a reference engineer and Charles Hoskins is deciding suddenly the reference engineer, the people building the neutral software are making decisions on who's a good D rep or who's a good stake pool operator."
+    },
+    {
+      "start": 730.0,
+      "duration": 6.0,
+      "text": "That's not really a good situation to be in. So that's one of the reasons why this software on our side kind of decayed."
+    },
+    {
+      "start": 737.0,
+      "duration": 8.0,
+      "text": "The other thing was that there was certain technology that we built for Daedalus historically and it just took a really long time to get done."
+    },
+    {
+      "start": 745.0,
+      "duration": 6.0,
+      "text": "Mythroll was a great example of that where we had written the Mythroll paper and designed Mythroll many years ago."
+    },
+    {
+      "start": 751.0,
+      "duration": 9.0,
+      "text": "But we just never got it into the network until recently. So we kind of built Mythroll to vastly improve the user experience of Daedalus."
+    },
+    {
+      "start": 761.0,
+      "duration": 10.0,
+      "text": "But it just never got integrated until you guys did it. So it's really exciting to see a group of people take this on and say, Hey, we want to make having a full node sexy."
+    },
+    {
+      "start": 771.0,
+      "duration": 8.0,
+      "text": "And we and also what's really cool is for the first time ever, you can connect a full node to an agent."
+    },
+    {
+      "start": 779.0,
+      "duration": 10.0,
+      "text": "You know, so in addition to having full nodes, you also now have this concept of let my agent use that full node and this becomes its gateway and interface into the Cardano network."
+    },
+    {
+      "start": 789.0,
+      "duration": 6.0,
+      "text": "And it doesn't have to trust third parties. And so I think actually usability is going to go way, way up."
+    },
+    {
+      "start": 795.0,
+      "duration": 14.0,
+      "text": "And there's all kinds of really cool patterns that people can develop. So instead of, for example, calling an API, you could use tail scale, have hair maze bought, and it can go over tail scale and talk to your Daedalus node for your desktop computer."
+    },
+    {
+      "start": 809.0,
+      "duration": 9.0,
+      "text": "And you can use that as your interface and you don't have to ever trust anybody. And instead of that requiring like a degree in computer science and years of experience as a DevOps person,"
+    },
+    {
+      "start": 818.0,
+      "duration": 13.0,
+      "text": "it can be completely configured basically by AI. So those types of patterns are really cool because you massively improve the security of the system and give back to the system because running a full node actually gives back to the system, unlike light nodes."
+    },
+    {
+      "start": 831.0,
+      "duration": 12.0,
+      "text": "But you don't have to sacrifice anymore on the DAP experience, the the staking and delegation experience. And you don't have to sacrifice anymore on the speed and efficiency because those have been resolved problems."
+    },
+    {
+      "start": 843.0,
+      "duration": 9.0,
+      "text": "And it's really exciting that there's a small, highly motivated team that actually wants to make this a product and grow this as a product that's there to take custody of it."
+    },
+    {
+      "start": 852.0,
+      "duration": 7.0,
+      "text": "So we're very, very glad to see you guys take this on. And I think you're going to do a far better job than we ever did with it."
+    },
+    {
+      "start": 859.0,
+      "duration": 3.0,
+      "text": "Thank you, Charles. We really appreciate that."
+    },
+    {
+      "start": 862.0,
+      "duration": 10.0,
+      "text": "Yeah, so I think a good transition from there. I mean, so, Daedalus is the community node. It's funded by the community."
+    },
+    {
+      "start": 872.0,
+      "duration": 6.0,
+      "text": "And with that, we basically came out and did a treasury proposal this summer."
+    },
+    {
+      "start": 878.0,
+      "duration": 13.0,
+      "text": "And we got 77% approval rating mandate from the community, which I just want to say thank you to all you community members that made it possible for us to be able to put this much focus on Daedalus."
+    },
+    {
+      "start": 891.0,
+      "duration": 10.0,
+      "text": "I said when we were running the proposal that I never wanted to see Daedalus die. And that basically I would do whatever I could in my personal hands to keep it alive, even if we didn't get funded."
+    },
+    {
+      "start": 901.0,
+      "duration": 13.0,
+      "text": "But we got funded and now we have things like SIP 30 support. We have things like hardware wallet support and all sorts of other really interesting things coming down the pipeline."
+    },
+    {
+      "start": 914.0,
+      "duration": 8.0,
+      "text": "So, Andrew, what other cool things do you want to talk about that you really see Daedalus die here in the future."
+    },
+    {
+      "start": 923.0,
+      "duration": 15.0,
+      "text": "So, as we get ready to roll out the SIP 30 support, and that is being able to connect the DAPs, we're going to need to bring the DAPs into the fold and start talking to them."
+    },
+    {
+      "start": 938.0,
+      "duration": 6.0,
+      "text": "So we're going to need if you have a DAP, we need to start talking to you now."
+    },
+    {
+      "start": 944.0,
+      "duration": 16.0,
+      "text": "And if you're especially on preview or pre prod, eventually, we set Musashi dojo, we're going to want to start talking to you and start getting your pull request to bring your DAP into the Daedalus DAP browser."
+    },
+    {
+      "start": 960.0,
+      "duration": 12.0,
+      "text": "So, you know, whether you're a small little DAP or whether you're a big enterprise DAP, like the RealFi guys, we want you to be integrated directly into Daedalus."
+    },
+    {
+      "start": 972.0,
+      "duration": 10.0,
+      "text": "So that those traditional users who typically don't use DAPs can now be brought into the DAP ecosystem on Cardano."
+    },
+    {
+      "start": 982.0,
+      "duration": 6.0,
+      "text": "And for the first time, for a lot of them experience everything that Cardano people have built."
+    },
+    {
+      "start": 988.0,
+      "duration": 5.0,
+      "text": "So, we're going to be doing a lot more communication in the future."
+    },
+    {
+      "start": 993.0,
+      "duration": 4.0,
+      "text": "So, you know, make sure you're following the seven labs account."
+    },
+    {
+      "start": 997.0,
+      "duration": 14.0,
+      "text": "And we're going to start talking to us as a DAP builder community to make sure that the DAP browser highlights you guys, your DAPs highlights the community and make sure that you guys are interested in the future."
+    },
+    {
+      "start": 1011.0,
+      "duration": 8.0,
+      "text": "And make sure that you guys are discoverable there with, you know, rich metadata, great icons."
+    },
+    {
+      "start": 1019.0,
+      "duration": 5.0,
+      "text": "So people can really learn about everything that's happening inside of Cardano."
+    },
+    {
+      "start": 1024.0,
+      "duration": 7.0,
+      "text": "And yeah, even if you aren't a DAP developer, if there's a DAP you particularly really like to use."
+    },
+    {
+      "start": 1031.0,
+      "duration": 9.0,
+      "text": "Contact your favorite DAP developers and tell them you really want to see their DAP in Daedalus."
+    },
+    {
+      "start": 1041.0,
+      "duration": 18.0,
+      "text": "Yeah, absolutely. So, you know, we don't have an official PR process yet, but eventually we would like it to be where all you have to do is just, you know, we'll have a JSON file somewhere in the Daedalus repository and you will just."
+    },
+    {
+      "start": 1059.0,
+      "duration": 5.0,
+      "text": "Add information about your DAP and which networks it is supported on."
+    },
+    {
+      "start": 1065.0,
+      "duration": 3.0,
+      "text": "What, you know, what URL for each network you have."
+    },
+    {
+      "start": 1068.0,
+      "duration": 5.0,
+      "text": "And then it should start showing up in future builds."
+    },
+    {
+      "start": 1073.0,
+      "duration": 6.0,
+      "text": "We're not going to certify each and every DAP ourselves. We're going to test some of them."
+    },
+    {
+      "start": 1079.0,
+      "duration": 5.0,
+      "text": "So it is kind of a, you know, buyer beware system."
+    },
+    {
+      "start": 1084.0,
+      "duration": 6.0,
+      "text": "But yeah, I think we know enough about."
+    },
+    {
+      "start": 1091.0,
+      "duration": 9.0,
+      "text": "The current popular DAPs on Cardano to know which one of them, you know, are active in the community, which one of them, which ones of them are."
+    },
+    {
+      "start": 1100.0,
+      "duration": 3.0,
+      "text": "You know, care about security and."
+    },
+    {
+      "start": 1103.0,
+      "duration": 6.0,
+      "text": "And care about the Daedalus user base or they want to expand into that new user base."
+    },
+    {
+      "start": 1109.0,
+      "duration": 2.0,
+      "text": "And again, it is truly."
+    },
+    {
+      "start": 1111.0,
+      "duration": 5.0,
+      "text": "You know, one of the last green fields on on Cardano because these users."
+    },
+    {
+      "start": 1117.0,
+      "duration": 7.0,
+      "text": "They've only experienced, you know, staking and maybe a little bit of governance because we just released governance and not too long ago."
+    },
+    {
+      "start": 1124.0,
+      "duration": 4.0,
+      "text": "So this will be their first time getting to experience DAPs."
+    },
+    {
+      "start": 1128.0,
+      "duration": 4.0,
+      "text": "We can talk a little bit about the architecture."
+    },
+    {
+      "start": 1132.0,
+      "duration": 5.0,
+      "text": "That we're building for this because it's different than everything else out there."
+    },
+    {
+      "start": 1137.0,
+      "duration": 1.0,
+      "text": "So."
+    },
+    {
+      "start": 1138.0,
+      "duration": 1.0,
+      "text": "Typical light wallets."
+    },
+    {
+      "start": 1139.0,
+      "duration": 3.0,
+      "text": "You go to a browser you browse to a website."
+    },
+    {
+      "start": 1143.0,
+      "duration": 3.0,
+      "text": "And your light wallet is a browser plug in."
+    },
+    {
+      "start": 1146.0,
+      "duration": 3.0,
+      "text": "Now, Daedalus doesn't work like that."
+    },
+    {
+      "start": 1149.0,
+      "duration": 2.0,
+      "text": "Daedalus is a desktop."
+    },
+    {
+      "start": 1151.0,
+      "duration": 3.0,
+      "text": "Old school electron application."
+    },
+    {
+      "start": 1154.0,
+      "duration": 4.0,
+      "text": "So we thought about doing several different architectures."
+    },
+    {
+      "start": 1158.0,
+      "duration": 8.0,
+      "text": "One of them was like, Oh, okay, we'll just do a kind of a little light plug in in the browser and then have it communicate over local host to your."
+    },
+    {
+      "start": 1166.0,
+      "duration": 1.0,
+      "text": "To your wallet."
+    },
+    {
+      "start": 1168.0,
+      "duration": 5.0,
+      "text": "Well, that seemed to be very, very dangerous because that's very hard to."
+    },
+    {
+      "start": 1173.0,
+      "duration": 4.0,
+      "text": "Protect that tunnel or encrypt that tunnel."
+    },
+    {
+      "start": 1177.0,
+      "duration": 12.0,
+      "text": "So if the, if the environment is hostile, like if the windows machine has malware on it, you could end up with somebody just being able to tell data list of sign transactions on your behalf."
+    },
+    {
+      "start": 1190.0,
+      "duration": 16.0,
+      "text": "So the only way we thought of that could truly make a secure environment was to keep the daps inside Daedalus itself and then sandbox them off so that they can't access any other parts of the data as well."
+    },
+    {
+      "start": 1206.0,
+      "duration": 5.0,
+      "text": "So it's kind of going to pop up and its own little browser window when you click, click on a DAP."
+    },
+    {
+      "start": 1212.0,
+      "duration": 5.0,
+      "text": "And it's isolated to its own little little sandbox it can't escape that."
+    },
+    {
+      "start": 1217.0,
+      "duration": 13.0,
+      "text": "That's the DAP can't escape the sandbox and it can only talk to Daedalus through the SIP 30 connector that's been injected into it. So that's kind of the approach we're taking as opposed to."
+    },
+    {
+      "start": 1230.0,
+      "duration": 5.0,
+      "text": "You know, just having a free for all where you can connect through a browser."
+    },
+    {
+      "start": 1235.0,
+      "duration": 11.0,
+      "text": "There will be a feature in in the diagnostic screen where like if there's a DAP that's not yet in our debt browser."
+    },
+    {
+      "start": 1246.0,
+      "duration": 12.0,
+      "text": "So if people make a new DAP, you can, you know, still get to it, but that's kind of a buyer beware situation if it's not yet in the debt browser."
+    },
+    {
+      "start": 1259.0,
+      "duration": 13.0,
+      "text": "One of the things I'm super excited about with the new architecture we've been doing around SIP 30, because I'm a hardcore Linux user don't really use much else."
+    },
+    {
+      "start": 1273.0,
+      "duration": 13.0,
+      "text": "We as a team started looking at like how do we support our Linux users going forward, especially at the SIP 30 connector. How do we make sure that like they're on a certified safe system that has the right."
+    },
+    {
+      "start": 1287.0,
+      "duration": 12.0,
+      "text": "So we had a lot of conversations necessary for the SIP 30 stuff. And Andrew brought up on a call on the first one he said it I was like, that's going to be an insane amount of work."
+    },
+    {
+      "start": 1299.0,
+      "duration": 10.0,
+      "text": "I was like, why don't we just package, make packages for the distributions and we went down that road and it actually wasn't that bad."
+    },
+    {
+      "start": 1309.0,
+      "duration": 12.0,
+      "text": "And then two was the first release we had that basically had Linux packages and now in 1113 it has them as well."
+    },
+    {
+      "start": 1321.0,
+      "duration": 6.0,
+      "text": "We have packages for Debian for red hat and for arch Linux."
+    },
+    {
+      "start": 1327.0,
+      "duration": 9.0,
+      "text": "You have a different distribution that doesn't use a dev RPM or the XZ files that arch uses."
+    },
+    {
+      "start": 1336.0,
+      "duration": 11.0,
+      "text": "Please do reach out to us. We're perfectly happy to try to make packages for people that we know are actively using data list to make sure that they can continue to use it."
+    },
+    {
+      "start": 1348.0,
+      "duration": 12.0,
+      "text": "But we have deprecated the dot bin installer, which also means that for various security reasons as well as usability reasons on Linux."
+    },
+    {
+      "start": 1360.0,
+      "duration": 7.0,
+      "text": "We no longer support data list auto updating itself, just like when you run Chrome on Linux it doesn't, it's not allowed to update itself."
+    },
+    {
+      "start": 1367.0,
+      "duration": 3.0,
+      "text": "You have to use your package manager to update it."
+    },
+    {
+      "start": 1370.0,
+      "duration": 10.0,
+      "text": "So you'll get a notification and data list that basically says, hey, there's a new update available. Use your package manager to update it just like every other package you do in Linux."
+    },
+    {
+      "start": 1380.0,
+      "duration": 12.0,
+      "text": "A lot of people have been asking this, asking for this feature for a long, long time, saying, hey, why do you guys do this crazy custom next bundle thing basically for all your packaging."
+    },
+    {
+      "start": 1392.0,
+      "duration": 14.0,
+      "text": "We actually do have RPM and Debian packages and they're signed by the same IO key that all the other PGP signatures are made with."
+    },
+    {
+      "start": 1406.0,
+      "duration": 14.0,
+      "text": "And it's a much more secure, much more usable system for Linux users. So if you're using Linux, please try them out. Stop using the dot bin package going forward here and start using your package manager to manage data list."
+    },
+    {
+      "start": 1420.0,
+      "duration": 23.0,
+      "text": "But the dot bin will no longer will turn off the DAP support in the, in the DAP bin because it can't securely sandbox we need those OS features in order to securely sandbox the DAP away from, from Vatalis so that's why we kind of went down this package manager path."
+    },
+    {
+      "start": 1443.0,
+      "duration": 14.0,
+      "text": "Yep. And if you're next OS user like me, we do have a flake as well. There's a NixOS service that basically sets up the same structure that the RPMs and devs do so you can certify on NixOS as well."
+    },
+    {
+      "start": 1457.0,
+      "duration": 7.0,
+      "text": "And you know I've actually been using a mocky lately. And so somehow they got me back into the arch ecosystem."
+    },
+    {
+      "start": 1464.0,
+      "duration": 8.0,
+      "text": "It's just like the godfather, you know, this is just what I thought I was out. They keep pulling me back in. So I'm actually very glad to see you guys create support for that."
+    },
+    {
+      "start": 1472.0,
+      "duration": 7.0,
+      "text": "Yeah, we saw some of your tweets and we're like, yeah, we we'd better support this otherwise we're going to hear about it."
+    },
+    {
+      "start": 1479.0,
+      "duration": 14.0,
+      "text": "Right. Well, what's interesting is, you know, I've been rebuilding the graphical user interface, you know, so I've created my own Windows system called warlock. And I think it's the first one ever done in Linux with functional reactive programming."
+    },
+    {
+      "start": 1493.0,
+      "duration": 10.0,
+      "text": "For kind of like Elm for for Windows and because first I wanted to have like a Windows like experience with the Windows system."
+    },
+    {
+      "start": 1503.0,
+      "duration": 10.0,
+      "text": "I like the OS, but there's a lot of things that as a Windows user, I just wanted to bring on over and you know the whole omaki thing is build it yourself, you know, always build it yourself."
+    },
+    {
+      "start": 1513.0,
+      "duration": 9.0,
+      "text": "So started working on that. But you know, it's nice to be able to port applications over in the fact that Daedalus is now treating this as a first class citizen is super awesome."
+    },
+    {
+      "start": 1522.0,
+      "duration": 12.0,
+      "text": "I also love what you guys are doing getting rid of the electron component. You know, electron, we picked it because Slack was using it and other people were using it in 2015. It was the sexy thing."
+    },
+    {
+      "start": 1534.0,
+      "duration": 17.0,
+      "text": "But you know, 11 years later, technology has really moved on and things have moved on and it makes a lot more sense to revisit, revaluate that entire decision because it's way too heavy, too slow and to be frank, probably a security risk too for a lot of this stuff."
+    },
+    {
+      "start": 1551.0,
+      "duration": 14.0,
+      "text": "Have you guys given much thought about having different full node backends for Daedalus? Like for example, going from the Haskell node and being able to plug in the Blink node or the Amaro node to run it?"
+    },
+    {
+      "start": 1565.0,
+      "duration": 10.0,
+      "text": "Yeah, we absolutely have. So we have not given up electron yet. It would be really nice, but it's a little bit too much to do right now for us."
+    },
+    {
+      "start": 1575.0,
+      "duration": 16.0,
+      "text": "We're thinking about it. Yeah, we're definitely thinking about it though. But one of the first things I did when started hacking around with like, there's just a ton of mess of just like node JS that like the"
+    },
+    {
+      "start": 1592.0,
+      "duration": 13.0,
+      "text": "meth role partial sync introduced basically to be able to handle the functionality of it. And I'm like, this is just such a mess of spaghetti that electron is."
+    },
+    {
+      "start": 1605.0,
+      "duration": 4.0,
+      "text": "So I built a rust supervisor for Daedalus called watchdog."
+    },
+    {
+      "start": 1609.0,
+      "duration": 4.06,
+      "text": "And what that does is it manages starting the node,"
+    },
+    {
+      "start": 1613.06,
+      "duration": 2.3,
+      "text": "it manages starting the wallet."
+    },
+    {
+      "start": 1616.6,
+      "duration": 3.8,
+      "text": "It passes a few metrics back that basically you can't get"
+    },
+    {
+      "start": 1620.4,
+      "duration": 2.66,
+      "text": "from the wallet API about the node."
+    },
+    {
+      "start": 1623.06,
+      "duration": 4.28,
+      "text": "Like for example, when you're doing ledger replay"
+    },
+    {
+      "start": 1627.34,
+      "duration": 5.0,
+      "text": "at the beginning and it handles the Mythril"
+    },
+    {
+      "start": 1632.8,
+      "duration": 3.0,
+      "text": "and it also handles where you stored on disks."
+    },
+    {
+      "start": 1635.8,
+      "duration": 2.02,
+      "text": "So you can basically, when you start Daedalus"
+    },
+    {
+      "start": 1637.82,
+      "duration": 0.84,
+      "text": "the first time, you can say,"
+    },
+    {
+      "start": 1638.66,
+      "duration": 1.64,
+      "text": "oh, I don't want to put it in the default place."
+    },
+    {
+      "start": 1640.3,
+      "duration": 1.76,
+      "text": "I want to put it on this external drive here."
+    },
+    {
+      "start": 1642.06,
+      "duration": 1.56,
+      "text": "No, we'll happily do that."
+    },
+    {
+      "start": 1644.7,
+      "duration": 3.2,
+      "text": "So one of the benefits to having this supervisor"
+    },
+    {
+      "start": 1647.9,
+      "duration": 3.88,
+      "text": "that manages everything in a nice way is that,"
+    },
+    {
+      "start": 1651.78,
+      "duration": 2.84,
+      "text": "yeah, with a few rearchitectural things,"
+    },
+    {
+      "start": 1654.62,
+      "duration": 2.36,
+      "text": "especially if you can keep the wallet API the same,"
+    },
+    {
+      "start": 1656.98,
+      "duration": 2.32,
+      "text": "which shouldn't be too hard nowadays"
+    },
+    {
+      "start": 1659.3,
+      "duration": 3.72,
+      "text": "with the LLMs we have to basically say,"
+    },
+    {
+      "start": 1663.02,
+      "duration": 3.44,
+      "text": "hey, take this full node and make a wallet-like thing"
+    },
+    {
+      "start": 1666.46,
+      "duration": 1.84,
+      "text": "that basically behaves the same."
+    },
+    {
+      "start": 1670.5,
+      "duration": 3.16,
+      "text": "You can easily at that point just pop out"
+    },
+    {
+      "start": 1673.66,
+      "duration": 2.96,
+      "text": "and instead of the node socket for Cardano,"
+    },
+    {
+      "start": 1676.62,
+      "duration": 3.88,
+      "text": "have a GRPC socket or whatever those nodes basically"
+    },
+    {
+      "start": 1680.5,
+      "duration": 2.64,
+      "text": "are using as the interface to the wallet"
+    },
+    {
+      "start": 1683.14,
+      "duration": 3.6,
+      "text": "and then have the wallet provide a REST API with TLS"
+    },
+    {
+      "start": 1687.7,
+      "duration": 1.44,
+      "text": "that Daedalus can use."
+    },
+    {
+      "start": 1689.14,
+      "duration": 5.0,
+      "text": "So I absolutely could see some of the other nodes"
+    },
+    {
+      "start": 1694.9,
+      "duration": 2.32,
+      "text": "being integrated into Daedalus at some point."
+    },
+    {
+      "start": 1697.22,
+      "duration": 2.4,
+      "text": "And possibly at some point where basically"
+    },
+    {
+      "start": 1699.62,
+      "duration": 2.64,
+      "text": "when you start Daedalus, you choose which back end"
+    },
+    {
+      "start": 1702.26,
+      "duration": 2.84,
+      "text": "you want to use, granted that would be a lot of binaries"
+    },
+    {
+      "start": 1705.1,
+      "duration": 3.36,
+      "text": "to ship with it, but that would be a potential possibility"
+    },
+    {
+      "start": 1708.46,
+      "duration": 1.08,
+      "text": "in the future."
+    },
+    {
+      "start": 1709.54,
+      "duration": 2.64,
+      "text": "Well, we could also just have the binaries"
+    },
+    {
+      "start": 1712.18,
+      "duration": 4.24,
+      "text": "be a downloadable signed option or something like that."
+    },
+    {
+      "start": 1716.42,
+      "duration": 5.0,
+      "text": "We are gonna be in London next month"
+    },
+    {
+      "start": 1722.42,
+      "duration": 2.24,
+      "text": "or the node diversity workshop."
+    },
+    {
+      "start": 1724.66,
+      "duration": 3.92,
+      "text": "And so we'll be talking to a lot of those teams there"
+    },
+    {
+      "start": 1730.82,
+      "duration": 3.04,
+      "text": "about Daedalus among other things."
+    },
+    {
+      "start": 1733.86,
+      "duration": 3.44,
+      "text": "I'll be there as a Daedalus dev,"
+    },
+    {
+      "start": 1737.3,
+      "duration": 2.76,
+      "text": "there as a security council member"
+    },
+    {
+      "start": 1740.06,
+      "duration": 2.8,
+      "text": "and there is a stake pool operator."
+    },
+    {
+      "start": 1742.86,
+      "duration": 3.76,
+      "text": "Cause yeah, there's a number of reasons"
+    },
+    {
+      "start": 1746.62,
+      "duration": 2.32,
+      "text": "to look at node diversity and Daedalus"
+    },
+    {
+      "start": 1748.94,
+      "duration": 1.08,
+      "text": "is definitely one of those."
+    },
+    {
+      "start": 1750.02,
+      "duration": 5.0,
+      "text": "I would love to be able to spin up some Dingo or my own nodes."
+    },
+    {
+      "start": 1757.14,
+      "duration": 2.96,
+      "text": "In fact, I just contributed a whole bunch"
+    },
+    {
+      "start": 1760.1,
+      "duration": 2.28,
+      "text": "of consensus code to Dingo."
+    },
+    {
+      "start": 1762.38,
+      "duration": 4.24,
+      "text": "So now the math in Dingo for consensus"
+    },
+    {
+      "start": 1766.62,
+      "duration": 2.24,
+      "text": "matches exactly the Haskell node."
+    },
+    {
+      "start": 1768.86,
+      "duration": 3.04,
+      "text": "Before that it was just close enough"
+    },
+    {
+      "start": 1771.9,
+      "duration": 2.04,
+      "text": "but now it's exactly matching"
+    },
+    {
+      "start": 1773.94,
+      "duration": 2.24,
+      "text": "and we've got full conformance."
+    },
+    {
+      "start": 1776.18,
+      "duration": 2.36,
+      "text": "So I'm super excited about that."
+    },
+    {
+      "start": 1778.54,
+      "duration": 2.84,
+      "text": "Yeah, I remember when you went down that road on Rust."
+    },
+    {
+      "start": 1782.5,
+      "duration": 3.64,
+      "text": "Yeah, well, I had to reverse engineer all the stuff"
+    },
+    {
+      "start": 1786.14,
+      "duration": 1.08,
+      "text": "when there weren't."
+    },
+    {
+      "start": 1787.22,
+      "duration": 2.64,
+      "text": "Yeah, I committed."
+    },
+    {
+      "start": 1789.86,
+      "duration": 2.44,
+      "text": "I committed, well, when I worked for the CF"
+    },
+    {
+      "start": 1792.3,
+      "duration": 2.76,
+      "text": "for like a couple months and that was the code"
+    },
+    {
+      "start": 1795.06,
+      "duration": 3.0,
+      "text": "I put in there was doing their consensus"
+    },
+    {
+      "start": 1798.06,
+      "duration": 2.04,
+      "text": "to match the Haskell node then."
+    },
+    {
+      "start": 1800.1,
+      "duration": 4.28,
+      "text": "And so I just kind of donated some time to Dingo"
+    },
+    {
+      "start": 1804.38,
+      "duration": 0.84,
+      "text": "put that in there."
+    },
+    {
+      "start": 1808.62,
+      "duration": 3.4,
+      "text": "Yeah, you know, I imagine that something like Daedalus"
+    },
+    {
+      "start": 1812.02,
+      "duration": 3.24,
+      "text": "could become the largest distributor of alternative nodes"
+    },
+    {
+      "start": 1815.26,
+      "duration": 2.2,
+      "text": "amongst the retail side."
+    },
+    {
+      "start": 1817.46,
+      "duration": 2.04,
+      "text": "You know, a lot of people are trying to make a decision"
+    },
+    {
+      "start": 1819.5,
+      "duration": 2.28,
+      "text": "like how do I support the Cardano network"
+    },
+    {
+      "start": 1821.78,
+      "duration": 1.2,
+      "text": "as a retail user?"
+    },
+    {
+      "start": 1822.98,
+      "duration": 2.56,
+      "text": "We said, well, download a full node and run it."
+    },
+    {
+      "start": 1825.54,
+      "duration": 2.72,
+      "text": "Well, the ability to not only download a full node"
+    },
+    {
+      "start": 1828.26,
+      "duration": 4.44,
+      "text": "but then also promote diversity is a really powerful play."
+    },
+    {
+      "start": 1832.7,
+      "duration": 3.32,
+      "text": "And what's nice is if these nodes can talk"
+    },
+    {
+      "start": 1836.02,
+      "duration": 0.92,
+      "text": "to each other properly,"
+    },
+    {
+      "start": 1836.94,
+      "duration": 2.52,
+      "text": "it's independent confirmation of the correctness"
+    },
+    {
+      "start": 1839.46,
+      "duration": 1.84,
+      "text": "of the protocol."
+    },
+    {
+      "start": 1841.3,
+      "duration": 2.08,
+      "text": "You know, in fact, in building independent nodes,"
+    },
+    {
+      "start": 1843.38,
+      "duration": 2.6,
+      "text": "we've discovered a lot of bugbears and warts"
+    },
+    {
+      "start": 1845.98,
+      "duration": 1.84,
+      "text": "and other things in the Haskell node."
+    },
+    {
+      "start": 1847.82,
+      "duration": 2.88,
+      "text": "So, you know, on our side, we're eternally grateful of that."
+    },
+    {
+      "start": 1850.7,
+      "duration": 2.92,
+      "text": "And it's just a, it's one of those flavors"
+    },
+    {
+      "start": 1853.62,
+      "duration": 1.68,
+      "text": "of a truly decentralized network."
+    },
+    {
+      "start": 1855.3,
+      "duration": 4.04,
+      "text": "We're kind of moving in the right direction with it."
+    },
+    {
+      "start": 1859.34,
+      "duration": 1.64,
+      "text": "The other thing that really excites me too"
+    },
+    {
+      "start": 1860.98,
+      "duration": 5.12,
+      "text": "is having a conversation about better user experience"
+    },
+    {
+      "start": 1866.14,
+      "duration": 1.12,
+      "text": "with these types of things."
+    },
+    {
+      "start": 1867.26,
+      "duration": 2.88,
+      "text": "And, you know, how do we actually be principled"
+    },
+    {
+      "start": 1870.14,
+      "duration": 2.44,
+      "text": "but have good UX?"
+    },
+    {
+      "start": 1872.58,
+      "duration": 2.16,
+      "text": "It used to be like a small group of people"
+    },
+    {
+      "start": 1874.74,
+      "duration": 2.12,
+      "text": "just dealt with stuff."
+    },
+    {
+      "start": 1876.86,
+      "duration": 1.48,
+      "text": "But now we're revisiting it and saying,"
+    },
+    {
+      "start": 1878.34,
+      "duration": 2.76,
+      "text": "look guys, in addition to actually running the protocol,"
+    },
+    {
+      "start": 1881.1,
+      "duration": 2.84,
+      "text": "it actually has to be easy to work with it."
+    },
+    {
+      "start": 1883.94,
+      "duration": 2.96,
+      "text": "And I'm glad that that's become a first class citizen as well."
+    },
+    {
+      "start": 1896.1,
+      "duration": 5.0,
+      "text": "So, what's the next 12 months look like?"
+    },
+    {
+      "start": 1901.86,
+      "duration": 3.8,
+      "text": "So, you know, what should people expect for Daedalus 2027?"
+    },
+    {
+      "start": 1907.78,
+      "duration": 2.12,
+      "text": "Yeah, I think we'll definitely see"
+    },
+    {
+      "start": 1911.26,
+      "duration": 2.48,
+      "text": "the data functionality in people's hands."
+    },
+    {
+      "start": 1913.74,
+      "duration": 2.84,
+      "text": "We're gonna get it there sooner rather than later."
+    },
+    {
+      "start": 1916.58,
+      "duration": 3.16,
+      "text": "So we're bringing back Daedalus Flight"
+    },
+    {
+      "start": 1920.7,
+      "duration": 3.84,
+      "text": "and the preview, the pre-prod"
+    },
+    {
+      "start": 1924.54,
+      "duration": 2.68,
+      "text": "and the Daedalus Flight releases will have"
+    },
+    {
+      "start": 1927.22,
+      "duration": 3.44,
+      "text": "that DAP support before the main net"
+    },
+    {
+      "start": 1930.66,
+      "duration": 1.32,
+      "text": "while it actually has it."
+    },
+    {
+      "start": 1931.98,
+      "duration": 5.0,
+      "text": "So we want people to be able to test it ahead of time"
+    },
+    {
+      "start": 1937.26,
+      "duration": 4.48,
+      "text": "before we like officially certify it as perfectly secure."
+    },
+    {
+      "start": 1941.74,
+      "duration": 3.88,
+      "text": "We want, you know, various people on Cardano"
+    },
+    {
+      "start": 1945.62,
+      "duration": 3.6,
+      "text": "that are security researchers to get in there"
+    },
+    {
+      "start": 1949.22,
+      "duration": 4.52,
+      "text": "and hammer on the edges of that sandbox"
+    },
+    {
+      "start": 1953.74,
+      "duration": 3.04,
+      "text": "and make sure that everything is buttoned up and tight."
+    },
+    {
+      "start": 1958.38,
+      "duration": 1.96,
+      "text": "So that's definitely coming."
+    },
+    {
+      "start": 1960.34,
+      "duration": 2.0,
+      "text": "Sam, do you wanna talk about some of the other things"
+    },
+    {
+      "start": 1962.34,
+      "duration": 0.82,
+      "text": "we have coming?"
+    },
+    {
+      "start": 1965.34,
+      "duration": 4.2,
+      "text": "Yep, so we have hardware wallets coming down the pipe."
+    },
+    {
+      "start": 1969.54,
+      "duration": 4.8,
+      "text": "So I have a PR open with Keystone."
+    },
+    {
+      "start": 1974.34,
+      "duration": 2.28,
+      "text": "I've had it open now for almost a month now."
+    },
+    {
+      "start": 1976.62,
+      "duration": 2.0,
+      "text": "I haven't had a review on it yet."
+    },
+    {
+      "start": 1978.62,
+      "duration": 2.76,
+      "text": "But once it's in the firmware,"
+    },
+    {
+      "start": 1981.38,
+      "duration": 2.52,
+      "text": "I have the functionality in Daedalus ready to go"
+    },
+    {
+      "start": 1983.9,
+      "duration": 2.64,
+      "text": "to support Keystone hardware wallet."
+    },
+    {
+      "start": 1986.54,
+      "duration": 3.08,
+      "text": "Ledger Flex should be working now."
+    },
+    {
+      "start": 1989.62,
+      "duration": 3.04,
+      "text": "We haven't officially advertised it yet"
+    },
+    {
+      "start": 1992.66,
+      "duration": 2.8,
+      "text": "because haven't done a whole lot of testing around it."
+    },
+    {
+      "start": 1995.46,
+      "duration": 4.44,
+      "text": "But the latest bump of dependencies that I did"
+    },
+    {
+      "start": 2001.38,
+      "duration": 2.96,
+      "text": "and reworking some of the stuff with how Ledger"
+    },
+    {
+      "start": 2004.34,
+      "duration": 3.4,
+      "text": "used those dependencies in this last release."
+    },
+    {
+      "start": 2007.74,
+      "duration": 3.2,
+      "text": "I stopped getting errors on the Ledger Flex when I tested it."
+    },
+    {
+      "start": 2010.94,
+      "duration": 1.52,
+      "text": "So that's exciting."
+    },
+    {
+      "start": 2012.46,
+      "duration": 2.08,
+      "text": "So we have the Ledger Flex."
+    },
+    {
+      "start": 2014.54,
+      "duration": 2.52,
+      "text": "We have the Keystone hardware wallets coming."
+    },
+    {
+      "start": 2018.26,
+      "duration": 5.0,
+      "text": "Then one of the other big pieces we put in our proposal"
+    },
+    {
+      "start": 2023.42,
+      "duration": 2.16,
+      "text": "was an architectural refresh."
+    },
+    {
+      "start": 2025.58,
+      "duration": 1.56,
+      "text": "Like I said, we already kind of started"
+    },
+    {
+      "start": 2027.14,
+      "duration": 1.4,
+      "text": "going down the road with that"
+    },
+    {
+      "start": 2028.54,
+      "duration": 2.76,
+      "text": "with like having a supervisor that launches it"
+    },
+    {
+      "start": 2031.3,
+      "duration": 3.2,
+      "text": "and will potentially allow alternative nodes"
+    },
+    {
+      "start": 2034.5,
+      "duration": 3.2,
+      "text": "to basically run in Daedalus."
+    },
+    {
+      "start": 2038.54,
+      "duration": 2.52,
+      "text": "But there's some other things we can look at"
+    },
+    {
+      "start": 2041.06,
+      "duration": 1.32,
+      "text": "architecturally."
+    },
+    {
+      "start": 2042.38,
+      "duration": 2.88,
+      "text": "Getting rid of electron would be a good one."
+    },
+    {
+      "start": 2045.26,
+      "duration": 3.4,
+      "text": "Even with LLMs, I really do not like Node.js."
+    },
+    {
+      "start": 2048.66,
+      "duration": 4.92,
+      "text": "So the better we can get things in a state"
+    },
+    {
+      "start": 2053.58,
+      "duration": 2.72,
+      "text": "where we don't have to depend on electron and Node.js,"
+    },
+    {
+      "start": 2056.3,
+      "duration": 3.84,
+      "text": "the more I'm gonna feel about the security of Daedalus."
+    },
+    {
+      "start": 2060.14,
+      "duration": 4.08,
+      "text": "Yeah, I see a question on our space."
+    },
+    {
+      "start": 2064.22,
+      "duration": 3.36,
+      "text": "Somebody's asking about SIP 113 support, Jennicoak."
+    },
+    {
+      "start": 2068.46,
+      "duration": 5.0,
+      "text": "I haven't, you know, I've been paying pretty close attention"
+    },
+    {
+      "start": 2074.54,
+      "duration": 1.0,
+      "text": "to SIP 113."
+    },
+    {
+      "start": 2075.54,
+      "duration": 5.0,
+      "text": "That's the programmable token SIP."
+    },
+    {
+      "start": 2081.22,
+      "duration": 5.08,
+      "text": "So reason sees is the colloquial turn for it."
+    },
+    {
+      "start": 2086.3,
+      "duration": 3.52,
+      "text": "That came about way back in the day,"
+    },
+    {
+      "start": 2089.82,
+      "duration": 2.32,
+      "text": "I think due to the Wyoming stablecoin"
+    },
+    {
+      "start": 2092.14,
+      "duration": 2.64,
+      "text": "was what triggered the development there."
+    },
+    {
+      "start": 2094.78,
+      "duration": 2.72,
+      "text": "We don't have any official roadmap item"
+    },
+    {
+      "start": 2097.5,
+      "duration": 1.04,
+      "text": "for that yet."
+    },
+    {
+      "start": 2100.3,
+      "duration": 1.96,
+      "text": "I think we're kind of waiting till we get,"
+    },
+    {
+      "start": 2103.46,
+      "duration": 3.92,
+      "text": "you know, somebody that's going to actually implement the spec."
+    },
+    {
+      "start": 2107.38,
+      "duration": 4.8,
+      "text": "And I believe the spec from people I've talked to,"
+    },
+    {
+      "start": 2112.18,
+      "duration": 4.52,
+      "text": "it's very, very close and I know they've released it,"
+    },
+    {
+      "start": 2116.7,
+      "duration": 3.36,
+      "text": "but I believe they wanna work on a 1.1 version of it"
+    },
+    {
+      "start": 2120.06,
+      "duration": 3.64,
+      "text": "before people really start implementing it."
+    },
+    {
+      "start": 2123.7,
+      "duration": 3.48,
+      "text": "So we're kind of taking a wait and see"
+    },
+    {
+      "start": 2127.18,
+      "duration": 4.16,
+      "text": "what that one, but it really should not be that big of a deal."
+    },
+    {
+      "start": 2131.34,
+      "duration": 2.28,
+      "text": "SIP 113 really is just,"
+    },
+    {
+      "start": 2135.9,
+      "duration": 2.4,
+      "text": "instead of doing a normal transaction,"
+    },
+    {
+      "start": 2138.3,
+      "duration": 2.88,
+      "text": "you're just doing a smart contract transaction"
+    },
+    {
+      "start": 2141.18,
+      "duration": 2.72,
+      "text": "to send funds around and then you're indexing"
+    },
+    {
+      "start": 2143.9,
+      "duration": 4.8,
+      "text": "a particular contract to display what you control"
+    },
+    {
+      "start": 2148.7,
+      "duration": 1.12,
+      "text": "right there in the wallet,"
+    },
+    {
+      "start": 2149.82,
+      "duration": 5.0,
+      "text": "even though it's actually held in the SIP 113 contract."
+    },
+    {
+      "start": 2155.06,
+      "duration": 3.24,
+      "text": "But yeah, we're aware of it, we're looking at it,"
+    },
+    {
+      "start": 2159.54,
+      "duration": 2.28,
+      "text": "kind of taking a wait and see approach right now"
+    },
+    {
+      "start": 2161.82,
+      "duration": 4.76,
+      "text": "to see what teams actually choose to implement it."
+    },
+    {
+      "start": 2170.7,
+      "duration": 2.84,
+      "text": "Yep, agree 100% on that."
+    },
+    {
+      "start": 2174.7,
+      "duration": 5.2,
+      "text": "I also want to open people up if they want to come talk on stage"
+    },
+    {
+      "start": 2179.9,
+      "duration": 4.16,
+      "text": "and speak with us, please do request speaker."
+    },
+    {
+      "start": 2185.82,
+      "duration": 3.76,
+      "text": "What else did we have in our roadmap here?"
+    },
+    {
+      "start": 2189.58,
+      "duration": 1.08,
+      "text": "Give me one sec."
+    },
+    {
+      "start": 2197.58,
+      "duration": 1.16,
+      "text": "Contracts."
+    },
+    {
+      "start": 2203.14,
+      "duration": 2.84,
+      "text": "The user support portal, SIP 30,"
+    },
+    {
+      "start": 2205.98,
+      "duration": 2.84,
+      "text": "Oh, Laos and Para spreadiness."
+    },
+    {
+      "start": 2208.82,
+      "duration": 4.36,
+      "text": "So we've been following the latest nodes that come out"
+    },
+    {
+      "start": 2213.18,
+      "duration": 3.6,
+      "text": "as they come out, making sure everything works with them."
+    },
+    {
+      "start": 2218.54,
+      "duration": 5.0,
+      "text": "So as soon as 11.3 comes out and has Laos support,"
+    },
+    {
+      "start": 2225.26,
+      "duration": 2.48,
+      "text": "we will be testing with that."
+    },
+    {
+      "start": 2227.74,
+      "duration": 3.24,
+      "text": "At that point, if we have the flight test net builds"
+    },
+    {
+      "start": 2230.98,
+      "duration": 4.16,
+      "text": "working for that, I'm guessing we'll also be able to push"
+    },
+    {
+      "start": 2235.14,
+      "duration": 4.08,
+      "text": "like a Dijkstra node for Daedalus."
+    },
+    {
+      "start": 2239.22,
+      "duration": 3.92,
+      "text": "So you can actually test some of the Dijkstra features"
+    },
+    {
+      "start": 2243.14,
+      "duration": 2.44,
+      "text": "in Daedalus early on."
+    },
+    {
+      "start": 2245.58,
+      "duration": 3.28,
+      "text": "The previous hard fork we had back in May,"
+    },
+    {
+      "start": 2248.86,
+      "duration": 2.76,
+      "text": "we still have the claim to fame of being the first wallet"
+    },
+    {
+      "start": 2251.62,
+      "duration": 1.32,
+      "text": "ready to cross the hard fork."
+    },
+    {
+      "start": 2252.94,
+      "duration": 2.76,
+      "text": "So I'm hoping to do that again this time."
+    },
+    {
+      "start": 2255.7,
+      "duration": 5.0,
+      "text": "So yeah, we don't drag around a whole lot on it."
+    },
+    {
+      "start": 2261.5,
+      "duration": 1.72,
+      "text": "And if there's something in our way,"
+    },
+    {
+      "start": 2263.22,
+      "duration": 1.16,
+      "text": "we tend to just go for it."
+    },
+    {
+      "start": 2264.38,
+      "duration": 3.64,
+      "text": "I mean, Andrew can tell you the number of poll requests"
+    },
+    {
+      "start": 2268.02,
+      "duration": 2.56,
+      "text": "he's submitted to the Cardano Foundations wallet."
+    },
+    {
+      "start": 2270.58,
+      "duration": 0.84,
+      "text": "Same with me."
+    },
+    {
+      "start": 2271.46,
+      "duration": 3.92,
+      "text": "I think Adam Dean has at least one or two submitted as well."
+    },
+    {
+      "start": 2275.38,
+      "duration": 3.56,
+      "text": "So we definitely don't take the wait and see"
+    },
+    {
+      "start": 2278.94,
+      "duration": 2.0,
+      "text": "until this is integrated approach"
+    },
+    {
+      "start": 2280.94,
+      "duration": 2.04,
+      "text": "before we start working on it."
+    },
+    {
+      "start": 2282.98,
+      "duration": 3.76,
+      "text": "So look for lots of new things coming"
+    },
+    {
+      "start": 2286.74,
+      "duration": 2.32,
+      "text": "with the upcoming hard fork."
+    },
+    {
+      "start": 2290.74,
+      "duration": 5.0,
+      "text": "I don't think it makes sense to implement nested transactions"
+    },
+    {
+      "start": 2295.74,
+      "duration": 3.8,
+      "text": "into Daedalus until someone starts building a product"
+    },
+    {
+      "start": 2299.54,
+      "duration": 2.68,
+      "text": "using nested transactions."
+    },
+    {
+      "start": 2302.22,
+      "duration": 2.76,
+      "text": "But that is definitely something that as soon as we see"
+    },
+    {
+      "start": 2304.98,
+      "duration": 1.96,
+      "text": "a viable product that someone's built"
+    },
+    {
+      "start": 2306.94,
+      "duration": 2.04,
+      "text": "that I think will be important to make sure"
+    },
+    {
+      "start": 2308.98,
+      "duration": 2.2,
+      "text": "that Daedalus has support for it."
+    },
+    {
+      "start": 2311.18,
+      "duration": 1.92,
+      "text": "The main thing with nested transactions"
+    },
+    {
+      "start": 2313.1,
+      "duration": 2.84,
+      "text": "is you have to know where to send those partial transactions."
+    },
+    {
+      "start": 2315.94,
+      "duration": 1.52,
+      "text": "You can't just submit them on chain"
+    },
+    {
+      "start": 2317.46,
+      "duration": 2.16,
+      "text": "like a regular transaction."
+    },
+    {
+      "start": 2319.62,
+      "duration": 4.76,
+      "text": "So there's the new functionality coming"
+    },
+    {
+      "start": 2324.38,
+      "duration": 5.0,
+      "text": "which is the reward account transactions"
+    },
+    {
+      "start": 2329.58,
+      "duration": 2.56,
+      "text": "where you can or the direct deposit is what it's called."
+    },
+    {
+      "start": 2332.14,
+      "duration": 3.64,
+      "text": "So you could actually send data directly"
+    },
+    {
+      "start": 2335.78,
+      "duration": 3.2,
+      "text": "into somebody else's stake address."
+    },
+    {
+      "start": 2338.98,
+      "duration": 2.64,
+      "text": "And then they could claim that like reward."
+    },
+    {
+      "start": 2341.62,
+      "duration": 1.92,
+      "text": "So it's, we'll have to make sure"
+    },
+    {
+      "start": 2343.54,
+      "duration": 2.52,
+      "text": "that that's displayed properly in Daedalus."
+    },
+    {
+      "start": 2346.06,
+      "duration": 2.4,
+      "text": "But that's a really cool new functionality."
+    },
+    {
+      "start": 2348.46,
+      "duration": 3.04,
+      "text": "It kind of starts to have us blur the lines"
+    },
+    {
+      "start": 2351.5,
+      "duration": 4.2,
+      "text": "between UTXO world and account-based model."
+    },
+    {
+      "start": 2357.02,
+      "duration": 4.08,
+      "text": "But it'll be interesting to see like what DAPs decide to do"
+    },
+    {
+      "start": 2361.1,
+      "duration": 2.76,
+      "text": "with all these new functionality stuff"
+    },
+    {
+      "start": 2363.86,
+      "duration": 3.26,
+      "text": "that I always built us in this new release."
+    },
+    {
+      "start": 2367.12,
+      "duration": 3.04,
+      "text": "Yeah, the nested transactions really work well"
+    },
+    {
+      "start": 2370.16,
+      "duration": 3.62,
+      "text": "when you have instead of a push you have a pull concept."
+    },
+    {
+      "start": 2373.78,
+      "duration": 3.12,
+      "text": "So somebody sends you a payment request"
+    },
+    {
+      "start": 2376.9,
+      "duration": 1.4,
+      "text": "and then you click the button,"
+    },
+    {
+      "start": 2378.3,
+      "duration": 1.8,
+      "text": "well embedded within that request"
+    },
+    {
+      "start": 2380.18,
+      "duration": 2.48,
+      "text": "has address and destination information."
+    },
+    {
+      "start": 2382.66,
+      "duration": 3.4,
+      "text": "And also you have somebody to complete the transaction."
+    },
+    {
+      "start": 2386.06,
+      "duration": 2.6,
+      "text": "So I've been spending an enormous amount of time"
+    },
+    {
+      "start": 2388.66,
+      "duration": 2.2,
+      "text": "actually building an intense based language."
+    },
+    {
+      "start": 2390.86,
+      "duration": 1.44,
+      "text": "It's called Moriarty."
+    },
+    {
+      "start": 2392.3,
+      "duration": 1.24,
+      "text": "It's funny that everybody's talking"
+    },
+    {
+      "start": 2393.54,
+      "duration": 2.48,
+      "text": "about the free post public and it's like,"
+    },
+    {
+      "start": 2396.02,
+      "duration": 1.2,
+      "text": "okay guys, come on."
+    },
+    {
+      "start": 2398.34,
+      "duration": 1.32,
+      "text": "And I've been thinking a lot"
+    },
+    {
+      "start": 2399.66,
+      "duration": 3.04,
+      "text": "about how these partial transactions work"
+    },
+    {
+      "start": 2402.7,
+      "duration": 3.32,
+      "text": "because everything we do with midnight is cross-chain."
+    },
+    {
+      "start": 2406.02,
+      "duration": 3.28,
+      "text": "So midnight really has three operating modes."
+    },
+    {
+      "start": 2409.34,
+      "duration": 1.56,
+      "text": "VPN of DeFi."
+    },
+    {
+      "start": 2410.9,
+      "duration": 2.64,
+      "text": "So you use midnight to process your transactions"
+    },
+    {
+      "start": 2413.54,
+      "duration": 3.88,
+      "text": "on your behalf with some delegated authority"
+    },
+    {
+      "start": 2417.42,
+      "duration": 1.44,
+      "text": "on other networks."
+    },
+    {
+      "start": 2418.86,
+      "duration": 3.12,
+      "text": "There's private custody and then there's private DeFi."
+    },
+    {
+      "start": 2421.98,
+      "duration": 2.6,
+      "text": "So private DeFi is DeFi on the midnight network"
+    },
+    {
+      "start": 2424.58,
+      "duration": 2.32,
+      "text": "and operating on a ZK basis"
+    },
+    {
+      "start": 2426.9,
+      "duration": 2.12,
+      "text": "and private custody is custody there."
+    },
+    {
+      "start": 2429.02,
+      "duration": 2.56,
+      "text": "Well, in all three of these transaction patterns"
+    },
+    {
+      "start": 2431.58,
+      "duration": 3.92,
+      "text": "you have to express your user intent."
+    },
+    {
+      "start": 2435.5,
+      "duration": 3.12,
+      "text": "Then there's going to be other parties involved"
+    },
+    {
+      "start": 2438.66,
+      "duration": 1.64,
+      "text": "in satisfying that intent."
+    },
+    {
+      "start": 2440.3,
+      "duration": 2.52,
+      "text": "When you look at all the smart contract programming languages"
+    },
+    {
+      "start": 2442.82,
+      "duration": 3.24,
+      "text": "and how we tend to approach smart contract pattern flows,"
+    },
+    {
+      "start": 2446.06,
+      "duration": 3.76,
+      "text": "they're really written from an atomic viewpoint."
+    },
+    {
+      "start": 2449.82,
+      "duration": 2.52,
+      "text": "Okay, so I construct everything"
+    },
+    {
+      "start": 2452.34,
+      "duration": 2.48,
+      "text": "and then I provide a proof that I'm allowed to do the thing"
+    },
+    {
+      "start": 2454.82,
+      "duration": 2.52,
+      "text": "that I'm saying and then I broadcast it"
+    },
+    {
+      "start": 2457.34,
+      "duration": 2.92,
+      "text": "and then the network receives it, it validates it"
+    },
+    {
+      "start": 2460.26,
+      "duration": 1.88,
+      "text": "and as long as it's a valid transaction"
+    },
+    {
+      "start": 2462.14,
+      "duration": 2.04,
+      "text": "and executes that transaction."
+    },
+    {
+      "start": 2464.18,
+      "duration": 1.44,
+      "text": "When you deal with intention,"
+    },
+    {
+      "start": 2465.62,
+      "duration": 2.6,
+      "text": "you have to usually wait for collections"
+    },
+    {
+      "start": 2468.22,
+      "duration": 1.72,
+      "text": "of people to go and do other things"
+    },
+    {
+      "start": 2469.94,
+      "duration": 1.88,
+      "text": "and you won't have a complete transaction"
+    },
+    {
+      "start": 2471.82,
+      "duration": 2.76,
+      "text": "that can be executed, but it has to be kept alive"
+    },
+    {
+      "start": 2474.58,
+      "duration": 2.28,
+      "text": "and broadcasted to many different places"
+    },
+    {
+      "start": 2476.86,
+      "duration": 2.08,
+      "text": "and eventually gets reviewed and signed."
+    },
+    {
+      "start": 2478.94,
+      "duration": 1.6,
+      "text": "Very similar to like multi-sig."
+    },
+    {
+      "start": 2480.54,
+      "duration": 2.28,
+      "text": "That's kind of the very first intention"
+    },
+    {
+      "start": 2482.82,
+      "duration": 2.12,
+      "text": "if you think about it in the cryptocurrency space."
+    },
+    {
+      "start": 2484.94,
+      "duration": 2.8,
+      "text": "So Sam creates a multi-sig account"
+    },
+    {
+      "start": 2487.74,
+      "duration": 3.08,
+      "text": "and the other key, he broadcast after he signs"
+    },
+    {
+      "start": 2490.82,
+      "duration": 1.68,
+      "text": "his intention to spend the funds"
+    },
+    {
+      "start": 2492.5,
+      "duration": 2.8,
+      "text": "but he's not allowed to do that, let's other people do that."
+    },
+    {
+      "start": 2495.3,
+      "duration": 3.48,
+      "text": "You'll notice that Cardano, Bitcoin, Ethereum"
+    },
+    {
+      "start": 2498.78,
+      "duration": 4.36,
+      "text": "has no native PubSub system to relay these types of things."
+    },
+    {
+      "start": 2503.14,
+      "duration": 1.76,
+      "text": "So what does Sam have to do?"
+    },
+    {
+      "start": 2504.9,
+      "duration": 3.96,
+      "text": "To express his intent, off-line, off-channel, off-chain,"
+    },
+    {
+      "start": 2508.86,
+      "duration": 2.4,
+      "text": "he has to go and give that partial transaction"
+    },
+    {
+      "start": 2511.26,
+      "duration": 3.2,
+      "text": "through some sort of mechanism to the other people to sign"
+    },
+    {
+      "start": 2514.46,
+      "duration": 1.52,
+      "text": "and then only after everybody's sign"
+    },
+    {
+      "start": 2515.98,
+      "duration": 3.28,
+      "text": "doesn't get broadcasted and accepted inside the network."
+    },
+    {
+      "start": 2519.26,
+      "duration": 3.44,
+      "text": "So, we've had this concept since the very beginning"
+    },
+    {
+      "start": 2522.7,
+      "duration": 4.24,
+      "text": "of Bitcoin that there are other types of transactions"
+    },
+    {
+      "start": 2526.94,
+      "duration": 1.12,
+      "text": "and there was always an understanding"
+    },
+    {
+      "start": 2528.06,
+      "duration": 2.28,
+      "text": "that some system would exist to do all of that"
+    },
+    {
+      "start": 2530.34,
+      "duration": 3.24,
+      "text": "but we never built a canonical system for all of it."
+    },
+    {
+      "start": 2533.58,
+      "duration": 2.24,
+      "text": "So, Daedalus is kind of downstream"
+    },
+    {
+      "start": 2535.82,
+      "duration": 2.52,
+      "text": "of whatever that system is and once it's in play,"
+    },
+    {
+      "start": 2538.34,
+      "duration": 3.72,
+      "text": "then there are like CIP 30 needs to be some standards"
+    },
+    {
+      "start": 2542.06,
+      "duration": 3.48,
+      "text": "for how to integrate that in and then it's very trivial."
+    },
+    {
+      "start": 2545.54,
+      "duration": 2.44,
+      "text": "Otherwise, the wallets will have to build that"
+    },
+    {
+      "start": 2547.98,
+      "duration": 1.44,
+      "text": "and instead of a standard driving,"
+    },
+    {
+      "start": 2549.42,
+      "duration": 1.76,
+      "text": "a commercial adoption will drive."
+    },
+    {
+      "start": 2551.18,
+      "duration": 3.68,
+      "text": "They're like, well, Daedalus has 70% or 80% of all the users."
+    },
+    {
+      "start": 2554.86,
+      "duration": 2.28,
+      "text": "So whatever they did becomes the canonical standard."
+    },
+    {
+      "start": 2557.14,
+      "duration": 2.96,
+      "text": "We try to backward engineer that but it can break"
+    },
+    {
+      "start": 2560.1,
+      "duration": 3.04,
+      "text": "and there's no agreement on backwards compatibility"
+    },
+    {
+      "start": 2563.14,
+      "duration": 1.2,
+      "text": "and these types of things."
+    },
+    {
+      "start": 2564.34,
+      "duration": 1.52,
+      "text": "That's a bad way of doing things."
+    },
+    {
+      "start": 2565.86,
+      "duration": 2.84,
+      "text": "Kind of like the old days with Internet Explorer 6"
+    },
+    {
+      "start": 2568.7,
+      "duration": 2.88,
+      "text": "where they didn't fully support the CSS standard."
+    },
+    {
+      "start": 2571.58,
+      "duration": 4.04,
+      "text": "So, websites would purposely break their CSS sheets"
+    },
+    {
+      "start": 2575.62,
+      "duration": 2.16,
+      "text": "to comply with Internet Explorer."
+    },
+    {
+      "start": 2577.78,
+      "duration": 1.08,
+      "text": "If they followed the standard,"
+    },
+    {
+      "start": 2578.86,
+      "duration": 2.32,
+      "text": "they wouldn't render correctly on IE6."
+    },
+    {
+      "start": 2584.14,
+      "duration": 2.72,
+      "text": "Yeah, and one of the things that's nice"
+    },
+    {
+      "start": 2586.86,
+      "duration": 2.88,
+      "text": "about that missing piece that needs to be built"
+    },
+    {
+      "start": 2589.74,
+      "duration": 3.24,
+      "text": "is there really isn't a consensus mechanism"
+    },
+    {
+      "start": 2592.98,
+      "duration": 2.76,
+      "text": "or some crazy cryptographic thing"
+    },
+    {
+      "start": 2595.74,
+      "duration": 1.88,
+      "text": "that hasn't been figured out yet."
+    },
+    {
+      "start": 2598.5,
+      "duration": 3.12,
+      "text": "It's really taking a bunch of web two technologies"
+    },
+    {
+      "start": 2601.62,
+      "duration": 3.66,
+      "text": "and then just wiring it up into web three."
+    },
+    {
+      "start": 2606.16,
+      "duration": 4.08,
+      "text": "So in the age of LLMs where people are building stuff super fast,"
+    },
+    {
+      "start": 2610.24,
+      "duration": 3.0,
+      "text": "I mean, as soon as there's a need for something like this,"
+    },
+    {
+      "start": 2613.24,
+      "duration": 1.76,
+      "text": "I think it'll be built pretty quickly."
+    },
+    {
+      "start": 2628.4,
+      "duration": 5.0,
+      "text": "Kind of going on a tangent there, Andrew."
+    },
+    {
+      "start": 2634.24,
+      "duration": 3.8,
+      "text": "But do we want to talk at all about how LLMs"
+    },
+    {
+      "start": 2638.04,
+      "duration": 2.32,
+      "text": "are helping us develop data less better?"
+    },
+    {
+      "start": 2640.36,
+      "duration": 2.24,
+      "text": "Like what kind of tools that we've been using"
+    },
+    {
+      "start": 2642.6,
+      "duration": 1.44,
+      "text": "and building with?"
+    },
+    {
+      "start": 2646.92,
+      "duration": 0.88,
+      "text": "I think so."
+    },
+    {
+      "start": 2647.8,
+      "duration": 2.88,
+      "text": "I think Charles may have a few comments on that"
+    },
+    {
+      "start": 2650.68,
+      "duration": 3.2,
+      "text": "because he's been getting quite back into building too."
+    },
+    {
+      "start": 2658.0,
+      "duration": 2.4,
+      "text": "Yeah, tell us about your setup, Sam,"
+    },
+    {
+      "start": 2660.44,
+      "duration": 2.72,
+      "text": "and what you've been doing."
+    },
+    {
+      "start": 2664.08,
+      "duration": 2.6,
+      "text": "Yeah, my start with you and then we'll hit Charles."
+    },
+    {
+      "start": 2666.68,
+      "duration": 3.72,
+      "text": "My setup's pretty cool right now."
+    },
+    {
+      "start": 2670.4,
+      "duration": 4.24,
+      "text": "I have PareidDB backend,"
+    },
+    {
+      "start": 2674.64,
+      "duration": 1.6,
+      "text": "which is basically PostgreSQL"
+    },
+    {
+      "start": 2676.24,
+      "duration": 3.76,
+      "text": "with some PG vector functions added to it."
+    },
+    {
+      "start": 2681.28,
+      "duration": 5.0,
+      "text": "And then I have an MCP that can index most of the code"
+    },
+    {
+      "start": 2686.52,
+      "duration": 1.04,
+      "text": "that I need to use."
+    },
+    {
+      "start": 2687.56,
+      "duration": 5.0,
+      "text": "So like Rust, TypeScript, Haskell, Elm,"
+    },
+    {
+      "start": 2695.04,
+      "duration": 1.2,
+      "text": "so on and so forth."
+    },
+    {
+      "start": 2696.24,
+      "duration": 3.76,
+      "text": "And it basically uses tree-setter to index all this stuff"
+    },
+    {
+      "start": 2700.0,
+      "duration": 1.08,
+      "text": "into PareidDB."
+    },
+    {
+      "start": 2701.08,
+      "duration": 5.0,
+      "text": "So then when I'm developing in my LLM and whatnot,"
+    },
+    {
+      "start": 2707.16,
+      "duration": 2.64,
+      "text": "and it needs to figure out how to use a library"
+    },
+    {
+      "start": 2709.8,
+      "duration": 2.32,
+      "text": "instead of it having to download that library,"
+    },
+    {
+      "start": 2712.12,
+      "duration": 2.0,
+      "text": "look through all the code to find it,"
+    },
+    {
+      "start": 2714.12,
+      "duration": 0.84,
+      "text": "it basically says,"
+    },
+    {
+      "start": 2714.96,
+      "duration": 2.64,
+      "text": "hey, I want this library at this version indexed,"
+    },
+    {
+      "start": 2717.6,
+      "duration": 3.4,
+      "text": "and then it starts using that to figure out"
+    },
+    {
+      "start": 2721.0,
+      "duration": 2.32,
+      "text": "exactly how it needs to use it,"
+    },
+    {
+      "start": 2723.32,
+      "duration": 2.96,
+      "text": "which massively reduces the amount of tokens"
+    },
+    {
+      "start": 2726.28,
+      "duration": 1.84,
+      "text": "I was burning through."
+    },
+    {
+      "start": 2728.12,
+      "duration": 2.24,
+      "text": "When I first started using LLMs,"
+    },
+    {
+      "start": 2730.36,
+      "duration": 3.52,
+      "text": "I was hitting limits like multiple times a day"
+    },
+    {
+      "start": 2733.88,
+      "duration": 3.08,
+      "text": "and I just have to like stop doing anything,"
+    },
+    {
+      "start": 2736.96,
+      "duration": 3.32,
+      "text": "more find something that didn't involve using the LLM"
+    },
+    {
+      "start": 2740.28,
+      "duration": 3.56,
+      "text": "for a couple hours until my limit unlock happened."
+    },
+    {
+      "start": 2743.84,
+      "duration": 1.68,
+      "text": "And I mean, it was crazy"
+    },
+    {
+      "start": 2745.52,
+      "duration": 1.72,
+      "text": "because you had these six hour windows"
+    },
+    {
+      "start": 2747.24,
+      "duration": 1.96,
+      "text": "where basically you had to use all your tokens"
+    },
+    {
+      "start": 2749.2,
+      "duration": 2.84,
+      "text": "in the six hours till the next six hours."
+    },
+    {
+      "start": 2752.04,
+      "duration": 1.88,
+      "text": "So I mean, I was like setting alarm clocks"
+    },
+    {
+      "start": 2753.92,
+      "duration": 1.4,
+      "text": "to like get up at midnight"
+    },
+    {
+      "start": 2755.32,
+      "duration": 3.84,
+      "text": "to basically get projects continuing to move on."
+    },
+    {
+      "start": 2759.16,
+      "duration": 4.56,
+      "text": "But ever since I set up that Adjentic workflow there,"
+    },
+    {
+      "start": 2763.72,
+      "duration": 2.32,
+      "text": "it's drastically reduced the amount of tokens"
+    },
+    {
+      "start": 2766.04,
+      "duration": 1.68,
+      "text": "that I spend when I'm developing."
+    },
+    {
+      "start": 2768.64,
+      "duration": 1.4,
+      "text": "In addition to that,"
+    },
+    {
+      "start": 2770.04,
+      "duration": 3.56,
+      "text": "I've been trying to get a hybrid approach"
+    },
+    {
+      "start": 2773.6,
+      "duration": 4.56,
+      "text": "of both using the frontier models and using local models."
+    },
+    {
+      "start": 2778.16,
+      "duration": 4.4,
+      "text": "So I have a 3090 and a box down below me here."
+    },
+    {
+      "start": 2782.56,
+      "duration": 4.28,
+      "text": "And I've been, I basically has some rust code there."
+    },
+    {
+      "start": 2786.84,
+      "duration": 5.0,
+      "text": "Some of it using a llama CPP on the backend"
+    },
+    {
+      "start": 2792.36,
+      "duration": 3.44,
+      "text": "and some of it using a custom backend"
+    },
+    {
+      "start": 2795.8,
+      "duration": 1.92,
+      "text": "I've been trying to build"
+    },
+    {
+      "start": 2797.72,
+      "duration": 2.92,
+      "text": "that's kind of similar to like how Strata does things."
+    },
+    {
+      "start": 2800.64,
+      "duration": 2.64,
+      "text": "And the goal there is to be able to use that"
+    },
+    {
+      "start": 2803.28,
+      "duration": 3.0,
+      "text": "having only 24 gigabytes of GPU RAM"
+    },
+    {
+      "start": 2806.28,
+      "duration": 4.64,
+      "text": "to utilize my 128 gig regular RAM"
+    },
+    {
+      "start": 2810.92,
+      "duration": 2.92,
+      "text": "to be able to run some of the local models."
+    },
+    {
+      "start": 2813.84,
+      "duration": 2.64,
+      "text": "And the goal there is to be able to do most of the stuff"
+    },
+    {
+      "start": 2816.48,
+      "duration": 2.28,
+      "text": "on the local models and then use the frontier models"
+    },
+    {
+      "start": 2818.76,
+      "duration": 1.2,
+      "text": "when I need to."
+    },
+    {
+      "start": 2819.96,
+      "duration": 3.36,
+      "text": "And that also allows you the flexibility"
+    },
+    {
+      "start": 2823.32,
+      "duration": 2.72,
+      "text": "if you have a local model running that like say"
+    },
+    {
+      "start": 2826.04,
+      "duration": 2.92,
+      "text": "you do have a major security thing you want to look into"
+    },
+    {
+      "start": 2828.96,
+      "duration": 2.68,
+      "text": "but you don't want to hint to the LLMs basically"
+    },
+    {
+      "start": 2831.64,
+      "duration": 2.8,
+      "text": "about what's happening."
+    },
+    {
+      "start": 2834.44,
+      "duration": 2.52,
+      "text": "You can use that completely with your local model"
+    },
+    {
+      "start": 2836.96,
+      "duration": 2.32,
+      "text": "with a custom harness that basically you control"
+    },
+    {
+      "start": 2839.28,
+      "duration": 1.64,
+      "text": "what goes in, what goes out."
+    },
+    {
+      "start": 2842.2,
+      "duration": 4.28,
+      "text": "And have it basically analyze how to fix that thing,"
+    },
+    {
+      "start": 2846.48,
+      "duration": 3.08,
+      "text": "type thing without giving any hints to the attackers"
+    },
+    {
+      "start": 2849.56,
+      "duration": 3.96,
+      "text": "because we all know LLMs tend to bleed information"
+    },
+    {
+      "start": 2853.52,
+      "duration": 3.4,
+      "text": "that you share with them through the training"
+    },
+    {
+      "start": 2856.92,
+      "duration": 1.88,
+      "text": "to other people that use it."
+    },
+    {
+      "start": 2858.8,
+      "duration": 2.2,
+      "text": "So that's kind of my setup right now,"
+    },
+    {
+      "start": 2861.0,
+      "duration": 5.08,
+      "text": "a little bit of a hybrid, local LLMs running here"
+    },
+    {
+      "start": 2866.08,
+      "duration": 3.48,
+      "text": "with databases that are indexing my code for me."
+    },
+    {
+      "start": 2870.68,
+      "duration": 1.6,
+      "text": "I do have some voice integration."
+    },
+    {
+      "start": 2872.28,
+      "duration": 1.68,
+      "text": "I've also been doing with it with Whisper"
+    },
+    {
+      "start": 2873.96,
+      "duration": 1.44,
+      "text": "but that's not quite done yet."
+    },
+    {
+      "start": 2875.4,
+      "duration": 1.6,
+      "text": "If you want to check any of this stuff out,"
+    },
+    {
+      "start": 2877.0,
+      "duration": 5.0,
+      "text": "it's on my nixedge slash agentics repo on GitHub."
+    },
+    {
+      "start": 2882.88,
+      "duration": 3.36,
+      "text": "Lots of cool fun stuff in there if you want to play with it."
+    },
+    {
+      "start": 2887.64,
+      "duration": 1.76,
+      "text": "Andrew, you want to talk about your setup a bit"
+    },
+    {
+      "start": 2889.4,
+      "duration": 1.6,
+      "text": "and then we'll go to Charles?"
+    },
+    {
+      "start": 2892.56,
+      "duration": 1.56,
+      "text": "Yeah, I'll talk a little bit."
+    },
+    {
+      "start": 2894.12,
+      "duration": 3.24,
+      "text": "Mine's not probably quite that complex."
+    },
+    {
+      "start": 2897.36,
+      "duration": 4.16,
+      "text": "I use mostly Frontier models."
+    },
+    {
+      "start": 2901.52,
+      "duration": 2.12,
+      "text": "I'm on OpenAI."
+    },
+    {
+      "start": 2905.0,
+      "duration": 2.12,
+      "text": "I do use spec kit."
+    },
+    {
+      "start": 2907.12,
+      "duration": 3.56,
+      "text": "So that's kind of a harness,"
+    },
+    {
+      "start": 2910.68,
+      "duration": 2.64,
+      "text": "well spec kit plus OMI-PI."
+    },
+    {
+      "start": 2913.32,
+      "duration": 3.44,
+      "text": "And that allows me to really specify"
+    },
+    {
+      "start": 2916.76,
+      "duration": 4.12,
+      "text": "very tight constraints on exactly what gets built"
+    },
+    {
+      "start": 2920.88,
+      "duration": 4.0,
+      "text": "to make sure that the models don't just run off the rails."
+    },
+    {
+      "start": 2924.88,
+      "duration": 2.64,
+      "text": "The other thing I've been working with lately"
+    },
+    {
+      "start": 2927.52,
+      "duration": 3.24,
+      "text": "is a buddy of mine that I worked with"
+    },
+    {
+      "start": 2930.76,
+      "duration": 2.56,
+      "text": "back at Walmart, Justin Abrams."
+    },
+    {
+      "start": 2933.32,
+      "duration": 4.08,
+      "text": "He created something called the software observatory."
+    },
+    {
+      "start": 2937.4,
+      "duration": 5.0,
+      "text": "And it's a, I think if you just go to software observatory,"
+    },
+    {
+      "start": 2942.44,
+      "duration": 2.64,
+      "text": "yeah, software observatory.com."
+    },
+    {
+      "start": 2945.08,
+      "duration": 3.72,
+      "text": "It's a new approach for thinking about"
+    },
+    {
+      "start": 2948.8,
+      "duration": 4.72,
+      "text": "how can you be confident in software"
+    },
+    {
+      "start": 2953.52,
+      "duration": 2.64,
+      "text": "even if you haven't read every line of it?"
+    },
+    {
+      "start": 2956.16,
+      "duration": 2.52,
+      "text": "So Charles, that might be something you'd be interested"
+    },
+    {
+      "start": 2958.68,
+      "duration": 2.72,
+      "text": "in just looking at and seeing his approach,"
+    },
+    {
+      "start": 2961.4,
+      "duration": 5.0,
+      "text": "but it has this concept of epistemic sensors"
+    },
+    {
+      "start": 2967.2,
+      "duration": 3.12,
+      "text": "and like one sensor doesn't give you full confidence,"
+    },
+    {
+      "start": 2970.32,
+      "duration": 3.0,
+      "text": "but you combine enough sensors together"
+    },
+    {
+      "start": 2973.32,
+      "duration": 1.6,
+      "text": "and that raises your confidence"
+    },
+    {
+      "start": 2974.92,
+      "duration": 2.24,
+      "text": "in the correctness of software."
+    },
+    {
+      "start": 2977.16,
+      "duration": 4.52,
+      "text": "It doesn't go quite as far as like formal proofs and stuff,"
+    },
+    {
+      "start": 2981.68,
+      "duration": 5.0,
+      "text": "but I've just been pointing my MCP server at it"
+    },
+    {
+      "start": 2986.68,
+      "duration": 3.12,
+      "text": "and then adding that as requirements into my specs"
+    },
+    {
+      "start": 2989.8,
+      "duration": 5.0,
+      "text": "to say, hey, I need a certain level of sensor confidence"
+    },
+    {
+      "start": 2995.04,
+      "duration": 3.8,
+      "text": "in order to get good stuff out of the code."
+    },
+    {
+      "start": 2998.84,
+      "duration": 1.96,
+      "text": "So I've been doing that."
+    },
+    {
+      "start": 3002.96,
+      "duration": 2.6,
+      "text": "And then also I have bitten the bullet"
+    },
+    {
+      "start": 3005.56,
+      "duration": 2.52,
+      "text": "and KYC myself with OpenAI,"
+    },
+    {
+      "start": 3008.08,
+      "duration": 3.12,
+      "text": "so I have access to the Daybreak Blue model."
+    },
+    {
+      "start": 3011.2,
+      "duration": 3.48,
+      "text": "Daybreak Blue is the one that actually allows you"
+    },
+    {
+      "start": 3014.68,
+      "duration": 1.96,
+      "text": "to do security work."
+    },
+    {
+      "start": 3016.64,
+      "duration": 5.0,
+      "text": "And so I've been, for all the various teams I work on,"
+    },
+    {
+      "start": 3022.04,
+      "duration": 3.16,
+      "text": "I've been the one that has bitten the bullet,"
+    },
+    {
+      "start": 3025.2,
+      "duration": 3.56,
+      "text": "given them my information and am hammering"
+    },
+    {
+      "start": 3028.76,
+      "duration": 2.96,
+      "text": "every repository that I can think of"
+    },
+    {
+      "start": 3031.72,
+      "duration": 3.6,
+      "text": "with Daybreak Blue, making sure that we're as secure"
+    },
+    {
+      "start": 3035.32,
+      "duration": 2.44,
+      "text": "as we can be on Cardano."
+    },
+    {
+      "start": 3037.76,
+      "duration": 2.76,
+      "text": "So that includes the data list stuff"
+    },
+    {
+      "start": 3040.52,
+      "duration": 2.8,
+      "text": "and anything else I'm working on."
+    },
+    {
+      "start": 3043.32,
+      "duration": 1.68,
+      "text": "As far as side projects go,"
+    },
+    {
+      "start": 3045.0,
+      "duration": 3.84,
+      "text": "I've been spinning up a little Kes Agent side project"
+    },
+    {
+      "start": 3048.84,
+      "duration": 3.0,
+      "text": "working with a Raspberry Pi Pico 2 device."
+    },
+    {
+      "start": 3052.8,
+      "duration": 2.84,
+      "text": "Maybe we'll get a Kes Agent,"
+    },
+    {
+      "start": 3055.64,
+      "duration": 2.52,
+      "text": "you can just plug into a USB port."
+    },
+    {
+      "start": 3058.16,
+      "duration": 2.4,
+      "text": "So that's something I've just been playing with."
+    },
+    {
+      "start": 3062.04,
+      "duration": 2.48,
+      "text": "Charles, tell us about your setup."
+    },
+    {
+      "start": 3064.52,
+      "duration": 2.16,
+      "text": "Well, you know, it's interesting"
+    },
+    {
+      "start": 3066.68,
+      "duration": 2.52,
+      "text": "because everything that's old is new again,"
+    },
+    {
+      "start": 3069.2,
+      "duration": 1.96,
+      "text": "and we had all these amazing tools"
+    },
+    {
+      "start": 3071.16,
+      "duration": 2.28,
+      "text": "that we would use in the formal methods world,"
+    },
+    {
+      "start": 3073.44,
+      "duration": 2.4,
+      "text": "which nobody knew how to use"
+    },
+    {
+      "start": 3075.84,
+      "duration": 2.08,
+      "text": "and didn't care to use or weird people"
+    },
+    {
+      "start": 3077.92,
+      "duration": 2.4,
+      "text": "that like Haskell and functional programming"
+    },
+    {
+      "start": 3080.32,
+      "duration": 2.36,
+      "text": "would have first-handed access to,"
+    },
+    {
+      "start": 3082.68,
+      "duration": 2.24,
+      "text": "but even when we used them, we didn't fully use them."
+    },
+    {
+      "start": 3084.92,
+      "duration": 1.76,
+      "text": "You know, we say, oh, yeah, formal methods,"
+    },
+    {
+      "start": 3086.68,
+      "duration": 1.28,
+      "text": "except for the times we don't."
+    },
+    {
+      "start": 3087.96,
+      "duration": 1.68,
+      "text": "It's like, do you have a bizimulation proof?"
+    },
+    {
+      "start": 3089.64,
+      "duration": 1.68,
+      "text": "No, I was like, okay, well,"
+    },
+    {
+      "start": 3091.32,
+      "duration": 3.2,
+      "text": "tell us what does formal methods mean to you, sir?"
+    },
+    {
+      "start": 3094.52,
+      "duration": 5.0,
+      "text": "So I tend to look at it in terms of three stages."
+    },
+    {
+      "start": 3100.24,
+      "duration": 3.56,
+      "text": "You have IMO, a factory, and then SSS."
+    },
+    {
+      "start": 3103.8,
+      "duration": 1.64,
+      "text": "And so IMO is your intention,"
+    },
+    {
+      "start": 3105.44,
+      "duration": 1.32,
+      "text": "what do you want to do?"
+    },
+    {
+      "start": 3106.76,
+      "duration": 3.0,
+      "text": "So AI is only as good as a specification that exists there."
+    },
+    {
+      "start": 3109.76,
+      "duration": 2.12,
+      "text": "And you can write a pro-space specification,"
+    },
+    {
+      "start": 3111.88,
+      "duration": 0.88,
+      "text": "that's for humans,"
+    },
+    {
+      "start": 3112.76,
+      "duration": 2.72,
+      "text": "or you can write an AI-based specification"
+    },
+    {
+      "start": 3115.48,
+      "duration": 2.56,
+      "text": "like open spec and ears."
+    },
+    {
+      "start": 3118.04,
+      "duration": 3.76,
+      "text": "Those help you really drill down to what is the intention."
+    },
+    {
+      "start": 3121.8,
+      "duration": 1.8,
+      "text": "Then once you have an intention,"
+    },
+    {
+      "start": 3123.6,
+      "duration": 2.8,
+      "text": "you can build a model to understand that intention."
+    },
+    {
+      "start": 3126.4,
+      "duration": 1.24,
+      "text": "So that's called model checking."
+    },
+    {
+      "start": 3127.64,
+      "duration": 3.92,
+      "text": "And typically, we do that with a TLA-based dialect,"
+    },
+    {
+      "start": 3131.56,
+      "duration": 0.84,
+      "text": "especially when you talk"
+    },
+    {
+      "start": 3132.4,
+      "duration": 1.52,
+      "text": "about distributed systems programming."
+    },
+    {
+      "start": 3133.92,
+      "duration": 1.84,
+      "text": "And there's a really cool language"
+    },
+    {
+      "start": 3135.76,
+      "duration": 3.76,
+      "text": "that is AI native called QUINT, Q-U-I-N-T."
+    },
+    {
+      "start": 3139.52,
+      "duration": 2.16,
+      "text": "And they have the QUINT LLM kit"
+    },
+    {
+      "start": 3141.68,
+      "duration": 1.04,
+      "text": "that you can just attach"
+    },
+    {
+      "start": 3142.72,
+      "duration": 2.52,
+      "text": "and it automatically builds a model."
+    },
+    {
+      "start": 3145.24,
+      "duration": 2.32,
+      "text": "And through all of the TLA tooling,"
+    },
+    {
+      "start": 3147.56,
+      "duration": 2.2,
+      "text": "you're actually able to see"
+    },
+    {
+      "start": 3149.76,
+      "duration": 3.6,
+      "text": "if there's a problem in the intention."
+    },
+    {
+      "start": 3153.36,
+      "duration": 1.96,
+      "text": "And then the Oracle is the O."
+    },
+    {
+      "start": 3155.32,
+      "duration": 4.92,
+      "text": "And the Oracle is where you build a formal copy"
+    },
+    {
+      "start": 3160.24,
+      "duration": 1.6,
+      "text": "of what your intention is."
+    },
+    {
+      "start": 3161.84,
+      "duration": 1.36,
+      "text": "So you typically write that"
+    },
+    {
+      "start": 3163.2,
+      "duration": 2.68,
+      "text": "in a dependently typed language like Lean."
+    },
+    {
+      "start": 3165.88,
+      "duration": 3.32,
+      "text": "And you can do that rather quickly with AI-assisted tooling,"
+    },
+    {
+      "start": 3169.2,
+      "duration": 3.48,
+      "text": "and then that acts as a specification Oracle."
+    },
+    {
+      "start": 3172.68,
+      "duration": 2.48,
+      "text": "So it creates golden vectors for you."
+    },
+    {
+      "start": 3175.16,
+      "duration": 1.92,
+      "text": "So you don't put that into production."
+    },
+    {
+      "start": 3177.08,
+      "duration": 1.76,
+      "text": "You use that as a reference point,"
+    },
+    {
+      "start": 3178.84,
+      "duration": 1.0,
+      "text": "is the software,"
+    },
+    {
+      "start": 3179.84,
+      "duration": 2.8,
+      "text": "what should the software behave for any given input?"
+    },
+    {
+      "start": 3182.64,
+      "duration": 1.44,
+      "text": "That's why it's an Oracle,"
+    },
+    {
+      "start": 3184.08,
+      "duration": 2.24,
+      "text": "an executable specification Oracle."
+    },
+    {
+      "start": 3186.32,
+      "duration": 2.44,
+      "text": "Okay, then on the software factory side,"
+    },
+    {
+      "start": 3188.76,
+      "duration": 2.04,
+      "text": "that's actually how you write the software."
+    },
+    {
+      "start": 3190.8,
+      "duration": 2.68,
+      "text": "And we actually have a massive project,"
+    },
+    {
+      "start": 3193.48,
+      "duration": 2.16,
+      "text": "an input output that we're putting together"
+    },
+    {
+      "start": 3195.64,
+      "duration": 3.12,
+      "text": "to use both on and off-prem models,"
+    },
+    {
+      "start": 3198.76,
+      "duration": 2.56,
+      "text": "where we have our own super computer we're constructing,"
+    },
+    {
+      "start": 3201.32,
+      "duration": 3.68,
+      "text": "and we're gonna use it to run cybersecurity models"
+    },
+    {
+      "start": 3205.0,
+      "duration": 2.24,
+      "text": "and some local software models."
+    },
+    {
+      "start": 3207.24,
+      "duration": 3.12,
+      "text": "And we blend it with the OpenAI"
+    },
+    {
+      "start": 3210.36,
+      "duration": 3.12,
+      "text": "and the anthropic and other frontier providers"
+    },
+    {
+      "start": 3213.48,
+      "duration": 2.44,
+      "text": "like GRC and Muse, for example."
+    },
+    {
+      "start": 3215.92,
+      "duration": 3.48,
+      "text": "And basically how that blending works,"
+    },
+    {
+      "start": 3219.4,
+      "duration": 1.24,
+      "text": "how the factory works,"
+    },
+    {
+      "start": 3220.68,
+      "duration": 1.48,
+      "text": "all these things,"
+    },
+    {
+      "start": 3222.16,
+      "duration": 3.88,
+      "text": "that's kind of the secret sauce that we're converging to."
+    },
+    {
+      "start": 3226.04,
+      "duration": 2.28,
+      "text": "And we have a project that we're gonna run through here,"
+    },
+    {
+      "start": 3228.32,
+      "duration": 2.64,
+      "text": "and we're gonna announce it very shortly"
+    },
+    {
+      "start": 3230.96,
+      "duration": 2.24,
+      "text": "that we think we can bring it in the market months"
+    },
+    {
+      "start": 3233.2,
+      "duration": 2.68,
+      "text": "instead of years, it's a very large project,"
+    },
+    {
+      "start": 3235.88,
+      "duration": 3.76,
+      "text": "but it's a good indicator that the factory's working correctly."
+    },
+    {
+      "start": 3239.64,
+      "duration": 2.96,
+      "text": "And then you have Last Step, which is SSS."
+    },
+    {
+      "start": 3242.6,
+      "duration": 3.56,
+      "text": "And that's how do you scale, secure, and ship?"
+    },
+    {
+      "start": 3246.16,
+      "duration": 3.56,
+      "text": "So you're always asking at what level is this software"
+    },
+    {
+      "start": 3249.72,
+      "duration": 3.6,
+      "text": "going to run and who's it running for?"
+    },
+    {
+      "start": 3253.32,
+      "duration": 2.48,
+      "text": "And that's your scale component."
+    },
+    {
+      "start": 3255.8,
+      "duration": 2.8,
+      "text": "And then secure is what is the threat model"
+    },
+    {
+      "start": 3258.6,
+      "duration": 2.04,
+      "text": "that the software lives within?"
+    },
+    {
+      "start": 3260.64,
+      "duration": 3.16,
+      "text": "And how do you get to the assurance of correctness"
+    },
+    {
+      "start": 3263.8,
+      "duration": 1.76,
+      "text": "that you're looking for?"
+    },
+    {
+      "start": 3265.56,
+      "duration": 1.76,
+      "text": "So the blending of lean,"
+    },
+    {
+      "start": 3267.32,
+      "duration": 2.68,
+      "text": "quint and cybersecurity models,"
+    },
+    {
+      "start": 3270.0,
+      "duration": 2.28,
+      "text": "to use your terminology about epistemic sensors,"
+    },
+    {
+      "start": 3272.28,
+      "duration": 3.32,
+      "text": "it gives you a really, really, really good concept"
+    },
+    {
+      "start": 3275.6,
+      "duration": 2.64,
+      "text": "of whether this software is good or not,"
+    },
+    {
+      "start": 3278.24,
+      "duration": 1.92,
+      "text": "but architecture really helps you too."
+    },
+    {
+      "start": 3280.16,
+      "duration": 2.24,
+      "text": "And everything that's old is new again."
+    },
+    {
+      "start": 3282.4,
+      "duration": 1.6,
+      "text": "You apply domain-driven design"
+    },
+    {
+      "start": 3284.0,
+      "duration": 2.72,
+      "text": "and service-oriented architectures."
+    },
+    {
+      "start": 3286.72,
+      "duration": 5.0,
+      "text": "It's really easy to break your software down into modules"
+    },
+    {
+      "start": 3291.84,
+      "duration": 1.92,
+      "text": "where you can then create a priority queue"
+    },
+    {
+      "start": 3293.76,
+      "duration": 1.48,
+      "text": "and say which one of these modules"
+    },
+    {
+      "start": 3295.24,
+      "duration": 1.96,
+      "text": "has to be externally audited"
+    },
+    {
+      "start": 3297.2,
+      "duration": 2.88,
+      "text": "and which ones can we exist with just the software evidence"
+    },
+    {
+      "start": 3300.08,
+      "duration": 2.4,
+      "text": "of correctness that we have."
+    },
+    {
+      "start": 3303.68,
+      "duration": 3.32,
+      "text": "And if you do that right, generally speaking, you're okay."
+    },
+    {
+      "start": 3307.0,
+      "duration": 2.44,
+      "text": "Now you also have look at the meta,"
+    },
+    {
+      "start": 3309.44,
+      "duration": 2.28,
+      "text": "which is a software supply chain."
+    },
+    {
+      "start": 3311.72,
+      "duration": 1.8,
+      "text": "So one of the problems that Daedalus has"
+    },
+    {
+      "start": 3313.52,
+      "duration": 2.88,
+      "text": "is Sam was alluding to a little earlier,"
+    },
+    {
+      "start": 3316.4,
+      "duration": 2.48,
+      "text": "it's relying on the node software supply chain"
+    },
+    {
+      "start": 3318.88,
+      "duration": 1.68,
+      "text": "and the electron software supply chain,"
+    },
+    {
+      "start": 3320.56,
+      "duration": 3.0,
+      "text": "which is notoriously problematic."
+    },
+    {
+      "start": 3323.56,
+      "duration": 2.04,
+      "text": "We were running it all the time,"
+    },
+    {
+      "start": 3325.6,
+      "duration": 2.8,
+      "text": "patching stuff, because CVs would be discovered"
+    },
+    {
+      "start": 3328.4,
+      "duration": 1.88,
+      "text": "while they're growing exponentially."
+    },
+    {
+      "start": 3330.28,
+      "duration": 3.2,
+      "text": "So that's a huge problem with any of these things."
+    },
+    {
+      "start": 3333.48,
+      "duration": 2.12,
+      "text": "And so so many cases, what you do is you say,"
+    },
+    {
+      "start": 3335.6,
+      "duration": 4.12,
+      "text": "okay, how do I bring more of my supply chain"
+    },
+    {
+      "start": 3339.72,
+      "duration": 3.92,
+      "text": "and how do I bring more of my dependencies in-house?"
+    },
+    {
+      "start": 3343.64,
+      "duration": 3.44,
+      "text": "So I'm less reliant on external stuff"
+    },
+    {
+      "start": 3347.08,
+      "duration": 4.0,
+      "text": "and thus I can harden the software accordingly."
+    },
+    {
+      "start": 3351.08,
+      "duration": 2.76,
+      "text": "And also how do you build a verified core?"
+    },
+    {
+      "start": 3353.84,
+      "duration": 1.56,
+      "text": "So stuff like the crypto vault"
+    },
+    {
+      "start": 3355.4,
+      "duration": 1.04,
+      "text": "and these other things,"
+    },
+    {
+      "start": 3356.44,
+      "duration": 2.24,
+      "text": "that's the highest priority in the audit queue"
+    },
+    {
+      "start": 3358.68,
+      "duration": 1.4,
+      "text": "versus other stuff."
+    },
+    {
+      "start": 3360.08,
+      "duration": 3.24,
+      "text": "Because the reality is that the limiting factor"
+    },
+    {
+      "start": 3363.32,
+      "duration": 2.72,
+      "text": "is no longer writing the code."
+    },
+    {
+      "start": 3366.04,
+      "duration": 2.44,
+      "text": "You can write the code really quickly,"
+    },
+    {
+      "start": 3368.48,
+      "duration": 1.56,
+      "text": "especially with the new tools."
+    },
+    {
+      "start": 3370.04,
+      "duration": 2.92,
+      "text": "The limiting factor is now the review of the code,"
+    },
+    {
+      "start": 3372.96,
+      "duration": 2.0,
+      "text": "the understanding of the code,"
+    },
+    {
+      "start": 3374.96,
+      "duration": 3.28,
+      "text": "the level of scrutiny that the code has."
+    },
+    {
+      "start": 3378.24,
+      "duration": 5.04,
+      "text": "Now this also undoes one of the longest held"
+    },
+    {
+      "start": 3383.28,
+      "duration": 2.64,
+      "text": "startup assumptions that we have."
+    },
+    {
+      "start": 3385.92,
+      "duration": 3.28,
+      "text": "So there's a blog post or an article"
+    },
+    {
+      "start": 3389.2,
+      "duration": 1.84,
+      "text": "or there's something that one of the co-founders"
+    },
+    {
+      "start": 3391.04,
+      "duration": 2.76,
+      "text": "of Netscape wrote in the early 2000s."
+    },
+    {
+      "start": 3393.8,
+      "duration": 2.92,
+      "text": "And it became gospel in Silicon Valley."
+    },
+    {
+      "start": 3396.72,
+      "duration": 3.8,
+      "text": "They were doing a post mortem on why did Netscape fail?"
+    },
+    {
+      "start": 3400.52,
+      "duration": 2.08,
+      "text": "And one of the things that they blamed the failure on"
+    },
+    {
+      "start": 3402.6,
+      "duration": 2.28,
+      "text": "was that they spent four years rewriting their software"
+    },
+    {
+      "start": 3404.88,
+      "duration": 1.72,
+      "text": "to make it perfect."
+    },
+    {
+      "start": 3406.6,
+      "duration": 2.72,
+      "text": "And they said, look, it's better just keep building"
+    },
+    {
+      "start": 3409.32,
+      "duration": 3.08,
+      "text": "on bad code than try to rewrite to perfect code"
+    },
+    {
+      "start": 3412.4,
+      "duration": 3.04,
+      "text": "because the slowdown that you get from rewriting the code"
+    },
+    {
+      "start": 3415.44,
+      "duration": 2.68,
+      "text": "results in your time to market being so high"
+    },
+    {
+      "start": 3418.12,
+      "duration": 1.92,
+      "text": "that can't really get anywhere."
+    },
+    {
+      "start": 3420.04,
+      "duration": 2.2,
+      "text": "But I can't help but think about Cardano's own history."
+    },
+    {
+      "start": 3422.24,
+      "duration": 3.08,
+      "text": "We had the Byron reboot and a lot of that history there."
+    },
+    {
+      "start": 3425.32,
+      "duration": 2.72,
+      "text": "And we spent years and years and years rewriting the node"
+    },
+    {
+      "start": 3428.04,
+      "duration": 1.56,
+      "text": "multiple times."
+    },
+    {
+      "start": 3429.6,
+      "duration": 4.24,
+      "text": "And maybe in hindsight, had we followed that advice,"
+    },
+    {
+      "start": 3433.84,
+      "duration": 2.2,
+      "text": "we'd be in a different spot in terms of the market."
+    },
+    {
+      "start": 3436.04,
+      "duration": 1.28,
+      "text": "Maybe it was the right device."
+    },
+    {
+      "start": 3437.32,
+      "duration": 2.4,
+      "text": "Well, it's not really a matter anymore"
+    },
+    {
+      "start": 3439.72,
+      "duration": 3.32,
+      "text": "because what if you could rewrite an entire node in six weeks"
+    },
+    {
+      "start": 3443.04,
+      "duration": 2.16,
+      "text": "or 12 weeks using the AI?"
+    },
+    {
+      "start": 3445.2,
+      "duration": 2.72,
+      "text": "So limiting factor isn't your ability to rewrite the code"
+    },
+    {
+      "start": 3447.92,
+      "duration": 3.72,
+      "text": "or pivot technology stacks into more idealized,"
+    },
+    {
+      "start": 3451.64,
+      "duration": 1.56,
+      "text": "optimized technology."
+    },
+    {
+      "start": 3453.2,
+      "duration": 3.2,
+      "text": "It's now how long does the code take to review?"
+    },
+    {
+      "start": 3456.4,
+      "duration": 2.2,
+      "text": "And how long does it take for you to get a high enough"
+    },
+    {
+      "start": 3458.6,
+      "duration": 3.12,
+      "text": "assurance that the code is sufficiently secure"
+    },
+    {
+      "start": 3461.72,
+      "duration": 2.48,
+      "text": "for the people using it?"
+    },
+    {
+      "start": 3464.2,
+      "duration": 2.8,
+      "text": "It's a very, very different question."
+    },
+    {
+      "start": 3467.0,
+      "duration": 3.44,
+      "text": "And there's a large marketplace forming of recursively self-improving"
+    },
+    {
+      "start": 3470.44,
+      "duration": 4.48,
+      "text": "tools to facilitate that."
+    },
+    {
+      "start": 3474.96,
+      "duration": 3.04,
+      "text": "Now, here's the other thing that's really cool."
+    },
+    {
+      "start": 3478.0,
+      "duration": 3.56,
+      "text": "Notice I didn't say anything about Rust or Go or Haskell"
+    },
+    {
+      "start": 3481.56,
+      "duration": 1.96,
+      "text": "or other fruity languages."
+    },
+    {
+      "start": 3483.52,
+      "duration": 4.72,
+      "text": "No, because developer understandability of the language used"
+    },
+    {
+      "start": 3488.24,
+      "duration": 2.68,
+      "text": "to build the thing is no longer relevant."
+    },
+    {
+      "start": 3490.92,
+      "duration": 2.52,
+      "text": "Used to be a question of, well, how many developers"
+    },
+    {
+      "start": 3493.44,
+      "duration": 1.0,
+      "text": "are in this language?"
+    },
+    {
+      "start": 3494.44,
+      "duration": 3.08,
+      "text": "TypeScript is number one and Haskell's really far down."
+    },
+    {
+      "start": 3497.52,
+      "duration": 2.4,
+      "text": "Well, is the developer writing the code anymore?"
+    },
+    {
+      "start": 3499.92,
+      "duration": 3.76,
+      "text": "No, the developers back at the IMO stage"
+    },
+    {
+      "start": 3503.68,
+      "duration": 2.16,
+      "text": "where they're writing their intention down"
+    },
+    {
+      "start": 3505.84,
+      "duration": 1.24,
+      "text": "in an unambiguous way."
+    },
+    {
+      "start": 3507.08,
+      "duration": 3.4,
+      "text": "And the developers also on the other side at the SSS stage"
+    },
+    {
+      "start": 3510.48,
+      "duration": 2.6,
+      "text": "where they're dealing with the customer"
+    },
+    {
+      "start": 3513.08,
+      "duration": 2.72,
+      "text": "and they're trying to understand what their requirements are."
+    },
+    {
+      "start": 3515.8,
+      "duration": 2.32,
+      "text": "Everything else is a completely automated process."
+    },
+    {
+      "start": 3518.12,
+      "duration": 2.36,
+      "text": "So does it matter if there's just a single developer"
+    },
+    {
+      "start": 3520.48,
+      "duration": 2.64,
+      "text": "or a million developers for that language?"
+    },
+    {
+      "start": 3523.12,
+      "duration": 3.76,
+      "text": "So what's happening is we're starting to see highly"
+    },
+    {
+      "start": 3526.88,
+      "duration": 4.04,
+      "text": "specialized languages, which would be a nightmare and miserable"
+    },
+    {
+      "start": 3530.92,
+      "duration": 3.84,
+      "text": "for human beings to use that are perfect for AI."
+    },
+    {
+      "start": 3534.76,
+      "duration": 3.24,
+      "text": "So Bend is an example of that, Bend Lang,"
+    },
+    {
+      "start": 3538.0,
+      "duration": 1.28,
+      "text": "that just came out recently."
+    },
+    {
+      "start": 3539.28,
+      "duration": 1.64,
+      "text": "And then another is Aion."
+    },
+    {
+      "start": 3540.92,
+      "duration": 1.8,
+      "text": "But actually, there was a wonderful interview"
+    },
+    {
+      "start": 3542.72,
+      "duration": 2.6,
+      "text": "that I highly recommend people watch"
+    },
+    {
+      "start": 3545.32,
+      "duration": 2.8,
+      "text": "from the founder of Ruby on Rails, DHH,"
+    },
+    {
+      "start": 3548.12,
+      "duration": 3.16,
+      "text": "and also the creator of the Omaki operating system"
+    },
+    {
+      "start": 3551.28,
+      "duration": 3.0,
+      "text": "where he was talking about writing Rust code."
+    },
+    {
+      "start": 3554.28,
+      "duration": 3.44,
+      "text": "And he said, look, Rust is the worst programming language"
+    },
+    {
+      "start": 3557.72,
+      "duration": 2.56,
+      "text": "ever designed for humans."
+    },
+    {
+      "start": 3560.28,
+      "duration": 0.84,
+      "text": "It's horrible."
+    },
+    {
+      "start": 3561.12,
+      "duration": 2.12,
+      "text": "It's a nightmare to write code in."
+    },
+    {
+      "start": 3563.24,
+      "duration": 1.6,
+      "text": "And if I had to write it by hand,"
+    },
+    {
+      "start": 3564.84,
+      "duration": 2.8,
+      "text": "I would rather swim naked through a pool of razor blades"
+    },
+    {
+      "start": 3567.64,
+      "duration": 3.0,
+      "text": "and then go for a lemon juice pass."
+    },
+    {
+      "start": 3570.64,
+      "duration": 2.04,
+      "text": "But if the AI is writing the Rust code,"
+    },
+    {
+      "start": 3572.68,
+      "duration": 3.04,
+      "text": "it's the best language ever because it's really fast,"
+    },
+    {
+      "start": 3575.72,
+      "duration": 2.68,
+      "text": "it's super portable, it's memory efficient."
+    },
+    {
+      "start": 3578.4,
+      "duration": 1.2,
+      "text": "And also most importantly,"
+    },
+    {
+      "start": 3579.6,
+      "duration": 2.64,
+      "text": "it's actually writing fairly secure code."
+    },
+    {
+      "start": 3582.24,
+      "duration": 4.0,
+      "text": "Okay, so Bad Language for Humans, Great Language for AI."
+    },
+    {
+      "start": 3586.24,
+      "duration": 2.68,
+      "text": "Well, nothing, none of the current programming languages"
+    },
+    {
+      "start": 3588.92,
+      "duration": 3.4,
+      "text": "that we have are designed for machines."
+    },
+    {
+      "start": 3592.32,
+      "duration": 1.96,
+      "text": "They're all designed for humans."
+    },
+    {
+      "start": 3594.28,
+      "duration": 4.76,
+      "text": "So we're gonna have a huge wave of exotic new languages"
+    },
+    {
+      "start": 3599.04,
+      "duration": 2.88,
+      "text": "in the next 24 to 36 months that are purpose built"
+    },
+    {
+      "start": 3601.92,
+      "duration": 2.48,
+      "text": "for the usage of AI."
+    },
+    {
+      "start": 3604.4,
+      "duration": 3.36,
+      "text": "And you'll notice that they take some of the most esoteric"
+    },
+    {
+      "start": 3607.76,
+      "duration": 2.36,
+      "text": "and complex computer science topics"
+    },
+    {
+      "start": 3610.12,
+      "duration": 2.2,
+      "text": "that typically only PhDs would use,"
+    },
+    {
+      "start": 3612.32,
+      "duration": 2.84,
+      "text": "and they're integrating and making them first class citizens"
+    },
+    {
+      "start": 3615.16,
+      "duration": 1.44,
+      "text": "into the programs."
+    },
+    {
+      "start": 3616.6,
+      "duration": 3.96,
+      "text": "Because they're basically built for machine verification"
+    },
+    {
+      "start": 3620.56,
+      "duration": 3.08,
+      "text": "inside the system as opposed to human verification."
+    },
+    {
+      "start": 3623.64,
+      "duration": 2.68,
+      "text": "And we kind of live now at the spec level."
+    },
+    {
+      "start": 3626.32,
+      "duration": 2.72,
+      "text": "So, it's a very exciting time."
+    },
+    {
+      "start": 3629.04,
+      "duration": 2.04,
+      "text": "Productivity's gone through the roof."
+    },
+    {
+      "start": 3631.08,
+      "duration": 2.4,
+      "text": "Well, speaking to you, you have about 100 agents running"
+    },
+    {
+      "start": 3633.48,
+      "duration": 2.6,
+      "text": "and Sam's got agents probably running right now."
+    },
+    {
+      "start": 3636.08,
+      "duration": 1.92,
+      "text": "And Andrew, I imagine you have some agents running"
+    },
+    {
+      "start": 3638.0,
+      "duration": 1.68,
+      "text": "and a lot of people listening probably do."
+    },
+    {
+      "start": 3639.68,
+      "duration": 3.76,
+      "text": "It's like, you actually feel guilty if you don't arm agents."
+    },
+    {
+      "start": 3643.44,
+      "duration": 2.36,
+      "text": "You just have this weird AI anxiety"
+    },
+    {
+      "start": 3645.8,
+      "duration": 3.44,
+      "text": "where if you're not actively doing something with an agent,"
+    },
+    {
+      "start": 3649.24,
+      "duration": 1.44,
+      "text": "you're doing something wrong."
+    },
+    {
+      "start": 3650.68,
+      "duration": 1.72,
+      "text": "You're like, I could be more productive."
+    },
+    {
+      "start": 3652.4,
+      "duration": 2.12,
+      "text": "It's like, holy God, what am I doing?"
+    },
+    {
+      "start": 3654.52,
+      "duration": 2.52,
+      "text": "You know, the other thing too is the ability"
+    },
+    {
+      "start": 3657.04,
+      "duration": 2.52,
+      "text": "to auto build documentation and explainers"
+    },
+    {
+      "start": 3659.56,
+      "duration": 3.24,
+      "text": "at the same time is unprecedented."
+    },
+    {
+      "start": 3662.8,
+      "duration": 2.04,
+      "text": "And so it used to be that you write all this stuff"
+    },
+    {
+      "start": 3664.84,
+      "duration": 1.84,
+      "text": "and you're like, oh man, I gotta document it."
+    },
+    {
+      "start": 3666.68,
+      "duration": 2.44,
+      "text": "Well, you can actually set up parallel processes"
+    },
+    {
+      "start": 3669.12,
+      "duration": 2.88,
+      "text": "that iteratively build your documentation"
+    },
+    {
+      "start": 3672.0,
+      "duration": 1.88,
+      "text": "while you're creating the project."
+    },
+    {
+      "start": 3673.88,
+      "duration": 2.68,
+      "text": "So at this juncture, there is no excuse"
+    },
+    {
+      "start": 3676.56,
+      "duration": 3.08,
+      "text": "not to have beautiful immaculate documentation"
+    },
+    {
+      "start": 3679.64,
+      "duration": 1.56,
+      "text": "for everything you do."
+    },
+    {
+      "start": 3682.56,
+      "duration": 1.8,
+      "text": "And it's been audited and checked"
+    },
+    {
+      "start": 3684.36,
+      "duration": 2.44,
+      "text": "and independently verified,"
+    },
+    {
+      "start": 3686.8,
+      "duration": 4.16,
+      "text": "through each agent that uses it, there's just no excuse."
+    },
+    {
+      "start": 3690.96,
+      "duration": 3.16,
+      "text": "There's no excuse not to fuzz your software anymore."
+    },
+    {
+      "start": 3694.12,
+      "duration": 2.2,
+      "text": "Used to be just really a pain in the ass"
+    },
+    {
+      "start": 3696.32,
+      "duration": 2.08,
+      "text": "to set up a fuzzer and do all this stuff."
+    },
+    {
+      "start": 3698.4,
+      "duration": 3.28,
+      "text": "And now it's part of my software development stack."
+    },
+    {
+      "start": 3701.68,
+      "duration": 1.52,
+      "text": "I always do model checking."
+    },
+    {
+      "start": 3703.2,
+      "duration": 1.12,
+      "text": "I always do fuzzing."
+    },
+    {
+      "start": 3704.32,
+      "duration": 2.92,
+      "text": "And I also always try to build a formal model"
+    },
+    {
+      "start": 3707.24,
+      "duration": 3.64,
+      "text": "of the software and then use it as a spec oracle"
+    },
+    {
+      "start": 3710.88,
+      "duration": 4.24,
+      "text": "for high assurance components of the software."
+    },
+    {
+      "start": 3715.12,
+      "duration": 2.4,
+      "text": "So, you know, a lot of that stuff is there."
+    },
+    {
+      "start": 3717.52,
+      "duration": 1.0,
+      "text": "We're also starting to learn"
+    },
+    {
+      "start": 3718.52,
+      "duration": 2.32,
+      "text": "that a lot of the old patterns aren't working anymore,"
+    },
+    {
+      "start": 3720.84,
+      "duration": 2.48,
+      "text": "like an anthropic rewrote Git."
+    },
+    {
+      "start": 3723.32,
+      "duration": 2.32,
+      "text": "And they could replaced it with a system called ARCON"
+    },
+    {
+      "start": 3725.64,
+      "duration": 2.28,
+      "text": "or Scion or something like that."
+    },
+    {
+      "start": 3729.2,
+      "duration": 2.44,
+      "text": "Because Git couldn't handle the commit load"
+    },
+    {
+      "start": 3731.68,
+      "duration": 1.76,
+      "text": "that they had every day."
+    },
+    {
+      "start": 3733.44,
+      "duration": 2.56,
+      "text": "You know, other people are looking at the CI CD systems"
+    },
+    {
+      "start": 3736.0,
+      "duration": 2.4,
+      "text": "and saying, hang on a second here,"
+    },
+    {
+      "start": 3738.4,
+      "duration": 3.48,
+      "text": "test grow quadratically with the lines of code"
+    },
+    {
+      "start": 3741.88,
+      "duration": 1.72,
+      "text": "that I have in the base."
+    },
+    {
+      "start": 3743.6,
+      "duration": 3.28,
+      "text": "So, if I'm writing this much code,"
+    },
+    {
+      "start": 3746.88,
+      "duration": 3.96,
+      "text": "it's gonna take like super long for every time"
+    },
+    {
+      "start": 3750.84,
+      "duration": 1.36,
+      "text": "I do a checkout, you know,"
+    },
+    {
+      "start": 3752.2,
+      "duration": 1.92,
+      "text": "every time I try to build something."
+    },
+    {
+      "start": 3754.12,
+      "duration": 3.68,
+      "text": "So I can't really have this many tests anymore."
+    },
+    {
+      "start": 3757.8,
+      "duration": 2.32,
+      "text": "I need to have a very different concept"
+    },
+    {
+      "start": 3760.12,
+      "duration": 2.96,
+      "text": "of test driven development and CI CD."
+    },
+    {
+      "start": 3763.08,
+      "duration": 4.28,
+      "text": "So people are already changing their CI CD flows"
+    },
+    {
+      "start": 3767.36,
+      "duration": 1.32,
+      "text": "to accommodate, you know,"
+    },
+    {
+      "start": 3768.68,
+      "duration": 2.52,
+      "text": "the accelerating velocity of software as well."
+    },
+    {
+      "start": 3771.2,
+      "duration": 2.2,
+      "text": "So it's never been a more exciting time"
+    },
+    {
+      "start": 3773.4,
+      "duration": 1.3,
+      "text": "to be a software engineer."
+    },
+    {
+      "start": 3778.8,
+      "duration": 2.8,
+      "text": "Any closing words you wanna leave with Andrew here?"
+    },
+    {
+      "start": 3783.64,
+      "duration": 0.84,
+      "text": "I don't think so."
+    },
+    {
+      "start": 3784.48,
+      "duration": 3.24,
+      "text": "I think Charles really wrapped up everything"
+    },
+    {
+      "start": 3787.72,
+      "duration": 3.32,
+      "text": "that's happening in the world of agent development."
+    },
+    {
+      "start": 3791.04,
+      "duration": 4.12,
+      "text": "I think we have a very exciting times ahead of us"
+    },
+    {
+      "start": 3795.16,
+      "duration": 4.08,
+      "text": "as far as dataless and other projects on Cardano."
+    },
+    {
+      "start": 3801.28,
+      "duration": 3.12,
+      "text": "We're gonna see some more dataless users"
+    },
+    {
+      "start": 3804.4,
+      "duration": 5.0,
+      "text": "getting into DAPs here in the next in 2027, end of 2026."
+    },
+    {
+      "start": 3811.2,
+      "duration": 1.56,
+      "text": "Yeah, that's all I got."
+    },
+    {
+      "start": 3812.76,
+      "duration": 1.36,
+      "text": "So I'll close with,"
+    },
+    {
+      "start": 3814.12,
+      "duration": 1.88,
+      "text": "if you haven't used dataless in a while,"
+    },
+    {
+      "start": 3816.0,
+      "duration": 2.56,
+      "text": "open it up, get down to the latest wallet,"
+    },
+    {
+      "start": 3818.56,
+      "duration": 2.36,
+      "text": "open it, use Mythrall to sync it up."
+    },
+    {
+      "start": 3821.96,
+      "duration": 1.84,
+      "text": "You'll get running right away."
+    },
+    {
+      "start": 3826.0,
+      "duration": 3.12,
+      "text": "There's a lot of new stuff coming with the SIP 30 stuff"
+    },
+    {
+      "start": 3829.12,
+      "duration": 2.36,
+      "text": "that's going to make dataless"
+    },
+    {
+      "start": 3832.76,
+      "duration": 2.64,
+      "text": "really a contender in the wallet space."
+    },
+    {
+      "start": 3836.24,
+      "duration": 2.4,
+      "text": "And it is still at this point,"
+    },
+    {
+      "start": 3838.64,
+      "duration": 3.08,
+      "text": "the only full node wallet for Cardano."
+    },
+    {
+      "start": 3841.72,
+      "duration": 3.0,
+      "text": "So if you want complete trust in the system,"
+    },
+    {
+      "start": 3846.0,
+      "duration": 1.84,
+      "text": "run your own node,"
+    },
+    {
+      "start": 3847.84,
+      "duration": 4.84,
+      "text": "dataless is the only game in town at this point."
+    },
+    {
+      "start": 3852.68,
+      "duration": 2.64,
+      "text": "But yeah, please try it out, open it up."
+    },
+    {
+      "start": 3855.32,
+      "duration": 1.76,
+      "text": "If you have any issues,"
+    },
+    {
+      "start": 3857.08,
+      "duration": 5.0,
+      "text": "please do use the Ariadne support portal to open a ticket."
+    },
+    {
+      "start": 3862.44,
+      "duration": 3.68,
+      "text": "Chris will get back to you within a day or two"
+    },
+    {
+      "start": 3867.48,
+      "duration": 2.48,
+      "text": "and we'll help you sort that out."
+    },
+    {
+      "start": 3870.88,
+      "duration": 2.96,
+      "text": "If you have any feature requests, by all means,"
+    },
+    {
+      "start": 3873.84,
+      "duration": 1.88,
+      "text": "feel free to submit feature requests"
+    },
+    {
+      "start": 3875.72,
+      "duration": 1.16,
+      "text": "through GitHub."
+    },
+    {
+      "start": 3876.88,
+      "duration": 3.04,
+      "text": "I'm not saying we're going to prioritize them right away,"
+    },
+    {
+      "start": 3879.92,
+      "duration": 2.76,
+      "text": "but hey, having a backload of feature requests"
+    },
+    {
+      "start": 3882.68,
+      "duration": 3.24,
+      "text": "that people want in dataless is not bad either."
+    },
+    {
+      "start": 3885.92,
+      "duration": 1.6,
+      "text": "It gives us things to tackle"
+    },
+    {
+      "start": 3887.52,
+      "duration": 3.32,
+      "text": "when we finish what we're currently working on."
+    },
+    {
+      "start": 3890.84,
+      "duration": 2.52,
+      "text": "The one thing I don't think we mentioned"
+    },
+    {
+      "start": 3893.36,
+      "duration": 5.0,
+      "text": "with the SIP 30 support that is coming down the pipe,"
+    },
+    {
+      "start": 3898.96,
+      "duration": 3.08,
+      "text": "Andrew, is a single address wallet mode."
+    },
+    {
+      "start": 3902.04,
+      "duration": 3.44,
+      "text": "So basically just like a lot of your software"
+    },
+    {
+      "start": 3905.48,
+      "duration": 2.24,
+      "text": "while it's just have a single address,"
+    },
+    {
+      "start": 3907.72,
+      "duration": 3.12,
+      "text": "you'll be able to do that in dataless too if you want."
+    },
+    {
+      "start": 3910.84,
+      "duration": 2.08,
+      "text": "That's kind of like a prerequisite"
+    },
+    {
+      "start": 3912.92,
+      "duration": 2.44,
+      "text": "for some of the SIP 30 stuff"
+    },
+    {
+      "start": 3915.36,
+      "duration": 4.08,
+      "text": "because it depends on a specific address existing."
+    },
+    {
+      "start": 3919.44,
+      "duration": 2.6,
+      "text": "But yeah, there's a lot of cool stuff coming."
+    },
+    {
+      "start": 3922.04,
+      "duration": 2.6,
+      "text": "Please try it out, please give us feedback."
+    },
+    {
+      "start": 3924.64,
+      "duration": 3.2,
+      "text": "If you're on Linux, please try the package managers."
+    },
+    {
+      "start": 3927.84,
+      "duration": 1.96,
+      "text": "Let us know if you have problems with them."
+    },
+    {
+      "start": 3929.8,
+      "duration": 1.68,
+      "text": "Let us know if it works great."
+    },
+    {
+      "start": 3931.48,
+      "duration": 2.32,
+      "text": "We love to hear from you guys."
+    },
+    {
+      "start": 3933.8,
+      "duration": 2.76,
+      "text": "And thank you so much, Charles, for joining us"
+    },
+    {
+      "start": 3936.56,
+      "duration": 2.84,
+      "text": "and talking with us about this future roadmap"
+    },
+    {
+      "start": 3939.4,
+      "duration": 1.44,
+      "text": "we're working on here."
+    },
+    {
+      "start": 3940.84,
+      "duration": 4.56,
+      "text": "And yeah, we look forward to seeing dataless"
+    },
+    {
+      "start": 3945.4,
+      "duration": 2.24,
+      "text": "right at the top of the charts of wallet usage again."
+    },
+    {
+      "start": 3947.64,
+      "duration": 2.28,
+      "text": "I think we'll get there because"
+    },
+    {
+      "start": 3949.92,
+      "duration": 4.32,
+      "text": "especially with the reduce and the amount of resources"
+    },
+    {
+      "start": 3954.24,
+      "duration": 1.82,
+      "text": "needed to run it at this point."
+    },
+    {
+      "start": 3957.48,
+      "duration": 1.72,
+      "text": "I think a lot more people are,"
+    },
+    {
+      "start": 3959.2,
+      "duration": 1.96,
+      "text": "and all the security things going on"
+    },
+    {
+      "start": 3961.16,
+      "duration": 1.64,
+      "text": "with the wallet hacks"
+    },
+    {
+      "start": 3962.84,
+      "duration": 1.4,
+      "text": "and things that have been going on"
+    },
+    {
+      "start": 3964.24,
+      "duration": 1.04,
+      "text": "where people are like, yeah,"
+    },
+    {
+      "start": 3965.28,
+      "duration": 2.52,
+      "text": "I was kind of trusting that browser extension."
+    },
+    {
+      "start": 3967.8,
+      "duration": 2.44,
+      "text": "Maybe I kind of want to bring that trust internally"
+    },
+    {
+      "start": 3970.24,
+      "duration": 1.72,
+      "text": "and run the node myself again."
+    },
+    {
+      "start": 3974.08,
+      "duration": 1.2,
+      "text": "Thank you, everyone."
+    },
+    {
+      "start": 3976.44,
+      "duration": 4.2,
+      "text": "Thanks everybody and congratulations and good fortune."
+    },
+    {
+      "start": 3980.64,
+      "duration": 2.12,
+      "text": "I'm really excited to see what you guys are going to do."
+    },
+    {
+      "start": 3982.76,
+      "duration": 0.96,
+      "text": "In the next 12 months,"
+    },
+    {
+      "start": 3983.72,
+      "duration": 2.12,
+      "text": "they're going to be better for dataless"
+    },
+    {
+      "start": 3985.84,
+      "duration": 2.08,
+      "text": "than the entire history of the project."
+    },
+    {
+      "start": 3987.92,
+      "duration": 3.36,
+      "text": "So thanks for taking on this monumental task"
+    },
+    {
+      "start": 3991.28,
+      "duration": 2.8,
+      "text": "and the communities, but definitely behind you guys."
+    },
+    {
+      "start": 3994.08,
+      "duration": 1.28,
+      "text": "It's real exciting."
+    },
+    {
+      "start": 3995.36,
+      "duration": 0.84,
+      "text": "Thank you, Charles."
+    },
+    {
+      "start": 3996.2,
+      "duration": 3.0,
+      "text": "Really appreciate you joining us here."
+    },
+    {
+      "start": 3999.2,
+      "duration": 0.84,
+      "text": "Cheers."
+    },
+    {
+      "start": 4000.04,
+      "duration": 0.84,
+      "text": "Cheers."
+    }
+  ]
+}

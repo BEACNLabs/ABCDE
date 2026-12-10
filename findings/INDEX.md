@@ -29,6 +29,8 @@ Labels are defined in `docs/02_GRADING.md`.
 18. [F21 — Relay registration, shared infrastructure, and observed reachability](F21_relay_registration_and_reachability.md) — `VERIFIED`, `FACT (registration + per-sweep observations) + STRONG_INFERENCE (shared infrastructure)`
 19. [F22 — Founder-related voting alignment and accountability evidence](F22_founding_entity_voting_and_evidence.md) — `VERIFIED`, `FACT + EXTERNAL_CORROBORATION (published identity and disclosures); WORKING_HYPOTHESIS (interface contribution)`
 
+20. [F23 — IO engineering receipts and the April 2026 disclosure](F23_hoskinson_engineering_receipts.md) — `VERIFIED`, `FACT + EXTERNAL_CORROBORATION`
+
 ## Review cuts / candidate sets
 
 8. [F04 — Bounded depth-3 trace overlap review cut](F04_bounded_trace_overlap_pilot.md) — `REVIEW_CUT`, `FACT within bounded scope`

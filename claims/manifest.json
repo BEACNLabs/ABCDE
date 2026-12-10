@@ -57,6 +57,14 @@
       "sql": "claims/sql/genesis_trail_monthly_stream.sql",
       "expected_rows": 7,
       "output_sha256": "6ecf6f2cec8a8d367667db86f800183f4bc8e6921650c75aced285999ae65818"
+    },
+    {
+      "id": "hosk_mainnet_spending",
+      "claim": "The dated Hoskinson spending report reconciles the engineering, voucher, NIGHT, Catalyst, Blockfrost and treasury totals to mainnet receipts at their specified boundaries.",
+      "evidence_grade": "FACT (ordinary outputs, governance/reward records and sums); published institutional and speaker attribution retain their individual grades.",
+      "sql": "claims/sql/hosk_mainnet_spending.sql",
+      "expected_rows": 17,
+      "output_sha256": "68747a091a053e0afb2144160cdf8eca03ab6be4dc39dab60e803a6324d47274"
     }
   ]
 }

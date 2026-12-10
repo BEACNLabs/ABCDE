@@ -1,0 +1,2068 @@
+{
+  "video_id": "x_1OwGWXNvXoDJQ",
+  "title": "CB DAO Weekly Space. dRep and Community Concerns and DAO updates",
+  "date": "2025-07-31",
+  "url": "https://x.com/i/spaces/1OwGWXNvXoDJQ",
+  "snippets": [
+    {
+      "start": 0.0,
+      "duration": 2.06,
+      "text": "you"
+    },
+    {
+      "start": 30.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 60.0,
+      "duration": 2.0,
+      "text": "you"
+    },
+    {
+      "start": 90.0,
+      "duration": 8.0,
+      "text": "and I'm on a mission to implement decentralized governance into the fabric of society and today we have a very exciting space."
+    },
+    {
+      "start": 98.0,
+      "duration": 7.0,
+      "text": "First off, I want to welcome Charles up to the stage. How's it going Charles?"
+    },
+    {
+      "start": 105.0,
+      "duration": 4.0,
+      "text": "Hey Logan, good to see you man. How you been?"
+    },
+    {
+      "start": 109.0,
+      "duration": 10.0,
+      "text": "Good man. Been on the grind and on the grind and before we get started I want to, I speak for myself here, but I also think I speak for a lot of the bill."
+    },
+    {
+      "start": 119.0,
+      "duration": 17.0,
+      "text": "I'm not sure if you're in the middle of the builders here where we just want to say like we're all here building on Cardano a lot of because of the notions you instilled such as self custody over not having custody self sovereign identity over state"
+    },
+    {
+      "start": 136.0,
+      "duration": 12.0,
+      "text": "controlled identity and just the belief that in the future the global flea market is going to be rebuilt on chain. So much of that thinking comes from you. So thank you very much for coming up and supporting us."
+    },
+    {
+      "start": 148.0,
+      "duration": 16.0,
+      "text": "Well, it's awesome to see how far we've gone. I mean we had Genesis Keys last year man and look at where we're at today. You know it's it's a whole government waking up with millions of people all around the world, many of which had never met each other and they're doing"
+    },
+    {
+      "start": 164.0,
+      "duration": 17.0,
+      "text": "great things. You know I'm out here in Colorado and getting ready to go to rare Evo and while I'm here JJ's down in Argentina at our office with Baudetta and Sunday labs and Spark and dozens of others and they're talking about building the first private"
+    },
+    {
+      "start": 181.0,
+      "duration": 12.0,
+      "text": "stable coin and the Cardano ecosystem. And then you know we got people getting ready for rare Evo and they have tons of cool things for governance day. The Cardano"
+    },
+    {
+      "start": 193.0,
+      "duration": 14.0,
+      "text": "is a very important part of the program. We're now going to talk about the next year and how do we do it much better. We're moving from an interim constitutional committee to a fully elected constitutional"
+    },
+    {
+      "start": 207.0,
+      "duration": 15.0,
+      "text": "committee and that'll be done here in a few months. Intersex the board will be a majority community elected before the end of the year. So that's a really cool thing. So we're exiting the interim period and we're entering the age of 30"
+    },
+    {
+      "start": 222.0,
+      "duration": 21.0,
+      "text": "the age of permanent governance. And there's all kinds of cool software from treasury contracts that have been created to douse to you know all all nifty things to look at proposals in the wallet. And that's just a year's worth of progress. So end and it's been remarkably successful"
+    },
+    {
+      "start": 244.0,
+      "duration": 17.0,
+      "text": "and then when you look at it from the lens of development on the ecosystem for our core technology, LEOs is under heavy construction and we're really starting to get down to a practical design for it. And we're making enormous progress with Hydra. In fact, Hydra is being used in the in the midnight air"
+    },
+    {
+      "start": 261.0,
+      "duration": 16.0,
+      "text": "drop. So it's the largest air drop in the history of the cryptocurrency industry and it's powered by Hydra. We're making great progress with Bitcoin DeFi. We're already starting to talk about kind of like the VM version three. And we're kind of leading the pack on a lot of things, especially post"
+    },
+    {
+      "start": 278.0,
+      "duration": 16.0,
+      "text": "discussions and folding. So there's just a massive amount of progress everywhere you look across the board and just it's staggering the amount of companies that are involved in just how these builders are starting to wake up and and they actually take over and do amazing things."
+    },
+    {
+      "start": 295.0,
+      "duration": 11.8,
+      "text": "Yeah, absolutely. And I think that's a good segue into the main topic of conversation today, which is the Cardano builder Dow. So this is a Dow that has 40 proven"
+    },
+    {
+      "start": 307.0,
+      "duration": 18.0,
+      "text": "companies that have built on Cardano in here that are building products and we all have one goal, which is to increase our KPIs and intern Cardano's KPIs. So it's really exciting. And I want to want to set the scene here by saying how this actually came about and show how it's actually a grassroots movement that happened."
+    },
+    {
+      "start": 325.0,
+      "duration": 11.0,
+      "text": "And I was, you know, just having one of those chats with my co-founder, you know, you had one of your AMAs and it's talking about how like we need to take care of the people that have been here. We need to make sure that people can continue to"
+    },
+    {
+      "start": 336.0,
+      "duration": 16.0,
+      "text": "build on Cardano and build scalable applications and it was like, okay, you know, maybe there's a gap in Cardano's funding structure because what we know at the end of the day is if we don't increase the usage and on chain activity and TVL and all that good stuff, Cardano dies."
+    },
+    {
+      "start": 352.0,
+      "duration": 10.0,
+      "text": "So how do we spur the innovation to make sure that these projects that have the capability to scale and serve markets outside of what's currently in Cardano can be supported."
+    },
+    {
+      "start": 363.0,
+      "duration": 9.0,
+      "text": "And then we just started getting more and more builders to buy into the idea. So first question for you, Charles, is, you know, what do you know about the Cardano builder now?"
+    },
+    {
+      "start": 374.0,
+      "duration": 9.0,
+      "text": "Well, you know, I've been following you guys along. I think there's what 40 catalyst graduates or something like that. There's quite a bit of people that are floating around this orbit."
+    },
+    {
+      "start": 383.0,
+      "duration": 9.0,
+      "text": "But more generally, there was this issue in the Cardano ecosystem and it's a structural issue and it's partly my fault and partly other people's faults."
+    },
+    {
+      "start": 393.0,
+      "duration": 18.0,
+      "text": "And the historical issue is that there was really not a clear path that someone would take after they get catalyst funding to go from getting catalyst funding to becoming fully funded VC enabled venture that's growing and, you know, achieving great things."
+    },
+    {
+      "start": 411.0,
+      "duration": 11.0,
+      "text": "So you can get a grant. But after you get the grant, what happens next? Like, is there an incubator accelerator? Is there like now board members that come and help you out?"
+    },
+    {
+      "start": 422.0,
+      "duration": 7.0,
+      "text": "Is there a white glove development team that helps you got to accelerate your application and, you know, figure out technical problems?"
+    },
+    {
+      "start": 429.0,
+      "duration": 11.0,
+      "text": "You know, how do you go about figuring out your product market fit? You know, how do you build partnerships? There's dozens of these considerations that come in and it can be just as practical as I let's say I have a yield market."
+    },
+    {
+      "start": 441.0,
+      "duration": 8.0,
+      "text": "So I have a good place. You know, where do I get TVL for that? And what partners can I bring in for that? So catalyst doesn't do that."
+    },
+    {
+      "start": 449.0,
+      "duration": 10.0,
+      "text": "Catalyst is an innovation fund. Its purpose is to kind of discover people, get them some money, give them some money for something that is a, you know, a beginning, middle and end."
+    },
+    {
+      "start": 459.0,
+      "duration": 11.0,
+      "text": "You know, you create something, you deliver that thing and you're done. It's not really there to be a venture capital firm and follow you on that journey from a startup to a fully fledged business, making lots of revenue."
+    },
+    {
+      "start": 470.0,
+      "duration": 16.0,
+      "text": "So we needed infrastructure in the Cardano ecosystem for this. And when you look at analogs, like for example, the avalanche ecosystem or the Solana ecosystem, their, the foundation is very active."
+    },
+    {
+      "start": 486.0,
+      "duration": 14.0,
+      "text": "They give money. They have a lot of venture capital relationships. They work with a 16 Z and Pantera and others and they get them to deploy capital and they also have those white glove developers who help you basically get your product."
+    },
+    {
+      "start": 500.0,
+      "duration": 9.0,
+      "text": "Next stage. Our foundation really done do that. And historically, a Mergo was supposed to do some of these things hasn't really done that."
+    },
+    {
+      "start": 509.0,
+      "duration": 13.0,
+      "text": "So we've been at a bit of a disadvantage as an ecosystem as a whole, where the founding entities really haven't been able to coordinate at the level that they need to be able to help our ecosystem grow."
+    },
+    {
+      "start": 522.0,
+      "duration": 12.0,
+      "text": "So we need to use the Cardano treasury to start building some structures that are transcendent of catalyst that are basically there to help graduates of catalyst get to the next level."
+    },
+    {
+      "start": 534.0,
+      "duration": 6.0,
+      "text": "And it's a two part relationship. One part is what we could do as an ecosystem on chain."
+    },
+    {
+      "start": 540.0,
+      "duration": 15.0,
+      "text": "And then the second part of the relationship is what can larger entities like intersect and input output do it throughout the the broader cryptocurrency space to bring in incubator accelerators and venture capitalists like I met just recently."
+    },
+    {
+      "start": 555.0,
+      "duration": 13.0,
+      "text": "And so we've been in the current era. We've met with outlier ventures. We've met recently with tech stars and we've been talking to a lot of these different guys and what we're going to be doing on the our side input output is through"
+    },
+    {
+      "start": 568.0,
+      "duration": 13.0,
+      "text": "midnight. There's going to be the creation of something called the midnight ecosystem group. And that's going to aggregate a lot of VCs into the Cardano orbit because they're technically being aggregated around a Cardano native asset,"
+    },
+    {
+      "start": 581.0,
+      "duration": 14.0,
+      "text": "and they kind of know what's going on. So they can co-invest and Cardano ventures as well. But there does need to be an on chain artifact. And there's been a lot of proposals over the last year to two years about how these on chain"
+    },
+    {
+      "start": 595.0,
+      "duration": 15.0,
+      "text": "platform groups have worked. And my understanding of the builders Dow is, you know, it's a it's a structure that can help be that middle ground between where catalyst graduates and where you actually are fully form functioning business and you're making lots of money"
+    },
+    {
+      "start": 610.0,
+      "duration": 14.0,
+      "text": "and you have lots of customers, your tokens growing from the moon. It's it's a very necessary component between those two parts that we as an ecosystem can put some money into. And it can go to some very trusted people, you know, like drip"
+    },
+    {
+      "start": 624.0,
+      "duration": 15.0,
+      "text": "and into go and Sunday and Aida link and euro and anvil and clear contracts and decks Hunter and fluid tokens and icky guy and Ada handle limitera and FTCDN and orks facts and tap tools and Vesper and, you know,"
+    },
+    {
+      "start": 639.0,
+      "duration": 13.0,
+      "text": "and M and flux point studios and snack and and so forth. Let's goes on and on and on. You know, there's a lot of people there. These aren't just names or people and their companies and they've been in the ecosystem for a while."
+    },
+    {
+      "start": 652.0,
+      "duration": 10.0,
+      "text": "And we have to understand that they've carried a lot of water for us. They've showed up there at the conferences. They believe in the ecosystem. They want the ecosystem to be successful."
+    },
+    {
+      "start": 662.0,
+      "duration": 11.0,
+      "text": "They just need some vital lifeblood resources to kind of get to the next level. And, and we have the treasury for this. We have 1.8 billion Aida to make that happen."
+    },
+    {
+      "start": 674.0,
+      "duration": 12.0,
+      "text": "And, you know, we have to be judicious with it. But at the same time, it is sufficient that we can fund our obligations as an ecosystem and get the resources and hands the people that can get it to next level."
+    },
+    {
+      "start": 686.0,
+      "duration": 8.0,
+      "text": "Because these are the people that are going to bring in the next million users to Cardano. These are the people that are going to bring in the next 10 million transactions to Cardano."
+    },
+    {
+      "start": 694.0,
+      "duration": 11.0,
+      "text": "These are the people that are going to take our TPL from 350 million to a billion. You know, these are the people that are actually going to take Cardano to the next level. So we, we as an ecosystem need to kind of work together and invest."
+    },
+    {
+      "start": 705.0,
+      "duration": 12.0,
+      "text": "You know, at the IOS side, we're trying to work on the things we do best, which is we can. We're big enough to have a conversation with the Panteras of the world and others and set up ecosystem development groups."
+    },
+    {
+      "start": 717.0,
+      "duration": 11.0,
+      "text": "Whereas on the on the ecosystem side, it needs to step up and they need to show that the Cardano ecosystem is ready to be able to fund people."
+    },
+    {
+      "start": 729.0,
+      "duration": 18.0,
+      "text": "I got looks like you on muted. But yeah, Charles well said. I mean, there's there's so much on pack with everything. But yeah, essentially at the end of the day, what we want to do is, you know, we have all these products that have proven they can deliver through catalyst."
+    },
+    {
+      "start": 747.0,
+      "duration": 8.0,
+      "text": "They've gone through the rigor, my role of closing out those milestones, which we all realize as builders is not easy. And then we have these working products."
+    },
+    {
+      "start": 755.0,
+      "duration": 16.0,
+      "text": "And what we need to do is scale these. So how do we get to the point where our TVL for our app is increasing enough to where it turns the heads of investors so that we can go on to be that that scalable business that is backed by real investors and is bringing in real users from outside of our current bubble."
+    },
+    {
+      "start": 771.0,
+      "duration": 10.0,
+      "text": "So absolutely, I want to toss it over to my co host to I always say this because it's true and it's funny. He's the biggest pain in my ass, but he's also my favorite pain in the ass."
+    },
+    {
+      "start": 782.0,
+      "duration": 3.0,
+      "text": "And it's always because he's trying to get shit done. What's going on, doctor?"
+    },
+    {
+      "start": 785.0,
+      "duration": 18.0,
+      "text": "You know, what's up? You know, I'm great. Just finished clinic sitting down enjoying the space. So it's good. Thank you, Charles for attending. And I think you've knocked a lot of what I've been kind of trumpeting right along when I was talking about CB Dow."
+    },
+    {
+      "start": 804.0,
+      "duration": 15.0,
+      "text": "I kind of reframed it in a slightly different way where the stronger the community of builders around that can actually work together, the stronger the ability to attract outside capital."
+    },
+    {
+      "start": 819.0,
+      "duration": 13.0,
+      "text": "And the way I kind of framed it was imagine if X company goes and it's not something that a VC's thesis is kind of looking at or a fund is thesis is looking at."
+    },
+    {
+      "start": 832.0,
+      "duration": 8.0,
+      "text": "But because they have that connection through CB Dow, that kind of layer can be disseminated to say, yo, look at this."
+    },
+    {
+      "start": 840.0,
+      "duration": 18.0,
+      "text": "I have a colleague who's basically building what you what you want. So come along. And I think that social structure within CB Dow, besides just trying to get our KPIs up and getting TVL and building out the products for the next billion customers."
+    },
+    {
+      "start": 858.0,
+      "duration": 6.0,
+      "text": "It's also about ensuring that we don't pull the ladder up behind us."
+    },
+    {
+      "start": 864.0,
+      "duration": 12.0,
+      "text": "So it's an interesting way to get the funding. I think Charles dropped off."
+    },
+    {
+      "start": 876.0,
+      "duration": 6.0,
+      "text": "He told me the first 15 minutes. He doesn't like you, bro."
+    },
+    {
+      "start": 882.0,
+      "duration": 8.0,
+      "text": "Now he did say he could join the first 15 minutes and that was that. So he's a busy man. Keep going."
+    },
+    {
+      "start": 890.0,
+      "duration": 12.0,
+      "text": "No, no, I was literally just saying that what what the vision that's been planted is that the element where that social fabric can build up the whole community in one in one go."
+    },
+    {
+      "start": 902.0,
+      "duration": 10.0,
+      "text": "And it's it's difficult to organize. But once it's organized, it's just a system that we need just need to get more projects in and move them along that pathway."
+    },
+    {
+      "start": 912.0,
+      "duration": 12.0,
+      "text": "So Logan, I have to say this, you've done a fantastic job. I always keep blowing smoke up you. So, you know, what I was about to say, but because it's a record of space, I'll say."
+    },
+    {
+      "start": 924.0,
+      "duration": 6.0,
+      "text": "But you've done a great job. And here comes the trouble. Cash is up."
+    },
+    {
+      "start": 931.0,
+      "duration": 13.0,
+      "text": "Okay. I was promised Charles Hoskinson. What is this? You see, he was here the first 15 minutes, bro. You heard you were joining and then he dropped off. Yeah, he was like, oh, cash is coming. I'm out."
+    },
+    {
+      "start": 944.0,
+      "duration": 8.0,
+      "text": "I just literally forced the client off the meeting early so I could come to this space and he left me. Left me hanging. Cool."
+    },
+    {
+      "start": 953.0,
+      "duration": 14.0,
+      "text": "Then he was in here. So we got a we got a good audience. I hope everyone's enjoying the talk so far. I think, you know, we had some great insights from Charles there about what the CV Dow is and why it's needed for the Cardano ecosystem."
+    },
+    {
+      "start": 967.0,
+      "duration": 14.0,
+      "text": "So we're just going to carry on the conversation here. If you are a community member or a D rep with questions, like, you know, we've been getting feedback that we're not open. We're not, you know, taking feedback, like, whatever, whatever that is, like,"
+    },
+    {
+      "start": 981.0,
+      "duration": 14.0,
+      "text": "you are welcome to come up here and chat with us. We'll answer any questions. If you want to shoot us a message, we'll also respond to that. So, yeah, this is your space to come up and ask questions, but we'll be carrying on the conversation here and."
+    },
+    {
+      "start": 996.0,
+      "duration": 1.0,
+      "text": "I'll be there. What's up?"
+    },
+    {
+      "start": 997.0,
+      "duration": 19.0,
+      "text": "Yeah, hey guys. It's just a bit late, but I saw you guys were sort of on. I figured like I really want to join and just generally just give my two cents in regards to like, I think what a lot of people don't realize is not every project wants to handle the complexities and the intricacies of like running its own Dow."
+    },
+    {
+      "start": 1016.0,
+      "duration": 11.0,
+      "text": "And because the CB Dow exists, it's like this very nice sort of like index, right? I've just let the top performing projects on Cardano and just people just giving value out there and it just sort of handles this and sort of like it."
+    },
+    {
+      "start": 1027.0,
+      "duration": 7.0,
+      "text": "It handles sort of just many attributes, right? And it's just, yeah, I just wanted to sort of say, just really appreciate it."
+    },
+    {
+      "start": 1034.0,
+      "duration": 11.0,
+      "text": "I do try. I do see you guys sort of coming up here and there and it's like, I try to like, you know, just time zone wise. I try to like make these meetings, but yeah, I'll try my best."
+    },
+    {
+      "start": 1045.0,
+      "duration": 8.0,
+      "text": "But yeah, I saw this one. I was, you know, awake at the time. It's currently about one o'clock in the morning, but I thought I'd sort of stop by and say hi to everyone."
+    },
+    {
+      "start": 1053.0,
+      "duration": 5.0,
+      "text": "And yeah, really let you guys know that you're, yeah, it's freaking amazing initiative."
+    },
+    {
+      "start": 1058.0,
+      "duration": 6.0,
+      "text": "Thanks, man. I appreciate that. I appreciate that a lot."
+    },
+    {
+      "start": 1064.0,
+      "duration": 9.0,
+      "text": "Okay, so let's move the conversation over to something maybe a little more entertaining."
+    },
+    {
+      "start": 1073.0,
+      "duration": 7.0,
+      "text": "Yeah, we have a lot of builders up here. So I'm going to put you guys on the hot seat. You all have, say, one minute to answer."
+    },
+    {
+      "start": 1080.0,
+      "duration": 9.0,
+      "text": "But the core purpose of the Cardano builder now is to increase users and increase on chain activity on Cardano."
+    },
+    {
+      "start": 1089.0,
+      "duration": 9.0,
+      "text": "So, you know, you all are creating treasury withdrawal proposals that we'll talk about how your company will do this."
+    },
+    {
+      "start": 1098.0,
+      "duration": 22.0,
+      "text": "So if you have a one minute pitch on how your company is going to increase the KPIs that we're tracking a Cardano builder down and how you're going to do it, I would love to hear a few of you guys give your pitches and I can also attempt to do one for clarity somewhere in the middle."
+    },
+    {
+      "start": 1120.0,
+      "duration": 10.0,
+      "text": "Is it just anybody or? Yeah, go for it. We pop corning. All right, I think I was off mute before cast was so I'll go first."
+    },
+    {
+      "start": 1130.0,
+      "duration": 9.0,
+      "text": "So at touch points videos were really pushing sustainability. I mean, and with sustainability, you need TX is on fame, right?"
+    },
+    {
+      "start": 1139.0,
+      "duration": 4.0,
+      "text": "We need Cardano to have more TX is on fame."
+    },
+    {
+      "start": 1143.0,
+      "duration": 18.0,
+      "text": "And what we're focused on is really bringing the agent economy alive in DeFi where we already like at this moment have 20 users running variations of different AI trading bots on our atom platform."
+    },
+    {
+      "start": 1161.0,
+      "duration": 18.0,
+      "text": "And they it's just literally loading go. They set up a trading account wallet. They deposit like whatever tokens they want. And then boom, like you have a mix of determinism outcome and some flexibility with generative AI and they manage these different types of modes like"
+    },
+    {
+      "start": 1179.0,
+      "duration": 18.0,
+      "text": "portfolio management. If you want a certain spread of DeFi meme tokens, you know, or or D pin tokens will have you you set those up. And then it's just portfolio managed for you. And those transactions happen 24 7 365 right that's one minute."
+    },
+    {
+      "start": 1197.0,
+      "duration": 2.0,
+      "text": "That's one minute. There you go."
+    },
+    {
+      "start": 1199.0,
+      "duration": 14.0,
+      "text": "And then it's a well said and that's exciting cash. You on muted. You ready to give one? Yeah, I'm ready to go. So at anvil, I think I think a lot of you guys are aware as of last week that we're really making a push for our API."
+    },
+    {
+      "start": 1213.0,
+      "duration": 12.0,
+      "text": "We think it's going to solve a lot of problems that builders have building on Cardano and through the through the builder Dow our goal is to fund, you know, expansion of that API feature set scaling opportunities."
+    },
+    {
+      "start": 1225.0,
+      "duration": 11.0,
+      "text": "And of course, you know, hitting our KPIs that we're promising right now, you know, we've done about 2,500 transactions through our API and it's not even released yet."
+    },
+    {
+      "start": 1236.0,
+      "duration": 13.0,
+      "text": "You know, we've set goals of upwards of 50,000 transactions for the for the 12 month mark. And that's that's what you want to see, right? Like, at the end of the day, I can talk up here all day. But our goal is to create transactions on Cardano."
+    },
+    {
+      "start": 1249.0,
+      "duration": 5.0,
+      "text": "Our API will do that. And I don't even need the full minute to say that. So thank you."
+    },
+    {
+      "start": 1254.0,
+      "duration": 9.0,
+      "text": "Bang, bang, bang. I got what's up."
+    },
+    {
+      "start": 1263.0,
+      "duration": 6.0,
+      "text": "And there's no boy. No, a little bit hard to hear you."
+    },
+    {
+      "start": 1269.0,
+      "duration": 7.0,
+      "text": "Still the same."
+    },
+    {
+      "start": 1276.0,
+      "duration": 16.0,
+      "text": "I think we all know how I again will create on-chain transactions because they're well known. But yeah, maybe they can fix their audio and so then I will go."
+    },
+    {
+      "start": 1292.0,
+      "duration": 8.0,
+      "text": "Highly likely a lot of guys know us already. We're new. We are fractionalizing music. I write and bring them on-chain."
+    },
+    {
+      "start": 1300.0,
+      "duration": 10.0,
+      "text": "I think that's the one part and what really differentiates us from a lot of other projects, look, musicians are not in Cardano right now."
+    },
+    {
+      "start": 1310.0,
+      "duration": 6.0,
+      "text": "So what we are preparing and why we need some funding for is we know our customers acquisition costs."
+    },
+    {
+      "start": 1316.0,
+      "duration": 7.0,
+      "text": "We know our lifetime value per customer. And now we have to run pay-dads. We have to scale it."
+    },
+    {
+      "start": 1323.0,
+      "duration": 5.0,
+      "text": "We have to bring new people from Web 2.0 to Cardano."
+    },
+    {
+      "start": 1328.0,
+      "duration": 10.0,
+      "text": "And to be honest, I would love to front-run any other music startup, Web 3 startup out there to be the first one to catch them and bring them to Cardano."
+    },
+    {
+      "start": 1338.0,
+      "duration": 12.0,
+      "text": "Because in the moment they are logged in, I would love every other project on here to show them the nice product suite we all have, what they can do here in Cardano."
+    },
+    {
+      "start": 1350.0,
+      "duration": 9.0,
+      "text": "Because I think what we also need is not only on-chain transaction, that's a by-product. We need more users. We need more customers."
+    },
+    {
+      "start": 1359.0,
+      "duration": 4.0,
+      "text": "And we need more people in Cardano. Thank you."
+    },
+    {
+      "start": 1364.0,
+      "duration": 9.0,
+      "text": "Nice, nice. I'll jump in with Clarity. So I'm a co-founder of Clarity. I get to be the humble host of the Cardano builders most weeks."
+    },
+    {
+      "start": 1373.0,
+      "duration": 10.0,
+      "text": "But let me start my clock here because I actually have been timing people. But with Clarity, really how we're going to bring more users and transactions to Cardano is through the concept of DAUS."
+    },
+    {
+      "start": 1384.0,
+      "duration": 7.0,
+      "text": "So what I do is we're like a B2B business. We talk to soccer clubs that have distributed groups of fans around that they want to organize."
+    },
+    {
+      "start": 1391.0,
+      "duration": 6.0,
+      "text": "We talk to HOAs, which are hundreds, sometimes thousands of people that are a community that need to coordinate together."
+    },
+    {
+      "start": 1397.0,
+      "duration": 9.0,
+      "text": "And the best solution for them is DAUS. So we'll show them, we'll have conversations, build the relationships, and then we'll show them the app and they'll be like, oh, that's great."
+    },
+    {
+      "start": 1406.0,
+      "duration": 4.0,
+      "text": "But then the hang up where they always get caught is like, oh, wait, you have to download a wallet."
+    },
+    {
+      "start": 1410.0,
+      "duration": 11.0,
+      "text": "You have to have a crypto wallet. And we're like, yeah, so what we're doing and what we're going to use CBDAW funds to do is build a mobile application where all the crypto stuff is in the back and then you can go and join your communities."
+    },
+    {
+      "start": 1421.0,
+      "duration": 10.0,
+      "text": "And we'll get things like HOAs and sports teams and networking syndicates, angel syndicates, all those types of stuff, different use cases for DAUS. So that's what we're doing."
+    },
+    {
+      "start": 1432.0,
+      "duration": 11.0,
+      "text": "So with that being said, I think we have a few new faces up here. I know, angry, what's up. Thanks for joining again and add in stuff."
+    },
+    {
+      "start": 1443.0,
+      "duration": 6.0,
+      "text": "Did you guys have specific questions for the DAUS? Conrad, I see you're coming off mute."
+    },
+    {
+      "start": 1450.0,
+      "duration": 22.0,
+      "text": "Oh, yeah, may I go now? If not, I can just go go go go go. Yeah, I mean, handles are slowly migrating into a next evolution of digital or virtual identity on chain, especially with our upcoming how mint that is going to happen in August."
+    },
+    {
+      "start": 1473.0,
+      "duration": 8.0,
+      "text": "It's going to literally allow you to own your presence wherever it is you are. If it's in a web three game, if it's in a metaverse."
+    },
+    {
+      "start": 1481.0,
+      "duration": 20.0,
+      "text": "Additionally, with that with decentralized minting that is currently live already, you are able to interact with the smart contract and mint handles and eventually assets as well without any interference from us with our plans on starting minting handles on Bitcoin and other chains."
+    },
+    {
+      "start": 1501.0,
+      "duration": 17.0,
+      "text": "While always maintaining Cardano as the source of truth for handles, we firmly believe this is a nice gateway on attracting users from other chains and especially with the whole interoperability. That's always a hard word for me to say."
+    },
+    {
+      "start": 1519.0,
+      "duration": 17.0,
+      "text": "We really believe there's a big gap there where we can unite everyone together. And with that being said, handle chat will also make it a great tool for people from across different chains, just to communicate with each other just by talking to wallet to wallet."
+    },
+    {
+      "start": 1536.0,
+      "duration": 6.0,
+      "text": "That's my little short pitch. Thanks guys."
+    },
+    {
+      "start": 1542.0,
+      "duration": 1.0,
+      "text": "Awesome."
+    },
+    {
+      "start": 1543.0,
+      "duration": 2.0,
+      "text": "So you're Mike working."
+    },
+    {
+      "start": 1545.0,
+      "duration": 7.0,
+      "text": "Also, can you guys hear me well now? Yeah, we can hear you well now. Dr. you, you have your hand up. You want to go before I go and guess."
+    },
+    {
+      "start": 1552.0,
+      "duration": 4.0,
+      "text": "No, no, no, no. Let them have the man do it."
+    },
+    {
+      "start": 1556.0,
+      "duration": 16.0,
+      "text": "All right, thanks. I mean, for us, it's important that the CVDOW succeeds in general for all the builders out here. I think that as long as everyone succeeds, I think that it'll bring a lot of transactions on chain for Cardano."
+    },
+    {
+      "start": 1572.0,
+      "duration": 4.0,
+      "text": "And I'm going to bring a lot of success to the Cardano system."
+    },
+    {
+      "start": 1576.0,
+      "duration": 8.0,
+      "text": "So I think it's not just important just to talk about I got, but also general, all the projects, I think is very important proposal."
+    },
+    {
+      "start": 1584.0,
+      "duration": 11.0,
+      "text": "But for I got in general, we have a lot of proposals to catalyst and those are most off track in terms of our main developments."
+    },
+    {
+      "start": 1596.0,
+      "duration": 12.0,
+      "text": "They have a post trust in terms of business development. That's we see CVDOW as a way to focus on the main product and prove our main product and bring more transactions and users on chain."
+    },
+    {
+      "start": 1608.0,
+      "duration": 7.0,
+      "text": "Currently, we have an expenditure about 125 KUSD available in our docs per month."
+    },
+    {
+      "start": 1616.0,
+      "duration": 10.0,
+      "text": "And we have a unique proposal, I guess. I think a few people are privy to that in terms of just giving us feedback on those on that proposal."
+    },
+    {
+      "start": 1626.0,
+      "duration": 8.0,
+      "text": "And we think we have a unique way of getting the funds that we need immediately and also contributing to."
+    },
+    {
+      "start": 1634.0,
+      "duration": 7.0,
+      "text": "To Cardano, the lower dial is which is possible and also giving money back to the treasury, if that's possible."
+    },
+    {
+      "start": 1642.0,
+      "duration": 11.0,
+      "text": "So I think that through our proposal, I think what we will bring transactions on chain and also at the same time benefit the Cardano ecosystem on the CVDOW."
+    },
+    {
+      "start": 1653.0,
+      "duration": 3.0,
+      "text": "Hopefully that explains it in a very high level."
+    },
+    {
+      "start": 1660.0,
+      "duration": 5.0,
+      "text": "Yeah, well said. Dr, what do you have to say, man?"
+    },
+    {
+      "start": 1666.0,
+      "duration": 8.0,
+      "text": "You know, I have to plug Zebra's, right? There's no like two ways about it. There's like, yeah. So good."
+    },
+    {
+      "start": 1674.0,
+      "duration": 10.0,
+      "text": "I'll give you a quick bit. Zebra's is essentially going to go cross chain and be able to represent in spaces that we're not usually part of."
+    },
+    {
+      "start": 1684.0,
+      "duration": 4.0,
+      "text": "It's something that has been part of my mantra for a very, very, very long time."
+    },
+    {
+      "start": 1689.0,
+      "duration": 6.0,
+      "text": "Bring the data that we've seen here in a way that investors can look at our ecosystem in a different light."
+    },
+    {
+      "start": 1695.0,
+      "duration": 11.0,
+      "text": "And I think CVDOW will help that initiative because we're not inwardly looking. We want outwardly looking venture that wants to bring people from the outside in."
+    },
+    {
+      "start": 1706.0,
+      "duration": 9.0,
+      "text": "We want those VCs to say, oh, there's something that's been built on Cardano and is now in a different space than just the usual Cardano space."
+    },
+    {
+      "start": 1716.0,
+      "duration": 7.0,
+      "text": "There's something interesting and bring them on here. So for us, it's mostly going to be around that."
+    },
+    {
+      "start": 1723.0,
+      "duration": 14.0,
+      "text": "And that means different places, different, I can't drop names yet because it hasn't been announced, but different places that we usually see things in the mainstream."
+    },
+    {
+      "start": 1738.0,
+      "duration": 12.0,
+      "text": "And that's where we want to kind of represent all the Cardano information that we've been doing for the last four or five years, as well as scaling siren up for enterprises."
+    },
+    {
+      "start": 1750.0,
+      "duration": 5.0,
+      "text": "That's another big area of development that we want to kind of do."
+    },
+    {
+      "start": 1756.0,
+      "duration": 12.0,
+      "text": "So we're the outwardly facing face of CVDOW in a way that we want to bring those connections within that we make outside to within all the builders that are part of CVDOW."
+    },
+    {
+      "start": 1768.0,
+      "duration": 4.0,
+      "text": "And that just makes us all richer for the best."
+    },
+    {
+      "start": 1772.0,
+      "duration": 2.0,
+      "text": "Is that good?"
+    },
+    {
+      "start": 1774.0,
+      "duration": 3.0,
+      "text": "Yeah, well, well said, sir."
+    },
+    {
+      "start": 1778.0,
+      "duration": 6.0,
+      "text": "Any questions, angry and Ed, I know all the projects I've talked now."
+    },
+    {
+      "start": 1784.0,
+      "duration": 6.0,
+      "text": "So, I mean, really, this is truly a space for the community to come up and ask questions. I'll say it again."
+    },
+    {
+      "start": 1790.0,
+      "duration": 7.0,
+      "text": "If you have any questions about the CVDOW, you can come up and ask us right here, or you can message us and we'll get back angry."
+    },
+    {
+      "start": 1797.0,
+      "duration": 2.0,
+      "text": "What's up?"
+    },
+    {
+      "start": 1799.0,
+      "duration": 5.0,
+      "text": "Yeah, I think marketing always augments what your product is."
+    },
+    {
+      "start": 1805.0,
+      "duration": 2.0,
+      "text": "It's kind of like a multiplier."
+    },
+    {
+      "start": 1807.0,
+      "duration": 5.0,
+      "text": "And I think everyone who has said stuff about transactions is correct."
+    },
+    {
+      "start": 1812.0,
+      "duration": 5.0,
+      "text": "I don't know who who said it in terms of like transactions is the byproduct, right?"
+    },
+    {
+      "start": 1817.0,
+      "duration": 6.0,
+      "text": "When we focus on the user, then we get the transactions we're looking for."
+    },
+    {
+      "start": 1823.0,
+      "duration": 4.0,
+      "text": "All in all, like, yeah, I'm hearing a lot of good stuff."
+    },
+    {
+      "start": 1828.0,
+      "duration": 13.0,
+      "text": "Regarding like, no, I guess, like I have a question for noom is like, how do you compete with like the likes of SoundClouds, Spotify, YouTube, Apple music, audience, you know, audience tried last cycle."
+    },
+    {
+      "start": 1841.0,
+      "duration": 9.0,
+      "text": "Because on one hand, like advertising is important, but on the other hand, it's also like a matter of users are critical and they don't."
+    },
+    {
+      "start": 1850.0,
+      "duration": 15.0,
+      "text": "User experience design teaches us that users don't transition to a new platform if the benefits don't really are not kind of overflowing in terms of transitioning from one platform that they're used to to a new platform."
+    },
+    {
+      "start": 1866.0,
+      "duration": 7.0,
+      "text": "So I'm just curious, you know, like how you view the competitive landscape and like the competitive advantages that you can offer."
+    },
+    {
+      "start": 1873.0,
+      "duration": 7.0,
+      "text": "Yeah, perhaps like your view on the industry, the music industry on bringing more musicians in."
+    },
+    {
+      "start": 1880.0,
+      "duration": 8.0,
+      "text": "Oh, definitely. I think for the music industry itself, I would propose another space because it might take too much time."
+    },
+    {
+      "start": 1888.0,
+      "duration": 10.0,
+      "text": "To answer your question very, very briefly, and I try to not overshoot here."
+    },
+    {
+      "start": 1898.0,
+      "duration": 8.0,
+      "text": "The streaming services you mentioned, we're building these are not our direct competitors right now."
+    },
+    {
+      "start": 1906.0,
+      "duration": 5.0,
+      "text": "So what we, what our first product is is a distribution service."
+    },
+    {
+      "start": 1911.0,
+      "duration": 6.0,
+      "text": "We are distributing to all of them to capture also the audience for the artist."
+    },
+    {
+      "start": 1917.0,
+      "duration": 4.0,
+      "text": "And then we are fraction live in these music rights, streaming royalty rights."
+    },
+    {
+      "start": 1921.0,
+      "duration": 16.0,
+      "text": "What it is in the end, though that their fans can come to Kailano, purchase them, get gifted them, be a part of the story of the song and interact with the artist more directly."
+    },
+    {
+      "start": 1937.0,
+      "duration": 15.0,
+      "text": "So this is the product we have live right now. We had new building a whole ecosystem though streaming and using at least listen to your music and FTS in a very convenient way."
+    },
+    {
+      "start": 1952.0,
+      "duration": 13.0,
+      "text": "That's something we approached as well already and it's live through our app and streaming is on the roadmap, but we are not directly competing with them right now."
+    },
+    {
+      "start": 1965.0,
+      "duration": 13.0,
+      "text": "So we are really supporting more the underlying infrastructure to be on these platforms right now."
+    },
+    {
+      "start": 1978.0,
+      "duration": 4.0,
+      "text": "I think that makes it a little bit more clear."
+    },
+    {
+      "start": 1982.0,
+      "duration": 9.0,
+      "text": "Yes, we know that artists need a better value proposition."
+    },
+    {
+      "start": 1991.0,
+      "duration": 15.0,
+      "text": "We have done our research already. We talked with roughly 500 artists already met them where they are on on events and did already the research."
+    },
+    {
+      "start": 2006.0,
+      "duration": 13.0,
+      "text": "We know that they love our value proposition. The only thing they are not so happy right now is with all the crypto stuff because they don't know what they're doing."
+    },
+    {
+      "start": 2019.0,
+      "duration": 10.0,
+      "text": "They don't know they need a lot of education and this is why our customer acquisition cost is still higher than what we expected."
+    },
+    {
+      "start": 2029.0,
+      "duration": 8.0,
+      "text": "But it's going down over time because education here is key and we have to do different tests to get it down."
+    },
+    {
+      "start": 2037.0,
+      "duration": 4.0,
+      "text": "But I hope this answers your question."
+    },
+    {
+      "start": 2041.0,
+      "duration": 5.0,
+      "text": "Yeah, awesome. Thanks for answering that question."
+    },
+    {
+      "start": 2046.0,
+      "duration": 5.0,
+      "text": "I'm going to do the middle here. We're about halfway through the space. We will be ending at the top of the hour."
+    },
+    {
+      "start": 2051.0,
+      "duration": 3.0,
+      "text": "Should the conversation last that long?"
+    },
+    {
+      "start": 2054.0,
+      "duration": 14.0,
+      "text": "If you like what you're hearing, if you believe in all these builders getting together to create higher upside for Cardano when it comes to more users and more on-chain activity, we encourage you to vote yes for the Cardano builder Dow."
+    },
+    {
+      "start": 2068.0,
+      "duration": 14.0,
+      "text": "I also want to thank all the builders for taking time out of their day to come to this because I know that there are many other things to do besides campaign for this, like build applications and actually onboard people."
+    },
+    {
+      "start": 2082.0,
+      "duration": 3.0,
+      "text": "Ed, how's it going, man?"
+    },
+    {
+      "start": 2085.0,
+      "duration": 6.0,
+      "text": "Hey, a couple of things to say. Obviously, as a non-builder here."
+    },
+    {
+      "start": 2091.0,
+      "duration": 17.0,
+      "text": "I was hit up actually by a recruiter recently to help structure stuff for Maker Dow of all places because I guess they're having some issues and kind of hurting all the cats as it were."
+    },
+    {
+      "start": 2108.0,
+      "duration": 14.0,
+      "text": "Even in these older Dow's, they're still having a lot of trouble getting to consensus because they're all stuck in a variety of different tools with a lot of kind of a social engineers who can't all agree on terms and definitions and goals."
+    },
+    {
+      "start": 2122.0,
+      "duration": 9.0,
+      "text": "And so I think that this is a very useful Dow because it's it's it's niche down, right? So you're not hurting an army of different people."
+    },
+    {
+      "start": 2131.0,
+      "duration": 11.0,
+      "text": "And I like the idea that you're because you can't do that all in the broader governance structure. You know what I mean? You need you need specific groups to, you know, there's going to need to be a marketing Dow as well, right?"
+    },
+    {
+      "start": 2142.0,
+      "duration": 7.0,
+      "text": "And then those two Dow's can communicate with each other rather than it being stuck in the malaise of quote governance, right?"
+    },
+    {
+      "start": 2149.0,
+      "duration": 4.0,
+      "text": "These massive structures with, you know, every participant."
+    },
+    {
+      "start": 2153.0,
+      "duration": 6.0,
+      "text": "I think it's appropriate that we have a kind of like lobbies, if you will, or working groups that you get in governments."
+    },
+    {
+      "start": 2159.0,
+      "duration": 7.0,
+      "text": "And I like the idea I've always been a big advocate for abstracting away the web 3Dness and all of our apps."
+    },
+    {
+      "start": 2166.0,
+      "duration": 7.0,
+      "text": "I know Nav is big on that. I think flux point, actually probably everybody here I suspect is is in that place, right?"
+    },
+    {
+      "start": 2173.0,
+      "duration": 6.0,
+      "text": "UI UX because these are people that use these systems at the end of the day, which is what I was trying to explain to the recruiter."
+    },
+    {
+      "start": 2179.0,
+      "duration": 7.0,
+      "text": "And that's why I think products that take a user perspective, like, you know, not a developer perspective,"
+    },
+    {
+      "start": 2186.0,
+      "duration": 6.0,
+      "text": "but just how a regular person will come in and see it. It's actually very valuable A, B testing."
+    },
+    {
+      "start": 2192.0,
+      "duration": 10.0,
+      "text": "And I like the idea that you're abstracting away and reducing the friction, you know, participation in MakerDAU, in your Dow rather, sorry."
+    },
+    {
+      "start": 2202.0,
+      "duration": 10.0,
+      "text": "And I would give them the same advice. And I actually quite like, just to cosign what the doctor here said, you know,"
+    },
+    {
+      "start": 2212.0,
+      "duration": 10.0,
+      "text": "I actually like what Zerberus is doing. They've gotten a lot of positive feedback from larger, maybe less constructive Dow, you know, in Ethereum and elsewhere."
+    },
+    {
+      "start": 2222.0,
+      "duration": 7.0,
+      "text": "They said, you guys are doing it right. And I'm glad to see that they're a part of this and what Intersect is doing."
+    },
+    {
+      "start": 2229.0,
+      "duration": 8.0,
+      "text": "And I think this is a good way forward rather than just having it be all top down or completely from the bottom up but unstructured."
+    },
+    {
+      "start": 2237.0,
+      "duration": 9.0,
+      "text": "You know, a lot of people feel like having some sort of executive function at any kind of level is not decentralization."
+    },
+    {
+      "start": 2246.0,
+      "duration": 10.0,
+      "text": "But Charles is correct when he says, you know, ultimately a good balance between these two things is decentralization is all of us choosing who those leaders are going to be."
+    },
+    {
+      "start": 2256.0,
+      "duration": 6.0,
+      "text": "And those leaders can be a Dow. It doesn't have to be one person, but we all have a choice in participating and contributing to that."
+    },
+    {
+      "start": 2262.0,
+      "duration": 11.0,
+      "text": "And so this feels like a nice balance to me. And, you know, I'm hopeful we can all contribute to it. I think it will be useful for you to come up with a charter of sort of set goals, definitions."
+    },
+    {
+      "start": 2273.0,
+      "duration": 11.0,
+      "text": "Everyone agrees on, right? What these words mean, what these goals are. And then it's just about execution and who's better executing than builders and developers."
+    },
+    {
+      "start": 2285.0,
+      "duration": 10.0,
+      "text": "So I think it's just making sure you have one person, one or two people in there and kind of just, you know, heard the cats and then just set some goals and then you guys are just going to go after it."
+    },
+    {
+      "start": 2295.0,
+      "duration": 5.0,
+      "text": "So I support this stuff. I think it's important. And you guys will set standards."
+    },
+    {
+      "start": 2300.0,
+      "duration": 6.0,
+      "text": "And because a lot of you guys are focused on enterprise adoption, getting real people in here. Everybody here, I know all these guys."
+    },
+    {
+      "start": 2307.0,
+      "duration": 9.0,
+      "text": "And, you know, for example, I remember talking to Simon from Zurbus. And I said, you know, where we're going to get all this VC money."
+    },
+    {
+      "start": 2316.0,
+      "duration": 14.0,
+      "text": "And he said, well, you know, we've gotten a lot of interest from non-VC types. So these would be hedge funds and these would be investors of other types who are not necessarily looking for aggressive value extraction."
+    },
+    {
+      "start": 2331.0,
+      "duration": 9.0,
+      "text": "And there's nothing wrong with these. He's inherently. But there's other types of investors that have a long-term view and are also willing to build, you know, but they, they too need direction."
+    },
+    {
+      "start": 2340.0,
+      "duration": 12.0,
+      "text": "As has been said here by Newman, others, they too need help and comfort, particularly going into out three, let alone outside of the ones that they're told about, which is basically just Bitcoin and Ethereum."
+    },
+    {
+      "start": 2352.0,
+      "duration": 7.0,
+      "text": "And so I think, you know, I think this Dow could be a good steward for that. So that's my, that's my two cents."
+    },
+    {
+      "start": 2361.0,
+      "duration": 5.0,
+      "text": "Yeah, there's nothing wrong inherently with VCs, except for they always want too much of my company."
+    },
+    {
+      "start": 2366.0,
+      "duration": 12.0,
+      "text": "Right. Exactly. Yeah. But on a, on a broader point, I think you're, you're so spot on with the need to have different coordination layers that can be trusted to focus, focus on a specific domain."
+    },
+    {
+      "start": 2378.0,
+      "duration": 8.0,
+      "text": "You know, when you stuff in just the broader governance, it's gets lost in the sauce. So we have a bunch of hands up, John, you've been waiting a while. What's up?"
+    },
+    {
+      "start": 2387.0,
+      "duration": 7.0,
+      "text": "Yeah, a couple things. Like one, you know, Charles was talking about VCs."
+    },
+    {
+      "start": 2394.0,
+      "duration": 11.0,
+      "text": "Molly, my concern with VCs right now is that, you know, whenever we've talked to VCs, they are, they, you know, of course looked at our team and our project and so on and so forth."
+    },
+    {
+      "start": 2405.0,
+      "duration": 6.0,
+      "text": "But then they also looked at the Cardano ecosystem and the state of the ecosystem."
+    },
+    {
+      "start": 2412.0,
+      "duration": 20.0,
+      "text": "And, you know, that's something that we didn't necessarily have control over, but, you know, their quote unquote, valuation is going to be part, you know, part, really, or even mostly based on where they see your ceiling as a project in terms of, you know, the blockchain, your, your building on it."
+    },
+    {
+      "start": 2432.0,
+      "duration": 26.0,
+      "text": "Even if you have crowd chain or multi chain ambitions. So I really think it would be great if initiatives like this can help, you know, increase the ecosystem metrics and KPIs because there's just no way that many of us would even want to work with a VC right now because they're just going to be undervaluing like our projects."
+    },
+    {
+      "start": 2459.0,
+      "duration": 14.0,
+      "text": "The second thing is, you know, and Logan, you and I have been talking about this, this morning actually is like the deadlines and everything initially were like a little bit unclear and not."
+    },
+    {
+      "start": 2473.0,
+      "duration": 10.0,
+      "text": "I don't know if they were really communicated in a way that all the builders, you know, Cardano could really pay attention to."
+    },
+    {
+      "start": 2484.0,
+      "duration": 15.0,
+      "text": "But I mean, we're, we're, we're not interested in funding for this calendar year, but we would like to be included, you know, my proxy swap, you know, as a voting member."
+    },
+    {
+      "start": 2499.0,
+      "duration": 13.0,
+      "text": "And so I guess the board is going to talk about this next week. I just think it would be great if, you know, builders could at least join, you know, to be a part of the conversation."
+    },
+    {
+      "start": 2512.0,
+      "duration": 27.0,
+      "text": "And, and, you know, be at least allowed to vote, you know, and so, yeah, I guess that's just my plea to the board that I mean, especially for this first year when, like, communication was a little bit like unclear or didn't have the reach that it might have in the future, you know, to make an exception or, or, you know, I honestly think that,"
+    },
+    {
+      "start": 2539.0,
+      "duration": 13.0,
+      "text": "that new members should always be allowed, you know, to join and hopefully at least vote because, you know, there's a lot of great projects that aren't involved."
+    },
+    {
+      "start": 2552.0,
+      "duration": 8.0,
+      "text": "And I think it should be inclusive to all qualified builders on Cardano."
+    },
+    {
+      "start": 2561.0,
+      "duration": 3.0,
+      "text": "Yeah, no, appreciate that."
+    },
+    {
+      "start": 2564.0,
+      "duration": 10.0,
+      "text": "So, yeah, one, we can certainly try to do more to announce it, you know, we tried to get it out there as much as we could with being a bootstrapped entity."
+    },
+    {
+      "start": 2574.0,
+      "duration": 5.0,
+      "text": "But to clarify, like, the deadlines were set."
+    },
+    {
+      "start": 2579.0,
+      "duration": 3.0,
+      "text": "Obviously some people miss them."
+    },
+    {
+      "start": 2582.0,
+      "duration": 9.0,
+      "text": "We have to have a stable membership for compliance reasons and for smart contract reasons."
+    },
+    {
+      "start": 2591.0,
+      "duration": 2.0,
+      "text": "So that is why the deadlines are set."
+    },
+    {
+      "start": 2593.0,
+      "duration": 2.0,
+      "text": "Look, in an ideal world, yeah, we can have membership always open."
+    },
+    {
+      "start": 2595.0,
+      "duration": 2.0,
+      "text": "Builders can flow in if they meet the requirements."
+    },
+    {
+      "start": 2597.0,
+      "duration": 1.0,
+      "text": "That's great."
+    },
+    {
+      "start": 2598.0,
+      "duration": 3.0,
+      "text": "But in practice, we needed the stable membership."
+    },
+    {
+      "start": 2601.0,
+      "duration": 1.0,
+      "text": "So, so that's what that was made."
+    },
+    {
+      "start": 2602.0,
+      "duration": 7.0,
+      "text": "And look, as I told you over email, we don't have a problem or I personally don't have a problem with you coming in as a, as a voting member."
+    },
+    {
+      "start": 2610.0,
+      "duration": 2.0,
+      "text": "But it's not a decision that I can make unilaterally."
+    },
+    {
+      "start": 2612.0,
+      "duration": 8.0,
+      "text": "So we're going to go through the desk processes and make sure the right decision is made, which is what we try to do."
+    },
+    {
+      "start": 2620.0,
+      "duration": 6.0,
+      "text": "But yeah, appreciate you voice and your concerns and we'll do our best to make sure that it's better in the future."
+    },
+    {
+      "start": 2626.0,
+      "duration": 4.0,
+      "text": "Yeah, and John, I love you guys."
+    },
+    {
+      "start": 2630.0,
+      "duration": 1.0,
+      "text": "I love your team."
+    },
+    {
+      "start": 2631.0,
+      "duration": 1.0,
+      "text": "I love these 12."
+    },
+    {
+      "start": 2632.0,
+      "duration": 1.0,
+      "text": "I think you're a great guy."
+    },
+    {
+      "start": 2633.0,
+      "duration": 3.0,
+      "text": "And I think, you know, you had valid concerns."
+    },
+    {
+      "start": 2636.0,
+      "duration": 6.0,
+      "text": "I think that the TV Dow is starting out like we're still in the infancy."
+    },
+    {
+      "start": 2642.0,
+      "duration": 7.0,
+      "text": "And so there is definitely like certain conditions and requirements we have to set up like at the onset, right?"
+    },
+    {
+      "start": 2649.0,
+      "duration": 9.0,
+      "text": "But as we grow and evolve and we see this thing through like at least through one cycle, I think that those conditions are subject to change, right?"
+    },
+    {
+      "start": 2658.0,
+      "duration": 2.0,
+      "text": "And different requirements are going to be fluid."
+    },
+    {
+      "start": 2660.0,
+      "duration": 2.0,
+      "text": "It's nothing to be said and so."
+    },
+    {
+      "start": 2663.0,
+      "duration": 5.0,
+      "text": "Yeah, we just, I mean, it's just such a critical time and our growth and."
+    },
+    {
+      "start": 2668.0,
+      "duration": 13.0,
+      "text": "Honestly, what gets us more excited than the funding opportunities is just the ability to collaborate and have like strategic discussions with our peers, you know, and we."
+    },
+    {
+      "start": 2681.0,
+      "duration": 5.0,
+      "text": "You know, intersect wasn't necessarily built for that initially, just because it's."
+    },
+    {
+      "start": 2686.0,
+      "duration": 10.0,
+      "text": "And I mean, everybody could get involved with her sex. So it's like, you know, I don't want to say this is exclusive, but it's just like, I want to talk."
+    },
+    {
+      "start": 2696.0,
+      "duration": 1.0,
+      "text": "You know, I would love to."
+    },
+    {
+      "start": 2697.0,
+      "duration": 1.0,
+      "text": "It's more focused."
+    },
+    {
+      "start": 2698.0,
+      "duration": 16.0,
+      "text": "Yeah, I would love to get in the room with other builders and figure out how we can collaborate and what's needed to like grow these metrics because I mean, quite frankly, like catalyst has given out a lot of money over the years to projects."
+    },
+    {
+      "start": 2715.0,
+      "duration": 17.0,
+      "text": "It hasn't resulted in growth, you know, for the ecosystem. There's been some great things that have been accomplished, but, you know, we just, we, I think that we have a lot of value to add just in terms of like discussions and so on and so forth."
+    },
+    {
+      "start": 2732.0,
+      "duration": 14.0,
+      "text": "If we can join, you know, as either voting number or even just like, if we don't have to vote, we can just be there to in the discussions like that would be great."
+    },
+    {
+      "start": 2746.0,
+      "duration": 15.0,
+      "text": "So, John, you brought a very divided point and I think that's the beauty of CB Dow is that we can talk about it and we can put play, put things into into a structure that could can at least have the majority of people in."
+    },
+    {
+      "start": 2761.0,
+      "duration": 13.0,
+      "text": "Like before all of the before the Twitter spaces, we always have a 30 minute meeting and we sit down and we discuss the agendas and there were lots of great ideas that were kind of pushed out."
+    },
+    {
+      "start": 2774.0,
+      "duration": 7.0,
+      "text": "Talking about how we could actually extend that. So there might be some, there might be some ways to do that."
+    },
+    {
+      "start": 2782.0,
+      "duration": 17.0,
+      "text": "Of course, because it is a legal entity, we need to just make sure that we're clear with legal because there's other options such as observer status is before they become voting members or observers will be opened all the way, all the year, all the year rounds, people can come in as an observer,"
+    },
+    {
+      "start": 2799.0,
+      "duration": 4.0,
+      "text": "as long as they meet the requirements of being in the Dow itself."
+    },
+    {
+      "start": 2803.0,
+      "duration": 17.0,
+      "text": "So it's not much about exclusivity, it's just about setting the bars, setting the standard and once the standard is raised is will you, if you want to come in as an observer or as a voting member, just making sure that you get it done by specific deadlines, more for legal compliance reasons."
+    },
+    {
+      "start": 2820.0,
+      "duration": 14.0,
+      "text": "So we did take your, we did take what you said into consideration and we've been thinking about it quite clearly and trying to put into, we're trying to think about ways to incorporate your feedback."
+    },
+    {
+      "start": 2834.0,
+      "duration": 6.0,
+      "text": "So that's what I want to try and get across to you today that we're always open to feedback."
+    },
+    {
+      "start": 2840.0,
+      "duration": 7.0,
+      "text": "Like that's the one thing that we always always want like constructive feedback is what we want."
+    },
+    {
+      "start": 2847.0,
+      "duration": 16.0,
+      "text": "And that you brought up a very valid point and it's something that we'll consider so it's not so don't feel like that what you've said doesn't matter, it's just that it does we just need to think about it and get together and discuss it."
+    },
+    {
+      "start": 2864.0,
+      "duration": 9.0,
+      "text": "We open about it about the decision making, et cetera, because I think Logan basically works because he works on the Dow, he works in total transparency."
+    },
+    {
+      "start": 2873.0,
+      "duration": 9.0,
+      "text": "So he has to be quite open and he can't make independent decisions, he has to bring it to the entire Dow as well as the board."
+    },
+    {
+      "start": 2882.0,
+      "duration": 4.0,
+      "text": "So it's, I'm not, I don't end with his position."
+    },
+    {
+      "start": 2887.0,
+      "duration": 6.0,
+      "text": "And I think he's done a fantastic job right now. So yeah, so what you said is valid. We're thinking about it."
+    },
+    {
+      "start": 2893.0,
+      "duration": 6.0,
+      "text": "We're trying to put into, into, into processes that we can actually alleviate your concern as well."
+    },
+    {
+      "start": 2899.0,
+      "duration": 14.0,
+      "text": "So we're learning as we go along and we're getting better at it from where we were four weeks ago to where we are now is probably like miles ahead of what most other organizations can achieve within a four week period."
+    },
+    {
+      "start": 2914.0,
+      "duration": 2.0,
+      "text": "Like I haven't seen anybody bootstrap this."
+    },
+    {
+      "start": 2916.0,
+      "duration": 3.0,
+      "text": "So, so, so, completely."
+    },
+    {
+      "start": 2919.0,
+      "duration": 5.0,
+      "text": "I empathize with Logan too and having to manage all these communications."
+    },
+    {
+      "start": 2924.0,
+      "duration": 6.0,
+      "text": "And then it's like, how are you supposed to get the word out when you're brand new Twitter profile and so on and so forth."
+    },
+    {
+      "start": 2930.0,
+      "duration": 4.0,
+      "text": "It's just, you know, I don't know."
+    },
+    {
+      "start": 2935.0,
+      "duration": 4.0,
+      "text": "It comes, comes is tough for even the most established projects that alone a bootstrap Dow."
+    },
+    {
+      "start": 2939.0,
+      "duration": 3.0,
+      "text": "You know, that's going to improve over time. You know, I think."
+    },
+    {
+      "start": 2942.0,
+      "duration": 6.0,
+      "text": "For sure. And if it doesn't work out this time or whatever, then it can work out next time."
+    },
+    {
+      "start": 2948.0,
+      "duration": 6.0,
+      "text": "And maybe there can be some alternative communication or a discord or something."
+    },
+    {
+      "start": 2954.0,
+      "duration": 9.0,
+      "text": "I just think if, if builders really get together and figure out how we can solve some of these problems that we're all going to be much better off."
+    },
+    {
+      "start": 2964.0,
+      "duration": 12.0,
+      "text": "I think we just all want to see the ecosystem just grow massively, especially over the next, you know, this, this opportunity we have, you know, with a bull market quote unquote."
+    },
+    {
+      "start": 2976.0,
+      "duration": 14.0,
+      "text": "We're most likely entering. So, the more that we can collaborate and work together in brainstorm and bounce ideas off of each other and partner up and support one another, the better it's going to be."
+    },
+    {
+      "start": 2990.0,
+      "duration": 9.0,
+      "text": "And that's really the spirit of why, you know, why I was like, well, we just want to be involved in some capacity."
+    },
+    {
+      "start": 2999.0,
+      "duration": 9.0,
+      "text": "So I have to drop off for another meeting, but thank you guys so much for responding to the feedback and we'll be in touch."
+    },
+    {
+      "start": 3008.0,
+      "duration": 10.0,
+      "text": "Thanks, John. Appreciate it. And yeah, that's just a core instance of the Dow essence of the Dow is to make sure that, you know, all these builders are coming together."
+    },
+    {
+      "start": 3018.0,
+      "duration": 5.0,
+      "text": "But it's not enough for us to just come together. We have to get everyone's nose is pointed in the same direction."
+    },
+    {
+      "start": 3023.0,
+      "duration": 7.0,
+      "text": "So you think about about like a sled that's being pulled by dogs. If the dogs are pulling in different directions, it goes nowhere."
+    },
+    {
+      "start": 3030.0,
+      "duration": 13.0,
+      "text": "But if everyone's noses are in the same direction, they get to where they want to go. So that's what we're doing with KPIs and whatnot to track those and make sure that these are the guiding principles and we're all there to help each other out along the way."
+    },
+    {
+      "start": 3043.0,
+      "duration": 5.0,
+      "text": "There's a bunch of hands up. Tyler, you've been on stage a while. What's up, man?"
+    },
+    {
+      "start": 3048.0,
+      "duration": 10.0,
+      "text": "Hey, sorry. I didn't catch the first part of this call, but I thought I jumped on and I said it popped up, but I'm in the Bitcoin space a little bit more."
+    },
+    {
+      "start": 3058.0,
+      "duration": 8.0,
+      "text": "So I haven't been following your guys's space quite as much, but I'm more on the energy side of Bitcoin."
+    },
+    {
+      "start": 3066.0,
+      "duration": 6.0,
+      "text": "Just a little background on me. I worked at the local Power Cooperative."
+    },
+    {
+      "start": 3072.0,
+      "duration": 9.0,
+      "text": "And I think cooperatives, rural electric cooperatives are essentially a Dow in paper form."
+    },
+    {
+      "start": 3081.0,
+      "duration": 12.0,
+      "text": "And I'd like to possibly get some help by your community to build a rural electric model, but for Bitcoin mining."
+    },
+    {
+      "start": 3093.0,
+      "duration": 25.0,
+      "text": "Because Bitcoin and energy are so tied together, I just think a separate co-op that is a Bitcoin miner that helps the rural community get transferred to electric based heat through Bitcoin mining and somehow build a Dow around that base on the same seven principles that the rural electric"
+    },
+    {
+      "start": 3118.0,
+      "duration": 8.0,
+      "text": "cooperatives are based on, which is like they've got seven core principles that they follow."
+    },
+    {
+      "start": 3126.0,
+      "duration": 12.0,
+      "text": "The bylaws and the policies are all set a little bit, but mimic that and tweak things to work for a Bitcoin mining Dow."
+    },
+    {
+      "start": 3138.0,
+      "duration": 3.0,
+      "text": "Hey, that sounds awesome."
+    },
+    {
+      "start": 3141.0,
+      "duration": 8.0,
+      "text": "I'm not like I'm just speaking for the CV down now, but in my real role, I run a company that helps people launch Dow."
+    },
+    {
+      "start": 3149.0,
+      "duration": 9.0,
+      "text": "So I'm happy to chat further on that. And if there's other builders, we can bring in the fold too. Let's do it."
+    },
+    {
+      "start": 3158.0,
+      "duration": 5.0,
+      "text": "Sweet. Yeah, I would really love to get some of your guys's help."
+    },
+    {
+      "start": 3163.0,
+      "duration": 7.0,
+      "text": "So out here in Northeast Wyoming, where I'm at, Charles actually has his little clinic here."
+    },
+    {
+      "start": 3170.0,
+      "duration": 8.0,
+      "text": "And he's building, he's building all kinds of stuff here, construction company and he's buying up half of the town."
+    },
+    {
+      "start": 3178.0,
+      "duration": 6.0,
+      "text": "And just a little history, Northeast Wyoming is kind of known for its abundance and coal."
+    },
+    {
+      "start": 3184.0,
+      "duration": 5.0,
+      "text": "And so we are the energy capital of the country, they say."
+    },
+    {
+      "start": 3189.0,
+      "duration": 11.0,
+      "text": "Right now there's a big demand for power. I'm also on the board of directors for my local rule electric distribution co op."
+    },
+    {
+      "start": 3200.0,
+      "duration": 10.0,
+      "text": "So in the co op world, energy generation, there's generation co op and then there's distribution co op."
+    },
+    {
+      "start": 3210.0,
+      "duration": 4.0,
+      "text": "So they kind of are separated."
+    },
+    {
+      "start": 3214.0,
+      "duration": 10.0,
+      "text": "So yeah, I would like to kind of just one of the seven principles of co op is that they cooperate with other co op."
+    },
+    {
+      "start": 3224.0,
+      "duration": 12.0,
+      "text": "And so I'm looking to maybe get approval from the board of directors that to build this before we really before I really go full on building it."
+    },
+    {
+      "start": 3236.0,
+      "duration": 15.0,
+      "text": "Because I want to make sure that they be willing to cooperate with something like Bitcoin mining and being almost also a site operations manager for a small 5 megawatt Bitcoin mining site on grid."
+    },
+    {
+      "start": 3251.0,
+      "duration": 8.0,
+      "text": "And we're really working with the co op to build a demand response tariff."
+    },
+    {
+      "start": 3259.0,
+      "duration": 20.0,
+      "text": "And that that is going to be key for efficiency and the energy grid and my opinion Bitcoin mining is energy grid infrastructure that just monetizes every electron produced and kind of reduces waste and helps balance demand."
+    },
+    {
+      "start": 3279.0,
+      "duration": 12.0,
+      "text": "Because in the energy world there's energy never created or destroyed only transferred so you got to use it right away and battery storage is expensive but when it comes to demand on the power grid."
+    },
+    {
+      "start": 3291.0,
+      "duration": 8.0,
+      "text": "Bitcoin miners can act as a throttle as people turn on their lights or start big motors or whatever the Bitcoin miners turn off."
+    },
+    {
+      "start": 3299.0,
+      "duration": 7.0,
+      "text": "And so it really helps the efficiency of the energy grid."
+    },
+    {
+      "start": 3306.0,
+      "duration": 10.0,
+      "text": "And right now we're going through big change in the energy grid with some of the executive orders that President Trump has done."
+    },
+    {
+      "start": 3316.0,
+      "duration": 2.0,
+      "text": "We have small nuclear."
+    },
+    {
+      "start": 3318.0,
+      "duration": 3.0,
+      "text": "Small nuclear is a big topic around here."
+    },
+    {
+      "start": 3321.0,
+      "duration": 11.0,
+      "text": "And being from coal country there's a lot of people that are kind of anti nuclear because they're supported by coal and they don't want to see the coal miners die or get starved out."
+    },
+    {
+      "start": 3333.0,
+      "duration": 6.0,
+      "text": "So, you know, nuclear waste is definitely a big topic."
+    },
+    {
+      "start": 3339.0,
+      "duration": 21.0,
+      "text": "Our interim committee just had a legislative session on the discussion of what are we going to do with the nuclear waste and the Department of Energy has just recently hired somebody, some scientists from Europe and came and gave presentation about what their plans are for long term storage"
+    },
+    {
+      "start": 3361.0,
+      "duration": 3.0,
+      "text": "and so the Department of Energy has"
+    },
+    {
+      "start": 3365.0,
+      "duration": 17.0,
+      "text": "corded $50 billion from the nuclear energy markets, the utilities that are running the nuclear have to pay into this fund and it's grown to $50 billion and they're going to figure out a way to put it underground."
+    },
+    {
+      "start": 3382.0,
+      "duration": 2.0,
+      "text": "But these small."
+    },
+    {
+      "start": 3384.0,
+      "duration": 1.0,
+      "text": "Very cool."
+    },
+    {
+      "start": 3385.0,
+      "duration": 2.0,
+      "text": "Yeah, there's like four."
+    },
+    {
+      "start": 3388.0,
+      "duration": 2.0,
+      "text": "Yeah, so I'm sorry."
+    },
+    {
+      "start": 3390.0,
+      "duration": 1.0,
+      "text": "You're good."
+    },
+    {
+      "start": 3391.0,
+      "duration": 1.0,
+      "text": "You're good."
+    },
+    {
+      "start": 3392.0,
+      "duration": 1.0,
+      "text": "No, it's super interesting stuff."
+    },
+    {
+      "start": 3393.0,
+      "duration": 11.0,
+      "text": "If there's any type of way that, you know, I can personally help with the the Dow side of stuff just shoot a DM to the count and I'll get back and I'm excited to get into the weeds there."
+    },
+    {
+      "start": 3404.0,
+      "duration": 3.0,
+      "text": "But I know we have another hand up that's been waiting a while."
+    },
+    {
+      "start": 3407.0,
+      "duration": 2.0,
+      "text": "Mike, what's up?"
+    },
+    {
+      "start": 3411.0,
+      "duration": 1.0,
+      "text": "Hey, everybody."
+    },
+    {
+      "start": 3412.0,
+      "duration": 1.0,
+      "text": "How y'all doing?"
+    },
+    {
+      "start": 3414.0,
+      "duration": 4.0,
+      "text": "I've been a big fan of Cardano for over five years now."
+    },
+    {
+      "start": 3418.0,
+      "duration": 1.0,
+      "text": "Geez."
+    },
+    {
+      "start": 3419.0,
+      "duration": 3.0,
+      "text": "And, you know, I've been kind of interested in all these projects."
+    },
+    {
+      "start": 3422.0,
+      "duration": 2.0,
+      "text": "I've invested in most of these projects."
+    },
+    {
+      "start": 3424.0,
+      "duration": 4.0,
+      "text": "I guess this is more of a question for all the builders out there."
+    },
+    {
+      "start": 3428.0,
+      "duration": 8.0,
+      "text": "You know, I work at my regular web to job as like an operations manager for a large financial institution."
+    },
+    {
+      "start": 3436.0,
+      "duration": 1.0,
+      "text": "Right."
+    },
+    {
+      "start": 3437.0,
+      "duration": 5.0,
+      "text": "And like, I mean, you know, if you're an enterprise business, you need, you know, an accounting program, right?"
+    },
+    {
+      "start": 3442.0,
+      "duration": 7.0,
+      "text": "Usually they have like a bank account and they have an accounting program and they can do their business out of that to manage their expenses and everything else."
+    },
+    {
+      "start": 3449.0,
+      "duration": 1.0,
+      "text": "Right."
+    },
+    {
+      "start": 3450.0,
+      "duration": 2.0,
+      "text": "I know about REVES, right?"
+    },
+    {
+      "start": 3452.0,
+      "duration": 4.0,
+      "text": "REV is like Cardano foundations kind of newly."
+    },
+    {
+      "start": 3456.0,
+      "duration": 4.0,
+      "text": "They say it's launched, but I went to their website and I don't see a download button or anything."
+    },
+    {
+      "start": 3460.0,
+      "duration": 5.0,
+      "text": "Is there anybody that's creating an accounting program specifically for Cardano?"
+    },
+    {
+      "start": 3465.0,
+      "duration": 6.0,
+      "text": "Because, I mean, if we want transaction volume and we want more enterprise users and people to create nodes,"
+    },
+    {
+      "start": 3471.0,
+      "duration": 4.0,
+      "text": "then, you know, we need tools for them to be able to run their business."
+    },
+    {
+      "start": 3475.0,
+      "duration": 4.0,
+      "text": "And so if we're asking them to move over to this complete other currency, then, you know,"
+    },
+    {
+      "start": 3479.0,
+      "duration": 4.0,
+      "text": "how are they going to be able to do that without a tool that says, you know, here's how you do it."
+    },
+    {
+      "start": 3483.0,
+      "duration": 7.0,
+      "text": "Because, you know, if they ask them to create a Cardano wallet, you know, they're going to have to demystify all the UTXOs and everything."
+    },
+    {
+      "start": 3490.0,
+      "duration": 4.0,
+      "text": "So that was, that's just my question for the room."
+    },
+    {
+      "start": 3494.0,
+      "duration": 3.0,
+      "text": "I might be able to give you a little bit of a heads up."
+    },
+    {
+      "start": 3497.0,
+      "duration": 5.0,
+      "text": "There is a, there was a catalyst proposal by one of my friends."
+    },
+    {
+      "start": 3502.0,
+      "duration": 2.0,
+      "text": "His name is Barno."
+    },
+    {
+      "start": 3504.0,
+      "duration": 2.0,
+      "text": "He's a CFO."
+    },
+    {
+      "start": 3506.0,
+      "duration": 3.0,
+      "text": "He's actually creating what you're talking about."
+    },
+    {
+      "start": 3509.0,
+      "duration": 7.0,
+      "text": "If you want to get in contact with him by all means, is DM may or put you guys in contact and then you guys can talk about all of that."
+    },
+    {
+      "start": 3516.0,
+      "duration": 1.0,
+      "text": "He loves that."
+    },
+    {
+      "start": 3517.0,
+      "duration": 2.0,
+      "text": "He lives for that kind of stuff."
+    },
+    {
+      "start": 3519.0,
+      "duration": 4.0,
+      "text": "So he's actually building that out his part of his catalyst proposal with Adam Dean."
+    },
+    {
+      "start": 3523.0,
+      "duration": 1.0,
+      "text": "So I got you."
+    },
+    {
+      "start": 3524.0,
+      "duration": 1.0,
+      "text": "Just message me."
+    },
+    {
+      "start": 3525.0,
+      "duration": 1.0,
+      "text": "I'll switch you up."
+    },
+    {
+      "start": 3526.0,
+      "duration": 1.0,
+      "text": "Cool."
+    },
+    {
+      "start": 3527.0,
+      "duration": 1.0,
+      "text": "Follow me now."
+    },
+    {
+      "start": 3528.0,
+      "duration": 1.0,
+      "text": "Thanks."
+    },
+    {
+      "start": 3529.0,
+      "duration": 5.0,
+      "text": "Nate, did you have your hand up?"
+    },
+    {
+      "start": 3534.0,
+      "duration": 7.0,
+      "text": "Yeah, but I don't, I don't want to sidethep doctors."
+    },
+    {
+      "start": 3541.0,
+      "duration": 5.0,
+      "text": "Yeah, I think, I think doctor and him got, got it worked out."
+    },
+    {
+      "start": 3546.0,
+      "duration": 1.0,
+      "text": "Sounds good."
+    },
+    {
+      "start": 3547.0,
+      "duration": 1.0,
+      "text": "All right guys."
+    },
+    {
+      "start": 3548.0,
+      "duration": 3.0,
+      "text": "We're here at the top of the hour."
+    },
+    {
+      "start": 3551.0,
+      "duration": 2.0,
+      "text": "I want to thank everyone for joining."
+    },
+    {
+      "start": 3553.0,
+      "duration": 3.0,
+      "text": "Another thank you to Charles for joining as well."
+    },
+    {
+      "start": 3556.0,
+      "duration": 1.0,
+      "text": "That was pretty cool."
+    },
+    {
+      "start": 3557.0,
+      "duration": 8.0,
+      "text": "The most important thing I can say to you is if you know a D rep, if you delegate to a D rep, tell them to vote yes on Cardano Builder Dow."
+    },
+    {
+      "start": 3565.0,
+      "duration": 12.0,
+      "text": "We are simply a Dow of all of these proven builders that have come together with one goal for all of us to increase the metrics, the KPIs that matter to Cardano, not only for ourselves, but also for the broader community."
+    },
+    {
+      "start": 3577.0,
+      "duration": 3.0,
+      "text": "So yeah, get out and vote."
+    },
+    {
+      "start": 3580.0,
+      "duration": 2.0,
+      "text": "We'll be back again next week."
+    },
+    {
+      "start": 3582.0,
+      "duration": 7.0,
+      "text": "As I always say, my name is Logan and I am on a mission to implement decentralized governance into the fabric of society."
+    },
+    {
+      "start": 3589.0,
+      "duration": 2.0,
+      "text": "We'll see you next week."
+    },
+    {
+      "start": 3591.0,
+      "duration": 1.0,
+      "text": "See you guys."
+    }
+  ]
+}
