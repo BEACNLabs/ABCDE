@@ -62,13 +62,13 @@ All times are UTC; CT is in brackets.
 
 ## What this changes in the IOHK story
 - The 51,481,380 ADA of IOHK-lineage ADA deposited on 2020-03-11 and 2020-06-17 went to a deposit address of this operator, **most likely a Binance account**. The deposit address is DdzFFzCqrht3Nb…, swept into hot wallet 1 within about 16 minutes.
-- Wallet A (DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa) was fed by the IOGP-pool hub. It paid the same operator:
+- Wallet A (DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa) was fed by the IOGP-pool hub. It was swept into the same operator's hot wallets:
   - 248.02M to hot wallet 2
   - 15.08M to hot wallet 3
   - 67.55M to hot wallet 4
   - 122.66M to hot wallet 5
   - **≈453M in total, 2021–2023**
-- Wallet A paid the hot wallets **directly**, not through per-user deposit addresses. A retail customer would not normally do that. It fits an institutional/OTC arrangement or exchange-internal movement. Which one is [UNKNOWN].
+- **Correction (2026-12-10):** an earlier version said Wallet A "paid the hot wallets directly, not through per-user deposit addresses". Wallet A is very likely itself an exchange deposit address of this operator: its spending transactions co-spend it with 4,916 other Byron addresses that take deposits from unrelated senders, the pattern of an exchange sweeping customer deposits. See [F27](F27_wallet_a_deposit_address_wave_pool_owners.md). So the direct-payment reading above no longer holds. Who deposited into Wallet A is traced in F27.
 - The Wallet A feeder stake1uyx5y52u38x385y3ad0x3fn3kr26t43rr5e757sc0kftycg688gpn also **received** 17.25M from the same operator's hot wallets (withdrawals): 9.58M from hot wallet 5, 4.78M from hot wallet 4 and 2.89M from the current hot wallet. So money flowed both ways.
 - A deposit to an exchange is **not proof of a sale**. Custody, collateral, OTC settlement or a later withdrawal are all possible. Binance trade records are not public.
 

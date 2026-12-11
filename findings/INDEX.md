@@ -34,6 +34,7 @@ Labels are defined in `docs/02_GRADING.md`.
 21. [F24 — IOHK's disclosed 2017 ADA holding moved eight times in 2017; 2019 claims said nothing had moved](F24_iohk_disclosed_holding_moved_2017.md) — `VERIFIED`, `FACT`
 22. [F25 — IOHK-lineage ADA deposited to an exchange in 2020, before "we never sold any ADA"](F25_iohk_lineage_exchange_deposits_2020.md) — `VERIFIED`, `FACT + STRONG_INFERENCE`
 23. [F26 — The exchange behind the IOHK-lineage deposits: one operator from 2018 to 2026, most likely Binance](F26_exchange_operator_chain_binance.md) — `VERIFIED`, `FACT + STRONG_INFERENCE + EXTERNAL_CORROBORATION`
+24. [F27 — Wallet A is very likely an exchange deposit address; its later deposits came through Wave-run pool owner keys funded with IOG-lineage ADA, and the same hub took in Sawyers-vehicle ADA](F27_wallet_a_deposit_address_wave_pool_owners.md) — `VERIFIED`, `FACT + STRONG_INFERENCE`; a deposit is not a sale
 
 ## Review cuts / candidate sets
 

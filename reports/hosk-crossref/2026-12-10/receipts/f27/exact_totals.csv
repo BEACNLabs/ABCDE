@@ -1,0 +1,38 @@
+entity,kind,address,tx_count,direction,counterparty,ada,window_utc
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,received,hub stake1uygm7m8hjqjgyd2qnrthl49g3jwzvnw8e8zfqqefrdx3d0s0m4hg0,745424378.64,2021-01 to 2022
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,received,feeder stake1uyx5y52u38x385y3ad0x3fn3kr26t43rr5e757sc0kftycg688gpn,178577838.21,2021-08-10 to 2023-08-31
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,received,aggregator stake1uxt2ggq0,4996073.50,2021-06-25
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,received,other,9924235.57,
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,swept into,hot wallet 2 Ae2tdPwUPEZ6xYrxCgRDM2NQFM5oajHEoJN3i9ZVV2AbsbvxoJBjVu3yP7W,248024474.97,2021
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,swept into,hot wallet 3 stake1uxf53lmw7479rehspdstly4vqmgrtsuzev5nghplh748wrsz8scjy,15075694.41,
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,swept into,hot wallet 4 addr1vy4nmtfc4jfftgqg369hs2ku6kvcncgzhkemq6mh0u3zgpslf59wr,67551004.84,
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,swept into,hot wallet 5 addr1v94725lv4umktv89cg2t04qjn4qq3p6l6zegvtx5esu2zuqfd487u,122656948.79,
+Wallet A,addr,DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa,974,swept into,hot wallet 6 addr1v804tgee0m3ww7z93zh64wr9flqh9psdhnxg6cykfudgulg6f633p,72.26,
+aggregator,stake,stake1uxt2ggq005kfm3uwe89emy3ka2zgdtrpxfarvz6033l3fqgve6ku2,7060,total in = total out,all counterparties,1524072508.59,2020-11-03 to 2026-12-06
+aggregator,stake,stake1uxt2ggq005kfm3uwe89emy3ka2zgdtrpxfarvz6033l3fqgve6ku2,7060,received,pass-through addr1vymu4620q8vqf4xsstfrk6dy72787syvezet8ujsdj2k3jsfvlx47,907112253.00,
+aggregator,stake,stake1uxt2ggq005kfm3uwe89emy3ka2zgdtrpxfarvz6033l3fqgve6ku2,7060,sent,WAV1 owner stake1uxumgkkyn0gdkntgsg90jkq3wkwqxqfhh46s6j3xd0z8h6see3xh6,204348949.00,
+aggregator,stake,stake1uxt2ggq005kfm3uwe89emy3ka2zgdtrpxfarvz6033l3fqgve6ku2,7060,sent,WAV9 owner stake1u8uyvds0n2zahq9c0u9ttuvqtx8vdhf7kxwg335qdr67gtskf6gl7,200832812.00,
+aggregator,stake,stake1uxt2ggq005kfm3uwe89emy3ka2zgdtrpxfarvz6033l3fqgve6ku2,7060,sent,WAV10 owner stake1u90z89xl6qkgt0lpn79svmpmz9evstxy4wfp8wgpyfcgg5seurw78,128000000.00,
+aggregator,stake,stake1uxt2ggq005kfm3uwe89emy3ka2zgdtrpxfarvz6033l3fqgve6ku2,7060,sent,ops wallet stake1uy807crq,102899580.00,
+ops wallet,stake,stake1uy807crqvtpr0qq0ccvptgsvfvpaul2x3ae4vxlgcegrwgs4mltrr,6435,total in = total out,all counterparties,553404380.00,2021-03-17 to 2026-12-07
+ops wallet,stake,stake1uy807crqvtpr0qq0ccvptgsvfvpaul2x3ae4vxlgcegrwgs4mltrr,6435,received,pass-through addr1vymu4620,155492753.00,
+ops wallet,stake,stake1uy807crqvtpr0qq0ccvptgsvfvpaul2x3ae4vxlgcegrwgs4mltrr,6435,sent,WAV1 owner-to-be stake1uxumgkky (2021-03-24),64000000.00,
+pass-through,addr,addr1vymu4620q8vqf4xsstfrk6dy72787syvezet8ujsdj2k3jsfvlx47,270,received,IOGP reward account stake1uxnwfdn9samwjqj6n3sfgtflxmca47l4dns8snkz0tp9v6c5nnhs3,154564895.00,
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,total received,all sources,307271448.82,
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,keys that were registered owners of Wave-run pools (10 keys),290615993.89,
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV10 owner stake1u90z89xl,97963596.53,2023-01-31 to 2024-01-26
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV2 owner stake1uy88ueny,56035900.00,2023-01-24 to 2023-10-25
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV2 owner stake1uxph9lynh (2024-),546499.84,
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV1 owner stake1uxumgkky,46532474.45,2022-07-26 to 2023-01-24
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV9 owner stake1u8uyvds0,30745299.82,2022-07-28 to 2023-07-13
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,w11 owner stake1u8496dh8 (2024-25),28501924.00,2024-04-03 to 2025-03-23
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV12 owner stake1uxf2huqd,20005700.00,2022-09-12 to 2024-02-14
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV1 owner stake1uxe0y2kd (2024-25),5150623.26,2024-11-11 to 2025-10-07
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,WAV10 owner stake1u8pcm5q2 (2024),3498076.00,2024-04-01 to 2024-07-09
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,received,w11 owner stake1uydpj0sp (2022-23),1635900.00,2023-07-13
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,sent,feeder stake1uyx5y52u,304271322.00,
+collector,stake,stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4,140,sent,successor deposit address addr1v85h0hrt,3000015.83,2024-11-22
+feeder,stake,stake1uyx5y52u38x385y3ad0x3fn3kr26t43rr5e757sc0kftycg688gpn,670,sent,Wallet A,178577838.21,2021-08-10 to 2023-08-31 (177 txs)
+feeder,stake,stake1uyx5y52u38x385y3ad0x3fn3kr26t43rr5e757sc0kftycg688gpn,670,sent,successor deposit address addr1v85h0hrt,128168067.07,2023-09-29 to 2025-04-16 (78 txs)
+vehicle keys,stake,stake1u9mymn640v59n3mwyfdsg5t6yu34ut9ufvynavsn0ey40ugqdj6lh; stake1u887jrylddch0vh4d2kx72h2ax8t7aeq49zvmry4g9wcj4g3gty8j,0,sent via addr1v98pnns6,aggregator stake1uxt2ggq0,13736202.09,2022-08-31 and 2022-10-31 (3 transfers)
+IO wallet,stake,stake1u8nynuagsfkjfsjfhm57dnyzfae8e5szh4rfdxjk2drt53qwhz039,0,sent,"WAV1 owner stake1uxe0y2kd (tx 63817ac1, 2024-11-27)",34999990.00,2024-11-27

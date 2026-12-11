@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_by": "scripts/build_findings_json.py",
   "grading_reference": "docs/02_GRADING.md",
-  "finding_count": 28,
+  "finding_count": 29,
   "findings": [
     {
       "id": "F01",
@@ -760,6 +760,37 @@
       ],
       "has_reproduce_sql": false,
       "index_label": "VERIFIED, FACT + STRONG_INFERENCE + EXTERNAL_CORROBORATION"
+    },
+    {
+      "id": "F27",
+      "file": "findings/F27_wallet_a_deposit_address_wave_pool_owners.md",
+      "title": "Wallet A is very likely an exchange deposit address; its later deposits came through Wave-run pool owner keys funded with IOG-lineage ADA, and the same hub took in Sawyers-vehicle ADA",
+      "claim": "Wallet A (`DdzFFzCqrhsrXsbkxPpSvhAMXrj8tuEWVk7obBSnCvRnhsJw1BryyuHquGX4eYyFTBhqqwtThiBYrP61pQWMMcwUgp6f6Xwj1iSnQrCa`) is very likely an exchange deposit address of the operator in [F26](F26_exchange_operator_chain_binance.md), which is most likely Binance. It was not a private IOG wallet.\n\nFrom 2022 to 2025 the money deposited into Wallet A and its successor deposit address came mostly through keys that were the registered owners of Wave-run staking pools:\n- WAV1: `stake1uxumgkkyn0gdkntgsg90jkq3wkwqxqfhh46s6j3xd0z8h6see3xh6`\n- WAV9: `stake1u8uyvds0n2zahq9c0u9ttuvqtx8vdhf7kxwg335qdr67gtskf6gl7`\n- WAV10: `stake1u90z89xl6qkgt0lpn79svmpmz9evstxy4wfp8wgpyfcgg5seurw78`\n\nThose keys were funded by an aggregator that received IOG-lineage ADA.\n\nThe same settlement hub took in 13,736,202 ADA from the Sawyers unredeemed-voucher vehicle held at Wave. IOG's own report identifies that vehicle.\n\nA deposit is not a sale. Whose ADA each deposit was, and whether any was sold, is not shown.",
+      "grade": "- `FACT` (PROVEN on-chain or by primary document):\n  - the pool-owner certificates;\n  - all flows and totals below, exact and paginated;\n  - the 2021-10-13 pre-funding of the six report-identified Wave staking addresses;\n  - the 13.74M moved from vehicle keys into the aggregator;\n  - the report's own text.\n- `STRONG_INFERENCE`:\n  - Wallet A and `addr1v85h0hrt…` are exchange deposit addresses;\n  - the WAV1/WAV9/WAV10 owner keys were Wave-administered client accounts;\n  - `stake1uxe0y2kd…` is the report's \"Wave SME 1010\" IO treasury account;\n  - the aggregator is a multi-client settlement hub;\n  - the hub and the feeder credited the same exchange account.\n- `WORKING_HYPOTHESIS` / LEAD: whose ADA (IOG's or another Wave client's) was in each deposit, and whether it was sold.\n- **Not shown or claimed:** any sale, theft, fraud or wrongdoing.",
+      "evidence": [
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/f27/README.md",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/f27/exact_totals.csv",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/f27/flow-walletA-wave.mmd",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/f27/ops_wallet_payments.csv",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/f27/wave_pool_registrations.csv",
+          "sha256": null
+        }
+      ],
+      "has_reproduce_sql": false,
+      "index_label": "VERIFIED, FACT + STRONG_INFERENCE; a deposit is not a sale"
     }
   ]
 }

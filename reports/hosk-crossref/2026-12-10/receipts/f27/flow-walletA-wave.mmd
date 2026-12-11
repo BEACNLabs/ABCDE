@@ -1,0 +1,27 @@
+flowchart TD
+  IOGP["IOGP pool reward account<br/>stake1uxnwfdn9samwjqj6n3sfgtflxmca47l4dns8snkz0tp9v6c5nnhs3"] -->|"154.56M"| VYMU["Pass-through<br/>addr1vymu4620q8vqf4xsstfrk6dy72787syvezet8ujsdj2k3jsfvlx47"]
+  LOTS["Two 64.33M lots, 2021-08-23"] --> VYMU
+  VYMU -->|"907.11M"| AGG["Operator hub (aggregator)<br/>stake1uxt2ggq005kfm3uwe89emy3ka2zgdtrpxfarvz6033l3fqgve6ku2<br/>7,060 txs, 1.524B in/out (exact)"]
+  VYMU -->|"155.49M"| OPS["Wave-program operations wallet<br/>stake1uy807crqvtpr0qq0ccvptgsvfvpaul2x3ae4vxlgcegrwgs4mltrr<br/>6,435 txs (exact)"]
+  AGG -->|"102.90M"| OPS
+  MIR["MIR tx 03b02cff… 2021-10-23<br/>318.2M unredeemed-voucher ADA<br/>(report: six Wave staking addresses)"] --> VEH["Sawyers vehicle keys (Wave SME 632)<br/>u9mymn64… / u887jryl… / +4"]
+  OPS -->|"509.5 ADA ×6, 2021-10-13<br/>(10 days before MIR)"| VEH
+  VEH -->|"13.74M, 2022-08-31 & 2022-10-31<br/>via addr1v98pnns6…"| AGG
+  AGG -->|"204.35M"| K1["WAV1 owner 2021-09→2023-01<br/>stake1uxumgkky…"]
+  AGG -->|"200.83M"| K9["WAV9 owner<br/>stake1u8uyvds0…"]
+  AGG -->|"128.00M"| K10["WAV10 owner 2022-03→2023-03<br/>stake1u90z89xl…"]
+  OPS -->|"64M, 2021-03-24"| K1
+  K10 -->|"97.96M"| COL["Collector<br/>stake1uyjt4zyj35fpnjxwwxn46tg883nztzvvr6wx3x5e0n8388cv45cv4"]
+  K1 -->|"46.53M"| COL
+  K9 -->|"30.75M"| COL
+  W2["WAV2 owner stake1uy88ueny… 56.04M<br/>w11 owner u8496dh8… 28.50M<br/>WAV12 owner uxf2huqd… 20.01M"] --> COL
+  IO["IO-side wallet stake1u8nynuag…<br/>(report tx 63817ac1…, 2024-11-27)"] -->|"35.00M"| SME["WAV1 owner 2024-02→<br/>stake1uxe0y2kd…<br/>(likely Wave SME 1010, IO treasury)"]
+  SME -->|"5.15M"| COL
+  COL -->|"304.27M"| FEED["Feeder<br/>stake1uyx5y52u38x385y3ad0x3fn3kr26t43rr5e757sc0kftycg688gpn"]
+  HUB["Hub (IOGP-burst lineage)<br/>stake1uygm7m8h…"] -->|"745.42M, 2021–22"| WA["Wallet A = exchange deposit address<br/>(swept with 4,916 other addresses)"]
+  FEED -->|"178.58M, 2021-08→2023-08"| WA
+  AGG -->|"5.00M, 2021-06-25"| WA
+  FEED -->|"128.17M, 2023-09→2025-04"| DEP2["Successor deposit address<br/>addr1v85h0hrt7n7ez2hn3g79exs3v5cxl4p55tmhwnyncek4ctslh5djs"]
+  COL -->|"3.00M"| DEP2
+  WA -->|"swept ≈453.3M"| HOT["Likely-Binance hot wallets (F26)"]
+  DEP2 -->|"swept"| HOT
