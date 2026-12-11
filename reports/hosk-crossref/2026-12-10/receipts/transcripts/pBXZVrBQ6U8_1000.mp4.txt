@@ -1,0 +1,82 @@
+[0:16:40.00] which now is in market.
+[0:16:41.44] It's gone through four or five major
+[0:16:43.40] they have support for other things such as multi-sig,
+[0:16:46.48] and we have now CSV export and so forth.
+[0:16:49.02] These are facts. They happened.
+[0:16:50.90] You can just look through the GitHub repos,
+[0:16:52.88] you can look through all of our external communications.
+[0:16:55.30] Now, we recognize that we had issues with project management,
+[0:16:58.80] we had issues with how we were doing product management,
+[0:17:02.04] and to be frank, these things come up
+[0:17:04.04] when you're dealing with a very complicated software.
+[0:17:07.30] For example, we're not just dealing with cryptography.
+[0:17:10.54] We're dealing with cryptography,
+[0:17:12.26] intersected with distributed systems theory,
+[0:17:14.58] intersected with game theory,
+[0:17:16.50] intersected with peer-to-peer networking,
+[0:17:19.02] intersected with Byzantine actors,
+[0:17:21.38] intersected with a desire for decentralization
+[0:17:25.18] and decentralized control of the system.
+[0:17:27.38] This is among the most complicated
+[0:17:29.14] of all software to develop.
+[0:17:31.04] And when we realized that our project management methodology
+[0:17:34.68] had converged to something looking a lot
+[0:17:36.40] like waterfall, we realized that we would not be able
+[0:17:39.34] to achieve the deadlines that we had set.
+[0:17:42.34] Furthermore, I don't make any money from delays.
+[0:17:45.32] I actually lose money.
+[0:17:47.02] I've already been paid to deliver Cardano.
+[0:17:48.78] There's a scope of work,
+[0:17:49.76] and I'm not gonna leave until that's done.
+[0:17:52.06] So every time there's a delay, it's a cost I bear.
+[0:17:55.32] Every time we can't stake, I can't stake.
+[0:17:58.42] And as we've publicly announced,
+[0:18:00.96] and you can see the address and nothing's moved from it,
+[0:18:03.90] so the people who say we're just divesting our ADA
+[0:18:06.86] and living high on the hog, it's a complete lie.
+[0:18:08.96] It's a provably complete lie.
+[0:18:10.96] We could make quite a bit of money from staking.
+[0:18:13.64] So these delays hurt me much more so
+[0:18:17.10] than average people in the community.
+[0:18:19.18] I'm not really in love with them.
+[0:18:20.80] I hate them.
+[0:18:21.74] So what did we do?
+[0:18:22.70] Well, we changed our entire project management system.
+[0:18:25.82] And we changed our entire product management system.
+[0:18:28.30] We went to demos.
+[0:18:30.02] We went to weekly reports.
+[0:18:31.54] We went to a litany of other tools and techniques
+[0:18:34.42] that allowed us to actually systematically get more agile.
+[0:18:37.62] We also moved from an external director of engineering
+[0:18:40.20] to an internal director of engineering
+[0:18:41.70] after we found a candidate
+[0:18:43.22] who actually knew how to do the things we wanted to do.
+[0:18:46.22] And that's Bruno Palio,
+[0:18:47.74] who's been now in the job for a few months,
+[0:18:50.26] and he's completely reformed and refactored
+[0:18:52.44] a lot of the systems and techniques that we've been using.
+[0:18:55.00] Furthermore, we moved to a two-client model.
+[0:18:58.18] The Rust client does not have to follow
+[0:19:01.14] the formal specifications.
+[0:19:03.06] The Rust client has the option to go off spec
+[0:19:06.42] and the option to go in a slightly different direction
+[0:19:08.94] for the sake of getting releases out faster
+[0:19:12.10] and for the sake of also getting a deeper understanding
+[0:19:14.86] of the consequences of these protocols at scale.
+[0:19:17.90] I will remind everybody
+[0:19:19.58] that none of these protocols existed
+[0:19:21.74] prior to us inventing them.
+[0:19:24.18] We've taken nothing from anyone else.
+[0:19:26.38] We wrote scientific papers,
+[0:19:28.86] and in this case, more than 40 scientific papers.
+[0:19:31.74] And after writing those papers,
+[0:19:33.54] have gone from papers to code,
+[0:19:35.00] and in some cases, months.
+[0:19:36.74] This is seldom done by anyone.
+[0:19:39.62] Yet we did this as a community and as a project,
+[0:19:42.98] and not only are we doing it,
+[0:19:44.74] we're at a point where the software is reasonably mature.
+[0:19:48.06] We're at all rewritten the Orbor's classic paper.
+[0:19:51.30] We're almost done with the rewrite
+[0:19:52.50] of the Orbor's Prowse paper,
+[0:19:54.14] and we're gonna then rewrite the Orbor's.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_by": "scripts/build_findings_json.py",
   "grading_reference": "docs/02_GRADING.md",
-  "finding_count": 25,
+  "finding_count": 28,
   "findings": [
     {
       "id": "F01",
@@ -695,6 +695,71 @@
       ],
       "has_reproduce_sql": true,
       "index_label": "VERIFIED, FACT + EXTERNAL_CORROBORATION"
+    },
+    {
+      "id": "F24",
+      "file": "findings/F24_iohk_disclosed_holding_moved_2017.md",
+      "title": "IOHK's disclosed 2017 ADA holding moved eight times in 2017; 2019 claims said nothing had moved",
+      "claim": "IOHK disclosed its ADA holding on 2017-10-17 by giving the transaction ID `fa2d2a70c0b5fd45cb6c3989f02813061f9d27f15f30ecddd38780c59f413c62` ([statement](https://www.iog.io/news/statement-on-iohks-ada-holdings)).\n- Its output #0 put **2,463,071,701 ADA** at `DdzFFzCqrhsytyf2oUxqFNXDX9MfAFBWk9pTBXViZbSwxEi7PYcq9LSjBDcW6BVcA7KxgeixYWospQKn68P9PaviM2FvhTFvsEezT8qg`.\n- Following the larger output at each split, the bulk was spent **eight times, all in 2017**. The first spend was on 2017-09-27, three weeks *before* the statement.\n- After the 8th spend (2017-12-08), **2,414,658,107.730384 ADA** sat in one output, `1e2290638406c1713b7bf211d7211407651b2279433a3d85c005624b411429e9#0` at `DdzFFzCqrht2WKNEFqHvMSumSQpcnMxcYLNNBXPYXyHpRk9M7PqVjZ5ysYzutnruNubzXak2NxT8UWTFQNzc77uzjQ1GtehBRBdAv7xb`. Its next spend was on **2020-02-20 23:30:31 UTC**, in [`42555801df43afc300b210370967ea40de6826a2f0b1a3dd817f2448c8f7afc5`](https://cardanoscan.io/transaction/42555801df43afc300b210370967ea40de6826a2f0b1a3dd817f2448c8f7afc5).\n- In 2019 Hoskinson said, on video and in posts, that nothing or zero ADA had moved from the published address, and that IOHK still had all or 100 percent of its ADA.",
+      "grade": "**VERIFIED · FACT** for the eight spending transactions, their hashes, UTC times, amounts and remaining balances, and for the verbatim wording of the quoted statements. **UNKNOWN / NOT CLAIMED**: whether any of the moved ADA was sold, and who received it. IOHK's 2017 statement disclosed payroll commitments in ADA, and the 2017 outflows fit that description.",
+      "evidence": [
+        {
+          "path": "reports/hosk-crossref/2026-12-10/branch_spend_count.md",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/quotes_audio_verified.md",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/descendant_spends_to_2019-04-21.csv",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/iohk_bulk_spends_2017.csv",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/",
+          "sha256": null
+        }
+      ],
+      "has_reproduce_sql": false,
+      "index_label": "VERIFIED, FACT"
+    },
+    {
+      "id": "F25",
+      "file": "findings/F25_iohk_lineage_exchange_deposits_2020.md",
+      "title": "IOHK-lineage ADA deposited to an exchange in 2020, before \"we never sold any ADA\"",
+      "claim": "On 2020-03-11 and 2020-06-17, **51,481,380 ADA** descended by single-input change hops from the IOHK main pile left after the 2017 spends (`1e229063…#0`, see [F24](F24_iohk_disclosed_holding_moved_2017.md)). It went to `DdzFFzCqrht3NbxHh4HbCiFWKwASqERy5DNZiHEewFdoNNxBkYUmg1VkfyDJJUjJcon3y5wCPatgti3AjgyKezW1EoEacJtbQvvbs1Wq`, a deposit address of an exchange, most likely Binance ([F26](F26_exchange_operator_chain_binance.md)). Another 147.6M ADA reached the same deposit address from two stake keys that delegated to the IOG11 and IOG12 pools. On 2020-08-14 Hoskinson said \"We never sold any ADA. We never participated in any trading.\" A deposit is not a sale.",
+      "grade": "`FACT` (the 51,481,380 ADA path and deposits) · `STRONG_INFERENCE` (that the receiving address is an exchange deposit address; operator in [F26](F26_exchange_operator_chain_binance.md)) · `STRONG_INFERENCE` (that the staging wallets are IOG-controlled) · **a sale is not shown.**",
+      "evidence": [
+        {
+          "path": "reports/hosk-crossref/2026-12-10/quotes_audio_verified.md",
+          "sha256": null
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/4kB_bnYNGlc_4530.wav.txt",
+          "sha256": null
+        }
+      ],
+      "has_reproduce_sql": false,
+      "index_label": "VERIFIED, FACT + STRONG_INFERENCE"
+    },
+    {
+      "id": "F26",
+      "file": "findings/F26_exchange_operator_chain_binance.md",
+      "title": "The exchange behind the IOHK-lineage deposits: one operator from 2018 to 2026, most likely Binance",
+      "claim": "The deposit address that received the 2020 IOHK-lineage deposits ([F25](F25_iohk_lineage_exchange_deposits_2020.md)) was swept into hot wallets. Those hot wallets, a cold hub and a cold wallet holding about 2.035B ADA are linked on-chain into one operator active from 2018 to 2026. Three off-chain signals point to that operator being Binance: test deposits credited to Binance in a public tracer study, a user-relayed Binance support reply, and the scale of the wallets. No exchange-published list names these addresses. A deposit is not a sale.",
+      "grade": "`FACT` (every link between the operator's wallets) · `STRONG_INFERENCE` (operator = Binance) · **a deposit is not a sale.**\nConfidence: **HIGH that one operator ran every wallet below (PROVEN on-chain).** **MEDIUM-HIGH that the operator is Binance (INFERRED from three independent off-chain signals).** No exchange-published list names these addresses.",
+      "evidence": [
+        {
+          "path": "reports/hosk-crossref/2026-12-10/quotes_audio_verified.md",
+          "sha256": null
+        }
+      ],
+      "has_reproduce_sql": false,
+      "index_label": "VERIFIED, FACT + STRONG_INFERENCE + EXTERNAL_CORROBORATION"
     }
   ]
 }

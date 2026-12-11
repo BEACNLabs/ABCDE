@@ -31,6 +31,10 @@ Labels are defined in `docs/02_GRADING.md`.
 
 20. [F23 — IO engineering receipts and the April 2026 disclosure](F23_hoskinson_engineering_receipts.md) — `VERIFIED`, `FACT + EXTERNAL_CORROBORATION`
 
+21. [F24 — IOHK's disclosed 2017 ADA holding moved eight times in 2017; 2019 claims said nothing had moved](F24_iohk_disclosed_holding_moved_2017.md) — `VERIFIED`, `FACT`
+22. [F25 — IOHK-lineage ADA deposited to an exchange in 2020, before "we never sold any ADA"](F25_iohk_lineage_exchange_deposits_2020.md) — `VERIFIED`, `FACT + STRONG_INFERENCE`
+23. [F26 — The exchange behind the IOHK-lineage deposits: one operator from 2018 to 2026, most likely Binance](F26_exchange_operator_chain_binance.md) — `VERIFIED`, `FACT + STRONG_INFERENCE + EXTERNAL_CORROBORATION`
+
 ## Review cuts / candidate sets
 
 8. [F04 — Bounded depth-3 trace overlap review cut](F04_bounded_trace_overlap_pilot.md) — `REVIEW_CUT`, `FACT within bounded scope`
