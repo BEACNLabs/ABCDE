@@ -44,6 +44,21 @@ No node. No relay. No db-sync. No API key. Just `git clone` and ask.
 
 ## December 2026 Hoskinson spending review
 
+**[Where the ADA went](reports/hosk-crossref/2026-12-14/) · [24-page PDF](reports/hosk-crossref/2026-12-14/REPORT.pdf) · [Ask your AI](#ask-your-ai)**
+
+On March 16, 2021, an IOGP-linked reward credential sent **100,000,000 ADA**
+just **6 minutes 20 seconds** after Charles Hoskinson’s [Coinbase welcome](https://x.com/IOHK_Charles/status/1371877737040814080).
+Where did it go? [F28](findings/F28_wallet_a_coinbase_timeline.md) follows the
+[transaction](https://cardanoscan.io/transaction/66ef37085849bd83c0f23e0517ac671c7c644de97faa43c4adaa9e8d190a8100)
+through 21 payments. At least **72,999,996 ADA** reached the address called
+Wallet A in [F27](findings/F27_wallet_a_deposit_address_wave_pool_owners.md).
+The evidence establishes timing and funding. The seller, any trade and its
+connection to the announcement remain unknown.
+
+The December 14 snapshot checks **34,976 transactions** against a timeline of
+**31,612 X posts** and indexed broadcasts. Its dated [receipts](reports/hosk-crossref/2026-12-14/data/)
+are separate from the compact database and the December 10 review below.
+
 The [ranked report](reports/hosk-crossref/2026-12-10/findings.md) checks 158 statements against dated Cardano mainnet records, including 42 engineering payments, two Catalyst refunds and the first distribution of NIGHT. The [claim register](reports/hosk-crossref/2026-12-10/claims.csv) identifies the speaker, source and time. The [receipt tables](reports/hosk-crossref/2026-12-10/receipts/) reproduce the financial totals. The [source coverage](reports/hosk-crossref/2026-12-10/coverage.md) distinguishes the research cutoff from the [later X transcript additions](reports/hosk-crossref/2026-12-10/ingest-update.md).
 
 Public sources include the [YouTube transcripts](data/hosk-transcripts/), [X Spaces and clips](data/hosk-x-audio/), and [X posts, replies and references](data/hosk-x-posts/).
@@ -96,7 +111,28 @@ codex mcp add abcde-genesis -- "$PWD/.venv/bin/python" "$PWD/mcp_server/server.p
 
 The local database needs no API key; any AI client uses its own authentication.
 
-…and just ask:
+## Ask your AI
+
+Try this in a client with access to the clone. Each question links to a read-only
+query you can run yourself. Dates and times are UTC.
+
+> Use ABCDE’s December 14, 2026 report. Reproduce the numbers from the CSVs,
+> cite the transactions and grade each conclusion. What evidence would show a sale?
+
+| Pick a lead | Ask this follow-up |
+| --- | --- |
+| [**2.195 billion ADA**](reports/hosk-crossref/2026-12-14/sql/pools.sql) | How much left the 76 historical IOG pool credentials? Exclude change. How much had to come from IOHK’s original allocation, and why can’t we count it all as sales? |
+| [**486,564,896 ADA in four days**](reports/hosk-crossref/2026-12-14/sql/coinbase.sql) | Rebuild March 16–19, 2021. Which payments came before Hoskinson’s Coinbase welcome? Which one followed 380 seconds later? When could trading begin? |
+| [**745,424,378 ADA to one address**](reports/hosk-crossref/2026-12-14/sql/wallet_a.sql) | Match the 357 receipts to Wallet A by its full address. How much of the 100 million reached it? How much can you still trace one spend later? Avoid counting the same ADA twice. |
+| [**9.70 million ADA while ADA traded above $3**](reports/hosk-crossref/2026-12-14/sql/three_dollars.sql) | After the September 2 price post, could all nine payments have sold on Coinbase ADA/USD in those same minutes? Compare their total with the pair’s entire volume. Was there a tenth payment? |
+| [**12,000 USDM in 13 seconds**](reports/hosk-crossref/2026-12-14/sql/swap.sql) | Link the October 4, 2025 Minswap order to its fill. How much ADA reached the pool? What evidence identifies the address, and who signed the trade? |
+
+From the clone root, try
+`python scripts/query_duckdb.py reports/hosk-crossref/2026-12-14/sql/wallet_a.sql`.
+For MCP, ask for `starter_questions(example="wallet_a")` and send the returned
+SQL to `run_sql`. [All five examples and their limits](reports/hosk-crossref/2026-12-14/#ask-your-ai).
+
+### More questions for the compact database
 
 > **"Where did EMURGO's genesis ADA end up — which pools and DReps does the trace reach?"**
 >

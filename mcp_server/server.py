@@ -79,10 +79,34 @@ def run_sql(sql: str, max_rows: int = 200) -> dict:
         return {"error": str(exc)}
 
 
+IOG_REPORT = Path("reports/hosk-crossref/2026-12-14")
+IOG_EXAMPLES = {
+    "pools": "What part of 2.195 billion ADA leaving historical pool credentials required the IOHK allocation?",
+    "coinbase": "Which of the March 16–19 payments came 380 seconds after the Coinbase welcome?",
+    "wallet_a": "How much of the 100 million ADA reached Wallet A and how much can be traced one spend later?",
+    "three_dollars": "Could the nine above-$3 payments all have sold on Coinbase ADA/USD in those minutes?",
+    "swap": "Which Minswap order and fill account for the 12,000 USDM, and what remains unknown?",
+}
+
+
 @mcp.tool()
-def starter_questions() -> dict:
-    """Grounded example questions you can ask of the genesis ADA database."""
+def starter_questions(example: str = "") -> dict:
+    """List questions, or return one dated CSV query for run_sql. Use the clone root as working directory."""
+    if example:
+        if example not in IOG_EXAMPLES:
+            return {"error": "Unknown example", "available": list(IOG_EXAMPLES)}
+        # Only these fixed, reviewed files are eligible. No client-supplied paths.
+        path = IOG_REPORT / "sql" / (example + ".sql")
+        return {
+            "question": IOG_EXAMPLES[example],
+            "source": path.as_posix(),
+            "sql": (Path(__file__).resolve().parents[1] / path).read_text(encoding="utf-8"),
+            "tip": "Run this query with run_sql from the clone root. These dated CSVs are separate "
+                   "from the compact tables. Cite the receipts. Funding and timing alone identify no seller.",
+        }
     return {
+        "iog_examples": IOG_EXAMPLES,
+        "iog_tip": "Pass an example name to starter_questions, e.g. wallet_a, for the December 14, 2026 CSV query.",
         "questions": [
             "Which named founder entities are in the seeds table, and how much genesis ADA did each receive?",
             "Where did EMURGO's genesis ADA end up — which SPOs and DReps does the trace reach?",

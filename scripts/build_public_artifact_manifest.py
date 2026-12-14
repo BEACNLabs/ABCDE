@@ -90,6 +90,12 @@ def main():
                 }:
                     item['source']={'receipt':'reports/hosk-crossref/2026-12-10/coverage.md',
                                     'note':'See per-source cutoffs for the December 2026 mainnet review.'}
+                elif p.parent == ROOT/'findings' and p.name.startswith(('F24_', 'F25_', 'F26_', 'F27_')):
+                    item['source']={'receipt':'reports/hosk-crossref/2026-12-10/receipts/README.md',
+                                    'note':'Use the dated transaction and source links in the individual finding.'}
+                elif item['path'].startswith('reports/hosk-crossref/2026-12-14/') or p.name=='F28_wallet_a_coinbase_timeline.md':
+                    item['source']={'receipt':'reports/hosk-crossref/2026-12-14/README.md',
+                                    'note':'Selected mainnet histories in epoch 673. Each source has a separate cutoff.'}
                 elif item['path'].startswith('reports/hosk-crossref/'):
                     item['source']={'receipt':'reports/hosk-crossref/full_report.md',
                                     'note':'Initial YouTube and historical payment comparison.'}

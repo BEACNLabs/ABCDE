@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_by": "scripts/build_findings_json.py",
   "grading_reference": "docs/02_GRADING.md",
-  "finding_count": 29,
+  "finding_count": 30,
   "findings": [
     {
       "id": "F01",
@@ -705,19 +705,19 @@
       "evidence": [
         {
           "path": "reports/hosk-crossref/2026-12-10/branch_spend_count.md",
-          "sha256": null
+          "sha256": "25c344ed8714c677679c602cff91482f20879c8a4271e8349711e3657a4e065c"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/quotes_audio_verified.md",
-          "sha256": null
+          "sha256": "4df57e23c7d61a1e27146f455a8d466536ecb9a02a4db92601e24698ad182dcf"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/descendant_spends_to_2019-04-21.csv",
-          "sha256": null
+          "sha256": "f9a589a6dc0b43b78499214c42e67f6b1f8bb284d8a36c69e5f0980dfdff5272"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/iohk_bulk_spends_2017.csv",
-          "sha256": null
+          "sha256": "fcad3893f90aad54e431763f61c5dc1db400b0db680449f82a43cb9cf683abd9"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/",
@@ -736,11 +736,11 @@
       "evidence": [
         {
           "path": "reports/hosk-crossref/2026-12-10/quotes_audio_verified.md",
-          "sha256": null
+          "sha256": "4df57e23c7d61a1e27146f455a8d466536ecb9a02a4db92601e24698ad182dcf"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/4kB_bnYNGlc_4530.wav.txt",
-          "sha256": null
+          "sha256": "5b83bfb0d8b8d71bb5ba5aeebde095d4f8ab621832160088f5f69d18761f63e1"
         }
       ],
       "has_reproduce_sql": false,
@@ -755,7 +755,7 @@
       "evidence": [
         {
           "path": "reports/hosk-crossref/2026-12-10/quotes_audio_verified.md",
-          "sha256": null
+          "sha256": "4df57e23c7d61a1e27146f455a8d466536ecb9a02a4db92601e24698ad182dcf"
         }
       ],
       "has_reproduce_sql": false,
@@ -770,27 +770,74 @@
       "evidence": [
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/f27/README.md",
-          "sha256": null
+          "sha256": "01f6dbccdfe4a26e743634d1763f485df266f8bb67ff0402ff18fbc2f1a1bc00"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/f27/exact_totals.csv",
-          "sha256": null
+          "sha256": "07a84f6a4c08b16481b96cec9e20653a99f05e3ca20a5cca04e3e6ba5caa1665"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/f27/flow-walletA-wave.mmd",
-          "sha256": null
+          "sha256": "f46f144fa20b85a2d6d8d619365e190eba06a76f57a431e2fc924dd66f990e32"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/f27/ops_wallet_payments.csv",
-          "sha256": null
+          "sha256": "bc63c639b0160bbc44a753e10bfead16ac96a337f1f7918bb82bde245e529ff1"
         },
         {
           "path": "reports/hosk-crossref/2026-12-10/receipts/f27/wave_pool_registrations.csv",
-          "sha256": null
+          "sha256": "0a2f78259d34efe91c864bacad043a0fab0b946f5c5689e2b3c8d3ea9a6da22c"
         }
       ],
       "has_reproduce_sql": false,
       "index_label": "VERIFIED, FACT + STRONG_INFERENCE; a deposit is not a sale"
+    },
+    {
+      "id": "F28",
+      "file": "findings/F28_wallet_a_coinbase_timeline.md",
+      "title": "Where the 100 million ADA went after the Coinbase welcome",
+      "claim": "On March 16, 2021, a reward credential in an IOGP pool registration paid **100,000,000 ADA** six minutes and twenty seconds after Charles Hoskinson’s Coinbase welcome on X. At least **72,999,996.283386 ADA** reached the address called Wallet A in [F27](F27_wallet_a_deposit_address_wave_pool_owners.md). Of that 100 million, at least **10,053,063.837249 ADA** reached the address called hot wallet 2 in [F26](F26_exchange_operator_chain_binance.md) in the first transactions spending those Wallet A receipts. No trade or seller is established by those payments.",
+      "grade": "- **FACT** · Exact addresses, transaction order, amounts, time differences and minimum contributions under the published funding test. A block time dates inclusion. It cannot date the decision to transfer.\n- **STRONG_INFERENCE** · F27 interprets Wallet A as an exchange deposit address. F26 proposes Binance as the operator. Both assessments use evidence beyond the address match. This calculation works without either attribution.\n- **UNKNOWN** · Beneficial ownership, credited account, instructions, orders, proceeds and coordination with an announcement. The word “Coinbase” identifies the news event. No part of this test identifies Coinbase as the recipient.",
+      "evidence": [
+        {
+          "path": "reports/hosk-crossref/2026-12-14/code/wallet_a.py",
+          "sha256": "082b810637d600b11be0c5dfbddf3fb733f0a3dbc798e21f2ba16b1d63ecf5a6"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/data/funding-boundaries.csv",
+          "sha256": "9fbbed88c967b7c35b67771502052ed133d563a7fd96ec23612e5274413365d6"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/data/funding-cuts.csv",
+          "sha256": "6fc29fa848775ec8289ce33737e9fef6008d7108df0d453a766f184fac837f80"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/data/funding.csv",
+          "sha256": "d14af27c3e6197814de7ab73cf9bef1c0860df79324f65008c732fb347efb2a3"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/data/listing-events.csv",
+          "sha256": "dc88d4ed95af6bba4fd0c01c02bd9dbd6ed067b3db042da9cfbe16dbda777178"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/data/source-spends.csv",
+          "sha256": "77ec440e626d1b3cd85fc3d080474e601d6ff8d9acb48b482782198e5d64ac52"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/data/wallet-a-spends.csv",
+          "sha256": "deba8138a6b57f63a9469f2e2807dcfcbd99767fe96ed0b67566525899a7a2ed"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/data/welcome-payments.csv",
+          "sha256": "c8c855fc0395edbb387760715183ce15b364db9f8a7abb32ccb2c044c10e6b82"
+        },
+        {
+          "path": "reports/hosk-crossref/2026-12-14/sql/wallet_a.sql",
+          "sha256": "743b5c5c08e150e4b97e80d62280c83a68f048fca5d9b031173a5e6124317b4b"
+        }
+      ],
+      "has_reproduce_sql": true,
+      "index_label": "VERIFIED, FACT for flows and timing, STRONG_INFERENCE for exchange attribution, UNKNOWN for sale or seller"
     }
   ]
 }

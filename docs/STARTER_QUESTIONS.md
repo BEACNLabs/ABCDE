@@ -6,6 +6,18 @@ the same rows with direct SQL.
 Every answer should carry an evidence grade (FACT / STRONG_INFERENCE /
 WORKING_HYPOTHESIS / UNKNOWN) and cite the tables used — see `docs/02_GRADING.md`.
 
+## Follow the ADA through the Coinbase announcement
+
+Ask `starter_questions(example="wallet_a")` and run its SQL with `run_sql` from
+the clone root. The [December 14 report](../reports/hosk-crossref/2026-12-14/)
+uses dated CSV receipts alongside the compact database. Try `coinbase`, `pools`,
+`three_dollars` and `swap` for the other [README examples](../README.md#ask-your-ai).
+
+> Follow the 100 million ADA payment after the March 16, 2021 welcome.
+> How much reached F27’s Wallet A? Which outputs then paid an address in F26?
+> Give the minimum contribution at each stage, explain the other inputs and
+> show what remains unknown about trading.
+
 ## Founder accountability: start here
 
 Read [the evidence guide](28_FOUNDER_ACCOUNTABILITY_EVIDENCE.md), then inspect

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "file_count": 1159,
+  "file_count": 1399,
   "files": [
     {
       "path": "claims/README.md",
@@ -9745,8 +9745,8 @@
     },
     {
       "path": "docs/STARTER_QUESTIONS.md",
-      "bytes": 8823,
-      "sha256": "4c24a81bad62803c3a46469b5788c143415df41472de7790ae82d8386b2ecff0",
+      "bytes": 9474,
+      "sha256": "6155ef98989184be21cd4d3846f68ce32215985b767184c7d31713791a981f60",
       "source": {
         "generated_by": "scripts/build_public_artifact_manifest.py",
         "db_tip_block": "13632752",
@@ -10178,9 +10178,54 @@
       }
     },
     {
+      "path": "findings/F24_iohk_disclosed_holding_moved_2017.md",
+      "bytes": 10702,
+      "sha256": "45eec33fd1bd208d4cf0b94f50819cfb3e3d0ecfc54f642199c970a9bdbe63b7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/receipts/README.md",
+        "note": "Use the dated transaction and source links in the individual finding."
+      }
+    },
+    {
+      "path": "findings/F25_iohk_lineage_exchange_deposits_2020.md",
+      "bytes": 9905,
+      "sha256": "5ca4987e3f2f0ddb2ab85c7cdaa8ed63a5b24f251a4fd52cafe4d96c530030f4",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/receipts/README.md",
+        "note": "Use the dated transaction and source links in the individual finding."
+      }
+    },
+    {
+      "path": "findings/F26_exchange_operator_chain_binance.md",
+      "bytes": 12429,
+      "sha256": "6d4e3361bf7c8c42978ecc8739e83930fa13d8348c40cdf3af1708b94ea46ddd",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/receipts/README.md",
+        "note": "Use the dated transaction and source links in the individual finding."
+      }
+    },
+    {
+      "path": "findings/F27_wallet_a_deposit_address_wave_pool_owners.md",
+      "bytes": 26339,
+      "sha256": "0e4b9fde38a15521b1f9f82137b1c82678ce35ffd7d383fa82679f6a08daa285",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/receipts/README.md",
+        "note": "Use the dated transaction and source links in the individual finding."
+      }
+    },
+    {
+      "path": "findings/F28_wallet_a_coinbase_timeline.md",
+      "bytes": 7889,
+      "sha256": "47aac0b8078ceafbabd8ec556edd832fa54c30c40dcae7b0dc2d32d7f78c9f3a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
       "path": "findings/INDEX.md",
-      "bytes": 4276,
-      "sha256": "d230403ccac70819299ab8f41c7724c6a08a8108700dabb51fde172ca0b6fc51",
+      "bytes": 5395,
+      "sha256": "17c7ce1af347b93d7ccbe1bbc9bb32a6ecfb286918e0b6a89e0166f2c7a0d8c0",
       "source": {
         "generated_by": "scripts/build_public_artifact_manifest.py",
         "db_tip_block": "13632752",
@@ -10321,6 +10366,15 @@
       }
     },
     {
+      "path": "reports/hosk-crossref/2026-12-10/branch_spend_count.md",
+      "bytes": 2050,
+      "sha256": "25c344ed8714c677679c602cff91482f20879c8a4271e8349711e3657a4e065c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
       "path": "reports/hosk-crossref/2026-12-10/claims.csv",
       "bytes": 55485,
       "sha256": "521806cfc6df92cf13d4760091367b785dc26647d194b7576dda11ab9d8d11f2",
@@ -10384,6 +10438,15 @@
       }
     },
     {
+      "path": "reports/hosk-crossref/2026-12-10/quotes_audio_verified.md",
+      "bytes": 7555,
+      "sha256": "4df57e23c7d61a1e27146f455a8d466536ecb9a02a4db92601e24698ad182dcf",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
       "path": "reports/hosk-crossref/2026-12-10/receipts/README.md",
       "bytes": 2667,
       "sha256": "95062cd4dbee0df1beeaed1d6ece89ece72a5d2503a10b1b397921682299871e",
@@ -10420,6 +10483,24 @@
       }
     },
     {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/descendant_bfs.py",
+      "bytes": 3568,
+      "sha256": "eb49afa9e7d5c754559e392a2274455450524a67481a5a84534d0d5c7e6b258b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/descendant_spends_to_2019-04-21.csv",
+      "bytes": 103998,
+      "sha256": "f9a589a6dc0b43b78499214c42e67f6b1f8bb284d8a36c69e5f0980dfdff5272",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
       "path": "reports/hosk-crossref/2026-12-10/receipts/engineering_next_spends.csv",
       "bytes": 7758,
       "sha256": "d41ad8b3c3701b7da03ab31ae23a9c11bcd929755a776076e5eb0265de71c34b",
@@ -10432,6 +10513,60 @@
       "path": "reports/hosk-crossref/2026-12-10/receipts/engineering_payments.csv",
       "bytes": 15394,
       "sha256": "661ddc1ab4665027d926eadf9c7ca77f6f1be5c20b8d060873e11352cdd039ac",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/f27/README.md",
+      "bytes": 1089,
+      "sha256": "01f6dbccdfe4a26e743634d1763f485df266f8bb67ff0402ff18fbc2f1a1bc00",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/f27/exact_totals.csv",
+      "bytes": 6347,
+      "sha256": "07a84f6a4c08b16481b96cec9e20653a99f05e3ca20a5cca04e3e6ba5caa1665",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/f27/flow-walletA-wave.mmd",
+      "bytes": 2244,
+      "sha256": "f46f144fa20b85a2d6d8d619365e190eba06a76f57a431e2fc924dd66f990e32",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/f27/ops_wallet_payments.csv",
+      "bytes": 7155,
+      "sha256": "bc63c639b0160bbc44a753e10bfead16ac96a337f1f7918bb82bde245e529ff1",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/f27/wave_pool_registrations.csv",
+      "bytes": 117830,
+      "sha256": "0a2f78259d34efe91c864bacad043a0fab0b946f5c5689e2b3c8d3ea9a6da22c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/iohk_bulk_spends_2017.csv",
+      "bytes": 1434,
+      "sha256": "fcad3893f90aad54e431763f61c5dc1db400b0db680449f82a43cb9cf683abd9",
       "source": {
         "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
         "note": "See per-source cutoffs for the December 2026 mainnet review."
@@ -10456,6 +10591,78 @@
       }
     },
     {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/06u1GjxQz_Y_3830.wav.txt",
+      "bytes": 2169,
+      "sha256": "45262f38004b9d179d9e764809c59745b04d9efae453cd26bc27730d71b34ef0",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/4kB_bnYNGlc_4530.wav.txt",
+      "bytes": 5605,
+      "sha256": "5b83bfb0d8b8d71bb5ba5aeebde095d4f8ab621832160088f5f69d18761f63e1",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/BUyOnk21e3k_5200.wav.txt",
+      "bytes": 2477,
+      "sha256": "8ec71190d4237bc92373a7195ce17ea109d13067b69b51a4703cbf9447120277",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/OlnZZ0Uq4JA_280.wav.txt",
+      "bytes": 2833,
+      "sha256": "d9885e69f3b298f59d961e0cd8a372f171e5cad9133b6afc62e99d81271fd344",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/hO8eOlMJggM_6040.wav.txt",
+      "bytes": 3476,
+      "sha256": "344303fcf2f214e2619668bb33d198075ac7580306677eb15e15a012c89df534",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/pBXZVrBQ6U8_1000.mp4.txt",
+      "bytes": 4432,
+      "sha256": "0ff2d9ad5194bb9b6ca7da9e8989a517a8038976c0df0b48797b23b091a0b661",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/pBXZVrBQ6U8_1490.wav.txt",
+      "bytes": 1203,
+      "sha256": "3e0f330879e9d35c3b1869b5883257404aec6e1bc49a68a11c386cccf200eae8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-10/receipts/transcripts/qEySNR8NQvg_3055.wav.txt",
+      "bytes": 866,
+      "sha256": "5c5d62af0d328d61376cec93b8846598247560a64678cd067aafbbc3497f29f2",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
+        "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
       "path": "reports/hosk-crossref/2026-12-10/receipts/treasury_reward_credits.csv",
       "bytes": 6117,
       "sha256": "7213e8524dea4b74366508ab248879b3f1b429cad724548b3f797bd340f6c85d",
@@ -10471,6 +10678,1959 @@
       "source": {
         "receipt": "reports/hosk-crossref/2026-12-10/coverage.md",
         "note": "See per-source cutoffs for the December 2026 mainnet review."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/README.md",
+      "bytes": 10889,
+      "sha256": "5ee4ab25bf6d26268c2ed142104eb767d569d22975fb7ff65325b6d18828fbe8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/REPORT.html",
+      "bytes": 168104,
+      "sha256": "834050938080a99e990d5d6de4af2aaac1b53a8230f59d9eb865463f880a2ffe",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/REPORT.pdf",
+      "bytes": 192645,
+      "sha256": "4f988f855e956ce53e8a7fbfda6804686735c3dd1daf591aaa34947833e3475f",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/brief.html",
+      "bytes": 8949,
+      "sha256": "e1c4ed65f7e3902ffb4744e318c50791e7ad87aa1609cf384c04d82e9d019a83",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/book.py",
+      "bytes": 15722,
+      "sha256": "8aec86fe8fff17c058e944c5d57a7dc1d283af21b5b2c7dd2641d45c254fbeeb",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/bounds.py",
+      "bytes": 6773,
+      "sha256": "b34156eed44d3cd16e1c60921536b107f5f77b04987cf31f4163659039aa9510",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/brief-template.html",
+      "bytes": 5024,
+      "sha256": "f0a57f2e35f0c43a23dc3f85028ec4a9faf21b795111e0ebcf04ac8597b5d934",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/brief.py",
+      "bytes": 853,
+      "sha256": "fece163cd8af6e5b2e3203ab29da8bc94c4c54b34223600126dc82d026752fb9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/casework.py",
+      "bytes": 11656,
+      "sha256": "8f2bcae1b7695a863791c7967b3f30e4d2a7d5d91227ac8af60a814f2307e393",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/check-ledger.cjs",
+      "bytes": 3911,
+      "sha256": "75a16bd7b67576b3d247264e6c56e7ec36e31cae02c7aeb9676cf946efc05f61",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/context.py",
+      "bytes": 8419,
+      "sha256": "3e22579c8f211649ff26f3bf2bb64118a4e20e51ad5c740595b8bb791e440d34",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/context_links.py",
+      "bytes": 8353,
+      "sha256": "8ab3d128e94fb603c1361a07418ac2644745f47b4cc63b90f6310910ef417999",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/continuation.py",
+      "bytes": 10083,
+      "sha256": "b7c2c34e6c80bedd5c30fa44a04750d6637e144d07762854e630d282fc604e62",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/controls.py",
+      "bytes": 3844,
+      "sha256": "ed05b399d03c7deba1201484eb6425e3dbfcdfc00d2d19a6ea41678bd1547bf5",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/depth_flow.py",
+      "bytes": 5329,
+      "sha256": "0b632597328dc14187aae63955018120e084f121abcd288d84f66da3d138d1b8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/dollar.py",
+      "bytes": 4388,
+      "sha256": "fe0c331ee7fd588393f41af626e2e73ad8de6f605d8b76ae23cb29d3b9f764c9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/explorer.py",
+      "bytes": 6101,
+      "sha256": "9b61e7c6875ece5d659b315baf2e25e3ef5daf811b7b08bca3cd73875c254b0c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/follow.py",
+      "bytes": 24946,
+      "sha256": "40b80c87adeba57925ec1de0c68a09795f928ec283ef87d35ebf0fb7084526c7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/funding.py",
+      "bytes": 1343,
+      "sha256": "b02ab90c006e9e1d75236bbb50ef10f1ab60c2e586f6daa5333623fc794f8870",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/labels_review.py",
+      "bytes": 5455,
+      "sha256": "7a5fe66cefce7cbc4410ba519bb493809f75a7744b021c6230b9763f6bb328a2",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/ledger-template.html",
+      "bytes": 16036,
+      "sha256": "3cc8600c2fe8f91dcfed0b328d021df97aed009415b74ba4be658989344685da",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/ledger.py",
+      "bytes": 5635,
+      "sha256": "ed72a3536948e873af701051ce8b0b854796583b97861926cac5dc2f759d6419",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/legacy.py",
+      "bytes": 2437,
+      "sha256": "f88648beaa6a8c228e0faaa00662dbec9b77e8dbb94917fe27730d58815991d4",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/listing.py",
+      "bytes": 4155,
+      "sha256": "93c278342954952eb5538b784eff8acafa8206a523990fe6048ad2fa01b10d9e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/markets.py",
+      "bytes": 1864,
+      "sha256": "822217eb9b94a411406af0c52d1879fee4a18b3db71afee94ab3a38cf16c22ab",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/match.py",
+      "bytes": 11844,
+      "sha256": "0e123c5420925e321b1deca1232e1929612d3bf31a6a5e31c373079ae07d44f3",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/media.py",
+      "bytes": 3810,
+      "sha256": "3b7f78754e1616b70d6f050d43249ccddfacba54f8f7250c0058455417fa5339",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/model.py",
+      "bytes": 5601,
+      "sha256": "1c215e1d4532352b4ad7f4dcb792f90a6c8772ad2a8c8fd9c36c8b75393676a9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/multiple.py",
+      "bytes": 5751,
+      "sha256": "754f247e5020e3a05eec9924871631399f83987f0ec1820722a5a9c73906e255",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/narrative.txt",
+      "bytes": 53537,
+      "sha256": "e61ed7c3b0fbd2dbbc646ec86128e1e0394427a7034532b83ff784199b08dd1a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/paper.css",
+      "bytes": 6402,
+      "sha256": "9b532e5842e09a43369047f759e4d5e067d243f1b2ad0b2f35ce5efbd272bec9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/programs.py",
+      "bytes": 10150,
+      "sha256": "8e7d4cfb651782c88c91f3966ede856f6174605a8d40ec20411bd4e76b3ee9e0",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/receipts.py",
+      "bytes": 5296,
+      "sha256": "8dd92a85ad8a935214aaca99376bd3367e166ffc8b6b3e8805ccd4f35b14c0bb",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/reconcile.py",
+      "bytes": 10345,
+      "sha256": "87a040d0b4f2071a6caf31114630eb709ee279b118d03c20ddf8554fc90b54a8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/register.py",
+      "bytes": 10047,
+      "sha256": "97ed6eec917a15ade0014b14a07c1eac21ebf974d498300438f1fe7fa7741040",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/replay.py",
+      "bytes": 3978,
+      "sha256": "4a0bb5c9fed6cefb16f13e055a2edf85dc518593c4ff44a6ba0f55b7d93ac750",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/routing.py",
+      "bytes": 9163,
+      "sha256": "d232aac055b378d071b430159806cf96b3a10612c310f88dd9f9831e9c06aed6",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/settlement.py",
+      "bytes": 7697,
+      "sha256": "7bf81507c88cbdbcce114880a7af42c8edfc5e6f6cd281d147c9254cc7c2bf18",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/shows.py",
+      "bytes": 4019,
+      "sha256": "677514ca2f5ccd477f278f4149b31423a49aed43e2645112c91dba47d494c14d",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/sources.py",
+      "bytes": 11990,
+      "sha256": "d0230ea26405aff75507f4283881a58ee426cbcb5582bafc44d7f343e846e297",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/timing.py",
+      "bytes": 7401,
+      "sha256": "4201de8474ec4d51c4f566b0e57916fb54636aa1ebf4004c7023a9bc0d188cef",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/validate.py",
+      "bytes": 7141,
+      "sha256": "3077fdf27a2648053e5e8ec5bb57e12ae8593fbff0f78ab2738dee4e0e5b00e7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/code/wallet_a.py",
+      "bytes": 4844,
+      "sha256": "082b810637d600b11be0c5dfbddf3fb733f0a3dbc798e21f2ba16b1d63ecf5a6",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/address-map.csv",
+      "bytes": 9758,
+      "sha256": "88c14993d2f61e21d4125b8c05f6df4a403ef878daca6fe94c9492e79b255dfb",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/after.zip",
+      "bytes": 256698,
+      "sha256": "cba893ef841e0b063dafa078f0ecc96edf357c638bb8b4a31e7a09c2bdeaf4e0",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/april-settlement.csv",
+      "bytes": 23675,
+      "sha256": "77a85006038c7f20984b4b03ab377021fbcfe064f3ee9aae345bd22b6ddf306c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/coinbase-posts.csv",
+      "bytes": 555,
+      "sha256": "162f207cd1cb345b1dff63831a463f11c11050a1e1729d07dc01490db3b01c7e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/coverage.csv",
+      "bytes": 438,
+      "sha256": "5933a0155fadb34ff9f9ea87b932190ed803c98b70307d8aee334ff3e10e9d2e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/evidence/coinbase-week.zip",
+      "bytes": 164397,
+      "sha256": "ec5a3bdc39b0b47c8f9f860012287c27061fa239f1a38ece52abc394779da0d4",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/evidence/koios/requests.jsonl",
+      "bytes": 441214,
+      "sha256": "52008801b72ddd018dc73e90eddfdc3a159d7d5be523aa2fb4f45f46d790dc40",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/evidence/koios/responses.zip",
+      "bytes": 4212036,
+      "sha256": "4a0618500569b51899d20133ef2fce12a136b4515abbdeb9e9afa4bc1f09f4d8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/hub-destinations.csv",
+      "bytes": 1729,
+      "sha256": "4c2b4191abad92fd45b98d355ffe7524f64b3d78f329904e072702ed4363747b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/hub-lineage.csv",
+      "bytes": 303449,
+      "sha256": "619f952a2e004c51d4b353c9759d28d8f28454d550e1585b558ca247c3adb885",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/hub-outputs.csv",
+      "bytes": 339798,
+      "sha256": "e502702696dfa56e99c8093182b9c1ec7c6d28ed13a5141f243b2aa2fb50551b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/key-posts.csv",
+      "bytes": 2988,
+      "sha256": "0db9ab7afcc7ad07c9af993924e684b0a8ad69e2bb0b564238f279b47f883f15",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/older-labels.csv",
+      "bytes": 1088,
+      "sha256": "6b7d40dd57d2eb72614de5eb5c66cafdad2f7b9d12e06ab8047265495b70835d",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/post-diff.csv",
+      "bytes": 5397,
+      "sha256": "2dc4a17012c19f4090d5ecac2a2d8caa6de71e37d5067105c5e52c7f93865f51",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/post-index.csv",
+      "bytes": 381448,
+      "sha256": "34d0ae6a074e881bafbca221a16a70184aac2a573b530074f0d7a2f11d6b7f0c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/source.csv",
+      "bytes": 33951,
+      "sha256": "9facc7dcb2478da2a3f53186cc599cf160275ccd608abd9a620ed1663988b2e5",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/baseline/streams.csv",
+      "bytes": 32803,
+      "sha256": "9a5ff8d8b0a5aa486477babad3283f2bf9167a93238c2f3ccab295dc0ddb22b6",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/broadcast-controls.csv",
+      "bytes": 9476,
+      "sha256": "cd64ecead38dbb0595baade786e52596fb636042bffa7733a005cf10c8293213",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/broadcast-overlap.csv",
+      "bytes": 24527,
+      "sha256": "0bb1b348e02ba0ad6d07072a8ece3f831adf54e828f994535077b346f202387a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/broadcast-tests.csv",
+      "bytes": 700,
+      "sha256": "c12662bb35f5eda20591e900589c64c4fc0b5e44bb810612417f06cef23318c7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/broadcasts.csv",
+      "bytes": 88755,
+      "sha256": "f9d6fc5d7337de7a6793c4a96749bd3eda06e2fac86b7a8095072826d89847f5",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/by-year.csv",
+      "bytes": 619,
+      "sha256": "8112696af768fb155f3612c144ba7dde0ac38d3f9af4d599e7b498fe08ab8073",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/calendar.csv",
+      "bytes": 1021714,
+      "sha256": "116c3038b00b35ae20765f6eeb1050e59057f902bd4b0f3876e37f2afa2bc29c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/citations.csv",
+      "bytes": 28103,
+      "sha256": "80f14580c4e0ee87370f9011c443465e5e4f3a381776ea7e6520c8bbd1c27ad9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/cohort-check.csv",
+      "bytes": 2372,
+      "sha256": "7e1e39d59a3265497ee0d3376997cba9aedc0be060e4116a1e1375750be7212b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/cohort-reconciliation.csv",
+      "bytes": 1674,
+      "sha256": "66323a9ad0c67e1416f2bbe15ff8d8d737e3c6e8eed149636821b94771d728ef",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/cohort-status.csv",
+      "bytes": 8851,
+      "sha256": "176af5694eef0cc0764af11064eefc1cda38647901f14424aee65789a1438d79",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/contract-receipts.csv",
+      "bytes": 44277,
+      "sha256": "919a29285e74a91216c1ce8c059773d376b7d8e4549dd8fd4728233878b7a000",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/credentials.csv",
+      "bytes": 12881,
+      "sha256": "8c24f6c1d972a40d290c89be146ff4e58fb5bf7fac8822d207957dff01a80d04",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/cross-reference.csv",
+      "bytes": 2947592,
+      "sha256": "d39e52549dbe2002c1b7e1a1cd04e1fda9f2eb094b5ba62fc166385785de183d",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/day-gaps.csv",
+      "bytes": 23402,
+      "sha256": "d1571452e82df77a1d575a68992f348a2c10a60fec521defd9347aa7e272e111",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/delegations.csv",
+      "bytes": 93860,
+      "sha256": "d4835fff979086a0552eaf9f6c0999af21d7e7bf7afedd5cc6b36fd24098a31e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/depth-ceilings.csv",
+      "bytes": 371,
+      "sha256": "dc47b86fe8327270c8ec28fadf7467d4e5a63c66b0e926ad2f71368f60222435",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/depth-coverage.csv",
+      "bytes": 182,
+      "sha256": "2ceca1064f3152a671b416712e0171e7a2ba23676395376049db2564728be43c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/depth-cuts.csv",
+      "bytes": 37456,
+      "sha256": "19c181d9b3d559745a4b24faa90a66edccb9a02d0f5bccfaf5aad90e0d851c6a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/depth-edges.csv.gz",
+      "bytes": 3856917,
+      "sha256": "c26709cd61d72c42f8189cfa07f5dae645afd8a3b98db6bc3c82262f0709bb6f",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/depth-hits.csv",
+      "bytes": 353719,
+      "sha256": "47881114e2b467cafa5e6dbe911c4c7861d051df1effe34c59038d6bd50603e7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/depth-nodes.csv.gz",
+      "bytes": 2159431,
+      "sha256": "b0f32e19718df440220930e423910e6f0c9afeef45af81f68e102b9b0c84928c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/direct-labels.csv",
+      "bytes": 27104,
+      "sha256": "dd5842c22b38e9a41e4c2215a462db4da3e1ad8274a26b41a231efe4290173e7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/dollar-clock.csv",
+      "bytes": 1073,
+      "sha256": "0fa5c66ee306f3b79322bc473735ba277f1520b806b41d5a3ba30fd4b1baefd8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/dollar-days.csv",
+      "bytes": 200252,
+      "sha256": "9cfc2f59d5018c05c39b447085bb5d59e735eaf4ff13653a38c9f1c958dde066",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/dollar-files.csv",
+      "bytes": 7587,
+      "sha256": "1cb1f1852d11f2815686e7860a7ade670111b093098cb722db0ffb4063f5d370",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/dollar-market.zip",
+      "bytes": 105623,
+      "sha256": "a039477383835ea602839232a50c0a07824790f52ffbabae4741f00097db0940",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/dollar-minutes.csv",
+      "bytes": 290125,
+      "sha256": "adb94d04ac72feae6d5f5ad98dd7bdb12f427017cd0923babd182f87fbfb313b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/dollar-payments.csv",
+      "bytes": 10238,
+      "sha256": "9675d0701ebed2befd5310b1e92e7dbc0860c5c16ffcba10a7323f1c75ca21ca",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/dollar-route.csv",
+      "bytes": 4330,
+      "sha256": "8644c4b7784988f0c0cb658a8d3c50f9659edc6c55610be9ee6a974c0bde1fcb",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/early-screen.csv",
+      "bytes": 21097,
+      "sha256": "83c0efdfef7ea3aebe2dd0dad03afd02cdf600f28f9271d7806d43f8934de471",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/engineering-ids.csv",
+      "bytes": 7720,
+      "sha256": "5c94c9de062f056d26836cc28e4bc4162c391c6f31016803b1a98b4bebe19535",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/evidence.zip",
+      "bytes": 33846381,
+      "sha256": "c77dde3a94c7e4eb7516a2c16923f88f211b9478557b380c251ccaf06f8df0af",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/exchange-screen.csv",
+      "bytes": 477396,
+      "sha256": "ba6a67876c59cb35d72b2c8928e6cb340a7bae8a62b1d4d9d417f96ec00efc18",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/f26-addresses.csv",
+      "bytes": 940,
+      "sha256": "9dcc0de8339fa4606b56dc862ea9e4c7ee54640240051723ef4ebf6932502e2d",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/f26-direct.csv",
+      "bytes": 2107,
+      "sha256": "98175f63f68ceffdb745487bce34543026a851f6591f75915a09186558ff7e1a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/funding-boundaries.csv",
+      "bytes": 1631427,
+      "sha256": "9fbbed88c967b7c35b67771502052ed133d563a7fd96ec23612e5274413365d6",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/funding-cuts.csv",
+      "bytes": 1545181,
+      "sha256": "6fc29fa848775ec8289ce33737e9fef6008d7108df0d453a766f184fac837f80",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/funding.csv",
+      "bytes": 14806,
+      "sha256": "d14af27c3e6197814de7ab73cf9bef1c0860df79324f65008c732fb347efb2a3",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/historical-labels.csv",
+      "bytes": 25436,
+      "sha256": "29a4ed985fcab4896df4e8070719554604a2441405715aa496765301d2116f0c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/hub-branches.csv",
+      "bytes": 2190,
+      "sha256": "fc14c3842be4874f22a9e31ca3b6e9a533a46a651749fc735e9048416ab2064d",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/hub-clock-summary.csv",
+      "bytes": 2863,
+      "sha256": "ce2266273f827b9d424f1a97c724e64bcf73d5c620128367b5006928bee55b31",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/hub-clock.csv",
+      "bytes": 479957,
+      "sha256": "7426da99de489bfc5e0aad2fac12c30987521a664a464395d49452ac6617e0a3",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/hub-lags.csv",
+      "bytes": 57761,
+      "sha256": "f130a8c386ae14440ca1912466e21067d587f09636e78e0a0af8cae0b728cd34",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/hub-next-outputs.csv",
+      "bytes": 535519,
+      "sha256": "70bbfbfea3b96329a31705ce5b1d262a47ed817b16dd34904f55ccb54b049098",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/hub-spends.csv",
+      "bytes": 357664,
+      "sha256": "e18b3426883b75e7f4dfdc8709ed6dabc7606278cfcc4f510bc0e9a8ccedf66d",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/initial-trace.csv",
+      "bytes": 148797,
+      "sha256": "4e5d5ad31bcdc0fdd3ebc3ca9974173deb09efb5730d3610f4297f59f9c497e5",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/january-journey.csv",
+      "bytes": 122945,
+      "sha256": "82a027ead5a8ea1275508b0f06060be28cf5e9ee3e40332df0d47ab66322bd43",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/july-cohort.csv",
+      "bytes": 7685,
+      "sha256": "57f4b5d4c86512ca3feae1ef1d48f13cf328f583907748533a1182868208850d",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/label-keys.csv",
+      "bytes": 6803,
+      "sha256": "67469511219b45cc3d550be1feb67f4988fb0c4c206431db94ff5114ba2525c5",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/last-transfers.csv",
+      "bytes": 11547,
+      "sha256": "b78c918af997f57776a285d952dd691112f7ce3fc12689a579ee27f5fac859fa",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/legacy-paths.csv",
+      "bytes": 48451,
+      "sha256": "e7a82334b103e350212aa785388e18a2b30fa4a4d1032e779758a684b22da40a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/legacy-targets.csv",
+      "bytes": 15447,
+      "sha256": "0b46c5a3d4bfe986f02d70ffb0423a257309b083307045544cfa99f58d28877b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/listing-events.csv",
+      "bytes": 2283,
+      "sha256": "dc88d4ed95af6bba4fd0c01c02bd9dbd6ed067b3db042da9cfbe16dbda777178",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/listing-tape.zip",
+      "bytes": 6428228,
+      "sha256": "9e70b3ff6c3ae2e3d4bdbf3ae477902151b19b704d8b7b15c3bb01fb8b07a5b9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/market-comparison.csv",
+      "bytes": 787,
+      "sha256": "3d217885437db561a9520fb08c1cd45aba3aa3b647ab4358548e413ce5584719",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/market-files.csv",
+      "bytes": 13761,
+      "sha256": "7771193343d53c6dee5bc17cbf518625b7b1bc31ca7adebe57841b6837f76564",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/market-matched.csv",
+      "bytes": 163349,
+      "sha256": "4db40322b23513e9950445ac7d3d71273d11dd71d8a4b6c76dae0efbc7c07861",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/market-windows.csv",
+      "bytes": 15499,
+      "sha256": "7a079c394b337dd8c99d8afeba603cfb7e0b215f0b656fa853930d24b598e29c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/movement-days.csv",
+      "bytes": 12256,
+      "sha256": "d514744179fb38fec1421f6931807aaca35fae4fe18bbe9e3641a5b69d8aae77",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/order-legs.csv",
+      "bytes": 13424,
+      "sha256": "78b71ef53c1686ea2259d64cd6e0879110245fafba459e20cf9ff63aac0ad5f9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/order-summary.csv",
+      "bytes": 5239,
+      "sha256": "3a60db0f09ce598c217e2435aefb99bd3551a9f14cebc299de218768d4ffb177",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/ordered-hits.csv",
+      "bytes": 264973,
+      "sha256": "6736bd1a68b58a576e18a5b18d905e9f02019227ebda3b857bbc7b279c1b8b1e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/ordered-windows.csv",
+      "bytes": 18503,
+      "sha256": "4441e82c73c0f00a3ac037ac2bc8a0c5c3e8d9d8199bc33787b13bb014aa98f9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/paired-addresses.csv",
+      "bytes": 65644,
+      "sha256": "1f5d7229ac48736a79cd8474f9b66a7e4c74260d6748e759eee67e938c438286",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/12fa0074a63c907ec7d9c526735ab43790a196656f5ff525aed5dc3407d1b8c9.json",
+      "bytes": 171,
+      "sha256": "cf924f1c30cb2a59cba16f1ee8403dbb2822640f1da78bfb319c0db8e579d766",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/1541b5e15b03da5d64ab748d8d826104c36f72e27af440f9149bae83c754f485.json",
+      "bytes": 169,
+      "sha256": "28a13b69c42a42339aaaf3186dd0af66ead6f56e2b8198a3b15b5b597d8f009a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/22cf1de98f4cf4ce61bef2c6bc99890cb39f1452f5143189ce3a69ad70fcde72.json",
+      "bytes": 238,
+      "sha256": "cdbb190eb912a8fde5841bdcc1095a068f74585a5630154914e2b6a37f3332a5",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/2839ab18759525e41b54e5a31915ffdfb41bc4faf102ceb1e2ece991b6eae450.json",
+      "bytes": 173,
+      "sha256": "1a16954a7afd8d7dab2a8619405be92bdc75b7f0a101b79948924e2add7fe752",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/3292f98cef351c8d59b3540030d1a750107413a1ae6a7394a73f15e9d1f1d3c5.json",
+      "bytes": 192,
+      "sha256": "eddc4d079ad134d924a53f08459ad8a47f30b0b93612c91a93a76565fb2e2d05",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/35e010be2d2b97e81ea9ed42ba64371dc4035877edda8925ee42e355db7bde3b.json",
+      "bytes": 169,
+      "sha256": "33a4e081102964ab8af44ad5d8fc5830f5260f6c8c8e1d785cd1a0e2664f4154",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/37eb004c0dd8a221ac3598ca1c6d6257fb5207ae9857b7c163ae0f39259d6cc0.json",
+      "bytes": 244,
+      "sha256": "55d3fedcdd22e32f76e23682d59829b55adc4f2c7f67570a1dd6a395aa62df9c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/3aa035fc6e7d85fb426afd7439fe1ab37ef63d98ac6fb3279e546b95abdc6fdf.json",
+      "bytes": 132,
+      "sha256": "846b1bdf9da2967ffdef72248ae1a6d47bd071098554054e43255dabb98e6a7e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/3aca9801c576ef876d25bc3ac27addf6a7674065d5f499e5bf751cefd062547f.json",
+      "bytes": 166,
+      "sha256": "964d203c67232de361e7bae942e9246415f05e0f949f61c4f00eeb5595152d01",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/412d72b9af239c53bec0956df4a015595cbd623df4c758cc11e7bb482483b5ed.json",
+      "bytes": 169,
+      "sha256": "c4a4c15b74dd103cd0975f90fa64c895c2b154a0c8fdc2af57461ea55e1e811e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/4307b0e3eb5ba0baf9e81448b9cab8feda1cb8d9d48028b1add81b481d1fbbfd.json",
+      "bytes": 173,
+      "sha256": "ecdcfd2da5158fff16b0747c0dc6db18b1e93d08f504f9de13a6098b5d82e9b3",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/458f3cf7bcbfeface7c3143128983efda3b0cc4d2557a032e89dc665b300a1ba.json",
+      "bytes": 164,
+      "sha256": "bab1f5c218cb213d2e021da8884430e60e5656cd14195623140e6267993b8612",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/47396201d95e4e4fbf230efe08d6d14eac3d263aa2524f2d530d220f7c34565e.json",
+      "bytes": 167,
+      "sha256": "2713214130d95af30ca75245283059a2b371e03e5f7cbbe0a3699fb702cb4560",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/4ff54c735a7b59e0eedbf751e067487e6e8ebe9909d2797fd4a93e2ae50a7c64.json",
+      "bytes": 143,
+      "sha256": "4fc94891c7c7a5f46353bd2f7aae1a7bb169bbdcccd7fac558cd36dfd3f78c75",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/60845df7c0ddd69437b73c50f17c1aeef9064cc20d8bbf332b6106c8f83de683.json",
+      "bytes": 192,
+      "sha256": "64402ffc3bacfecaf4bc821d8c6fb84574a3a40599885191ae3b25a2c7bb5475",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/63a14bafceab048037cdb0c8687addbc3ad8e769aa084ec6cc701e7c3af4fc80.json",
+      "bytes": 132,
+      "sha256": "57c800387dc81360b05a253e8e774d341326b3f092ebbbb0242506e55c3b7b25",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/64eac2a35a19c41af293141aaf2067323801ad98c5b255b70a3a90436b01aab7.json",
+      "bytes": 151,
+      "sha256": "f0a1f262392a2bda0868d4117346feba2ab181ba11de5d702053d7adc0e8fd98",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/663a56ee6099af4eacaa7000cc4e80df152869351f8ec8479e85054fa20385aa.json",
+      "bytes": 170,
+      "sha256": "801f7f56f716f87c30be8811c1f7df7ccd4f24bacde3fcf109b2c3a1eedaee29",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/6ddb287adb65b2c961e4183236d1e0dacc2564e0bac6ff5c52991463b8b27912.json",
+      "bytes": 171,
+      "sha256": "df5366ebd58ea504716f4644822be67b1c73f7aec3e236aa5f6da5345ce2f189",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/72f38e70ae1e1ef91682ee8ccc89df48ef23ebe9493c4e8bdc5f860814acc543.json",
+      "bytes": 169,
+      "sha256": "68b88576937e679d81557d0927694dfd00a74604fd0a095df3418869cc598375",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/8154f8cc99a588b70b3e3ec2949aa1d2bb2d40ecc4963ad0ca3a92e50033d82f.json",
+      "bytes": 164,
+      "sha256": "bf3a2a6cb626e9c5a051d4b243870dd0b2e4f4ef6efd778acd69cf34f35b151e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/83e2431ad140fb335753052c905d79d589b34309af6ba96081dbe476ad333caf.json",
+      "bytes": 165,
+      "sha256": "ad8d9a72481c2fa8c69bd4c0772a5edb138a707237f9f51c0f0b80851635a1c8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/91f7eebbcb4a3ac34c88be154505385d0ecf2314e80ad6becefbf339af52def4.json",
+      "bytes": 169,
+      "sha256": "660e71502a6d9e85c7fc48b21cf1d0823e39c38e11e24d633039419ec313a757",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/92c8b0428a0fcefc8b45d703d5bb359e9263491253d2cc43b8bad4517cc7af59.json",
+      "bytes": 169,
+      "sha256": "619e2b9a740b9e7e8dbb71a8c7c712b22af4f41b546ca629401886d3f4d5fe15",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/a42f2b576a31b0f02005df1d13353834ebd2b5972cbcdbbe734dcd4c167bc6b6.json",
+      "bytes": 169,
+      "sha256": "bf7d8818619c154c07dbcc625da5c04680dcd6669a41549c932ec50d0a5dc149",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/ab1d004c4f6a6b5a3147a1614a804a02bc92d12e2c151d442ca5472d2ef401f0.json",
+      "bytes": 143,
+      "sha256": "d26080d3a22af6a7c61900acfb4e30c6ed152d20de39ae33f9c20ae166a0a076",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/abfada011c524cb42cda4b9ebe3a728a4dcf3cc4a102c461d3119a2aa9d6a303.json",
+      "bytes": 169,
+      "sha256": "d514b149f76cfc2c19a88c197c8e72620b00b97a51992299e8a6c2e0045aff32",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/ac5415703f1be0631493b854c1a272fcec237a3d8ae81eb81de38203042682a3.json",
+      "bytes": 172,
+      "sha256": "61b163c22c988c25e74aa915d77a5124eefcd8e78087ab852f70699d6467bc25",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/c7c318ad8bdce9044ec1201db000862693a03e6429c0ca84c491ee60f24357ac.json",
+      "bytes": 169,
+      "sha256": "3ddbafdf757725fb120d635f7de0c208a0b73f423d8f2abc78013346f6f67d5c",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/ce0631a914ffbd229fdb20929ffb07e1f86b7882b3281a3fd39cfa8de53b42fd.json",
+      "bytes": 185,
+      "sha256": "f205ede0cda09b55079c5e5d1a040e46fe76c0b700b01c76955b67f38ccc2bb3",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/cf15c6af0444e22f304845a60bdec95c3a44439cc4a638cfc9049741eee1de6a.json",
+      "bytes": 211,
+      "sha256": "9e6f9d9f80e9b9321330a80a754463b505769b80bfb65174fadc741e52f05c7e",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/cf4482cfb8baff904646d9844b051316b201dc77213302e3b6776287dd48f7e9.json",
+      "bytes": 173,
+      "sha256": "3cd30e7b82b0a2f81130c7b607371b7235252413f607ec6fecaa1f635260ec66",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/d4087ef308c9ba09509046a281ee178223f2e5edbcd0f194ada3d6e65ba5b701.json",
+      "bytes": 209,
+      "sha256": "07354260bbeb9cc2794c21589cdcd12ad5efc4c358345a3ea7f486f3c4c30358",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/d4de725af68581de918f141eb2745c84112216b48d7345e73eb0f213563bcfb6.json",
+      "bytes": 173,
+      "sha256": "be0432257a7cdc06e398919b1a201c66a1eff9cee251cf11038904712c359d4a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/e003be6000876534e8c8ecac392ff8b91576a900b70ad4c741c5f763f4f67eed.json",
+      "bytes": 164,
+      "sha256": "9684d766b73ad61412449a8932d46c0e18e11fad357d48c52e7bcb79ebc70499",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/e86ae0d9cafee1a148bd545fcba9e9b2d1179615602a4d291d55f11f1c60e64a.json",
+      "bytes": 143,
+      "sha256": "555f8c609574af0f57d6f3347a3b2838632e724ebbf2f009149fbb3a019cd757",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/f0fe97f664f56e2e6f277881c3939c85451a2d596f0a88505915e20e14fba2a4.json",
+      "bytes": 170,
+      "sha256": "7a59c134cf8a1b7f5ab0f7affd125c0db585b3fb0a444ef106887eef1d508142",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/f166afd5cb272b8e0e2088f91b313d977a4d29fa4ebb27cd5e21e32de0970e0f.json",
+      "bytes": 173,
+      "sha256": "44dd599fa91527a862b454ecff7630875f61edd68e6e92aba8d5680bd22d2fbb",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-files/f7090410178c8128b83ff8a495c496885e81eaa6c7f2d6fcbdfc2f82805bf8ce.json",
+      "bytes": 171,
+      "sha256": "903c98294cbe7799561d47ef23050a0861421d741afa924ba4493e4512f5eac6",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-ledger.csv",
+      "bytes": 103072,
+      "sha256": "a4da83d4b3798995f18b303aafd35526de1018402d70a91dd8a9c91c9599081a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pool-outs.csv",
+      "bytes": 209067,
+      "sha256": "e1a8ca60aec489b26373efc464b5440daa8d79abe9bcd274074b938b81638cc7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/pools.csv",
+      "bytes": 32236,
+      "sha256": "9b59401ac6ace09d6fa9c8ccbd1c2d6e608b54399b0f1fb96b967d9c341fac0b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/post-times.csv.gz",
+      "bytes": 402888,
+      "sha256": "76fbb3780e233690a9815d7b9b727bfe09b8d0559e29cfc60faa4cb5a16462ca",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/program-events.csv",
+      "bytes": 117003,
+      "sha256": "408a41e92d5c6f4f4f16b16396fa6e455a67e8bb7bb68b5fcc668c4c790fe636",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/programs.csv",
+      "bytes": 6808,
+      "sha256": "730196aa2eb44961ad4982e32cffe928c0dd4847e93a125bc655096038a536e1",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/queries.csv",
+      "bytes": 485403,
+      "sha256": "e4f757732009164595cb1f9b0cddbc937d4d21ed9f196640422679f54f5ddec9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/reference-coverage.csv",
+      "bytes": 174,
+      "sha256": "2b144ca62e7b1966ba8ad49e997308379e61df753bc9371ff9ee5248f3c11535",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/reference-links.csv",
+      "bytes": 322209,
+      "sha256": "88820816ae67b2f614d96ed5e31ee00e20d53e9c955af73ee157b5dab452982a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/reference-sources.csv",
+      "bytes": 1172,
+      "sha256": "94e078a7401b65f7e89e95e8a98b83a4a36bdf3b7289afe0546ab7566e3db43a",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/reference-tags.csv.gz",
+      "bytes": 678129,
+      "sha256": "121426f3e3186be4cee0559f96809015b41f78c8e32a4512614340236ccd75c6",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/reference-tests.csv",
+      "bytes": 6743,
+      "sha256": "95a1481b063653df955ee781cfc9bd644747481f5636920cf55049e1c472a993",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/registration-payments.csv",
+      "bytes": 41245,
+      "sha256": "ff40989a98214ddb55f1bbc981ae96bbb0903b6197058cca5e48b30766f51f91",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/related-pools.csv",
+      "bytes": 36918,
+      "sha256": "c32edc0b4b746f6bee89109c7f6d0f7853f1da46ab52dc3605aef7f428da05e4",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/report-refs.csv",
+      "bytes": 10281,
+      "sha256": "1bcf84d26f35eed02c9df5f8d03e2650036485f494424c737882ec7381684d76",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/return-spends.csv",
+      "bytes": 14024,
+      "sha256": "e231a8c5fb75a84a45aa5b4aa663a5de8dd78a83d5b1d201fd76a5adbe975a03",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/returned.csv",
+      "bytes": 18346,
+      "sha256": "e208d36cbe5addea59a93b36d84afd35424eab8ef6faca2d4f12b866c2149519",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/reward-journey.csv",
+      "bytes": 15533,
+      "sha256": "0b5bf364b08b32fcb9e486b2d4bac94e9971ca446aba97fbebcafc84a00b7c96",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/robustness.csv",
+      "bytes": 5337,
+      "sha256": "376160acc10155361dcfb63790822cc1f215467a242402623352cfebf47d3223",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/route-check.csv",
+      "bytes": 22044,
+      "sha256": "c7a2dda2aedb8f380517bdd16ad7e3661e35342fa484fe7bf29bbda1ee48ab48",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/route-check.zip",
+      "bytes": 171792,
+      "sha256": "0cd59c6272a37f2a034ca6a65938693d630aeefcf2bb8404c1d3d7120c1496fe",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/route-stats.csv",
+      "bytes": 479,
+      "sha256": "6398ad0bda7e0afb3ebfbc62f66fa16308b404df5f147af8c7f9c35716816986",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/route-steps.csv",
+      "bytes": 145280,
+      "sha256": "52454f89d89cc622f68abcedd2c921e9ccde7253c7b5b1f2ac5f64dded523ede",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/route-supplement.csv",
+      "bytes": 25142,
+      "sha256": "0859faba48f82962c458143702060d53fe61bf21e226a37451d4ea370997fcbe",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/scope-reductions.csv",
+      "bytes": 1369,
+      "sha256": "bc72ad21c7817301e0249c7dce96b1d24377fb9e3e5fc0cf09756485d97025e4",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/script-review.csv",
+      "bytes": 3762,
+      "sha256": "1f421991199b5673ef2f595f6da075804f03da228ede115103c1783fccf23b8b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/service-arrivals.csv",
+      "bytes": 14715,
+      "sha256": "d17a00c0c0f35d419bdbea87423f604a050dab5098044f100b10301b02a68bcc",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/shared-destination.csv",
+      "bytes": 14776,
+      "sha256": "756ccaaeee826e6f1b4ebbf817afd369e2ea64727ac3a0603b9a4f3e2d9de7db",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/shared-inputs.csv",
+      "bytes": 4301,
+      "sha256": "76fec34e0738c42f86fd16076a30496c96ef7495f862fc45166aff2e38fe13d2",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/show-selection.csv",
+      "bytes": 3512,
+      "sha256": "96a5f7bfddfe144c39961a4def81ee10fcaa7b8ec922be87689e0466cb00af53",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/show-starts.csv",
+      "bytes": 1727,
+      "sha256": "49ba1e5952508935352513c0ccdeafc568d48b1d6b38b8752faecea1f3d930ba",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/show-windows.csv",
+      "bytes": 1340,
+      "sha256": "3697c0cbb8d9d88b54490b377fb42ce5596ab09258ac6becb985fd6d938a6923",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/source-spends.csv",
+      "bytes": 44077,
+      "sha256": "77ec440e626d1b3cd85fc3d080474e601d6ff8d9acb48b482782198e5d64ac52",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/spent-checks.csv",
+      "bytes": 225084,
+      "sha256": "4aa468f59b19a7393156488518c510bdd1806292794e1a83b7865c75829956c9",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/spot-sample.csv",
+      "bytes": 193253,
+      "sha256": "e85179d68b34629393812230cd5d262ee19742b7bb5fc31b5f6b99d925aaa202",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/stablecoin-spends.csv",
+      "bytes": 3618,
+      "sha256": "e3e32e7449c34f7cd9edd4ae258fc02f67f6c7970ea79e1ced4d6d7eeacc4aa8",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/staking-destinations.csv",
+      "bytes": 68558,
+      "sha256": "f11ee01bfe80e9f195cf944f277a4111b5a26d237310007bbe16daa2aa310889",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/statements.csv",
+      "bytes": 62640,
+      "sha256": "ac624366e0cc5987924d72d7e203c5e0b76d207c5138888a9b947b005611a6e7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/swap-ledger.csv",
+      "bytes": 4257,
+      "sha256": "7a2f030530aa4e8ece0661b948d03da7982948c4097f42ae51a269e60ef47f35",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/sweeps.csv",
+      "bytes": 13385,
+      "sha256": "cbdb2fb4fee9ade17187c414e50710ebc74dd73b5953c741635fccd20048583f",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/timing-tests.csv",
+      "bytes": 6039,
+      "sha256": "a18e570a2d02cfc555831d192816dbcd2d7529dd61b6a1406b99f98d75babec7",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/tracer-summary.csv",
+      "bytes": 351,
+      "sha256": "c6899416ac1e6c9958067d37ef88c9dd65d0d8a5adce53fd34cda23576aec018",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/tracer-votes.csv",
+      "bytes": 276,
+      "sha256": "afc3b41624d83f5f3616f75b79868147e8365ea96611e0e1266e28b4ee725c18",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/transaction-index.csv",
+      "bytes": 5707027,
+      "sha256": "8f8ce07e5cf62c529d59fbfea500eb3a81d2c24f663ff570a56b7c6ba426b1a2",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/transfers.csv",
+      "bytes": 3938348,
+      "sha256": "2cfa9130c17c1c6e88ab82c74c36fa987d794c80186cdae481124cb6e1c3b173",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/wallet-a-spends.csv",
+      "bytes": 123478,
+      "sha256": "deba8138a6b57f63a9469f2e2807dcfcbd99767fe96ed0b67566525899a7a2ed",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/welcome-next.csv",
+      "bytes": 21295,
+      "sha256": "46dbd9e47cba61b1b359aeddc8713b9494d6934792f1e68d959ca617d8f77075",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/data/welcome-payments.csv",
+      "bytes": 11819,
+      "sha256": "c8c855fc0395edbb387760715183ce15b364db9f8a7abb32ccb2c044c10e6b82",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/ledger.html",
+      "bytes": 3934793,
+      "sha256": "1075318a5f365b5cdfb778d9ffa248aabb4d039cbf54c4c184ef192c61f070e1",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/sql/coinbase.sql",
+      "bytes": 975,
+      "sha256": "572bfd55513d064fb20ceb8a59c5e476cacd0843a55ab11d50868d88c40ec8e0",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/sql/pools.sql",
+      "bytes": 800,
+      "sha256": "22909dae3edd2ed01759091b0bf6ee594f2903a417e89401ab1a1d043ae3bbc2",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/sql/swap.sql",
+      "bytes": 879,
+      "sha256": "cde528b7764ea4bfa4f591265f2ff443bb28e546dbf27739964ee2555208d7c1",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/sql/three_dollars.sql",
+      "bytes": 1225,
+      "sha256": "b8e787ef126ee4c4ec3ac76cab6bc3f76ad4d2984fbae26529c21e9cced082fd",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
+      }
+    },
+    {
+      "path": "reports/hosk-crossref/2026-12-14/sql/wallet_a.sql",
+      "bytes": 2093,
+      "sha256": "743b5c5c08e150e4b97e80d62280c83a68f048fca5d9b031173a5e6124317b4b",
+      "source": {
+        "receipt": "reports/hosk-crossref/2026-12-14/README.md",
+        "note": "Selected mainnet histories in epoch 673. Each source has a separate cutoff."
       }
     },
     {

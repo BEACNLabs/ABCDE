@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ADA transaction index · BEACN</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f4;color:#142d37;font:15px/1.5 system-ui,sans-serif;margin:0}main,header>div{max-width:1180px;padding:0 22px;margin:auto}header{padding:23px 0 28px;background:#102d39;color:#f8faf9}nav,.line,.tools,.cases{display:flex;gap:9px;align-items:center;flex-wrap:wrap}nav{font-size:13px;justify-content:space-between}nav span,.micro{font-size:11px;letter-spacing:1.65px;font-weight:800;text-transform:uppercase}header a{color:#91ebce}header p{margin:7px 0;color:#ccdee1}h1{font:normal 38px/1.16 Georgia,serif;letter-spacing:-.7px;margin:23px 0 8px}main{padding-top:18px}a{color:#066858;text-underline-offset:3px;overflow-wrap:anywhere}h2{font-size:18px;margin:12px 0}button,input,select{font:inherit;border:1px solid #bfcfce;border-radius:6px;padding:8px 10px;background:#fff;color:inherit;max-width:100%;min-width:0}button{cursor:pointer;font-size:13px;font-weight:650}button:hover,summary:hover{background:#ecf7f3}button:disabled{opacity:.45;cursor:default}button.main{background:#096653;color:white;border-color:#096653}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #cf7e26;outline-offset:2px}.cases{margin-bottom:10px}.tools{align-items:end;gap:10px;font-size:14px;padding:14px;background:white;border-radius:8px;border:1px solid #dce4e1}.tools label{display:grid;gap:4px;flex:1;min-width:128px;font-size:12px;font-weight:650;color:#41606a}.tools label.wide{min-width:225px;flex:2}.tools input,.tools select{font-size:14px;font-weight:400;width:100%;color:#152f39}#totals{font-size:15px;font-variant-numeric:tabular-nums;font-weight:650;margin:15px 0}.line{justify-content:space-between}.sub{font-size:13px;color:#465f68}#info{margin:8px 0 13px}details{background:white;border:1px solid #d9e2e0;border-radius:7px;margin:6px 0;overflow:hidden}details[open]{border-color:#679b95}summary{cursor:pointer;padding:13px;display:grid;gap:14px;grid-template-columns:1.16fr 1fr 1.52fr 1.7fr;align-items:center;list-style:none;font-variant-numeric:tabular-nums}summary::-webkit-details-marker{display:none}summary .time:before{content:'＋';font-weight:700;margin-right:6px;color:#067761}details[open] summary .time:before{content:'− '}summary .big{font-weight:750;color:#134859;font-size:16px}summary small{display:block;line-height:1.45;color:#4d6971;font-size:12px}summary b{font-size:14px}summary .time{font-size:14px}.card{padding:0 16px 16px;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cell{background:#f3f7f6;padding:12px;border-radius:5px;font-size:14px}.cell .micro{display:block;color:#547078;margin-bottom:6px}.cell p{margin:4px 0 11px}.cell p:last-child{margin-bottom:0}.tag{color:#844918;background:#faefdb;border-radius:4px;font-size:12px;padding:3px 5px;font-weight:650}code{font-size:13px;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:13px;table-layout:fixed}td,th{vertical-align:top;text-align:left;padding:9px 7px;border-bottom:1px solid #dce6e2;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}td code{font-size:12px}th{font-size:12px;color:#3f6269}summary em{font-style:normal;color:#096653;font-size:12px;font-weight:700}#pager{margin:18px auto}footer{border-top:1px solid #b5c9c6;font-size:13px;color:#49656e;padding:14px 0 44px}.nowrap{white-space:nowrap}.warn{padding:10px 13px;border-left:3px solid #bb732e;background:#fff7e9;margin:12px 0}.guide{font-size:14px}.guide summary{display:block;font-size:14px;color:#14564f;font-weight:bold}.guide summary:before{content:'↳ '}.guide p{padding:0 16px}.guide a{font-size:13px}#notes a{display:inline;padding:5px}#notes{max-height:340px;overflow-y:auto;padding:0 14px 14px}.actions{display:flex;gap:8px;align-items:center}.time small{padding-left:21px}
+@media(max-width:850px){summary{grid-template-columns:1fr 1fr;gap:8px;font-size:14px}.grid{grid-template-columns:1fr}.tools label.wide{min-width:190px}.card{padding:0 10px 12px}main,header>div{padding-left:12px;padding-right:12px}.cases{gap:5px}h1{font-size:32px}td,th{padding:6px 4px}.tools{padding:10px}.tools label{min-width:125px}.tools label.wide{min-width:205px}details{border-radius:5px}.big{word-break:break-word}.tools label:first-child{flex-basis:100%}.actions{flex-wrap:wrap}.card table,.card tbody,.card tr,.card td{display:block}.card thead{display:none}.card td{border:0;padding:2px 0}.card tr{padding:10px 0;border-top:1px solid #ccd8d6}}
+</style>
+<header><div><nav><span>BEACN　/　ABCDE　·　14 Dec 2026</span><a href="REPORT.html">Read the report</a></nav><h1>Follow the ADA</h1><p>4,401 distinct transactions across 30 overlapping selections. Open any row for outputs, onward spends and contemporaneous statements.</p></div></header>
+<main><div id="cases" class="cases"></div>
+<div class="tools">
+<label class="wide">Selection<select id="scope"></select></label>
+<label>From · UTC<input type="date" id="from"></label><label>Through · UTC<input type="date" id="to"></label>
+<label>Minimum ADA<input type="number" min="0" step="any" id="minimum" placeholder="0"></label>
+<label class="wide">Hash, address, video or post<input id="search" type="search" placeholder="e.g. 66ef3708 or Alonzo"></label>
+<label>Order<select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="max">Largest first</option><option value="min">Smallest first</option></select></label>
+<label>Broadcast<select id="which"><option value="all">All times</option><option value="live">During a show</option><option value="after">Start in prior hour</option></select></label>
+<div class="actions"><button id="clear">Reset</button><button id="download" class="main">Export CSV</button></div></div>
+<p id="info" class="sub">All times are UTC. Amounts show selected outputs for one transaction. Overlapping selections may contain the same output.</p>
+<details class="guide"><summary>Statement index · 62 annotated X posts</summary><p>Choose a date to look across all selections on that UTC day. The ↗ links open X. Some historic links may be unavailable.</p><div id="notes"></div></details>
+<div class="line"><div id="totals" aria-live="polite"></div><span id="pages" class="sub"></span></div>
+<div id="rows"></div><div class="line" id="pager"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+<footer>Amounts are ADA. Rows provide selected transfer evidence. An address can belong to a service or change controller. A missing next spend means that the saved selection does not resolve it. Only a recorded status check supports an unspent label. A nearby statement may be unrelated. Nearest X matches omit reposts. The separate context table identifies linked quotes, reposts and replies. Broadcast starts come from live metadata. Most ends use recorded duration.<br><br><a href="data/cross-reference.csv">All transactions by selection</a>　<a href="data/transfers.csv">Outputs</a>　<a href="data/statements.csv">Statement matches</a>　<a href="data/reference-links.csv">Quoted and reposted material</a> <a href="data/dollar-payments.csv">$3 minutes</a> <a href="data/funding.csv">Funding tests</a>　<a href="data/transaction-index.csv">Receipt index</a>　<a href="REPORT.html#p24">Methods</a></footer>
+</main><script id="payload" type="application/json"><!--DATA--></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const db=JSON.parse($('payload').textContent)
+const txroot='https://cardanoscan.io/transaction/',xroot='https://x.com/IOHK_Charles/status/'
+const esc=x=>String(x??'').replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]))
+const a=(url,t)=>'<a rel="noopener noreferrer" target="_blank" href="'+esc(url)+'">'+esc(t)+'</a>'
+const seconds=s=>Date.parse(s.replace(' ','T')+'Z')/1000
+function money(x){let s=String(x).replace(/^-/, '').split('.');return (String(x).startsWith('-')?'−':'')+BigInt(s[0]).toLocaleString('en-US')+(s[1]?.replace(/0+$/,'')?'.'+s[1].replace(/0+$/,''):'')}
+function offset(v){
+ if(!v)return 'same second'
+ const t=Math.abs(v),p=[Math.floor(t/86400),Math.floor(t%86400/3600),Math.floor(t%3600/60),t%60]
+ return p.map((n,i)=>n?n+['d','h','m','s'][i]:'').filter(Boolean).slice(0,3).join(' ')+(v>0?' after':' before')
+}
+function whenPost(id,t){
+ if(!id)return 'No post in that direction'
+ const p=db.posts[id]
+ return a(xroot+id,p[3]||p[1]+' ↗')+'<br><span class="sub">'+p[0]+' · '+offset(seconds(p[0])-t)+(p[2]?'<br>'+esc(p[2].replaceAll('|',' · ')):'')+'</span>'
+}
+function block(title,inside){return '<div class="cell"><span class="micro">'+title+'</span>'+inside+'</div>'}
+function info(r){
+ const v=db.videos[r.v],ts=seconds(r.t),o=db.orders[r.h]
+ const posts=([p,n])=>'<p>'+whenPost(p,ts)+'</p><p>'+whenPost(n,ts)+'</p>'
+ const show=a(v.url,v.title)+'<br>'+esc(v.start)+'<br>'+offset(seconds(v.start)-ts)+'<br><span class="sub">End '+v.end+' · '+(v.method==='YouTube'?'YouTube':'estimated')+'</span>'+
+ (r.l?'<p>'+r.l.split('|').map((l,i)=>a(l,'At transaction time'+(i?' · alternate':'')+' ↗')).join('<br>')+'</p>':'')
+ const wire=r.e.map(([i,qty,address,key,name,sp,su,st])=>'<tr><td><b>#'+i+'</b><br>'+money(qty)+' ADA</td><td>'+(name!=='other'?'<b>'+esc(name)+'</b><br>':'')+'<code>'+esc(address)+'</code>'+(key?'<br><span class="sub">Stake</span><br><code>'+esc(key)+'</code>':'')+'</td><td>'+(sp?a(txroot+sp,su)+'<br><code>'+esc(sp)+'</code><br><span class="sub">'+offset(seconds(su)-ts)+'</span>':esc(st))+'</td></tr>').join('')
+ const order=o?'<div class="warn"><b>Order placement</b> · The gross output includes the script deposit. The wallet balance changed by '+money(o.ada_wallet_delta)+' ADA and '+money(o.usdm_delta)+' USDM including settlement. '+o.fills.split('|').map((id,i)=>a(txroot+id,'Fill '+(i+1))).join(' · ')+'</div>':''
+ return '<p>'+a(txroot+r.h,r.h)+' · Block '+r.b.toLocaleString('en-US')+'</p>'+order+(r.m?'<p>'+esc(r.m)+'</p>':'')+
+ '<div class="grid">'+block('X · Before and after',posts(r.p.slice(0,2)))+block('Topic matches',posts(r.p.slice(2)))+block('Nearest broadcast',show)+'</div><table><thead><tr><th style="width:21%">Output · ADA</th><th>Destination</th><th style="width:29%">First spend</th></tr></thead><tbody>'+wire+'</tbody></table>'
+}
+function makeRow(r){
+ const v=db.videos[r.v],d=seconds(v.start)-seconds(r.t)
+ const quote=r.p.map(id=>id?db.posts[id][3]:'').find(Boolean)
+ return '<details><summary><span class="time">'+r.t.slice(0,10)+'<small>'+r.t.slice(11)+' UTC</small></span><span class="big">'+money(r.q)+'<small>ADA · '+r.e.length+' output'+(r.e.length===1?'':'s')+'</small></span><span><b>'+esc(db.scopes[r.s])+'</b><small>'+r.h.slice(0,14)+'…'+(db.orders[r.h]?' · Order':'')+'</small></span><span>'+(r.l?'<span class="tag">During broadcast</span> ':'')+esc(v.title)+'<small>Start '+offset(d)+'</small>'+(quote?'<em>X · '+esc(quote)+'</em>':'')+'</span></summary><div class="card">'+info(r)+'</div></details>'
+}
+function match(r,q){
+ if(q.s&&r.s!==q.s||q.d&&r.t.slice(0,10)<q.d||q.u&&r.t.slice(0,10)>q.u||Number(r.q)<q.min)return false
+ if(q.w==='live'&&!r.l)return false
+ if(q.w==='after'){const now=seconds(r.t);if(!starts.some(t=>t<now&&now-t<=3600))return false}
+ if(q.find){
+   const txt=[r.t,r.h,r.s,db.scopes[r.s],r.m,r.b,r.v,db.videos[r.v].title,r.p.join(' '),r.p.map(id=>db.posts[id]?.join(' ')).join(' '),r.e.flat().join(' '),db.orders[r.h]?.fills].join(' ').toLowerCase()
+   if(!txt.includes(q.find))return false
+ }
+ return true
+}
+function exactSum(rs){let v=rs.reduce((n,r)=>n+BigInt(r.q.replace('.','')),0n);return money(String(v/1000000n)+'.'+String(v%1000000n).padStart(6,'0'))}
+const starts=Object.values(db.videos).filter(v=>v.video!=='kYAmqrZJkmc').map(v=>seconds(v.start))
+const controls=['scope','from','to','minimum','search','sort','which']
+let page=0,selected=[]
+const size=24
+function run(){
+ const q={s:$('scope').value,d:$('from').value,u:$('to').value,min:Math.max(0,Number($('minimum').value)||0),w:$('which').value,find:$('search').value.trim().toLowerCase()}
+ selected=db.rows.filter(r=>match(r,q))
+ let mode=$('sort').value
+ if(mode==='new')selected.reverse()
+ if(mode==='max'||mode==='min')selected.sort((a,b)=>(mode==='max'?-1:1)*(Number(a.q)-Number(b.q)))
+ page=0
+ const n=new Set(selected.map(r=>r.h)).size
+ $('totals').textContent=n.toLocaleString('en-US')+' distinct transactions'+(q.s?'  ·  '+exactSum(selected)+' ADA gross':'  ·  '+selected.length.toLocaleString('en-US')+' rows across selections')
+ $('info').textContent=q.s?'Each row groups the selected outputs of one transaction. Amounts may circulate more than once. Open a row for the destination and nearest posts.':'A transaction may appear in several selections. No combined total is shown. Each exported row retains the selection it belongs to.'
+ $('download').disabled=!selected.length
+ draw()
+}
+function draw(){
+ let part=selected.slice(page*size,(page+1)*size)
+ $('pages').textContent=part.length?'Showing '+(page*size+1)+'–'+(page*size+part.length)+' of '+selected.length:''
+ $('rows').innerHTML=part.length?part.map(makeRow).join(''):'<p class="warn">No rows match the filters. Try all selections or a wider date range.</p>'
+ $('prev').disabled=!page
+ $('next').disabled=(page+1)*size>=selected.length
+}
+function preset(s,d='',to='',search='',w='all'){
+ $('scope').value=s;$('from').value=d;$('to').value=to||d;$('search').value=search
+ $('minimum').value='';$('sort').value=d?'old':'new';$('which').value=w
+ run()
+}
+function makeCSV(rs){
+ let rows=[['selection','utc','tx','selected_ada','output_indexes','prior_x','next_x','prior_topic','next_topic','nearest_video','live_link','first_spends','explorer']]
+ for(let r of rs)rows.push([r.s,r.t,r.h,r.q,r.e.map(i=>i[0]).join('|'),...r.p.map(id=>id?xroot+id:''),db.videos[r.v].url,r.l,r.e.map(i=>i[5]||i[7]).join('|'),txroot+r.h])
+ return rows.map(q=>q.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n'
+}
+const cases=[['Pool ledger','POOLS'],['Coinbase week','POOLS','2021-03-16','2021-03-19'],['Wallet A receipts','WALLET_A'],['Wallet A first spends','WALLET_A_NEXT'],['$3 week','HUB','2021-09-02','2021-09-03'],['Babel fees','HUB','2021-02-25'],['Live payments','POOLS','','','','live'],['October swap','IO_EXACT','2025-10-04'],['January 2026','JANUARY','2026-01-09','2026-01-28'],['Return path','SERVICE_RETURN'],['Project receipts','CONTRACTS'],['All selections','']]
+$('scope').innerHTML='<option value="">All selections</option>'+Object.entries(db.scopes).map(([k,v])=>'<option value="'+k+'">'+esc(v)+'</option>').join('')
+$('cases').innerHTML=cases.map(([n],i)=>'<button data-k="'+i+'">'+n+'</button>').join('')
+$('cases').onclick=e=>{if(e.target.dataset.k!==undefined)preset(...cases[e.target.dataset.k].slice(1))}
+$('notes').innerHTML=db.statements.map(id=>'<p><button data-date="'+db.posts[id][0].slice(0,10)+'">'+db.posts[id][0]+'</button> '+a(xroot+id,db.posts[id][3]+' ↗')+'</p>').join('')
+$('notes').onclick=e=>{if(e.target.dataset.date){preset('',e.target.dataset.date);$('notes').parentElement.open=false}}
+for(const id of controls)$(id).addEventListener('input',run)
+$('clear').onclick=()=>preset('POOLS')
+$('next').onclick=()=>{page++;draw();$('totals').scrollIntoView({block:'start'})}
+$('prev').onclick=()=>{page--;draw();$('totals').scrollIntoView({block:'start'})}
+$('download').onclick=()=>{
+ const url=URL.createObjectURL(new Blob([makeCSV(selected)],{type:'text/csv;charset=utf-8'}))
+ const a=document.createElement('a');a.href=url;a.download='ada-'+($('scope').value||'overlapping-selections')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
+const start=new URLSearchParams(location.search)
+preset(Object.hasOwn(db.scopes,start.get('scope'))?start.get('scope'):(start.has('find')?'':'POOLS'),start.get('day')||'',start.get('through')||'',start.get('find')||'')
+</script></html>

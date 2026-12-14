@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>September 2, 2021 · ADA/USD and nine payments</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,#163442);font:14px/1.4 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:900px;margin:auto;--action:var(--chart-1,#07715d);--secondarybar:var(--chart-2,#af5c20);--soft:color-mix(in srgb,currentColor 70%,transparent);--line:var(--border,#cbd8d5)}
+.row,.line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.row{margin-bottom:14px}
+.line{margin-top:9px;font-size:13px;gap:3px}
+time{font-size:12px;color:var(--soft);font-weight:600}
+button{font:inherit;font-size:12px;color:inherit;padding:5px 11px;background:transparent;border:1px solid var(--line);border-radius:var(--radius,6px);cursor:pointer}
+button[aria-pressed=true]{border-color:var(--action);background:color-mix(in srgb,var(--action) 13%,transparent);font-weight:650}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ring,#c88b42);outline-offset:2px}
+.track{height:13px;margin:5px 0 11px;background:color-mix(in srgb,currentColor 6%,transparent);border-radius:3px}
+.track i{display:block;border-radius:3px;height:13px;background:var(--action)}
+#volume{background:var(--secondarybar)}
+table{font-size:12.5px;border-collapse:collapse;width:100%;margin:14px 0 6px;text-align:right}
+td,th{padding:5px 1px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--soft)}
+td:first-child,th:first-child{text-align:left}
+td:last-child{font-weight:600}
+th:last-child{width:23%}
+a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 48%,transparent);text-underline-offset:2px}
+td.bar{width:20%;padding:0 10px}
+td.bar div{height:6px;background:color-mix(in srgb,currentColor 7%,transparent);border-radius:2px}
+td.bar i{display:block;height:6px;border-radius:2px;background:var(--action)}
+p{font-size:12.5px;color:var(--soft);margin:8px 0 0}
+p strong{color:var(--foreground,#163442)}
+small{font-size:12px;color:var(--soft)}
+@media(max-width:450px){.row{margin-bottom:6px}.line{font-size:12px}table{font-size:12px}.line b{margin-left:auto}td.bar{width:13%;padding:0 6px}th:last-child{width:18%}}
+</style>
+</head>
+<body>
+<main>
+<div class="row"><time datetime="2021-09-02">2 September 2021 · UTC</time><div role="group" aria-label="Choose transaction stage"><button aria-pressed="true" data-mode="0">Hub payments</button> <button aria-pressed="false" data-mode="1">First spends</button></div></div>
+<div class="line"><span>Nine payment outputs</span><b>9,698,928.52 ADA</b></div>
+<div class="track"><i></i></div>
+<div class="line"><span>Coinbase ADA/USD volume in those minutes</span><b id="market"></b></div>
+<div class="track"><i id="volume"></i></div>
+<p id="note" aria-live="polite"></p>
+<table><thead><tr><th id="stage">Payment</th><th>Route</th><th>ADA</th><th aria-label="Relative amount"></th><th>USD low</th></tr></thead><tbody id="rows"></tbody></table>
+<p>D2, D3 and D6 identify recipient addresses. Times link to transactions. The low is the lowest ADA/USD trade on Coinbase in that UTC minute. Neither the price nor the volume identifies a seller. Each view follows the same nine outputs.</p>
+</main>
+<script>
+const data=[{"utc":"2021-09-02 05:53:32","route":"D2","ada":"399964.330627","low_usd":"3.0848","volume_on_pair":"77682.52","spent_utc":"2021-09-02 09:08:56","spend_low_usd":"3.0125","spend_volume_on_pair":"43505.22","explorer":"https://cardanoscan.io/transaction/d7debd97ea5bad2cae6c406f7f0187c53b95cd76e12d47778c10a2fba7d1f5e1","spent_explorer":"https://cardanoscan.io/transaction/3571f4875890c29c2ad4c41199044fa634882eee040b3a8ab7164444278829fd"},{"utc":"2021-09-02 05:55:56","route":"D3","ada":"499964.232079","low_usd":"3.0883","volume_on_pair":"261402.6","spent_utc":"2021-09-02 06:05:15","spend_low_usd":"3.0758","spend_volume_on_pair":"111569.23","explorer":"https://cardanoscan.io/transaction/25e157a600452db32319d8f0714ca4f58718497120367167626c72dc1d8efac2","spent_explorer":"https://cardanoscan.io/transaction/a13a5c32bdd93724399987266535f105e1e218be93817cdeb86477e49013d1f1"},{"utc":"2021-09-02 07:58:10","route":"D6","ada":"2000000.000000","low_usd":"3.0126","volume_on_pair":"45478.42","spent_utc":"2021-09-02 07:58:49","spend_low_usd":"3.0126","spend_volume_on_pair":"45478.42","explorer":"https://cardanoscan.io/transaction/3b7c51c03fbde17403c1896f1997dfc6828b438c98333be20aee0033a8b906e3","spent_explorer":"https://cardanoscan.io/transaction/42ef35ba03f3604d159257d7333172e1d598cc3d932b3591269eb2c976d8dad2"},{"utc":"2021-09-02 08:23:34","route":"D2","ada":"399949.330627","low_usd":"3.0398","volume_on_pair":"47597.7","spent_utc":"2021-09-02 11:29:05","spend_low_usd":"3.0535","spend_volume_on_pair":"21507.77","explorer":"https://cardanoscan.io/transaction/8822f754905fa15ac112824d6c03b9f22c5fd694c2f2bb6000d488a36a144258","spent_explorer":"https://cardanoscan.io/transaction/46bf3e7a0cb92a5ba944bf0ee1fd2a23c1a307f980491c7fc02115b7e4a9adf8"},{"utc":"2021-09-02 08:25:01","route":"D3","ada":"999949.232079","low_usd":"3.0435","volume_on_pair":"76910.31","spent_utc":"2021-09-02 08:35:38","spend_low_usd":"3.0376","spend_volume_on_pair":"37973.84","explorer":"https://cardanoscan.io/transaction/c615e78a4d0a48068531e227ea419911e3e9979dca9f980fe4a3816f3763f7b0","spent_explorer":"https://cardanoscan.io/transaction/10cad45b467d507e4c63dbd5c5c26e94fef7bb4b1073c9bcfddde9dfae983010"},{"utc":"2021-09-02 09:43:27","route":"D2","ada":"399941.330627","low_usd":"3.0277","volume_on_pair":"69209.75","spent_utc":"2021-09-02 12:21:20","spend_low_usd":"3.054","spend_volume_on_pair":"75865.36","explorer":"https://cardanoscan.io/transaction/497b085e4d89b3158e9a6a0a6abe77af5f57e22547ce610cbc8789a48cbec934","spent_explorer":"https://cardanoscan.io/transaction/2c70f5f829667f0d8d585fff403046991d4d625a871c1d17c523dc12b4b90b4d"},{"utc":"2021-09-02 10:13:48","route":"D3","ada":"999938.232079","low_usd":"3.0473","volume_on_pair":"105030.75","spent_utc":"2021-09-02 10:23:16","spend_low_usd":"3.0444","spend_volume_on_pair":"31782.67","explorer":"https://cardanoscan.io/transaction/5740631d13a031d3c764262d8e52895d4102ef27543d5e930dcfdf36fff9a0d7","spent_explorer":"https://cardanoscan.io/transaction/618ec0dc072c237f9b17b87f512a9a96d4904ca666d499cf2b0e6fa356270e2a"},{"utc":"2021-09-02 12:23:20","route":"D6","ada":"2000000.000000","low_usd":"3.0445","volume_on_pair":"86532.85","spent_utc":"2021-09-02 12:30:28","spend_low_usd":"3.0457","spend_volume_on_pair":"59209.77","explorer":"https://cardanoscan.io/transaction/1818590ce4a29ba42b14724ecc0ed4b55e3f86096a0ea529d144313abc9d7a2a","spent_explorer":"https://cardanoscan.io/transaction/1875e77ec67c7ac6a8427d1f73cfbda8bc5a2939ba5834cb49d025f8167e0ddb"},{"utc":"2021-09-02 12:53:56","route":"D6","ada":"1999221.830627","low_usd":"3.0303","volume_on_pair":"33901.82","spent_utc":"2021-09-02 13:00:46","spend_low_usd":"3.0307","spend_volume_on_pair":"49034.94","explorer":"https://cardanoscan.io/transaction/70c25fe006eb3f2597bdae73c7b75560dc701efd168b6cf8465e56d13d63349b","spent_explorer":"https://cardanoscan.io/transaction/9a83064e9b6d21327a073a54f6e83727dc75d5f423b67b9e970bad99558d0f40"}]
+const fmt=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})
+const el=id=>document.getElementById(id)
+function choose(spend){
+ const stem=spend?'spend_':''
+ const qty=data.reduce((n,row)=>n+Number(row[stem+'volume_on_pair']),0)
+ const q=data.slice().sort((a,b)=>a[spend?'spent_utc':'utc'].localeCompare(b[spend?'spent_utc':'utc']))
+ el('market').textContent=fmt(qty)+' ADA'
+ el('volume').style.width=(100*qty/9698928.518745)+'%'
+ el('note').innerHTML=spend?'Recipients first spent the outputs between <strong>06:05:15 and 13:00:46</strong>. The amounts show the original outputs, excluding other funds in those transactions.':'At <strong>05:45:52</strong> Hoskinson <a target="_blank" rel="noopener noreferrer" href="https://x.com/IOHK_Charles/status/1433305153478795269">quoted a question about $3</a>. The first payment from the 14M deposit followed <strong>7m 40s</strong> later.'
+ el('stage').textContent=spend?'First spend':'Payment'
+ el('rows').innerHTML=q.map(row=>'<tr><td><a target="_blank" rel="noopener noreferrer" href="'+row[spend?'spent_explorer':'explorer']+'">'+row[spend?'spent_utc':'utc'].slice(11)+'</a></td><td>'+row.route+'</td><td>'+fmt(row.ada)+'</td><td class="bar"><div><i style="width:'+Number(row.ada)/20000+'%"></i></div></td><td>$'+Number(row[stem+'low_usd']).toFixed(4)+'</td></tr>').join('')
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.mode)===spend)))
+}
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>choose(Number(b.dataset.mode))))
+choose(0)
+</script></body></html>

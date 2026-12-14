@@ -1,0 +1,6 @@
+group,hop_after_hub,spending_transactions,outputs,unique_addresses,label_hits,scripts,spent,distinct_next,start,end
+September nine,1,9,22,9,0,0,22,15,2021-09-02 06:05:15,2021-09-02 13:00:46
+September nine,2,15,48,27,0,0,47,36,2021-09-02 06:14:59,2021-09-02 16:53:29
+September nine,3,36,90,59,0,0,,,2021-09-02 06:27:45,2022-01-18 19:38:45
+Welcome 21,1,21,56,31,0,0,56,54,2021-03-16 20:00:25,2021-04-21 09:27:09
+Welcome 21,2,54,130,74,0,0,,,2021-03-16 20:00:41,2021-07-28 01:29:17

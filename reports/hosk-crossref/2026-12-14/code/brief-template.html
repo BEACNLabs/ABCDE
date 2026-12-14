@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>September 2, 2021 · ADA/USD and nine payments</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,#163442);font:14px/1.4 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:900px;margin:auto;--action:var(--chart-1,#07715d);--secondarybar:var(--chart-2,#af5c20);--soft:color-mix(in srgb,currentColor 70%,transparent);--line:var(--border,#cbd8d5)}
+.row,.line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.row{margin-bottom:14px}
+.line{margin-top:9px;font-size:13px;gap:3px}
+time{font-size:12px;color:var(--soft);font-weight:600}
+button{font:inherit;font-size:12px;color:inherit;padding:5px 11px;background:transparent;border:1px solid var(--line);border-radius:var(--radius,6px);cursor:pointer}
+button[aria-pressed=true]{border-color:var(--action);background:color-mix(in srgb,var(--action) 13%,transparent);font-weight:650}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ring,#c88b42);outline-offset:2px}
+.track{height:13px;margin:5px 0 11px;background:color-mix(in srgb,currentColor 6%,transparent);border-radius:3px}
+.track i{display:block;border-radius:3px;height:13px;background:var(--action)}
+#volume{background:var(--secondarybar)}
+table{font-size:12.5px;border-collapse:collapse;width:100%;margin:14px 0 6px;text-align:right}
+td,th{padding:5px 1px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--soft)}
+td:first-child,th:first-child{text-align:left}
+td:last-child{font-weight:600}
+th:last-child{width:23%}
+a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 48%,transparent);text-underline-offset:2px}
+td.bar{width:20%;padding:0 10px}
+td.bar div{height:6px;background:color-mix(in srgb,currentColor 7%,transparent);border-radius:2px}
+td.bar i{display:block;height:6px;border-radius:2px;background:var(--action)}
+p{font-size:12.5px;color:var(--soft);margin:8px 0 0}
+p strong{color:var(--foreground,#163442)}
+small{font-size:12px;color:var(--soft)}
+@media(max-width:450px){.row{margin-bottom:6px}.line{font-size:12px}table{font-size:12px}.line b{margin-left:auto}td.bar{width:13%;padding:0 6px}th:last-child{width:18%}}
+</style>
+</head>
+<body>
+<main>
+<div class="row"><time datetime="2021-09-02">2 September 2021 · UTC</time><div role="group" aria-label="Choose transaction stage"><button aria-pressed="true" data-mode="0">Hub payments</button> <button aria-pressed="false" data-mode="1">First spends</button></div></div>
+<div class="line"><span>Nine payment outputs</span><b>9,698,928.52 ADA</b></div>
+<div class="track"><i></i></div>
+<div class="line"><span>Coinbase ADA/USD volume in those minutes</span><b id="market"></b></div>
+<div class="track"><i id="volume"></i></div>
+<p id="note" aria-live="polite"></p>
+<table><thead><tr><th id="stage">Payment</th><th>Route</th><th>ADA</th><th aria-label="Relative amount"></th><th>USD low</th></tr></thead><tbody id="rows"></tbody></table>
+<p>D2, D3 and D6 identify recipient addresses. Times link to transactions. The low is the lowest ADA/USD trade on Coinbase in that UTC minute. Neither the price nor the volume identifies a seller. Each view follows the same nine outputs.</p>
+</main>
+<script>
+const data=/*PAYMENTS*/
+const fmt=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})
+const el=id=>document.getElementById(id)
+function choose(spend){
+ const stem=spend?'spend_':''
+ const qty=data.reduce((n,row)=>n+Number(row[stem+'volume_on_pair']),0)
+ const q=data.slice().sort((a,b)=>a[spend?'spent_utc':'utc'].localeCompare(b[spend?'spent_utc':'utc']))
+ el('market').textContent=fmt(qty)+' ADA'
+ el('volume').style.width=(100*qty/9698928.518745)+'%'
+ el('note').innerHTML=spend?'Recipients first spent the outputs between <strong>06:05:15 and 13:00:46</strong>. The amounts show the original outputs, excluding other funds in those transactions.':'At <strong>05:45:52</strong> Hoskinson <a target="_blank" rel="noopener noreferrer" href="https://x.com/IOHK_Charles/status/1433305153478795269">quoted a question about $3</a>. The first payment from the 14M deposit followed <strong>7m 40s</strong> later.'
+ el('stage').textContent=spend?'First spend':'Payment'
+ el('rows').innerHTML=q.map(row=>'<tr><td><a target="_blank" rel="noopener noreferrer" href="'+row[spend?'spent_explorer':'explorer']+'">'+row[spend?'spent_utc':'utc'].slice(11)+'</a></td><td>'+row.route+'</td><td>'+fmt(row.ada)+'</td><td class="bar"><div><i style="width:'+Number(row.ada)/20000+'%"></i></div></td><td>$'+Number(row[stem+'low_usd']).toFixed(4)+'</td></tr>').join('')
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.mode)===spend)))
+}
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>choose(Number(b.dataset.mode))))
+choose(0)
+</script></body></html>

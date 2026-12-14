@@ -1,0 +1,107 @@
+:root{--ink:#142e3b;--green:#086753;--amber:#a9571b;--soft:#536971;--pale:#edf5f1;--border:#d2dedb}
+*{box-sizing:border-box}
+body{margin:0;background:#e5ecea;font:15.3px/1.43 Lato,"DejaVu Sans",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+a{color:var(--green);text-decoration:none;border-bottom:1px solid #9bbfb4}
+a:hover{text-decoration:underline}
+header,footer,.kicker,.eyebrow,.anchor{font-family:Lato,Arial,sans-serif;font-size:11px;letter-spacing:1.45px;text-transform:uppercase;font-weight:900;line-height:1.3}
+header,footer{display:flex;align-items:center;justify-content:space-between}
+header{border-top:3px solid var(--ink);padding-top:9px;margin-bottom:29px}
+header span:first-child{color:var(--green)}
+header span:last-child{color:var(--soft);font-weight:750}
+nav{position:sticky;top:0;z-index:3;background:#112e39;color:white;font-weight:700;font-size:14px;box-shadow:0 3px 9px #142e3b19}
+nav div{max-width:810px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:auto;padding:12px}
+nav a{color:#b6ebd9;border:none}
+nav span{margin-right:auto;letter-spacing:1.3px}
+nav select{background:#183e49;font:inherit;font-size:13px;color:#fff;border:1px solid #8eadaf;border-radius:5px;padding:5px;max-width:265px}
+.page{position:relative;width:min(100%,210mm);min-height:297mm;padding:12mm 16.5mm 24mm;margin:20px auto;background:white;box-shadow:0 3px 22px #0b293415;scroll-margin-top:76px}
+footer{position:absolute;bottom:11mm;left:16.5mm;right:16.5mm;color:var(--soft);border-top:1px solid var(--border);padding-top:9px;font-size:10.4px;letter-spacing:1.05px}
+footer b{color:var(--green);font-size:12px}
+.kicker{color:var(--amber);font-size:12px;margin-bottom:8px}
+h1,h2,p,figure{margin:0}
+h1,.stat b{font-family:"Bitstream Charter","Liberation Serif",Georgia,serif;letter-spacing:-.75px;font-weight:normal}
+h1{font-size:35px;line-height:1.06;margin-bottom:11px}
+.lead{font-size:18px;line-height:1.39;color:#2f4c58;margin:0 0 17px}
+h2{font-size:18px;line-height:1.19;font-weight:900;margin:19px 0 6px}
+p{margin:0 0 10px;orphans:2;widows:2}
+b,strong{font-weight:850}
+table{width:100%;border-collapse:collapse;font-size:13.45px;line-height:1.31;margin:13px 0 14px}
+td,th{text-align:left;vertical-align:top;padding:7px 7px;border-bottom:1px solid var(--border)}
+th{color:var(--green);font-size:11px;letter-spacing:.52px;background:var(--pale);font-weight:900;text-transform:uppercase;padding:8px 7px}
+td:first-child{font-weight:750;min-width:80px}
+td:last-child{padding-right:3px}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr{break-inside:avoid}
+table a{text-decoration:underline;text-decoration-color:#a6c9bf;text-underline-offset:2px;border:0}
+.stats{display:flex;gap:0;margin:17px 0 18px;background:var(--ink);border-radius:5px;color:#fff;padding:16px 0}
+.stat{flex:1;padding:1px 15px;border-right:1px solid #62737a}
+.stat:last-child{border:0}
+.stat b{font-size:28px;display:block;line-height:1.14;letter-spacing:-.6px;color:#d6eee5}
+.stat span{display:block;font-size:12.4px;color:#f3f9fa;padding-top:5px;line-height:1.27}
+aside{margin:14px 0;padding:12px 15px;font-size:14px;border-left:3px solid var(--green);background:var(--pale);line-height:1.44}
+aside.caution{border-color:#bf702f;background:#fbf3e8}
+aside b:first-child{color:#195146}
+aside.caution b:first-child{color:#854316}
+.small{font-size:12.55px;line-height:1.4;color:var(--soft);margin:10px 0}
+.refs{line-height:1.5;font-size:12.2px;margin-top:17px;border-top:1px solid var(--border);padding-top:9px;color:var(--soft)}
+.refs span{color:var(--soft);font-weight:900;margin-right:7px;letter-spacing:.9px;font-size:10px}
+.refs a{border:none;color:var(--green)}
+figure{margin:12px 0 14px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:12px;color:var(--soft);line-height:1.36;margin-top:5px}
+.charttitle{font-size:12.5px;font-weight:900;margin:10px 0 2px;color:#385765}
+#p1 h1{font-size:48px;line-height:1.0;letter-spacing:-1.5px}
+#p1 header{margin-bottom:36px}
+#p1 .lead{font-size:19.5px}
+#p1 h2{color:#164f47}
+#p1 td{font-weight:550}
+#p1 td:first-child{min-width:78px}
+.page code {font-family:"DejaVu Sans Mono",monospace;word-break:break-all;overflow-wrap:anywhere;font-size:11px}
+@page{size:A4;margin:0}
+@media print{
+ body{background:white}
+ nav{display:none}
+ .page{width:210mm;height:297mm;min-height:0;margin:0;box-shadow:none;break-after:page}
+ .page:last-of-type{break-after:auto}
+ a{border-bottom:0}
+}
+@media screen and (max-width:690px){
+ body{font-size:16px}
+ .page{padding:20px 16px;margin:12px auto;min-height:0;scroll-margin-top:125px}
+ footer{position:static;margin-top:24px;gap:12px}
+ header{margin-bottom:20px;gap:12px}
+ header span:last-child{text-align:right}
+ h1,#p1 h1{font-size:32px}
+ .lead,#p1 .lead{font-size:17px}
+ .stat b{font-size:22px}
+ .stat{padding:0 9px}
+ .stats{display:grid;grid-template-columns:1fr}
+ .stats .stat{padding:8px 15px;display:flex;align-items:center;gap:12px}
+ .stats .stat b{min-width:35%}
+ table{font-size:13.4px;display:block;overflow-x:auto}
+ td,th{padding:7px 6px}
+ td:first-child{min-width:75px}
+ nav div{gap:12px}nav select{order:5;max-width:100%;width:100%}
+ .refs{font-size:13px}
+}
+@media print{
+ #p1 header{margin-bottom:25px}
+ #p1 .stats{margin:14px 0}
+ #p1 td,#p2 td,#p4 td,#p8 td,#p9 td,#p20 td{padding-top:5px;padding-bottom:5px}
+ #p2,#p4,#p8,#p9,#p19,#p20,#p24{line-height:1.37;font-size:14.75px}
+ #p2 .lead,#p4 .lead,#p8 .lead,#p9 .lead,#p19 .lead,#p20 .lead,#p24 .lead{font-size:17px;margin-bottom:11px}
+ #p2 h2,#p4 h2,#p8 h2,#p9 h2,#p19 h2,#p20 h2,#p24 h2{margin-top:13px}
+ #p2 aside,#p4 aside,#p8 aside,#p9 aside,#p19 aside,#p20 aside{padding:9px 13px;margin:11px 0}
+ #p2 header,#p4 header,#p8 header,#p9 header,#p19 header,#p20 header,#p24 header{margin-bottom:22px}
+ #p4 figure,#p19 figure,#p20 figure{margin:9px 0}
+ #p4 table,#p8 table,#p9 table,#p19 table,#p20 table,#p24 table{font-size:13px;line-height:1.28;margin:10px 0}
+ #p4 td,#p8 td,#p9 td,#p19 td,#p20 td,#p24 td{padding-top:5px;padding-bottom:5px}
+ #p4 .refs,#p8 .refs,#p9 .refs,#p19 .refs,#p20 .refs,#p24 .refs{margin-top:11px}
+ #p8 td:nth-child(2){min-width:27px}
+ #p8 th{font-size:10.8px}
+ #p8 p{margin-bottom:7px}
+ #p8 .small{font-size:12px}
+ #p10,#p21,#p23{font-size:15px;line-height:1.39}
+ #p10 header,#p21 header,#p23 header{margin-bottom:22px}
+ #p21 td,#p23 td{padding-top:5px;padding-bottom:5px}
+ #p24 table{font-size:13px}
+}
