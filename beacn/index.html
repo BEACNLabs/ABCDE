@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BEACNpool is retired — The work lives on at BEACNLabs</title>
+  <meta name="description" content="BEACN retired its Cardano stake pool. Explore Ledger Scrolls, NFT-Studio (formerly BMKR), ABCDE and the BEACNpool farewell archive.">
+  <link rel="canonical" href="https://beacnlabs.github.io/ABCDE/beacn/">
+  <link rel="icon" type="image/png" href="../pool/favicon-20260904.png">
+  <link rel="icon" href="../pool/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../pool/apple-touch-icon-20260904.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="theme-color" content="#07090e">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BEACNpool · BEACNLabs">
+  <meta property="og:title" content="BEACNpool is retired — The work lives on">
+  <meta property="og:description" content="BEACN retired its Cardano stake pool. Explore Ledger Scrolls, NFT-Studio (formerly BMKR), ABCDE and the BEACNpool farewell archive.">
+  <meta property="og:url" content="https://beacnlabs.github.io/ABCDE/beacn/">
+  <meta property="og:image" content="https://beacnlabs.github.io/ABCDE/beacn/og-20261218.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BEACNpool is retired — The work lives on">
+  <meta name="twitter:description" content="BEACN retired its Cardano stake pool. Explore Ledger Scrolls, NFT-Studio (formerly BMKR), ABCDE and the BEACNpool farewell archive.">
+  <meta name="twitter:image" content="https://beacnlabs.github.io/ABCDE/beacn/og-20261218.png">
+  <link rel="preload" href="./assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{if(localStorage.getItem("beacn-theme")==="light")document.documentElement.setAttribute("data-theme","light");}catch(e){}</script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="sr-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="BEACNpool home">
+        <span class="brand-mark">
+          <img src="../pool/icon-192-20260904.png" alt="" width="34" height="34" decoding="async">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">BEACN</span>
+          <span class="brand-sub">beacnpool.org</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#archive">Archive</a>
+        <a href="#verify">Receipts</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" hidden type="button" aria-label="Switch to light theme">
+          <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <a class="header-gh" href="https://github.com/BEACNLabs" target="_blank" rel="noopener noreferrer" aria-label="BEACNLabs on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="16" height="16"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+          <span>BEACNLabs</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================================================================
+         HERO — HARBOR OBSERVATORY
+         ================================================================ -->
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-beam hero-beam--amber"></div>
+        <div class="hero-beam hero-beam--cyan"></div>
+        <canvas id="harbor-sky"></canvas>
+      </div>
+
+      <div class="wrap hero-wrap">
+        <div class="hero-split">
+          <div class="hero-copy">
+
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Epoch 656 · September 16, 2026</span>
+            </div>
+
+            <h1 id="hero-heading" class="hero-title">
+              The pool <span class="h1-dim">retired.</span><br>
+              <span class="h1-live">The work lives on.</span>
+            </h1>
+
+            <p class="hero-lead">
+              The old BEACNpool link no longer works. Find our Cardano projects and farewell archive at <strong>BEACNLabs</strong>.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#projects">
+                <span>Explore projects</span>
+                <svg class="ico-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+              </a>
+              <a class="btn btn--secondary" href="https://beacnlabs.github.io/ABCDE/pool/" target="_blank" rel="noopener noreferrer">
+                <span>Farewell archive</span>
+                <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="beacon-col">
+            <div id="beacon-stage" class="beacon-stage" data-asset-base="../pool/">
+              <svg class="beacon-reticle" viewBox="0 0 440 440" fill="none" aria-hidden="true"><circle cx="220" cy="220" r="212" stroke="currentColor" stroke-width="1" stroke-dasharray="2 6"/><circle cx="220" cy="220" r="184" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"/><g class="reticle-ticks"><g transform="translate(220 220)">
+                <circle r="209.5" pathLength="4800" stroke="currentColor" stroke-width="5" stroke-dasharray="3 97" opacity=".45"/>
+                <circle r="207" pathLength="1600" stroke="currentColor" stroke-width="10" stroke-dasharray="1.5 98.5" opacity=".65"/>
+                <path d="M0 -212v14 M0 212v-14 M-212 0h14 M212 0h-14" stroke="currentColor" stroke-width="1.6"/>
+              </g></g><circle cx="220" cy="8" r="2.6" fill="#f5b856" fill-opacity="0.85"/><circle cx="220" cy="432" r="2.6" fill="#38d9ee" fill-opacity="0.85"/></svg>
+              <div class="beacon-glow" aria-hidden="true"></div>
+              <img
+                id="beacon-poster"
+                class="beacon-poster"
+                src="../pool/beacon-poster-20260904.webp"
+                alt="BEACN brushed-steel hex lighthouse emblem with dual amber and cyan beams"
+                width="1024"
+                height="1024"
+                loading="eager"
+                decoding="sync"
+              >
+            </div>
+            <p id="beacon-caption" class="beacon-caption" aria-live="polite">Chicago · 2025–2026</p>
+          </div>
+        </div>
+
+        <!-- Immediate one-click doors right in the opening view -->
+        <nav class="quick-dock" aria-label="Jump directly to BEACNLabs projects">
+          <a class="dock-item dock-item--ls" href="https://beacnlabs.github.io/ledger-scrolls/" target="_blank" rel="noopener noreferrer">
+            <span class="dock-meta">
+              <span class="dock-num"><span class="dock-dot" aria-hidden="true"></span>01 · Read</span>
+              <span class="dock-title">Ledger Scrolls</span>
+              <span class="dock-desc">Read books stored on Cardano</span>
+            </span>
+            <span class="dock-go" aria-hidden="true"><svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+          </a>
+
+          <a class="dock-item dock-item--nft" href="https://beacnlabs.github.io/NFT-Studio/" target="_blank" rel="noopener noreferrer">
+            <span class="dock-meta">
+              <span class="dock-num"><span class="dock-dot" aria-hidden="true"></span>02 · Create</span>
+              <span class="dock-title">NFT-Studio <span class="former">(BMKR)</span></span>
+              <span class="dock-desc">Mint art, music and games</span>
+            </span>
+            <span class="dock-go" aria-hidden="true"><svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+          </a>
+
+          <a class="dock-item dock-item--abcde" href="https://beacnlabs.github.io/ABCDE/" target="_blank" rel="noopener noreferrer">
+            <span class="dock-meta">
+              <span class="dock-num"><span class="dock-dot" aria-hidden="true"></span>03 · Investigate</span>
+              <span class="dock-title">ABCDE</span>
+              <span class="dock-desc">Trace Cardano transactions</span>
+            </span>
+            <span class="dock-go" aria-hidden="true"><svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></span>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PROJECTS — ASYMMETRIC SHOWCASE
+         ================================================================ -->
+    <section id="projects" class="section section--bordered" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">BEACNLabs · Open source</p>
+            <h2 id="projects-heading" class="section-title">Explore the projects</h2>
+          </div>
+          <p class="section-sub">
+            Start with a book from the BEACN library, make a playable NFT or follow the trail of the first ADA.
+          </p>
+        </div>
+
+        <!-- 01 · LEDGER SCROLLS (Full-width flagship) -->
+        <article class="showcase-card showcase-card--ls showcase-feature" aria-labelledby="ls-title">
+          <div class="showcase-body">
+            <div class="card-kicker-row">
+              <span class="card-index">01 · On-chain publishing</span>
+              <span class="badge badge--cobalt">Free to read</span>
+            </div>
+
+            <h3 id="ls-title" class="card-title">Ledger Scrolls</h3>
+            <p class="card-tagline">Open a book straight from the blockchain.</p>
+
+            <p class="card-copy">
+              Publish a book, a recording or an entire web page in Cardano transactions.
+              When someone opens a scroll, their browser reassembles the file and checks it against the original fingerprint.
+            </p>
+
+            <ul class="spec-list">
+              <li>
+                <span class="spec-val">22 works</span>
+                <span class="spec-lbl">In the BEACN library</span>
+              </li>
+              <li>
+                <span class="spec-val">SHA-256</span>
+                <span class="spec-lbl">File verification</span>
+              </li>
+              <li>
+                <span class="spec-val">Ledger Book</span>
+                <span class="spec-lbl">Public guestbooks</span>
+              </li>
+            </ul>
+
+            <div class="card-actions">
+              <a class="btn btn--cobalt" href="https://beacnlabs.github.io/ledger-scrolls/" target="_blank" rel="noopener noreferrer">
+                <span>Open Ledger Scrolls</span>
+                <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a class="btn btn--secondary" href="https://beacnlabs.github.io/ledger-scrolls/ledger-book.html" target="_blank" rel="noopener noreferrer">
+                <span>Ledger Book</span>
+                <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/BEACNLabs/ledger-scrolls" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <p class="card-note">Try <code class="inline-code">$beacn</code> in the reader. You can read without a wallet. Publishing costs network fees.</p>
+          </div>
+
+          <a class="preview-link" href="https://beacnlabs.github.io/ledger-scrolls/" target="_blank" rel="noopener noreferrer" aria-label="Open Ledger Scrolls live website">
+            <div class="preview-chrome" aria-hidden="true">
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-url">beacnlabs.github.io/ledger-scrolls</span>
+            </div>
+            <div class="preview-media">
+              <img
+                src="./assets/previews/ledger-scrolls.webp"
+                alt="Screenshot of the Ledger Scrolls web app showing the 22-work BEACN library, search bar, and Hash ready badges"
+                width="1600"
+                height="956"
+                loading="eager"
+                decoding="async"
+              >
+            </div>
+          </a>
+        </article>
+
+        <!-- 02 & 03 · Paired Gallery -->
+        <div class="showcase-pair">
+          <!-- 02 · BMKR -> NFT-STUDIO -->
+          <article class="showcase-card showcase-card--nft showcase-tile" aria-labelledby="nft-title">
+            <a class="preview-link" href="https://beacnlabs.github.io/NFT-Studio/" target="_blank" rel="noopener noreferrer" aria-label="Open NFT-Studio (formerly BMKR) live website">
+              <div class="preview-chrome" aria-hidden="true">
+                <span class="chrome-dot"></span>
+                <span class="chrome-dot"></span>
+                <span class="chrome-dot"></span>
+                <span class="chrome-url">beacnlabs.github.io/NFT-Studio</span>
+              </div>
+              <div class="preview-media preview-media--paper">
+                <img
+                  src="./assets/previews/nft-studio.webp"
+                  alt="Screenshot of NFT-Studio featuring the Imagine it, Mint it headline, one-click agent install directions, and Make it yours mintable artwork"
+                  width="1400"
+                  height="836"
+                  loading="eager"
+                  decoding="async"
+                >
+              </div>
+            </a>
+
+            <div class="showcase-body">
+              <div class="card-kicker-row">
+                <span class="card-index">02 · Formerly BMKR</span>
+                <span class="badge badge--lime">NFT creation</span>
+              </div>
+
+              <h3 id="nft-title" class="card-title">NFT-Studio</h3>
+              <p class="card-tagline">Give your artwork a play button.</p>
+
+              <p class="card-copy">
+                <strong>BMKR is now NFT-Studio.</strong> Describe a game, a song or an interactive artwork to Codex or Claude Code.
+                Your agent builds it locally. You review the result and sign the mint in your own Cardano wallet.
+              </p>
+
+              <div class="chip-row" role="group" aria-label="Supported NFT-Studio categories">
+                <span class="chip">Art</span>
+                <span class="chip">Games</span>
+                <span class="chip">Music</span>
+                <span class="chip">Interactive NFTs</span>
+                <span class="chip">Apps &amp; utility</span>
+                <span class="chip">MCP + Workbench</span>
+              </div>
+
+              <div class="card-actions">
+                <a class="btn btn--lime" href="https://beacnlabs.github.io/NFT-Studio/" target="_blank" rel="noopener noreferrer">
+                  <span>Open NFT-Studio</span>
+                  <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a class="btn btn--secondary" href="https://beacnlabs.github.io/ABCDE/BMKR/" target="_blank" rel="noopener noreferrer">
+                  <span>BMKR shortcut</span>
+                  <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a class="btn btn--ghost" href="https://github.com/BEACNLabs/NFT-Studio" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+              <p class="card-note">Cardano network fees apply when you mint.</p>
+            </div>
+          </article>
+
+          <!-- 03 · ABCDE -->
+          <article class="showcase-card showcase-card--abcde showcase-tile" aria-labelledby="abcde-title">
+            <a class="preview-link" href="https://beacnlabs.github.io/ABCDE/" target="_blank" rel="noopener noreferrer" aria-label="Open ABCDE Cardano Data Explorer website">
+              <div class="preview-chrome" aria-hidden="true">
+                <span class="chrome-dot"></span>
+                <span class="chrome-dot"></span>
+                <span class="chrome-dot"></span>
+                <span class="chrome-url">beacnlabs.github.io/ABCDE</span>
+              </div>
+              <div class="preview-media">
+                <img
+                  src="./assets/previews/abcde.webp"
+                  alt="Screenshot of the ABCDE Cardano Data Explorer reading The whole chain, one clone away, with genesis ADA and query-ready table stats"
+                  width="1400"
+                  height="822"
+                  loading="eager"
+                  decoding="async"
+                >
+              </div>
+            </a>
+
+            <div class="showcase-body">
+              <div class="card-kicker-row">
+                <span class="card-index">03 · Cardano forensics</span>
+                <span class="badge badge--cyan">Data archive</span>
+              </div>
+
+              <h3 id="abcde-title" class="card-title">ABCDE</h3>
+              <p class="card-tagline">Where did the first ADA go?</p>
+
+              <p class="card-copy">
+                Trace the original ADA distribution, investigate the SecondFi incident or check a published finding yourself.
+                Run the same SQL queries locally with DuckDB, without syncing a Cardano node.
+              </p>
+
+              <div class="cmd-bar">
+                <code>git clone https://github.com/BEACNLabs/ABCDE.git</code>
+                <button
+                  class="copy-btn" hidden
+                  type="button"
+                  data-copy="git clone https://github.com/BEACNLabs/ABCDE.git"
+                  data-copy-label="ABCDE git clone command"
+                  aria-label="Copy ABCDE git clone command"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <span class="copy-text">Copy</span>
+                </button>
+              </div>
+
+              <div class="card-actions">
+                <a class="btn btn--cyan" href="https://beacnlabs.github.io/ABCDE/" target="_blank" rel="noopener noreferrer">
+                  <span>Open ABCDE Explorer</span>
+                  <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a class="btn btn--secondary" href="https://github.com/BEACNLabs/ABCDE" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub repo</span>
+                  <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+              <p class="card-note">The explorer shows a September 2026 snapshot. You’ll find newer investigations on GitHub.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CINEMATIC ARCHIVE BAND — THE LAST WATCH
+         ================================================================ -->
+    <section id="archive" class="section" aria-labelledby="archive-heading">
+      <div class="wrap">
+        <div class="archive-band">
+          <img
+            class="archive-bg"
+            src="../pool/the-last-watch-poster.webp"
+            alt=""
+            width="1280"
+            height="720"
+            loading="eager"
+            decoding="async"
+            aria-hidden="true"
+          >
+          <div class="archive-scrim" aria-hidden="true"></div>
+
+          <div class="archive-inner">
+            <p class="eyebrow">Chicago · 2025–2026</p>
+            <h2 id="archive-heading" class="archive-title">The BEACNpool farewell</h2>
+            <p class="archive-copy">
+              Read the farewell letter, browse the art and watch <em>The Last Watch</em>, a short film about the end of the pool.
+            </p>
+
+            <dl class="archive-stats" aria-label="BEACNpool lifetime record">
+              <div class="stat">
+                <dt>61</dt>
+                <dd>Epochs active<br>(595 to 656)</dd>
+              </div>
+              <div class="stat">
+                <dt>1</dt>
+                <dd>Block minted<br>on mainnet</dd>
+              </div>
+              <div class="stat">
+                <dt>59</dt>
+                <dd>DRep votes<br>(50 + 9)</dd>
+              </div>
+              <div class="stat">
+                <dt>507</dt>
+                <dd>On-chain<br>assets minted</dd>
+              </div>
+              <div class="stat">
+                <dt>22</dt>
+                <dd>Saved Ledger<br>Scrolls</dd>
+              </div>
+              <div class="stat">
+                <dt>27</dt>
+                <dd>Archived<br>films</dd>
+              </div>
+            </dl>
+
+            <div class="archive-actions">
+              <a class="btn archive-btn" href="https://beacnlabs.github.io/ABCDE/pool/" target="_blank" rel="noopener noreferrer">
+                <span>Open the farewell archive</span>
+                <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+
+            <nav class="archive-links" aria-label="Additional preserved BEACNLabs pages">
+              <a href="https://beacnlabs.github.io/beacn-drep-web/" target="_blank" rel="noopener noreferrer">BEACN DRep record <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+              <a href="https://beacnlabs.github.io/ABCDE/films/" target="_blank" rel="noopener noreferrer">Film collection <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+              <a href="https://beacnlabs.github.io/cardano-devtools-directory/" target="_blank" rel="noopener noreferrer">Cardano DevTools <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+              <a href="https://github.com/BEACNLabs" target="_blank" rel="noopener noreferrer">All GitHub repositories <svg class="ico-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg></a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         TIMELINE & ON-CHAIN RECEIPTS
+         ================================================================ -->
+    <section id="verify" class="section section--bordered" aria-labelledby="verify-heading">
+      <div class="wrap verify-grid">
+        <div>
+          <p class="eyebrow">Record &amp; verification</p>
+          <h2 id="verify-heading" class="section-title">What changed?</h2>
+
+          <ol class="timeline">
+            <li>
+              <div class="tl-date">2026-09-13</div>
+              <h3 class="tl-title">BEACN DRep deregistered</h3>
+              <p class="tl-desc">The public archive preserves the reasons behind all 59 votes.</p>
+            </li>
+            <li>
+              <div class="tl-date">2026-09-16 · Epoch 656</div>
+              <h3 class="tl-title">Stake pool BEACN retired</h3>
+              <p class="tl-desc">BEACN retired from Cardano’s network of stake pools.</p>
+            </li>
+            <li>
+              <div class="tl-date">2026-10-11</div>
+              <h3 class="tl-title">BEACNpool became BEACNLabs</h3>
+              <p class="tl-desc">We renamed our GitHub account. Links to <code class="inline-code">beacnpool.github.io</code> stopped working when the site moved to <code class="inline-code">beacnlabs.github.io</code>.</p>
+            </li>
+          </ol>
+
+          <p class="operator-note">
+            One operator in Chicago built BEACN with help from AI agents. The archive preserves the original registered pool metadata.
+          </p>
+        </div>
+
+        <div class="receipts-panel" role="region" aria-label="Permanent Cardano retirement receipts">
+          <div class="receipts-head">
+            <h3>On-chain retirement receipts</h3>
+            <div class="receipts-raw">
+              <a href="../pool/poolmeta.json">poolmeta.json</a>
+              <a href="../pool/RECEIPTS.json">RECEIPTS.json</a>
+            </div>
+          </div>
+
+          <ul class="receipt-list">
+            <li class="receipt-row">
+              <div class="receipt-info">
+                <div class="receipt-label">Pool ID <span class="receipt-meta">BEACN · bech32</span></div>
+                <code class="receipt-val">pool18pnja3z8vfkw3sj578xetj3ujhyp2vmljezjg5es290awqmzq7g</code>
+              </div>
+              <button class="copy-btn" hidden type="button" data-copy="pool18pnja3z8vfkw3sj578xetj3ujhyp2vmljezjg5es290awqmzq7g" data-copy-label="Pool ID" aria-label="Copy Pool ID">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="copy-text">Copy</span>
+              </button>
+            </li>
+
+            <li class="receipt-row">
+              <div class="receipt-info">
+                <div class="receipt-label">Pool retirement tx <span class="receipt-meta">Epoch 656 · 2026-09-16</span></div>
+                <code class="receipt-val">3792b683031b7bfdb8f522fa999070b4af3bb8d3eec3f80d6ef365b6ee15f85e</code>
+              </div>
+              <button class="copy-btn" hidden type="button" data-copy="3792b683031b7bfdb8f522fa999070b4af3bb8d3eec3f80d6ef365b6ee15f85e" data-copy-label="Pool retirement transaction hash" aria-label="Copy pool retirement transaction hash">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="copy-text">Copy</span>
+              </button>
+            </li>
+
+            <li class="receipt-row">
+              <div class="receipt-info">
+                <div class="receipt-label">DRep ID <span class="receipt-meta">CIP-105 · bech32</span></div>
+                <code class="receipt-val">drep1yg3fzjm63hjg37k3rtdt7wx0mgmn303lwv2s50xxkjzsv5qfhynxg</code>
+              </div>
+              <button class="copy-btn" hidden type="button" data-copy="drep1yg3fzjm63hjg37k3rtdt7wx0mgmn303lwv2s50xxkjzsv5qfhynxg" data-copy-label="DRep ID" aria-label="Copy DRep ID">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="copy-text">Copy</span>
+              </button>
+            </li>
+
+            <li class="receipt-row">
+              <div class="receipt-info">
+                <div class="receipt-label">DRep deregistration tx <span class="receipt-meta">2026-09-13 UTC</span></div>
+                <code class="receipt-val">717044e4114dc4bcdf01c5727f6f2fe42ae28756341f4d110d0ef31785c8ebe9</code>
+              </div>
+              <button class="copy-btn" hidden type="button" data-copy="717044e4114dc4bcdf01c5727f6f2fe42ae28756341f4d110d0ef31785c8ebe9" data-copy-label="DRep deregistration transaction hash" aria-label="Copy DRep deregistration transaction hash">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span class="copy-text">Copy</span>
+              </button>
+            </li>
+          </ul>
+
+          <div class="receipts-foot">
+            BLAKE2b-256 hash of the original 157-byte metadata file<br>
+            <span class="mono">dd0a4bb6b24c53c638d8e6daf5999532186089cb1171b1a7b8df96c6c0b004ce</span>.
+            Copy an identifier to look it up in a Cardano explorer.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="../pool/icon-192-20260904.png" alt="" width="34" height="34" decoding="async">
+          </span>
+          <span><strong>beacnpool.org</strong> · Retired Cardano stake pool · Continued at BEACNLabs</span>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer">
+          <a href="https://beacnlabs.github.io/ledger-scrolls/" target="_blank" rel="noopener noreferrer">Ledger Scrolls</a>
+          <a href="https://beacnlabs.github.io/NFT-Studio/" target="_blank" rel="noopener noreferrer">NFT-Studio (BMKR)</a>
+          <a href="https://beacnlabs.github.io/ABCDE/" target="_blank" rel="noopener noreferrer">ABCDE</a>
+          <a href="https://beacnlabs.github.io/ABCDE/pool/" target="_blank" rel="noopener noreferrer">Farewell Archive</a>
+          <a href="https://github.com/BEACNLabs" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>BEACNLabs · Open source</span>
+        <a href="./THIRD_PARTY.txt">Third-party licenses</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

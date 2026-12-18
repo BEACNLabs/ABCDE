@@ -1,0 +1,27 @@
+Third-party software and font notices for beacnpool.org
+
+All runtime assets on this site are self-hosted; no external CDN or tracking
+script is loaded at runtime.
+
+Fonts (SIL Open Font License 1.1)
+- Fraunces (variable): assets/fonts/fraunces.woff2
+  License: assets/licenses/Fraunces-OFL.txt
+- Inter (variable): assets/fonts/inter-var.woff2
+  License: assets/licenses/INTER-OFL.txt
+- JetBrains Mono (variable): assets/fonts/jbmono-var.woff2
+  License: assets/licenses/JETBRAINS-MONO-OFL.txt
+
+3D Viewer & Decoder
+- @google/model-viewer (Apache-2.0): ../pool/model-viewer.min.js
+  License: assets/licenses/MODEL_VIEWER_LICENSE
+  Source notice: assets/licenses/MODEL_VIEWER_SOURCE.txt
+- Three.js (MIT): bundled inside ../pool/model-viewer.min.js
+  License: assets/licenses/THREE_LICENSE
+- Lit (BSD-3-Clause): bundled inside ../pool/model-viewer.min.js
+  License: assets/licenses/LIT_LICENSE
+- Google Draco WebAssembly decoder (Apache-2.0): ../pool/draco/
+  License: ../pool/draco/LICENSE
+  Source notice: ../pool/draco/SOURCE.txt
+
+BEACN brand mark, 3D model, screenshots, and on-chain receipts are owned/published
+by BEACNLabs (formerly BEACNpool).
